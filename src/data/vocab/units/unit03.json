@@ -1,0 +1,7531 @@
+[
+  {
+    "id": "u03-0298-deserve",
+    "term": "deserve",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/dɪˈzɜːv/",
+    "ipaUs": "/dɪˈzɜːrv/",
+    "meaning": "值得",
+    "textbookFocus": "及物动词，意为“值得，应得”，常接名词、to do 或 doing（主动表被动，如 deserve considering）。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text A",
+        "bookPage": 236,
+        "orderInSection": 1,
+        "meaningBook": "值得",
+        "posBook": "v.",
+        "ipaBook": "/dɪ'zɜːv/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "deserve recognition",
+        "zh": "值得认可"
+      },
+      {
+        "en": "deserve to succeed",
+        "zh": "理应成功"
+      }
+    ],
+    "memory": {
+      "roots": "de- (完全) + servire (拉丁语：服务、效力) → 尽心服务而“应得”报偿",
+      "tip": "可用于褒义或贬义：既可表示值得表扬，也可表示活该受罚（deserve punishment）。"
+    },
+    "wordForms": [
+      {
+        "form": "deserving",
+        "pos": "adj.",
+        "meaning": "值得帮助的；应得的"
+      },
+      {
+        "form": "deserved",
+        "pos": "adj.",
+        "meaning": "应得的；理所当然的"
+      },
+      {
+        "form": "deservedly",
+        "pos": "adv.",
+        "meaning": "理所当然地；应得地"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "worth",
+        "pos": "adj.",
+        "meaning": "值得的；有…价值的",
+        "diff": "deserve 是动词，主语直接作动作发出者（He deserves praise）；worth 是形容词，需与 be 连用（be worth praising）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "After months of tireless fieldwork, the research team truly deserves national recognition for its breakthrough.",
+        "zh": "经过数月不知疲倦的实地调研，这个研究团队的突破确实值得全国范围的认可。",
+        "blankTarget": "deserves"
+      }
+    ]
+  },
+  {
+    "id": "u03-0299-gene",
+    "term": "gene",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/dʒiːn/",
+    "ipaUs": "/dʒiːn/",
+    "meaning": "基因",
+    "textbookFocus": "可数名词，意为“基因”，常用于遗传、性格或家族特征相关的语境中（如 in one's genes）。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text A",
+        "bookPage": 236,
+        "orderInSection": 2,
+        "meaningBook": "基因",
+        "posBook": "n.",
+        "ipaBook": "/dʒiːn/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "pass down a gene",
+        "zh": "遗传某种基因"
+      },
+      {
+        "en": "in one's genes",
+        "zh": "天生的；源于基因的"
+      }
+    ],
+    "memory": {
+      "roots": "源自希腊语 genos（出生、血统、种类）",
+      "tip": "中文“基因”本身就是 gene 的音译；同源词还有 generate（产生）、generation（一代人）。"
+    },
+    "wordForms": [
+      {
+        "form": "genetic",
+        "pos": "adj.",
+        "meaning": "基因的；遗传学的"
+      },
+      {
+        "form": "genetics",
+        "pos": "n.",
+        "meaning": "遗传学"
+      },
+      {
+        "form": "genetically",
+        "pos": "adv.",
+        "meaning": "从遗传学角度；基因上"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "genome",
+        "pos": "n.",
+        "meaning": "基因组；染色体组",
+        "diff": "gene 指单个遗传功能单位“基因”；genome 指生物体全部遗传物质的集合“基因组”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Scientists have identified a specific gene that influences how individuals respond to chronic stress.",
+        "zh": "科学家们已发现一种特定基因，它会影响个体对长期压力的反应方式。",
+        "blankTarget": "gene"
+      }
+    ]
+  },
+  {
+    "id": "u03-0300-involve",
+    "term": "involve",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ɪnˈvɒlv/",
+    "ipaUs": "/ɪnˈvɑːlv/",
+    "meaning": "使参与，牵涉",
+    "textbookFocus": "及物动词，本单元侧重“使参与，牵涉”，高频搭配为 involve sb in sth 和 be involved in sth；接动词时用 doing。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text A",
+        "bookPage": 236,
+        "orderInSection": 3,
+        "meaningBook": "使参与，牵涉",
+        "posBook": "v.",
+        "ipaBook": "/ɪn'vɒlv/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "involve sb in a project",
+        "zh": "让某人参与某项目"
+      },
+      {
+        "en": "be deeply involved in",
+        "zh": "深度参与；卷入"
+      }
+    ],
+    "memory": {
+      "roots": "in- (进入) + volvere (拉丁语：卷、转) → 卷入其中，即“牵涉、使参与”",
+      "tip": "记清搭配：involve doing sth（包含做某事）和 be involved in（参与/涉及）。"
+    },
+    "wordForms": [
+      {
+        "form": "involvement",
+        "pos": "n.",
+        "meaning": "参与；介入；牵连"
+      },
+      {
+        "form": "involved",
+        "pos": "adj.",
+        "meaning": "参与其中的；复杂的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "include",
+        "pos": "v.",
+        "meaning": "包括，包含",
+        "diff": "include 侧重整体中包含某一部分；involve 侧重必然伴随、牵涉其中或让某人参与。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The community center aims to involve local university students in mentoring children from low-income families.",
+        "zh": "该社区中心旨在让当地大学生参与辅导低收入家庭的儿童。",
+        "blankTarget": "involve"
+      }
+    ]
+  },
+  {
+    "id": "u03-0301-passion",
+    "term": "passion",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈpæʃn/",
+    "ipaUs": "/ˈpæʃn/",
+    "meaning": "激情，热情",
+    "textbookFocus": "名词，意为“激情，热情”，表达对某事物的强烈热爱时常与介词 for 连用（have a passion for）。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text A",
+        "bookPage": 236,
+        "orderInSection": 4,
+        "meaningBook": "激情，热情",
+        "posBook": "n.",
+        "ipaBook": "/'pæʃən/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "have a passion for",
+        "zh": "对…怀有极大热情"
+      },
+      {
+        "en": "pursue one's passion",
+        "zh": "追随自己的热爱"
+      }
+    ],
+    "memory": {
+      "roots": "源自拉丁语 pati / passus（忍受、感受强烈情感）",
+      "tip": "与 compassionate（有同情心的）同根，记住固定搭配 a passion for sth。"
+    },
+    "wordForms": [
+      {
+        "form": "passionate",
+        "pos": "adj.",
+        "meaning": "充满激情的；热诚的"
+      },
+      {
+        "form": "passionately",
+        "pos": "adv.",
+        "meaning": "满腔热情地；激昂地"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "enthusiasm",
+        "pos": "n.",
+        "meaning": "热心，热情",
+        "diff": "enthusiasm 强调积极活跃的兴致；passion 情感浓度更高，强调深沉而持久的热爱或强烈激情。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Her lifelong passion for marine biology eventually led her to lead deep-sea expeditions across the Pacific.",
+        "zh": "她对海洋生物学毕生的热爱最终引领她率队在太平洋开展深海科考。",
+        "blankTarget": "passion"
+      }
+    ]
+  },
+  {
+    "id": "u03-0302-pursue",
+    "term": "pursue",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/pəˈsjuː/",
+    "ipaUs": "/pərˈsuː/",
+    "meaning": "追求；继续进行",
+    "textbookFocus": "及物动词，意为“追求；继续进行”，常与抽象目标搭配，如 pursue a career / degree / goal。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text A",
+        "bookPage": 236,
+        "orderInSection": 5,
+        "meaningBook": "追求；继续进行",
+        "posBook": "v.",
+        "ipaBook": "/pə'sjuː/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "pursue a career",
+        "zh": "从事/追求某项事业"
+      },
+      {
+        "en": "pursue further studies",
+        "zh": "继续深造"
+      }
+    ],
+    "memory": {
+      "roots": "pur- (向前、彻底，源自 pro-) + sue (跟随，源自拉丁语 sequi) → 一路追随到底，即“追求”",
+      "tip": "注意动词拼写为 pursue，而名词形式 pursuit 去掉了 e 再加 it。"
+    },
+    "wordForms": [
+      {
+        "form": "pursuit",
+        "pos": "n.",
+        "meaning": "追求；追赶；消遣活动"
+      },
+      {
+        "form": "pursuer",
+        "pos": "n.",
+        "meaning": "追求者；追赶者"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "persuade",
+        "pos": "v.",
+        "meaning": "说服，劝说",
+        "diff": "两词拼写相近：pursue 意为“追求，继续从事”，persuade 意为“说服某人做某事”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Many graduates choose to work for a few years before returning to university to pursue a master's degree.",
+        "zh": "许多毕业生选择先工作几年，再回到大学攻读硕士学位。",
+        "blankTarget": "pursue"
+      }
+    ]
+  },
+  {
+    "id": "u03-0303-ultimate",
+    "term": "ultimate",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈʌltɪmət/",
+    "ipaUs": "/ˈʌltɪmət/",
+    "meaning": "最重要的",
+    "textbookFocus": "形容词，本单元重点释义为“最重要的；最终的”，通常作定语修饰 goal, responsibility, aim 等名词。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text A",
+        "bookPage": 236,
+        "orderInSection": 6,
+        "meaningBook": "最重要的",
+        "posBook": "adj.",
+        "ipaBook": "/'ʌltɪmɪt/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "ultimate goal",
+        "zh": "最终目标"
+      },
+      {
+        "en": "take ultimate responsibility",
+        "zh": "承担最终责任"
+      }
+    ],
+    "memory": {
+      "roots": "源自拉丁语 ultimus（最后的、极致的）",
+      "tip": "由“最后的”引申出“最根本的、最重要的”，常用于总结核心目标。"
+    },
+    "wordForms": [
+      {
+        "form": "ultimately",
+        "pos": "adv.",
+        "meaning": "最终；归根结底"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "final",
+        "pos": "adj.",
+        "meaning": "最后的，最终的",
+        "diff": "final 多指时间或顺序上的最后一步；ultimate 除“最终”外，还常强调分量最重、层次最高或最根本。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The ultimate aim of the reform is to ensure that every child has equal access to quality education.",
+        "zh": "这项改革的最终目标是确保每个孩子都能平等享有优质教育。",
+        "blankTarget": "ultimate"
+      }
+    ]
+  },
+  {
+    "id": "u03-0304-wrap",
+    "term": "wrap",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ræp/",
+    "ipaUs": "/ræp/",
+    "meaning": "（用纸、布或其他材料）包，裹",
+    "textbookFocus": "动词，意为“（用纸、布等）包，裹”，注意过去式/过去分词需双写 p（wrapped）；口语中常构成短语 wrap up（结束/裹紧）。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3,
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text A",
+        "bookPage": 236,
+        "orderInSection": 7,
+        "meaningBook": "（用纸、布或其他材料）包，裹",
+        "posBook": "v.",
+        "ipaBook": "/ræp/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      },
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 1",
+        "bookPage": 231,
+        "orderInSection": 18,
+        "meaningBook": "包，裹",
+        "posBook": "v.",
+        "ipaBook": "/ræp/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "wrap a gift",
+        "zh": "包装礼物"
+      },
+      {
+        "en": "wrap sth in paper",
+        "zh": "用纸把某物包起来"
+      }
+    ],
+    "memory": {
+      "tip": "字母 w 不发音，与 rap（轻敲/说唱）同音；可联想“用包装纸把礼物严严实实裹（wrap）起来”。"
+    },
+    "wordForms": [
+      {
+        "form": "wrapper",
+        "pos": "n.",
+        "meaning": "包装纸；封套"
+      },
+      {
+        "form": "wrapping",
+        "pos": "n.",
+        "meaning": "包装材料"
+      },
+      {
+        "form": "unwrap",
+        "pos": "v.",
+        "meaning": "打开包装；解开"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "pack",
+        "pos": "v.",
+        "meaning": "打包，装箱",
+        "diff": "wrap 强调把纸、布等材料缠绕在物体外表面；pack 强调把物品装进箱子、袋子或行李中。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "She carefully wrapped the fragile porcelain vase in several layers of bubble wrap before mailing it.",
+        "zh": "寄出前，她小心地用好几层气泡膜把那只易碎的瓷花瓶包了起来。",
+        "blankTarget": "wrapped"
+      }
+    ]
+  },
+  {
+    "id": "u03-0305-in-person",
+    "term": "in person",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "亲自，本人",
+    "textbookFocus": "介词短语，意为“亲自，本人”，常作状语，与 online / by phone / through a representative 相对。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text A",
+        "bookPage": 236,
+        "orderInSection": 8,
+        "meaningBook": "亲自，本人",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "attend in person",
+        "zh": "亲自出席"
+      },
+      {
+        "en": "apply in person",
+        "zh": "本人亲自申请"
+      }
+    ],
+    "memory": {
+      "tip": "字面为“以本人身份在场”，与 online（线上）或 on the phone（电话里）形成鲜明对比。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "personally",
+        "pos": "adv.",
+        "meaning": "亲自；就个人而言",
+        "diff": "in person 强调身体亲自到场而非委托他人或线上办理；personally 除“亲自”外，还常用于引出个人观点（Personally, I think...）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "All scholarship applicants are required to appear in person for the final interview next Tuesday.",
+        "zh": "所有奖学金申请人都必须在下周二亲自到场参加终面。",
+        "blankTarget": "in person"
+      }
+    ]
+  },
+  {
+    "id": "u03-0306-on-one-s-own-terms",
+    "term": "on one's own terms",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "根据自己的主张",
+    "textbookFocus": "习语，意为“根据自己的主张，按自己的条件”，使用时 one's 须随主语替换为 my / her / his / their 等。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text A",
+        "bookPage": 236,
+        "orderInSection": 9,
+        "meaningBook": "根据自己的主张",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "live life on one's own terms",
+        "zh": "按自己的方式生活"
+      },
+      {
+        "en": "succeed on one's own terms",
+        "zh": "按自己的主张取得成功"
+      }
+    ],
+    "memory": {
+      "tip": "terms 在此意为“条件、条款”，字面即“按照自己定下的条件”，引申为自主决定而不受他人摆布。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "on one's own",
+        "pos": "",
+        "meaning": "独自地；靠自己",
+        "diff": "on one's own 强调无人协助、独自完成；on one's own terms 强调按照自己的原则、节奏或条件行事。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Rather than following her parents' blueprint, she was determined to build an artistic career on her own terms.",
+        "zh": "她没有照搬父母规划的蓝图，而是下定决心按照自己的主张开创艺术事业。",
+        "blankTarget": "on her own terms"
+      }
+    ]
+  },
+  {
+    "id": "u03-0307-roll-your-eyes",
+    "term": "roll your eyes",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "（表示恼火或厌烦）翻白眼",
+    "textbookFocus": "口语高频动词短语，意为“（表示恼火、不耐烦或无语时）翻白眼”，常与介词 at 连用，且 your 随主语变化。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text A",
+        "bookPage": 236,
+        "orderInSection": 10,
+        "meaningBook": "（表示恼火或厌烦）翻白眼",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "roll one's eyes at sb",
+        "zh": "朝某人翻白眼"
+      },
+      {
+        "en": "roll one's eyes in annoyance",
+        "zh": "恼火地翻白眼"
+      }
+    ],
+    "memory": {
+      "tip": "画面感很强：眼球向上转一圈（roll），生动表达无语、厌烦或轻蔑的情绪。"
+    },
+    "wordForms": [],
+    "confusables": [],
+    "examples": [
+      {
+        "en": "The teenager rolled his eyes when his father started lecturing him about screen time for the third time that evening.",
+        "zh": "当父亲当晚第三次开始就屏幕使用时间说教时，这名少年翻了个白眼。",
+        "blankTarget": "rolled his eyes"
+      }
+    ]
+  },
+  {
+    "id": "u03-0308-adopt",
+    "term": "adopt",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/əˈdɒpt/",
+    "ipaUs": "/əˈdɑːpt/",
+    "meaning": "收养",
+    "textbookFocus": "及物动词，本单元核心义为“收养”，在大学英语阅读中也极常考“采纳（建议、方法、政策）”。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text B",
+        "bookPage": 236,
+        "orderInSection": 11,
+        "meaningBook": "收养",
+        "posBook": "v.",
+        "ipaBook": "/ə'dɒpt/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "adopt a child",
+        "zh": "收养孩子"
+      },
+      {
+        "en": "adopt a new approach",
+        "zh": "采用新方法"
+      }
+    ],
+    "memory": {
+      "roots": "ad- (向、去) + optare (拉丁语：选择) → 选来作为自己的，即“收养；采纳”",
+      "tip": "巧辨 adopt 与 adapt：中间是 o（opt 选择）表示“收养/采纳”；中间是 a（apt 合适的）表示“适应/改编”。"
+    },
+    "wordForms": [
+      {
+        "form": "adoption",
+        "pos": "n.",
+        "meaning": "收养；采纳"
+      },
+      {
+        "form": "adoptive",
+        "pos": "adj.",
+        "meaning": "收养关系的（如 adoptive parents 养父母）"
+      },
+      {
+        "form": "adopted",
+        "pos": "adj.",
+        "meaning": "被收养的；移居的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "adapt",
+        "pos": "v.",
+        "meaning": "适应；改编",
+        "diff": "adopt 是“收养；采纳”，及物动词；adapt 是“（使）适应；改编”，常用于 adapt to sth。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "After years of careful consideration, the couple decided to adopt a young girl from a local orphanage.",
+        "zh": "经过多年慎重考虑，这对夫妇决定从当地孤儿院收养一名小女孩。",
+        "blankTarget": "adopt"
+      }
+    ]
+  },
+  {
+    "id": "u03-0309-concern",
+    "term": "concern",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/kənˈsɜːn/",
+    "ipaUs": "/kənˈsɜːrn/",
+    "meaning": "关心的事",
+    "textbookFocus": "本单元作名词，意为“关心的事；担忧”，常与 express / raise / growing 搭配；也可作动词表示“涉及；使担忧”。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text B",
+        "bookPage": 236,
+        "orderInSection": 12,
+        "meaningBook": "关心的事",
+        "posBook": "n.",
+        "ipaBook": "/kən'sɜːn/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a major concern",
+        "zh": "主要关切的问题"
+      },
+      {
+        "en": "express concern about",
+        "zh": "对…表示担忧"
+      }
+    ],
+    "memory": {
+      "roots": "con- (共同) + cernere (拉丁语：筛选、分辨) → 与各方都息息相关之事，即“关心的事；关切”",
+      "tip": "作“担忧”多不可数，作“令人关心的具体事务”可数（e.g. primary concerns）。"
+    },
+    "wordForms": [
+      {
+        "form": "concerned",
+        "pos": "adj.",
+        "meaning": "担心的；有关的"
+      },
+      {
+        "form": "concerning",
+        "pos": "prep.",
+        "meaning": "关于，涉及"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "worry",
+        "pos": "n.",
+        "meaning": "忧虑，发愁",
+        "diff": "worry 较口语化，偏重个人情绪上的发愁；concern 较正式，既可指担忧，也可指理性关注的重要议题。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Rising housing costs have become a primary concern for young professionals starting families in major cities.",
+        "zh": "不断上涨的住房成本已成为在大城市成家的年轻职场人士最关心的问题。",
+        "blankTarget": "concern"
+      }
+    ]
+  },
+  {
+    "id": "u03-0310-consequence",
+    "term": "consequence",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈkɒnsɪkwəns/",
+    "ipaUs": "/ˈkɑːnsɪkwəns/",
+    "meaning": "（常指不好或不利的）结果，后果",
+    "textbookFocus": "名词，常指“（不好或不利的）结果，后果”，常以复数形式 consequences 出现，高频短语有 as a consequence (of)。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text B",
+        "bookPage": 236,
+        "orderInSection": 13,
+        "meaningBook": "（常指不好或不利的）结果，后果",
+        "posBook": "n.",
+        "ipaBook": "/'kɒnsɪkwəns/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "face the consequences",
+        "zh": "承担后果"
+      },
+      {
+        "en": "as a consequence of",
+        "zh": "由于…的结果"
+      }
+    ],
+    "memory": {
+      "roots": "con- (共同、随后) + sequi (拉丁语：跟随) + -ence (名词后缀) → 随之而来的结果，即“后果”",
+      "tip": "与 sequence（顺序）、subsequent（随后的）同词根 sequ-（跟随）。"
+    },
+    "wordForms": [
+      {
+        "form": "consequent",
+        "pos": "adj.",
+        "meaning": "随之发生的；作为结果的"
+      },
+      {
+        "form": "consequently",
+        "pos": "adv.",
+        "meaning": "因此，所以"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "result",
+        "pos": "n.",
+        "meaning": "结果，成果",
+        "diff": "result 中性通用，可指好坏结果或考试成绩；consequence 多带有因果推演色彩，常指不良或严重的后果。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Ignoring early signs of burnout can have serious long-term consequences for both mental and physical health.",
+        "zh": "忽视倦怠的早期信号可能会对身心健康造成严重的长期后果。",
+        "blankTarget": "consequences"
+      }
+    ]
+  },
+  {
+    "id": "u03-0311-cope",
+    "term": "cope",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/kəʊp/",
+    "ipaUs": "/koʊp/",
+    "meaning": "（成功地）对付，应付，处理",
+    "textbookFocus": "不及物动词，意为“（成功地）应付，处理”，带宾语时必须加介词 with（cope with），也可单独使用表示“撑得住”。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text B",
+        "bookPage": 236,
+        "orderInSection": 14,
+        "meaningBook": "（成功地）对付，应付，处理",
+        "posBook": "v.",
+        "ipaBook": "/kəʊp/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "struggle to cope",
+        "zh": "难以应付"
+      },
+      {
+        "en": "cope under pressure",
+        "zh": "在压力下应对自如"
+      }
+    ],
+    "memory": {
+      "tip": "记住不及物特性：绝对不能直接写 cope the problem，必须用 cope with the problem。"
+    },
+    "wordForms": [
+      {
+        "form": "coping",
+        "pos": "n.",
+        "meaning": "应对（机制/策略，如 coping strategy）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "handle",
+        "pos": "v.",
+        "meaning": "处理，应付",
+        "diff": "handle 是及物动词，直接接宾语（handle stress）；cope 是不及物动词，通常接 with，且更强调顶住困难、勉力应对。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Without adequate social support, single parents often find it exhausting to cope when unexpected emergencies arise.",
+        "zh": "如果缺乏足够的社会支持，单亲父母在突发紧急情况时往往会感到难以应付、筋疲力尽。",
+        "blankTarget": "cope"
+      }
+    ]
+  },
+  {
+    "id": "u03-0312-economic",
+    "term": "economic",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˌiːkəˈnɒmɪk/",
+    "ipaUs": "/ˌekəˈnɑːmɪk/",
+    "meaning": "经济（上）的",
+    "textbookFocus": "形容词，意为“经济（上）的；经济学的”，写作和阅读中极常与 economical（节约的）形成考点辨析。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text B",
+        "bookPage": 236,
+        "orderInSection": 15,
+        "meaningBook": "经济（上）的",
+        "posBook": "adj.",
+        "ipaBook": "/ˌiːkə'nɒmɪk/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "economic growth",
+        "zh": "经济增长"
+      },
+      {
+        "en": "economic pressure",
+        "zh": "经济压力"
+      }
+    ],
+    "memory": {
+      "roots": "源自希腊语 oikonomia（家政管理：oikos 家 + nomos 管理）+ -ic",
+      "tip": "词尾无 -al 的 economic 指“与经济/宏观经济相关的”；带 -al 的 economical 才指“省钱的、节俭的”。"
+    },
+    "wordForms": [
+      {
+        "form": "economy",
+        "pos": "n.",
+        "meaning": "经济；经济体；节约"
+      },
+      {
+        "form": "economics",
+        "pos": "n.",
+        "meaning": "经济学"
+      },
+      {
+        "form": "economist",
+        "pos": "n.",
+        "meaning": "经济学家"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "economical",
+        "pos": "adj.",
+        "meaning": "节俭的；经济实惠的",
+        "diff": "economic 指与国家、社会或家庭经济相关的（economic policy）；economical 指省钱、省油、不浪费的（an economical car）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Rapid demographic shifts are creating unprecedented economic challenges for countries with aging populations.",
+        "zh": "迅速的人口结构变化正给人口老龄化国家带来前所未有的经济挑战。",
+        "blankTarget": "economic"
+      }
+    ]
+  },
+  {
+    "id": "u03-0313-labor",
+    "term": "labor",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈleɪbə(r)/",
+    "ipaUs": "/ˈleɪbər/",
+    "meaning": "（尤指干体力活儿的）工人，劳工",
+    "textbookFocus": "名词，美式拼写为 labor（英式为 labour），本单元侧重集合含义“劳工，劳动力”，也常指“体力劳动；分娩”。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text B",
+        "bookPage": 236,
+        "orderInSection": 16,
+        "meaningBook": "（尤指干体力活儿的）工人，劳工",
+        "posBook": "n.",
+        "ipaBook": "/'leɪbə/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "manual labor",
+        "zh": "体力劳动"
+      },
+      {
+        "en": "labor shortage",
+        "zh": "劳动力短缺"
+      }
+    ],
+    "memory": {
+      "roots": "源自拉丁语 labor（辛劳、努力）",
+      "tip": "同源词 laboratory（实验室）最初就是“辛苦劳作的地方”；美式拼写去 u 作 labor。"
+    },
+    "wordForms": [
+      {
+        "form": "laborer",
+        "pos": "n.",
+        "meaning": "体力劳动者，劳工"
+      },
+      {
+        "form": "laborious",
+        "pos": "adj.",
+        "meaning": "费力的；艰苦的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "workforce",
+        "pos": "n.",
+        "meaning": "全体员工；劳动力人口",
+        "diff": "workforce 泛指一国或一企业的全部从业人员（含白领与蓝领）；labor 作“劳工”时更常指体力劳动者或劳资关系中的劳方。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "As manufacturing expanded rapidly, the region faced an acute shortage of skilled labor.",
+        "zh": "随着制造业迅速扩张，该地区面临熟练劳动力的严重短缺。",
+        "blankTarget": "labor"
+      }
+    ]
+  },
+  {
+    "id": "u03-0314-response",
+    "term": "response",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/rɪˈspɒns/",
+    "ipaUs": "/rɪˈspɑːns/",
+    "meaning": "回应，反应",
+    "textbookFocus": "名词，意为“回应，反应”，后接具体对象时用介词 to（response to sth），高频搭配 in response to。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text B",
+        "bookPage": 236,
+        "orderInSection": 18,
+        "meaningBook": "回应，反应",
+        "posBook": "n.",
+        "ipaBook": "/rɪs'pɒns/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "positive response",
+        "zh": "积极回应"
+      },
+      {
+        "en": "response to a crisis",
+        "zh": "对危机的应对"
+      }
+    ],
+    "memory": {
+      "roots": "re- (回) + spondere (拉丁语：承诺、回答) → 回应、答复",
+      "tip": "动词为 respond（结尾 d），名词为 response（结尾 se），与 defend / defense 变化一致。"
+    },
+    "wordForms": [
+      {
+        "form": "respond",
+        "pos": "v.",
+        "meaning": "回应；作出反应"
+      },
+      {
+        "form": "responsive",
+        "pos": "adj.",
+        "meaning": "反应敏捷的；积极回应的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "reaction",
+        "pos": "n.",
+        "meaning": "反应（常指本能或情绪反应）",
+        "diff": "response 侧重针对提问、请求或事件作出的有意识回应或应对措施；reaction 侧重受到刺激后的自然、情绪或化学反应。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The university's swift response to student feedback helped restore trust across the campus.",
+        "zh": "学校对学生反馈的迅速回应帮助恢复了全校师生的信任。",
+        "blankTarget": "response"
+      }
+    ]
+  },
+  {
+    "id": "u03-0315-urgent",
+    "term": "urgent",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈɜːdʒənt/",
+    "ipaUs": "/ˈɜːrdʒənt/",
+    "meaning": "紧急的，急迫的",
+    "textbookFocus": "形容词，意为“紧急的，急迫的”，常用于 urgent need / matter / action；在 It is urgent that... 从句中可用虚拟语气 (should) do。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text B",
+        "bookPage": 236,
+        "orderInSection": 19,
+        "meaningBook": "紧急的，急迫的",
+        "posBook": "adj.",
+        "ipaBook": "/'ɜːdʒənt/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "urgent need",
+        "zh": "迫切需求"
+      },
+      {
+        "en": "urgent matter",
+        "zh": "紧急事务"
+      }
+    ],
+    "memory": {
+      "roots": "源自拉丁语 urgere（催促、紧逼）+ -ent (形容词后缀)",
+      "tip": "由动词 urge（敦促，力劝）变来，迫切需要敦促去办的就是 urgent（紧急的）。"
+    },
+    "wordForms": [
+      {
+        "form": "urgency",
+        "pos": "n.",
+        "meaning": "紧急；紧迫性"
+      },
+      {
+        "form": "urgently",
+        "pos": "adv.",
+        "meaning": "紧急地；迫切地"
+      },
+      {
+        "form": "urge",
+        "pos": "v.",
+        "meaning": "敦促；强烈要求"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "emergent",
+        "pos": "adj.",
+        "meaning": "新兴的；刚出现的",
+        "diff": "urgent 指时间紧迫、刻不容缓；emergent 主要指“新兴的、浮现中的”（“紧急事件”用 emergency，而非 emergent）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Public health experts warned that there is an urgent need to expand mental health services on college campuses.",
+        "zh": "公共卫生专家警告称，大学校园迫切需要扩大心理健康服务。",
+        "blankTarget": "urgent"
+      }
+    ]
+  },
+  {
+    "id": "u03-0316-cope-with",
+    "term": "cope with",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "应付，处理",
+    "textbookFocus": "动词短语，意为“应付，妥善处理（困难、压力、变化等）”，后接名词或动名词，写作中极常用。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text B",
+        "bookPage": 236,
+        "orderInSection": 20,
+        "meaningBook": "应付，处理",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "cope with stress",
+        "zh": "应对压力"
+      },
+      {
+        "en": "cope with rapid change",
+        "zh": "应对快速变化"
+      }
+    ],
+    "memory": {
+      "tip": "把 cope with 当作整体记忆，专门用于处理“棘手、有压力”的局面。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "deal with",
+        "pos": "",
+        "meaning": "处理，对待；涉及",
+        "diff": "deal with 用法更广，既可指日常处理事务，也可指书籍“涉及某主题”；cope with 专指成功应对困难或压力。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Freshmen often need a full semester to learn how to cope with the heavier academic workload at university.",
+        "zh": "大一新生通常需要整整一个学期来学会如何应对大学更繁重的学业负担。",
+        "blankTarget": "cope with"
+      }
+    ]
+  },
+  {
+    "id": "u03-0317-in-response-to",
+    "term": "in response to",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "对…做出反应",
+    "textbookFocus": "复合介词短语，意为“作为对…的回应；对…做出反应”，常置于句首或动词后引出采取行动的直接动因。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text B",
+        "bookPage": 236,
+        "orderInSection": 21,
+        "meaningBook": "对…做出反应",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "in response to public demand",
+        "zh": "为回应公众需求"
+      },
+      {
+        "en": "act in response to",
+        "zh": "对…采取应对行动"
+      }
+    ],
+    "memory": {
+      "tip": "注意固定结构：in + response + to，不要误用成 in response of 或 in response for。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "in return for",
+        "pos": "",
+        "meaning": "作为对…的回报",
+        "diff": "in response to 强调“回应某事/某种情况”；in return for 强调“作为交换或报答”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "In response to growing complaints about noise, the library extended its quiet study zones to two additional floors.",
+        "zh": "为回应越来越多关于噪音的投诉，图书馆将静音自习区扩大到了另外两层楼。",
+        "blankTarget": "In response to"
+      }
+    ]
+  },
+  {
+    "id": "u03-0318-start-with",
+    "term": "start with",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "开始；以…开头",
+    "textbookFocus": "动词短语，意为“以…开始；从…着手”，口语和演讲中也常用 to start with（首先，起初）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3,
+      5
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text B",
+        "bookPage": 236,
+        "orderInSection": 22,
+        "meaningBook": "开始",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      },
+      {
+        "glossary": "listening",
+        "unit": 5,
+        "section": "Lesson 1",
+        "bookPage": 229,
+        "orderInSection": 36,
+        "meaningBook": "以…开头",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "start with a simple question",
+        "zh": "以一个简单的问题开场"
+      },
+      {
+        "en": "to start with",
+        "zh": "首先；起初"
+      }
+    ],
+    "memory": {
+      "tip": "区分两个常用法：A starts with B（以B开头）；句首 To start with, ...（首先……）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "end with",
+        "pos": "",
+        "meaning": "以…结束",
+        "diff": "二者为反义搭配：start with 表示以某事物开端，end with 表示以某事物收尾。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The professor likes to start with a real-world case study before introducing abstract theoretical models.",
+        "zh": "这位教授喜欢在引入抽象理论模型之前，先以一个现实案例研究开篇。",
+        "blankTarget": "start with"
+      }
+    ]
+  },
+  {
+    "id": "u03-0319-take-care-of",
+    "term": "take care of",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "照顾，照料；留心；照料，照顾",
+    "textbookFocus": "动词短语，意为“照顾，照料；负责处理”，宾语既可以是人/宠物，也可以是账单、事务等具体工作。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3,
+      5
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text B",
+        "bookPage": 236,
+        "orderInSection": 23,
+        "meaningBook": "照顾，照料",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": "B1",
+        "syllabusLevel": null
+      },
+      {
+        "glossary": "listening",
+        "unit": 5,
+        "section": "Lesson 1",
+        "bookPage": 229,
+        "orderInSection": 37,
+        "meaningBook": "留心；照料，照顾",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "take care of elderly parents",
+        "zh": "照料年迈的父母"
+      },
+      {
+        "en": "take care of the details",
+        "zh": "处理好细节"
+      }
+    ],
+    "memory": {
+      "tip": "多义活用：接人表“照顾”，接事表“负责办妥”（I'll take care of the booking）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "care for",
+        "pos": "",
+        "meaning": "照料；喜欢（多用于否定或疑问句）",
+        "diff": "take care of 既可表“照顾人”也可表“处理事务”；care for 除“照料”外，还常表示“喜欢/想要”（Would you care for tea?）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Working parents often rely on extended family members to help take care of young children after school.",
+        "zh": "双职工父母常常依靠大家庭成员在放学后帮忙照看年幼的孩子。",
+        "blankTarget": "take care of"
+      }
+    ]
+  },
+  {
+    "id": "u03-0320-accomplish",
+    "term": "accomplish",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/əˈkʌmplɪʃ/",
+    "ipaUs": "/əˈkɑːmplɪʃ/",
+    "meaning": "完成",
+    "textbookFocus": "及物动词，意为“完成，实现”，通常指经过努力圆满达成有一定难度的任务、目标或使命。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text C",
+        "bookPage": 237,
+        "orderInSection": 24,
+        "meaningBook": "完成",
+        "posBook": "v.",
+        "ipaBook": "/ə'kɒmplɪʃ/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "accomplish a mission",
+        "zh": "完成使命"
+      },
+      {
+        "en": "accomplish one's goals",
+        "zh": "实现目标"
+      }
+    ],
+    "memory": {
+      "roots": "ac- (加强，源自 ad-) + complere (拉丁语：填满、完成) → 圆满完成",
+      "tip": "与 complete（完成）同源；a sense of accomplishment（成就感）是写作高分搭配。"
+    },
+    "wordForms": [
+      {
+        "form": "accomplishment",
+        "pos": "n.",
+        "meaning": "成就；完成；才艺"
+      },
+      {
+        "form": "accomplished",
+        "pos": "adj.",
+        "meaning": "技艺高超的；有造诣的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "finish",
+        "pos": "v.",
+        "meaning": "结束，做完",
+        "diff": "finish 泛指把任何事情做完（finish homework / dinner）；accomplish 更正式，强调靠努力完成值得称道的目标。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "By breaking the dissertation into weekly milestones, she managed to accomplish far more than she had expected.",
+        "zh": "通过把毕业论文拆解为每周阶段性目标，她成功完成了远超自己预期的进度。",
+        "blankTarget": "accomplish"
+      }
+    ]
+  },
+  {
+    "id": "u03-0321-all-consuming",
+    "term": "all-consuming",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˌɔːl kənˈsjuːmɪŋ/",
+    "ipaUs": "/ˌɔːl kənˈsuːmɪŋ/",
+    "meaning": "耗费时间或精力的",
+    "textbookFocus": "复合形容词，意为“耗费全部时间或精力的；吞噬一切的”，常修饰 passion, ambition, work, fear 等名词。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text C",
+        "bookPage": 237,
+        "orderInSection": 25,
+        "meaningBook": "耗费时间或精力的",
+        "posBook": "adj.",
+        "ipaBook": "/'ɔːlˌkən'sjuːmɪŋ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "an all-consuming passion",
+        "zh": "令人全情投入的热爱"
+      },
+      {
+        "en": "all-consuming anxiety",
+        "zh": "吞噬一切的焦虑"
+      }
+    ],
+    "memory": {
+      "roots": "all (全部) + consuming (消耗的，来自 consume)",
+      "tip": "字面即“消耗掉你的一切（时间、精力或注意力）”，用来形容极致投入或极度困扰。"
+    },
+    "wordForms": [
+      {
+        "form": "consume",
+        "pos": "v.",
+        "meaning": "消耗；消费；使充满（某种强烈情绪）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "time-consuming",
+        "pos": "adj.",
+        "meaning": "耗时的",
+        "diff": "time-consuming 仅指花费很多时间；all-consuming 程度更强，指占据全部身心、时间和精力。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Launching a startup quickly became an all-consuming endeavor that left him almost no time for friends or rest.",
+        "zh": "创办初创公司很快成了一项耗尽全部心力的事业，几乎没给他留下交友和休息的时间。",
+        "blankTarget": "all-consuming"
+      }
+    ]
+  },
+  {
+    "id": "u03-0322-anxiety",
+    "term": "anxiety",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/æŋˈzaɪəti/",
+    "ipaUs": "/æŋˈzaɪəti/",
+    "meaning": "焦虑，不安，担心",
+    "textbookFocus": "名词，意为“焦虑，不安，担心”，常与 cause / relieve / suffer from / about 搭配，作具体担忧讲时可用复数 anxieties。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text C",
+        "bookPage": 237,
+        "orderInSection": 26,
+        "meaningBook": "焦虑，不安，担心",
+        "posBook": "n.",
+        "ipaBook": "/æŋɡ'zaɪətɪ/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "relieve anxiety",
+        "zh": "缓解焦虑"
+      },
+      {
+        "en": "anxiety about the future",
+        "zh": "对未来的焦虑"
+      }
+    ],
+    "memory": {
+      "roots": "源自拉丁语 anxietas（痛苦、焦虑），词根 ang- 表“收紧、勒紧”",
+      "tip": "注意形容词 anxious 与名词 anxiety 的拼写和读音变化，重音落在第二音节 /ˈzaɪ/。"
+    },
+    "wordForms": [
+      {
+        "form": "anxious",
+        "pos": "adj.",
+        "meaning": "焦虑的；渴望的"
+      },
+      {
+        "form": "anxiously",
+        "pos": "adv.",
+        "meaning": "焦急地；急切地"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "nervousness",
+        "pos": "n.",
+        "meaning": "紧张，神经过敏",
+        "diff": "nervousness 多指面对具体场合（如演讲、面试）时的短暂紧张；anxiety 可指更深层、持续性的焦虑与不安。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Constant comparison on social media has been linked to rising levels of anxiety among young adults.",
+        "zh": "社交媒体上持续不断的攀比与年轻人群体中日益加剧的焦虑水平密切相关。",
+        "blankTarget": "anxiety"
+      }
+    ]
+  },
+  {
+    "id": "u03-0323-apart",
+    "term": "apart",
+    "category": "word",
+    "pos": "adv.",
+    "ipaUk": "/əˈpɑːt/",
+    "ipaUs": "/əˈpɑːrt/",
+    "meaning": "（指空间或时间）相隔，相距",
+    "textbookFocus": "副词，本单元核心义为“（空间或时间上）相隔，相距”，常放在距离或时间名词后（如 two years apart）；也常构成 tell...apart、fall apart 等短语。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text C",
+        "bookPage": 237,
+        "orderInSection": 27,
+        "meaningBook": "（指空间或时间）相隔，相距",
+        "posBook": "adv.",
+        "ipaBook": "/ə'pɑːt/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "live miles apart",
+        "zh": "住得相隔数英里"
+      },
+      {
+        "en": "born two years apart",
+        "zh": "出生相隔两年"
+      }
+    ],
+    "memory": {
+      "roots": "a- (到、向，源自拉丁语 ad-) + part (部分、一边) → 挪到一边去，即“分开、相隔”",
+      "tip": "放在时间/距离后很地道：My sister and I are three years apart.（我俩相差三岁）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "separate",
+        "pos": "adj.",
+        "meaning": "分开的，各自的",
+        "diff": "apart 主要是副词（或表语形容词），常置于名词后表相隔；separate 可作定语形容词（separate rooms）也可作动词。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Although the twins now live thousands of miles apart, they still video-call each other every Sunday.",
+        "zh": "尽管这对双胞胎如今相隔数千英里，他们每周日仍会互相视频通话。",
+        "blankTarget": "apart"
+      }
+    ]
+  },
+  {
+    "id": "u03-0324-artwork",
+    "term": "artwork",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈɑːtwɜːk/",
+    "ipaUs": "/ˈɑːrtwɜːrk/",
+    "meaning": "艺术作品",
+    "textbookFocus": "名词，意为“艺术作品；插图”，泛指艺术品或出版物配图时多不可数，指单件艺术作品时也可数（an artwork / artworks）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text C",
+        "bookPage": 237,
+        "orderInSection": 28,
+        "meaningBook": "艺术作品",
+        "posBook": "n.",
+        "ipaBook": "/'ɑːtwɜːk/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "original artwork",
+        "zh": "原创艺术作品"
+      },
+      {
+        "en": "display artwork",
+        "zh": "展出艺术作品"
+      }
+    ],
+    "memory": {
+      "roots": "art (艺术) + work (作品)",
+      "tip": "直观合成词：艺术（art）+ 作品（work），注意连写无空格。"
+    },
+    "wordForms": [
+      {
+        "form": "artist",
+        "pos": "n.",
+        "meaning": "艺术家"
+      },
+      {
+        "form": "artistic",
+        "pos": "adj.",
+        "meaning": "艺术的；有艺术天赋的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "masterpiece",
+        "pos": "n.",
+        "meaning": "杰作，名作",
+        "diff": "artwork 泛指各类艺术作品或平面插图；masterpiece 特指极具艺术水准的代表性杰作。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The museum's autumn exhibition features contemporary artwork created by emerging sculptors from across Asia.",
+        "zh": "博物馆的秋季展览展出了来自亚洲各地新锐雕塑家创作的当代艺术作品。",
+        "blankTarget": "artwork"
+      }
+    ]
+  },
+  {
+    "id": "u03-0325-authority",
+    "term": "authority",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ɔːˈθɒrəti/",
+    "ipaUs": "/əˈθɔːrəti/",
+    "meaning": "权力，权威",
+    "textbookFocus": "名词，本单元核心义为“权力，权威”（不可数）；作复数 the authorities 时指“官方，当局”；也可指“权威专家（an authority on...）”。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text C",
+        "bookPage": 237,
+        "orderInSection": 29,
+        "meaningBook": "权力，权威",
+        "posBook": "n.",
+        "ipaBook": "/ɔː'θɒrɪtɪ/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "challenge authority",
+        "zh": "挑战权威"
+      },
+      {
+        "en": "local authorities",
+        "zh": "地方当局"
+      }
+    ],
+    "memory": {
+      "roots": "源自拉丁语 auctoritas（创始者/权威的地位），与 author（作者、创始者）同源",
+      "tip": "词中有 author（作者）：掌握话语权和创始权的人自然拥有 authority（权威）。"
+    },
+    "wordForms": [
+      {
+        "form": "authoritative",
+        "pos": "adj.",
+        "meaning": "权威的；有威信的"
+      },
+      {
+        "form": "authorize",
+        "pos": "v.",
+        "meaning": "授权，批准"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "power",
+        "pos": "n.",
+        "meaning": "力量；权力",
+        "diff": "power 泛指影响力、实力或强力；authority 强调经认可的合法职权、官方管辖权或令人信服的专业威信。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Adolescents often question parental authority as they begin to form their own independent values.",
+        "zh": "青少年在开始形成独立价值观时，常常会质疑父母的权威。",
+        "blankTarget": "authority"
+      }
+    ]
+  },
+  {
+    "id": "u03-0326-bind",
+    "term": "bind",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/baɪnd/",
+    "ipaUs": "/baɪnd/",
+    "meaning": "使团结，使联合",
+    "textbookFocus": "不规则动词（bound, bound），本单元侧重比喻义“使团结，使紧密联系（bind...together）”，原义为“捆绑；装订；约束”。",
+    "cefr": "C2",
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text C",
+        "bookPage": 237,
+        "orderInSection": 30,
+        "meaningBook": "使团结，使联合",
+        "posBook": "v.",
+        "ipaBook": "/baɪnd/",
+        "cefr": "C2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "bind people together",
+        "zh": "把人们凝聚在一起"
+      },
+      {
+        "en": "legally binding",
+        "zh": "具有法律约束力的"
+      }
+    ],
+    "memory": {
+      "tip": "熟记不规则变化 bind–bound–bound；从“绳子捆在一起”引申出“情感、文化使人紧密团结”。"
+    },
+    "wordForms": [
+      {
+        "form": "binding",
+        "pos": "adj.",
+        "meaning": "有约束力的；n. 装订"
+      },
+      {
+        "form": "binder",
+        "pos": "n.",
+        "meaning": "活页夹；黏合剂"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "bond",
+        "pos": "v. / n.",
+        "meaning": "建立亲密关系；纽带",
+        "diff": "bond 作动词多为不及物（bond with sb 建立情感联结）；bind 多为及物，强调某种共同经历或规则把双方牢牢系在一起。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Shared family traditions and holiday meals continue to bind the generations together despite their busy lives.",
+        "zh": "尽管生活忙碌，共同的家庭传统和节日聚餐依然将几代人紧密联系在一起。",
+        "blankTarget": "bind"
+      }
+    ]
+  },
+  {
+    "id": "u03-0327-chopstick",
+    "term": "chopstick",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈtʃɒpstɪk/",
+    "ipaUs": "/ˈtʃɑːpstɪk/",
+    "meaning": "筷子",
+    "textbookFocus": "可数名词，意为“筷子”，实际使用中几乎总是以复数形式 chopsticks（a pair of chopsticks）出现。",
+    "cefr": null,
+    "syllabusLevel": "extra",
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text C",
+        "bookPage": 237,
+        "orderInSection": 31,
+        "meaningBook": "筷子",
+        "posBook": "n.",
+        "ipaBook": "/'tʃɒpstɪk/",
+        "cefr": null,
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a pair of chopsticks",
+        "zh": "一双筷子"
+      },
+      {
+        "en": "use chopsticks",
+        "zh": "用筷子"
+      }
+    ],
+    "memory": {
+      "tip": "源于早期中国洋泾浜英语 chop（快，对应粤语“急/快”）+ stick（小木棍），意为“快捷取食的小棍”。"
+    },
+    "wordForms": [],
+    "confusables": [],
+    "examples": [
+      {
+        "en": "Before traveling to East Asia, he practiced picking up peanuts with wooden chopsticks every evening.",
+        "zh": "在前往东亚旅行之前，他每天晚上都练习用木筷子夹花生。",
+        "blankTarget": "chopsticks"
+      }
+    ]
+  },
+  {
+    "id": "u03-0328-detach",
+    "term": "detach",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/dɪˈtætʃ/",
+    "ipaUs": "/dɪˈtætʃ/",
+    "meaning": "使分离，使分开",
+    "textbookFocus": "动词，意为“使分离，使分开”，常用于 detach A from B；反身用法 detach oneself from 表示“在情感上抽离、置身事外”。",
+    "cefr": null,
+    "syllabusLevel": "higher",
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text C",
+        "bookPage": 237,
+        "orderInSection": 32,
+        "meaningBook": "使分离，使分开",
+        "posBook": "v.",
+        "ipaBook": "/dɪ'tætʃ/",
+        "cefr": null,
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "detach oneself from",
+        "zh": "使自己脱离/抽离于"
+      },
+      {
+        "en": "detach a form",
+        "zh": "撕下表格"
+      }
+    ],
+    "memory": {
+      "roots": "de- (分离、去除) + tach (拴、系，与 attach 对应)",
+      "tip": "与反义词 attach（附上、依恋）成对记忆：at- 贴上去，de- 拆下来。"
+    },
+    "wordForms": [
+      {
+        "form": "detached",
+        "pos": "adj.",
+        "meaning": "超然的，客观不带感情的；独栋的（detached house）"
+      },
+      {
+        "form": "detachment",
+        "pos": "n.",
+        "meaning": "超然，疏离；分离"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "separate",
+        "pos": "v.",
+        "meaning": "分开，隔开",
+        "diff": "separate 泛指将混在一起或相邻的事物分开；detach 强调把原本附着、连接在一起的部分拆下，或在心理上抽离。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "It is difficult for journalists to completely detach their personal feelings from the tragedies they report on.",
+        "zh": "记者很难将个人情感与他们所报道的悲剧完全抽离开来。",
+        "blankTarget": "detach"
+      }
+    ]
+  },
+  {
+    "id": "u03-0329-eschew",
+    "term": "eschew",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ɪsˈtʃuː/",
+    "ipaUs": "/ɪsˈtʃuː/",
+    "meaning": "回避，避开",
+    "textbookFocus": "正式及物动词，意为“刻意回避，避开（某种习惯、做法或事物）”，常见于书面语和学术评论文章。",
+    "cefr": null,
+    "syllabusLevel": "extra",
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text C",
+        "bookPage": 237,
+        "orderInSection": 33,
+        "meaningBook": "回避，避开",
+        "posBook": "v.",
+        "ipaBook": "/ɪs'tʃuː/",
+        "cefr": null,
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "eschew violence",
+        "zh": "摒弃暴力"
+      },
+      {
+        "en": "eschew conventional paths",
+        "zh": "避开常规道路"
+      }
+    ],
+    "memory": {
+      "tip": "读音类似 /ɪsˈtʃuː/（像打喷嚏“阿嚏”时把不想要的东西躲开），语义上等价于正式版的 deliberately avoid。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "avoid",
+        "pos": "v.",
+        "meaning": "避免，避开",
+        "diff": "avoid 通用中性；eschew 属高阶书面语，强调出于原则、品位或审慎判断而刻意摒弃某种做法。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Preferring a minimalist lifestyle, the writer chose to eschew luxury goods and constant digital distractions.",
+        "zh": "由于偏爱极简生活方式，这位作家选择摒弃奢侈品和持续不断的电子干扰。",
+        "blankTarget": "eschew"
+      }
+    ]
+  },
+  {
+    "id": "u03-0330-fulfil",
+    "term": "fulfil",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/fʊlˈfɪl/",
+    "ipaUs": "/fʊlˈfɪl/",
+    "meaning": "实现",
+    "textbookFocus": "及物动词，英式拼写为 fulfil（美式为 fulfill），意为“实现（梦想、潜力）；履行（义务）；满足（条件）”，过去式双写 l 为 fulfilled。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text C",
+        "bookPage": 237,
+        "orderInSection": 34,
+        "meaningBook": "实现",
+        "posBook": "v.",
+        "ipaBook": "/fʊl'fɪl/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "fulfil a dream",
+        "zh": "实现梦想"
+      },
+      {
+        "en": "fulfil one's potential",
+        "zh": "充分发挥潜能"
+      }
+    ],
+    "memory": {
+      "roots": "古英语 full (满) + fyllan (填满) → 把愿望、职责填满，即“实现、履行”",
+      "tip": "注意英式原形单 l（fulfil），美式双 l（fulfill），但两者的过去式都是 fulfilled，名词都是 fulfilment / fulfillment。"
+    },
+    "wordForms": [
+      {
+        "form": "fulfilment",
+        "pos": "n.",
+        "meaning": "实现；满足感；履行"
+      },
+      {
+        "form": "fulfilling",
+        "pos": "adj.",
+        "meaning": "令人有成就感的；充实的"
+      },
+      {
+        "form": "fulfilled",
+        "pos": "adj.",
+        "meaning": "感到满足的；充实的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "satisfy",
+        "pos": "v.",
+        "meaning": "使满意；满足",
+        "diff": "satisfy 侧重使人高兴或达到基本需求；fulfil 侧重圆满兑现诺言、责任，或彻底实现抱负与潜能。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "After ten years of evening classes, she finally managed to fulfil her dream of becoming a licensed architect.",
+        "zh": "坚持上了十年夜校后，她终于实现了成为一名注册建筑师的梦想。",
+        "blankTarget": "fulfil"
+      }
+    ]
+  },
+  {
+    "id": "u03-0331-humankind",
+    "term": "humankind",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˌhjuːmənˈkaɪnd/",
+    "ipaUs": "/ˌhjuːmənˈkaɪnd/",
+    "meaning": "人类",
+    "textbookFocus": "不可数名词，意为“人类”，不加冠词 the，作主语时谓语通常用单数；是现代英语中比 mankind 更具性别包容性的用词。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text C",
+        "bookPage": 237,
+        "orderInSection": 36,
+        "meaningBook": "人类",
+        "posBook": "n.",
+        "ipaBook": "/'hjuːmənkaɪnd/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "the future of humankind",
+        "zh": "人类的未来"
+      },
+      {
+        "en": "a threat to humankind",
+        "zh": "对人类的威胁"
+      }
+    ],
+    "memory": {
+      "roots": "human (人) + kind (种类、群体) → 人类全体",
+      "tip": "写作中谈论全人类议题（如气候变化、人工智能）时，用 humankind 比 mankind 更地道、得体。"
+    },
+    "wordForms": [
+      {
+        "form": "humanity",
+        "pos": "n.",
+        "meaning": "人类；人性；人道"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "humanity",
+        "pos": "n.",
+        "meaning": "人类；人性；人文学科(pl.)",
+        "diff": "humankind 专指作为生物与社会群体的“全人类”；humanity 既可指“人类”，也常指“人道、慈悲之心”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Climate change represents one of the most complex collective challenges that humankind has ever confronted.",
+        "zh": "气候变化是人类有史以来所面临的最复杂的共同挑战之一。",
+        "blankTarget": "humankind"
+      }
+    ]
+  },
+  {
+    "id": "u03-0332-imagination",
+    "term": "imagination",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ɪˌmædʒɪˈneɪʃn/",
+    "ipaUs": "/ɪˌmædʒɪˈneɪʃn/",
+    "meaning": "想象力",
+    "textbookFocus": "名词，意为“想象力；想象”，常用搭配有 capture / fire one's imagination、use one's imagination。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text C",
+        "bookPage": 237,
+        "orderInSection": 37,
+        "meaningBook": "想象力",
+        "posBook": "n.",
+        "ipaBook": "/ɪˌmædʒɪ'neɪʃən/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "capture the imagination",
+        "zh": "激发想象力；吸引众人兴趣"
+      },
+      {
+        "en": "a vivid imagination",
+        "zh": "丰富的想象力"
+      }
+    ],
+    "memory": {
+      "roots": "imagine (想象，源自拉丁语 imago 图像) + -ation (名词后缀)",
+      "tip": "注意辨析三个同根形容词：imaginative（富于想象力的）、imaginary（虚构的）、imaginable（可想象的）。"
+    },
+    "wordForms": [
+      {
+        "form": "imagine",
+        "pos": "v.",
+        "meaning": "想象；设想"
+      },
+      {
+        "form": "imaginative",
+        "pos": "adj.",
+        "meaning": "富有想象力的；创新的"
+      },
+      {
+        "form": "imaginary",
+        "pos": "adj.",
+        "meaning": "虚构的；假想的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "fantasy",
+        "pos": "n.",
+        "meaning": "幻想；奇幻作品",
+        "diff": "imagination 强调创造性地构想新事物的能力（褒义中性）；fantasy 多指脱离现实的白日梦或奇幻设定。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Great literature encourages readers to look beyond familiar routines and stretch their imagination.",
+        "zh": "伟大的文学作品鼓励读者超越熟悉的日常，拓展自己的想象力。",
+        "blankTarget": "imagination"
+      }
+    ]
+  },
+  {
+    "id": "u03-0333-innocence",
+    "term": "innocence",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈɪnəsns/",
+    "ipaUs": "/ˈɪnəsns/",
+    "meaning": "天真",
+    "textbookFocus": "不可数名词，本单元侧重“天真，纯真（childhood innocence）”，在法律语境中也常指“清白，无罪”。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text C",
+        "bookPage": 237,
+        "orderInSection": 38,
+        "meaningBook": "天真",
+        "posBook": "n.",
+        "ipaBook": "/'ɪnəsns/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "childhood innocence",
+        "zh": "童年的纯真"
+      },
+      {
+        "en": "prove one's innocence",
+        "zh": "证明某人清白"
+      }
+    ],
+    "memory": {
+      "roots": "in- (不) + nocere (拉丁语：伤害) + -ence → 不伤人、无害的，即“无辜；天真”",
+      "tip": "“无害”衍生出两层核心义：法律上“无罪清白”，性格上“天真纯洁”。"
+    },
+    "wordForms": [
+      {
+        "form": "innocent",
+        "pos": "adj.",
+        "meaning": "无辜的；天真无邪的"
+      },
+      {
+        "form": "innocently",
+        "pos": "adv.",
+        "meaning": "天真地；无辜地"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "naivety",
+        "pos": "n.",
+        "meaning": "幼稚，轻信",
+        "diff": "innocence 偏褒义，指纯洁无瑕的童真或清白；naivety 常带贬义，指缺乏社会经验而容易轻信。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The novel vividly captures the quiet moment when childhood innocence gives way to adult awareness.",
+        "zh": "这部小说生动地捕捉到了童年纯真悄然让位于成年人认知的那个瞬间。",
+        "blankTarget": "innocence"
+      }
+    ]
+  },
+  {
+    "id": "u03-0334-issue",
+    "term": "issue",
+    "category": "word",
+    "pos": "n. / v.",
+    "ipaUk": "/ˈɪʃuː/",
+    "ipaUs": "/ˈɪʃuː/",
+    "meaning": "问题；议题；分配，分发",
+    "textbookFocus": "高频多义词：作名词意为“重要议题，争议问题；（期刊的）一期”；作动词意为“正式颁布，发布；分发（物资/证件）”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3,
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text C",
+        "bookPage": 237,
+        "orderInSection": 39,
+        "meaningBook": "问题；议题",
+        "posBook": "n.",
+        "ipaBook": "/'ɪsjuː/",
+        "cefr": null,
+        "syllabusLevel": null
+      },
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 31,
+        "meaningBook": "分配，分发",
+        "posBook": "v.",
+        "ipaBook": "/ˈɪsjuː/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "address a sensitive issue",
+        "zh": "处理敏感议题"
+      },
+      {
+        "en": "issue a warning",
+        "zh": "发出警告"
+      }
+    ],
+    "memory": {
+      "roots": "源自拉丁语 exire（走出、流出）→ 引申为“公开散发/发行”及“浮现出的议题”",
+      "tip": "名词常指供讨论的社会/个人“议题”，动词常用于官方“签发/颁布”（issue passports / guidelines）。"
+    },
+    "wordForms": [
+      {
+        "form": "issuer",
+        "pos": "n.",
+        "meaning": "发行人；签发机构"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "problem",
+        "pos": "n.",
+        "meaning": "困难，难题",
+        "diff": "problem 强调需要解决的障碍或麻烦；issue 强调引起关注、需要讨论或存在分歧的议题。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Student representatives met with the dean to discuss the issue of overcrowded dormitory facilities.",
+        "zh": "学生代表与院长会面，讨论了宿舍设施过于拥挤的问题。",
+        "blankTarget": "issue"
+      }
+    ]
+  },
+  {
+    "id": "u03-0335-kiddie",
+    "term": "kiddie",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈkɪdi/",
+    "ipaUs": "/ˈkɪdi/",
+    "meaning": "小家伙，小孩",
+    "textbookFocus": "非正式名词（亦拼作 kiddy），意为“小家伙，小孩”，常见于口语或搭配如 kiddie pool（儿童浅水池）。",
+    "cefr": null,
+    "syllabusLevel": "extra",
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text C",
+        "bookPage": 237,
+        "orderInSection": 40,
+        "meaningBook": "小家伙，小孩",
+        "posBook": "n.",
+        "ipaBook": "/'kɪdɪ/",
+        "cefr": null,
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "kiddie pool",
+        "zh": "儿童浅水池"
+      },
+      {
+        "en": "kiddie meal",
+        "zh": "儿童套餐"
+      }
+    ],
+    "memory": {
+      "roots": "kid (小孩) + -ie (表示喜爱或娇小的昵称后缀)",
+      "tip": "与 doggie（小狗狗）、birdie（小鸟儿）构词相同，语气亲昵随意，正式写作应改用 child。"
+    },
+    "wordForms": [
+      {
+        "form": "kid",
+        "pos": "n.",
+        "meaning": "孩子；v. 开玩笑"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "toddler",
+        "pos": "n.",
+        "meaning": "刚学步的幼儿",
+        "diff": "kiddie 是非正式口语泛称“小朋友”；toddler 是中性词，特指大约 1 至 3 岁刚学走路的幼童。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The neighborhood park added a shaded play area so that the kiddies could play safely during hot summer afternoons.",
+        "zh": "社区公园增设了一片阴凉游乐区，好让小家伙们在炎热的夏日下午安全玩耍。",
+        "blankTarget": "kiddies"
+      }
+    ]
+  },
+  {
+    "id": "u03-0336-mature",
+    "term": "mature",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/məˈtʃʊə(r)/",
+    "ipaUs": "/məˈtʊr/",
+    "meaning": "变成熟",
+    "textbookFocus": "本单元作动词，意为“变成熟，发育成熟”（可指人、心智、思想或水果/计划）；也极常作形容词表示“成熟的”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text C",
+        "bookPage": 237,
+        "orderInSection": 41,
+        "meaningBook": "变成熟",
+        "posBook": "v.",
+        "ipaBook": "/mə'tjʊə/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "mature emotionally",
+        "zh": "在情感上变得成熟"
+      },
+      {
+        "en": "mature into an adult",
+        "zh": "成长为成年人"
+      }
+    ],
+    "memory": {
+      "roots": "源自拉丁语 maturus（熟透的、及时的）",
+      "tip": "作动词常接 into，表示“逐渐成熟发展成为……”；反义词加前缀 im-（immature 不成熟的）。"
+    },
+    "wordForms": [
+      {
+        "form": "maturity",
+        "pos": "n.",
+        "meaning": "成熟；到期"
+      },
+      {
+        "form": "immature",
+        "pos": "adj.",
+        "meaning": "不成熟的；幼稚的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "ripe",
+        "pos": "adj.",
+        "meaning": "熟透的；时机成熟的",
+        "diff": "ripe 主要指水果、谷物可采摘或时机成熟，一般不形容人的心智；mature 可形容人、动植物、思想及市场等的成熟。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Living abroad for a year forced him to take full responsibility for his choices and mature quickly.",
+        "zh": "在国外生活一年迫使他对自己的选择负起全部责任，并迅速成熟起来。",
+        "blankTarget": "mature"
+      }
+    ]
+  },
+  {
+    "id": "u03-0337-obedient",
+    "term": "obedient",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/əˈbiːdiənt/",
+    "ipaUs": "/əˈbiːdiənt/",
+    "meaning": "顺从的，听话的",
+    "textbookFocus": "形容词，意为“顺从的，听话的”，常与介词 to 连用（obedient to rules / parents）。",
+    "cefr": null,
+    "syllabusLevel": "higher",
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text C",
+        "bookPage": 237,
+        "orderInSection": 42,
+        "meaningBook": "顺从的，听话的",
+        "posBook": "adj.",
+        "ipaBook": "/ə'biːdjənt/",
+        "cefr": null,
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "an obedient child",
+        "zh": "听话的孩子"
+      },
+      {
+        "en": "obedient to authority",
+        "zh": "服从权威的"
+      }
+    ],
+    "memory": {
+      "roots": "源自拉丁语 oboedire（倾听、服从：ob- 向 + audire 听）",
+      "tip": "与动词 obey 同源，注意元音拼写由 ey 变为 edi（obey → obedient → obedience）。"
+    },
+    "wordForms": [
+      {
+        "form": "obedience",
+        "pos": "n.",
+        "meaning": "服从，顺从"
+      },
+      {
+        "form": "obediently",
+        "pos": "adv.",
+        "meaning": "顺从地，听话地"
+      },
+      {
+        "form": "disobedient",
+        "pos": "adj.",
+        "meaning": "不顺从的；淘气的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "compliant",
+        "pos": "adj.",
+        "meaning": "合规的；依从的",
+        "diff": "obedient 多用于孩子、学生、宠物对命令或长辈的听话；compliant 多用于正式或商业语境，指遵守法规、标准或被迫妥协。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Traditional parenting often prized obedient children, whereas modern educators place greater emphasis on critical thinking.",
+        "zh": "传统育儿方式往往看重听话顺从的孩子，而现代教育者则更重视批判性思维。",
+        "blankTarget": "obedient"
+      }
+    ]
+  },
+  {
+    "id": "u03-0338-obey",
+    "term": "obey",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/əˈbeɪ/",
+    "ipaUs": "/oʊˈbeɪ/",
+    "meaning": "服从，遵守",
+    "textbookFocus": "及物动词（亦可不及物），意为“服从，遵守”，直接接宾语，如 obey the law / orders / instructions。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text C",
+        "bookPage": 237,
+        "orderInSection": 43,
+        "meaningBook": "服从，遵守",
+        "posBook": "v.",
+        "ipaBook": "/ə'beɪ/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "obey the rules",
+        "zh": "遵守规则"
+      },
+      {
+        "en": "obey an order",
+        "zh": "服从命令"
+      }
+    ],
+    "memory": {
+      "roots": "源自拉丁语 oboedire（向…倾听 → 听从、服从）",
+      "tip": "反义词加前缀 dis-（disobey 违抗）；直接作及物动词，不加介词 to。"
+    },
+    "wordForms": [
+      {
+        "form": "disobey",
+        "pos": "v.",
+        "meaning": "违抗，不服从"
+      },
+      {
+        "form": "obedience",
+        "pos": "n.",
+        "meaning": "服从，遵守"
+      },
+      {
+        "form": "obedient",
+        "pos": "adj.",
+        "meaning": "顺从的，听话的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "comply",
+        "pos": "v.",
+        "meaning": "遵守，遵从",
+        "diff": "obey 是及物动词（obey the law）；comply 是不及物动词，必须搭配 with（comply with regulations）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Every driver is expected to obey traffic signals regardless of how empty the road appears late at night.",
+        "zh": "无论深夜道路看起来多么空旷，每位司机都应当遵守交通信号灯。",
+        "blankTarget": "obey"
+      }
+    ]
+  },
+  {
+    "id": "u03-0339-pragmatic",
+    "term": "pragmatic",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/præɡˈmætɪk/",
+    "ipaUs": "/præɡˈmætɪk/",
+    "meaning": "讲究实际的，重实效的",
+    "textbookFocus": "形容词，意为“讲究实际的，务实的，重实效的”，常与 idealistic（理想主义的）形成对比，修饰 approach, solution, decision 等。",
+    "cefr": "C2",
+    "syllabusLevel": "highest",
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text C",
+        "bookPage": 237,
+        "orderInSection": 44,
+        "meaningBook": "讲究实际的，重实效的",
+        "posBook": "adj.",
+        "ipaBook": "/præɡ'mætɪk/",
+        "cefr": "C2",
+        "syllabusLevel": "highest"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a pragmatic approach",
+        "zh": "务实的做法"
+      },
+      {
+        "en": "a pragmatic solution",
+        "zh": "切实可行的解决方案"
+      }
+    ],
+    "memory": {
+      "roots": "源自希腊语 pragma（事务、实务、行动）+ -atic",
+      "tip": "与 practical（实用的）近义，但 pragmatic 更强调在权衡现实利弊后采取“重结果、讲实效”的策略。"
+    },
+    "wordForms": [
+      {
+        "form": "pragmatism",
+        "pos": "n.",
+        "meaning": "实用主义；务实精神"
+      },
+      {
+        "form": "pragmatically",
+        "pos": "adv.",
+        "meaning": "务实地；讲究实际地"
+      },
+      {
+        "form": "pragmatist",
+        "pos": "n.",
+        "meaning": "务实主义者"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "practical",
+        "pos": "adj.",
+        "meaning": "实用的；实践的",
+        "diff": "practical 可形容具体物品好用或人有动手能力；pragmatic 多形容人、政策或处事态度注重现实可行性而非空谈理论。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Faced with a tight budget, the committee adopted a pragmatic strategy that prioritized essential repairs first.",
+        "zh": "面对紧张的预算，委员会采取了一项务实的策略，优先处理最关键的维修项目。",
+        "blankTarget": "pragmatic"
+      }
+    ]
+  },
+  {
+    "id": "u03-0340-raft",
+    "term": "raft",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/rɑːft/",
+    "ipaUs": "/ræft/",
+    "meaning": "木筏",
+    "textbookFocus": "名词，本单元义为“木筏；救生筏”（英美音元音不同：UK /ɑː/ vs US /æ/）；在新闻英语中 a raft of 还指“一大批，一系列”。",
+    "cefr": null,
+    "syllabusLevel": "highest",
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text C",
+        "bookPage": 237,
+        "orderInSection": 45,
+        "meaningBook": "木筏",
+        "posBook": "n.",
+        "ipaBook": "/rɑːft/",
+        "cefr": null,
+        "syllabusLevel": "highest"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a wooden raft",
+        "zh": "木筏"
+      },
+      {
+        "en": "a life raft",
+        "zh": "救生筏"
+      }
+    ],
+    "memory": {
+      "tip": "联想经典小说《哈克贝利·费恩历险记》中顺密西西比河漂流的木筏（raft）；拓展词 white-water rafting（激流漂流）。"
+    },
+    "wordForms": [
+      {
+        "form": "rafting",
+        "pos": "n.",
+        "meaning": "乘筏漂流运动"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "canoe",
+        "pos": "n.",
+        "meaning": "独木舟",
+        "diff": "raft 是由圆木绑扎或充气而成的平底筏子；canoe 是狭长轻便、用桨划行的小舟。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The villagers lashed sturdy bamboo poles together to build a raft capable of crossing the swollen river.",
+        "zh": "村民们把结实的竹竿捆扎在一起，造出一艘能渡过暴涨河水的竹筏。",
+        "blankTarget": "raft"
+      }
+    ]
+  },
+  {
+    "id": "u03-0341-repressed",
+    "term": "repressed",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/rɪˈprest/",
+    "ipaUs": "/rɪˈprest/",
+    "meaning": "压抑的，克制的",
+    "textbookFocus": "形容词，意为“（情感、欲望或性格）压抑的，克制的”，常用于心理或家庭关系描写（如 repressed anger / emotions）。",
+    "cefr": null,
+    "syllabusLevel": "extra",
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text C",
+        "bookPage": 237,
+        "orderInSection": 46,
+        "meaningBook": "压抑的，克制的",
+        "posBook": "adj.",
+        "ipaBook": "/rɪ'prest/",
+        "cefr": null,
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "repressed emotions",
+        "zh": "被压抑的情感"
+      },
+      {
+        "en": "repressed anger",
+        "zh": "压抑的愤怒"
+      }
+    ],
+    "memory": {
+      "roots": "re- (向回、向下) + press (压) + -ed → 把情绪硬压回去的，即“压抑的”",
+      "tip": "由动词 repress（压抑、镇压）的过去分词转化而来，指情感闷在心里未能释放。"
+    },
+    "wordForms": [
+      {
+        "form": "repress",
+        "pos": "v.",
+        "meaning": "压抑；克制；镇压"
+      },
+      {
+        "form": "repression",
+        "pos": "n.",
+        "meaning": "压抑；镇压"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "depressed",
+        "pos": "adj.",
+        "meaning": "沮丧的；抑郁的",
+        "diff": "depressed 指情绪低落或患抑郁症；repressed 指把愤怒、悲伤、欲望等强行克制压抑在内心深处。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Psychologists note that years of repressed resentment can eventually surface during stressful family gatherings.",
+        "zh": "心理学家指出，多年压抑的怨恨最终可能在充满压力的家庭聚会中爆发出来。",
+        "blankTarget": "repressed"
+      }
+    ]
+  },
+  {
+    "id": "u03-0342-respectable",
+    "term": "respectable",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/rɪˈspektəbl/",
+    "ipaUs": "/rɪˈspektəbl/",
+    "meaning": "体面的",
+    "textbookFocus": "形容词，意为“体面的，正派的；相当不错的”，务必与 respectful（恭敬的）和 respective（各自的）区分开。",
+    "cefr": "B2",
+    "syllabusLevel": "higher",
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text C",
+        "bookPage": 237,
+        "orderInSection": 47,
+        "meaningBook": "体面的",
+        "posBook": "adj.",
+        "ipaBook": "/rɪs'pektəbl/",
+        "cefr": "B2",
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a respectable profession",
+        "zh": "体面的职业"
+      },
+      {
+        "en": "a respectable income",
+        "zh": "相当可观的收入"
+      }
+    ],
+    "memory": {
+      "roots": "respect (尊重) + -able (能够…的) → 值得社会尊重的，即“体面的”",
+      "tip": "三词速记：respectable（值得尊敬的→体面的），respectful（充满敬意的→恭敬的），respective（各自的）。"
+    },
+    "wordForms": [
+      {
+        "form": "respectably",
+        "pos": "adv.",
+        "meaning": "体面地；相当不错地"
+      },
+      {
+        "form": "respectability",
+        "pos": "n.",
+        "meaning": "体面；正派名声"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "respectful",
+        "pos": "adj.",
+        "meaning": "恭敬的，有礼貌的",
+        "diff": "respectable 指人或职业符合社会规范、体面正派；respectful 指某人对他人表现出尊重和礼貌。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "His parents hoped he would settle into a respectable career in accounting rather than touring with an indie band.",
+        "zh": "他的父母希望他能安稳从事一份体面的会计工作，而不是跟着独立乐队到处巡演。",
+        "blankTarget": "respectable"
+      }
+    ]
+  },
+  {
+    "id": "u03-0343-script",
+    "term": "script",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/skrɪpt/",
+    "ipaUs": "/skrɪpt/",
+    "meaning": "剧本",
+    "textbookFocus": "名词，本单元义为“剧本；讲稿”，也常指“文字书写体系”或计算机“脚本”；常用习语 stick to / go off the script。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text C",
+        "bookPage": 237,
+        "orderInSection": 48,
+        "meaningBook": "剧本",
+        "posBook": "n.",
+        "ipaBook": "/skrɪpt/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "write a script",
+        "zh": "撰写剧本"
+      },
+      {
+        "en": "stick to the script",
+        "zh": "照本宣科；按既定方案行事"
+      }
+    ],
+    "memory": {
+      "roots": "源自拉丁语 scriptum（写下的东西，词根 scrib-/script- 表“写”）",
+      "tip": "词根 script-（写）衍生出一大批高频词：describe（描写）、manuscript（手稿）、prescription（处方）。"
+    },
+    "wordForms": [
+      {
+        "form": "scriptwriter",
+        "pos": "n.",
+        "meaning": "编剧"
+      },
+      {
+        "form": "scripted",
+        "pos": "adj.",
+        "meaning": "按剧本写好的；事先安排好的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "manuscript",
+        "pos": "n.",
+        "meaning": "手稿；原稿",
+        "diff": "script 多指影视、戏剧、广播的剧本或演说稿；manuscript 指书籍、论文出版前的原稿或古代手抄本。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The director revised the script three times to give the supporting characters more believable dialogue.",
+        "zh": "导演把剧本修改了三遍，好让配角的台词听起来更真实可信。",
+        "blankTarget": "script"
+      }
+    ]
+  },
+  {
+    "id": "u03-0344-selfish",
+    "term": "selfish",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈselfɪʃ/",
+    "ipaUs": "/ˈselfɪʃ/",
+    "meaning": "自私的",
+    "textbookFocus": "形容词，意为“自私的”，常用于句型 It is selfish of sb to do sth；反义词为 selfless 或 unselfish。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text C",
+        "bookPage": 237,
+        "orderInSection": 49,
+        "meaningBook": "自私的",
+        "posBook": "adj.",
+        "ipaBook": "/'selfɪʃ/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "selfish behavior",
+        "zh": "自私的行为"
+      },
+      {
+        "en": "for selfish reasons",
+        "zh": "出于私心"
+      }
+    ],
+    "memory": {
+      "roots": "self (自己) + -ish (带有…性质的，常含贬义) → 只顾自己的，即“自私的”",
+      "tip": "对比记忆：selfish（自私的）↔ selfless（无私的）。"
+    },
+    "wordForms": [
+      {
+        "form": "selfishly",
+        "pos": "adv.",
+        "meaning": "自私地"
+      },
+      {
+        "form": "selfishness",
+        "pos": "n.",
+        "meaning": "自私，利己"
+      },
+      {
+        "form": "unselfish",
+        "pos": "adj.",
+        "meaning": "无私的，不自私的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "selfless",
+        "pos": "adj.",
+        "meaning": "无私的，忘我的",
+        "diff": "反义词辨析：后缀 -ish 表“过分顾及自己”（自私），后缀 -less 表“不顾及自己”（无私）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Setting healthy personal boundaries is not a selfish act; it is essential for sustainable relationships.",
+        "zh": "建立健康的个人边界并非自私之举，而是维系长久关系的必要条件。",
+        "blankTarget": "selfish"
+      }
+    ]
+  },
+  {
+    "id": "u03-0345-sibling",
+    "term": "sibling",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈsɪblɪŋ/",
+    "ipaUs": "/ˈsɪblɪŋ/",
+    "meaning": "兄；弟；姐；妹",
+    "textbookFocus": "可数名词，意为“兄弟姐妹（不分性别）”，在家庭社会学和日常英语中极高频，尤其是搭配 sibling rivalry（手足竞争）。",
+    "cefr": "C2",
+    "syllabusLevel": "extra",
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text C",
+        "bookPage": 237,
+        "orderInSection": 50,
+        "meaningBook": "兄；弟；姐；妹",
+        "posBook": "n.",
+        "ipaBook": "/'sɪblɪŋ/",
+        "cefr": "C2",
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "sibling rivalry",
+        "zh": "兄弟姐妹间的竞争"
+      },
+      {
+        "en": "an older sibling",
+        "zh": "兄长或姐姐"
+      }
+    ],
+    "memory": {
+      "roots": "古英语 sibb (亲属、血亲) + -ling (人称后缀) → 同父母所生的手足",
+      "tip": "英语里想用一个词统称“兄/弟/姐/妹”时就用 sibling，不必每次都说 brothers and sisters。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "relative",
+        "pos": "n.",
+        "meaning": "亲戚，亲属",
+        "diff": "sibling 仅指同父母（或同父/同母）的兄弟姐妹；relative 泛指包括叔伯、表亲在内的所有亲属。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Growing up as the youngest of four siblings taught her how to negotiate and share from an early age.",
+        "zh": "作为四个兄弟姐妹中最小的一个，成长经历让她从小就学会了协商与分享。",
+        "blankTarget": "siblings"
+      }
+    ]
+  },
+  {
+    "id": "u03-0346-stately",
+    "term": "stately",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈsteɪtli/",
+    "ipaUs": "/ˈsteɪtli/",
+    "meaning": "威严的",
+    "textbookFocus": "形容词（注意：以 -ly 结尾却不是副词），意为“威严的，庄重的，堂皇的”，常修饰建筑、仪态或步伐（如 stately home）。",
+    "cefr": null,
+    "syllabusLevel": "extra",
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text C",
+        "bookPage": 237,
+        "orderInSection": 51,
+        "meaningBook": "威严的",
+        "posBook": "adj.",
+        "ipaBook": "/'steɪtlɪ/",
+        "cefr": null,
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a stately mansion",
+        "zh": "宏伟庄重的宅邸"
+      },
+      {
+        "en": "a stately manner",
+        "zh": "威严庄重的仪态"
+      }
+    ],
+    "memory": {
+      "roots": "state (威仪、显赫地位) + -ly (形容词后缀，如 friendly / lively)",
+      "tip": "警惕词性陷阱：名词 + ly 构成形容词，stately 意为“庄严堂皇的”，常用于描述古宅、大树或优雅从容的步伐。"
+    },
+    "wordForms": [
+      {
+        "form": "stateliness",
+        "pos": "n.",
+        "meaning": "威严；庄重；宏伟"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "dignified",
+        "pos": "adj.",
+        "meaning": "端庄的，有尊严的",
+        "diff": "dignified 多形容人的言行举止从容得体、有尊严；stately 除形容人的庄重仪态外，还常用来形容建筑、树木或仪式的宏伟气派。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Lined with century-old oaks, the boulevard leads up to a stately stone library overlooking the river.",
+        "zh": "这条两侧栽满百年橡树的大道通向一座俯瞰河流的庄严石砌图书馆。",
+        "blankTarget": "stately"
+      }
+    ]
+  },
+  {
+    "id": "u03-0347-survive",
+    "term": "survive",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/səˈvaɪv/",
+    "ipaUs": "/sərˈvaɪv/",
+    "meaning": "继续生存，存活",
+    "textbookFocus": "动词，意为“存活，幸存；挺过（难关）”，表“从灾难中幸免于难”时直接作及物动词（survive the earthquake），不加 from。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text C",
+        "bookPage": 237,
+        "orderInSection": 52,
+        "meaningBook": "继续生存，存活",
+        "posBook": "v.",
+        "ipaBook": "/sə'vaɪv/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "survive a crisis",
+        "zh": "挺过危机"
+      },
+      {
+        "en": "survive on a tight budget",
+        "zh": "靠紧张的预算维生"
+      }
+    ],
+    "memory": {
+      "roots": "sur- (超过、在…之上，源自 super-) + vivere (拉丁语：活) → 活过灾难/活得更久，即“幸存”",
+      "tip": "易错点：幸存于某灾难直接写 survive the crash，不要多加 in 或 from；靠某物维生才用 survive on。"
+    },
+    "wordForms": [
+      {
+        "form": "survival",
+        "pos": "n.",
+        "meaning": "生存；幸存"
+      },
+      {
+        "form": "survivor",
+        "pos": "n.",
+        "meaning": "幸存者；生还者"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "endure",
+        "pos": "v.",
+        "meaning": "忍受；持久存在",
+        "diff": "survive 强调经历危险、困难或冲击后依然存活或存续；endure 强调长时间忍耐痛苦，或事物经久不衰。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Only small businesses that adapted quickly to online sales were able to survive the prolonged economic downturn.",
+        "zh": "只有迅速适应线上销售的小企业才得以在持续的经济低迷中存活下来。",
+        "blankTarget": "survive"
+      }
+    ]
+  },
+  {
+    "id": "u03-0348-apart-from",
+    "term": "apart from",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "除了，不算；除…之外",
+    "textbookFocus": "复合介词短语，兼具两层含义：既可相当于 except for（除了…不算），也可相当于 besides（除…之外还有），须结合上下文判断。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text C",
+        "bookPage": 237,
+        "orderInSection": 53,
+        "meaningBook": "除了，不算",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": "B1",
+        "syllabusLevel": null
+      },
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 2",
+        "bookPage": 228,
+        "orderInSection": 46,
+        "meaningBook": "除…之外",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "apart from a few minor errors",
+        "zh": "除少数小错误外"
+      },
+      {
+        "en": "apart from teaching",
+        "zh": "除了教学之外"
+      }
+    ],
+    "memory": {
+      "tip": "万能短语：既表“排除（except）”又表“补充（besides）”，写作中可自然替换单调的 except 和 besides。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "except for",
+        "pos": "",
+        "meaning": "除了…之外（美中不足）",
+        "diff": "except for 只能表示“排除在外”；apart from 既可表排除，也可表“除此之外还有”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Apart from a brief rain shower in the morning, the outdoor graduation ceremony went completely smoothly.",
+        "zh": "除了上午下过一阵短暂的阵雨外，户外毕业典礼进行得十分顺利。",
+        "blankTarget": "Apart from"
+      }
+    ]
+  },
+  {
+    "id": "u03-0349-be-exposed-to",
+    "term": "be exposed to",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "接触",
+    "textbookFocus": "被动短语，意为“接触到；暴露于”，其中 to 为介词，后接名词或动名词（be exposed to different cultures）。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text C",
+        "bookPage": 237,
+        "orderInSection": 54,
+        "meaningBook": "接触",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "be exposed to diverse cultures",
+        "zh": "接触多元文化"
+      },
+      {
+        "en": "be exposed to radiation",
+        "zh": "暴露在辐射中"
+      }
+    ],
+    "memory": {
+      "tip": "语境中性灵活：接“新思想、外语、艺术”译为“接触、熏陶”；接“危险、阳光、噪音”译为“暴露于”。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "be accustomed to",
+        "pos": "",
+        "meaning": "习惯于",
+        "diff": "be exposed to 指有机会接触或处于某种环境影响之下；be accustomed to 指已经适应并习惯了某种状态。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Children who are exposed to two languages early in life often develop strong cognitive flexibility.",
+        "zh": "幼年时期就接触两种语言的孩子往往会发展出很强的认知灵活性。",
+        "blankTarget": "are exposed to"
+      }
+    ]
+  },
+  {
+    "id": "u03-0350-be-in-sb-s-shadow",
+    "term": "be in sb's shadow",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "被（某人的）光彩所遮盖",
+    "textbookFocus": "习语，意为“被某人的光彩所遮盖；活在某人的光环/阴影下”，也常与 live 连用（live in sb's shadow）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text C",
+        "bookPage": 237,
+        "orderInSection": 55,
+        "meaningBook": "被（某人的）光彩所遮盖",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "live in one's sibling's shadow",
+        "zh": "活在兄姐的光环阴影下"
+      },
+      {
+        "en": "step out of sb's shadow",
+        "zh": "走出某人的阴影"
+      }
+    ],
+    "memory": {
+      "tip": "形象记忆：站在成就极高者的“影子（shadow）”里，别人只看得到对方而忽略了自己的光彩。"
+    },
+    "wordForms": [],
+    "confusables": [],
+    "examples": [
+      {
+        "en": "For years, the younger brother felt he was in his sister's shadow because she had won every academic award at school.",
+        "zh": "多年来，弟弟一直觉得自己活在姐姐的光环阴影下，因为她在学校拿遍了所有学术奖项。",
+        "blankTarget": "was in his sister's shadow"
+      }
+    ]
+  },
+  {
+    "id": "u03-0351-be-up-to-sth",
+    "term": "be up to sth",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "正在做（事情）",
+    "textbookFocus": "口语短语，本单元核心义为“正在做某事（常用于疑问句，有时暗含在做淘气或隐秘之事）”，如 What are you up to?。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text C",
+        "bookPage": 237,
+        "orderInSection": 56,
+        "meaningBook": "正在做（事情）",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "What are you up to?",
+        "zh": "你最近在忙什么？"
+      },
+      {
+        "en": "be up to no good",
+        "zh": "没安好心；在干坏事"
+      }
+    ],
+    "memory": {
+      "tip": "注意区分三大常见义：① What are you up to?（正在忙什么）；② It's up to you.（由你决定）；③ up to 100 people（多达100人）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "be up to sb",
+        "pos": "",
+        "meaning": "取决于某人；由某人决定",
+        "diff": "be up to sth 意为“正在忙/干某事（或胜任某事）”；It is up to sb 意为“由某人做主”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The house had gone suspiciously quiet, so she walked upstairs to see what the children were up to.",
+        "zh": "屋子里突然静得反常，于是她走上楼去看看孩子们正在捣鼓什么。",
+        "blankTarget": "were up to"
+      }
+    ]
+  },
+  {
+    "id": "u03-0352-believe-in-sth",
+    "term": "believe in sth",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "认为…有效或正确",
+    "textbookFocus": "动词短语，本单元义为“认为…有效、正确或有价值”，也可表示“相信…存在”或“信任某人的能力”。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text C",
+        "bookPage": 237,
+        "orderInSection": 57,
+        "meaningBook": "认为…有效或正确",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "believe in hard work",
+        "zh": "笃信努力的价值"
+      },
+      {
+        "en": "believe in equality",
+        "zh": "信奉平等理念"
+      }
+    ],
+    "memory": {
+      "tip": "必考区分：believe sb 意为“相信某人说的话”；believe in sb/sth 意为“信任某人/信奉某种理念或做法”。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "believe",
+        "pos": "v.",
+        "meaning": "相信（某话/某事实）",
+        "diff": "believe 直接接宾语指相信某句话或某件事属实；believe in 强调对某种价值、方法、理念或人的信赖与认可。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The coach firmly believes in open communication rather than harsh punishment when training young athletes.",
+        "zh": "在训练年轻运动员时，这位教练坚信坦诚沟通比严厉惩罚更有效。",
+        "blankTarget": "believes in"
+      }
+    ]
+  },
+  {
+    "id": "u03-0353-figure-out",
+    "term": "figure out",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "弄懂，弄明白",
+    "textbookFocus": "高频动词短语，意为“弄懂，弄明白；想出（办法）；算出”，常接名词、how/what/why 从句。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text C",
+        "bookPage": 237,
+        "orderInSection": 59,
+        "meaningBook": "弄懂，弄明白",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "figure out a solution",
+        "zh": "想出解决办法"
+      },
+      {
+        "en": "figure out how to",
+        "zh": "弄明白如何…"
+      }
+    ],
+    "memory": {
+      "tip": "figure 本有“数字、计算”之意，通过推算理清头绪（out），就是“弄明白、想出来”。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "find out",
+        "pos": "",
+        "meaning": "查明，发现（事实/信息）",
+        "diff": "find out 侧重通过询问、查阅或调查得知原本不知道的事实；figure out 侧重经过思考、推理或计算后豁然理解。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "It took the engineering students several hours of debugging to figure out why the sensor kept returning erratic readings.",
+        "zh": "工科学生们调试了好几个小时，才弄明白传感器为何反复给出不稳定的读数。",
+        "blankTarget": "figure out"
+      }
+    ]
+  },
+  {
+    "id": "u03-0354-go-through",
+    "term": "go through",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "遭受，经历（苦难等）；完成（工作等）；检查",
+    "textbookFocus": "多义高频动词短语，本单元重点涵盖三义：① 经历、遭受（困难/变化）；② 仔细检查、浏览；③ 完成、履行（程序）。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3,
+      6,
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text C",
+        "bookPage": 237,
+        "orderInSection": 60,
+        "meaningBook": "遭受，经历（苦难等）",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": "B2",
+        "syllabusLevel": null
+      },
+      {
+        "glossary": "listening",
+        "unit": 6,
+        "section": "Lesson 1",
+        "bookPage": 230,
+        "orderInSection": 28,
+        "meaningBook": "完成（工作等）",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      },
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text C",
+        "bookPage": 244,
+        "orderInSection": 52,
+        "meaningBook": "检查",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "go through a difficult time",
+        "zh": "经历艰难时期"
+      },
+      {
+        "en": "go through the checklist",
+        "zh": "逐项核对清单"
+      }
+    ],
+    "memory": {
+      "tip": "从“穿过（through）”意象引申：穿过人生低谷＝“经历苦难”；从头穿到尾看一遍＝“仔细检查”。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "get through",
+        "pos": "",
+        "meaning": "接通电话；渡过（难关）；完成",
+        "diff": "go through 强调亲身“经历”某一过程或仔细“翻阅检查”；get through 强调成功“打通电话、通过考试或熬过难关”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Many families go through a period of emotional adjustment after their youngest child leaves home for college.",
+        "zh": "许多家庭在最小的孩子离家上大学后，都会经历一段情感适应期。",
+        "blankTarget": "go through"
+      }
+    ]
+  },
+  {
+    "id": "u03-0355-have-issues-with-sb-sth",
+    "term": "have issues with sb/sth",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "与…有分歧",
+    "textbookFocus": "地道表达，意为“与某人有矛盾/分歧；对某事有意见或不认同”，语气较委婉含蓄，常用于日常和职场沟通。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text C",
+        "bookPage": 237,
+        "orderInSection": 61,
+        "meaningBook": "与…有分歧",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "have issues with authority",
+        "zh": "对权威有抵触情绪"
+      },
+      {
+        "en": "have serious issues with the plan",
+        "zh": "对该方案存在严重异议"
+      }
+    ],
+    "memory": {
+      "tip": "英语中用 issues（问题/分歧）委婉替代 conflict（冲突）或 hate（讨厌），显得更理性克制。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "disagree with",
+        "pos": "",
+        "meaning": "不同意",
+        "diff": "disagree with 侧重观点上的不同意；have issues with 既可指对方案有异议，也常指人际关系或心理上存在长期芥蒂或困扰。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Although he respected his mentor, he began to have issues with the rigid rules governing the research lab.",
+        "zh": "尽管他尊敬自己的导师，但他开始对实验室里过于僵化的规章制度产生异议。",
+        "blankTarget": "have issues with"
+      }
+    ]
+  },
+  {
+    "id": "u03-0356-other-than",
+    "term": "other than",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "（用于否定句）除了",
+    "textbookFocus": "短语介词，常用于否定句或疑问句中表示“除了…之外（相当于 except）”，也可表“不同于”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text C",
+        "bookPage": 237,
+        "orderInSection": 62,
+        "meaningBook": "（用于否定句）除了",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "no one other than",
+        "zh": "除了…没有别人"
+      },
+      {
+        "en": "nothing other than",
+        "zh": "无非是；除了…别无他物"
+      }
+    ],
+    "memory": {
+      "tip": "牢记否定搭配：nothing / no one / nowhere + other than，表示“除了……以外一无所有”。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "rather than",
+        "pos": "",
+        "meaning": "而不是",
+        "diff": "形似意不同：other than 意为“除了”（表排除）；rather than 意为“而不是”（表取舍对比）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "She has no close relatives living nearby other than an aunt who teaches at a local high school.",
+        "zh": "除了在当地一所高中任教的一位姨妈外，她附近没有其他近亲。",
+        "blankTarget": "other than"
+      }
+    ]
+  },
+  {
+    "id": "u03-0357-pick-up",
+    "term": "pick up",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "接（某人）；把…载上车（或船等）",
+    "textbookFocus": "高频多义短语，本单元核心义为“开车去接（某人）；搭载”，此外阅读中还极常考“（无意中）学会；捡起；好转”。",
+    "cefr": "A2",
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3,
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text C",
+        "bookPage": 237,
+        "orderInSection": 63,
+        "meaningBook": "接（某人）",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": "A2",
+        "syllabusLevel": null
+      },
+      {
+        "glossary": "listening",
+        "unit": 6,
+        "section": "Lesson 2",
+        "bookPage": 230,
+        "orderInSection": 40,
+        "meaningBook": "把…载上车（或船等）",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "pick up the kids from school",
+        "zh": "放学去接孩子"
+      },
+      {
+        "en": "pick up a foreign language",
+        "zh": "（在环境中自然）学会一门外语"
+      }
+    ],
+    "memory": {
+      "tip": "注意代词位置：宾语是人称代词时必须放在中间（pick him up），不可说 pick up him。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "drop off",
+        "pos": "",
+        "meaning": "顺路送某人下车；放下",
+        "diff": "接送成对记：pick up 是开车“去接上车”，drop off 是开车“送到放下”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Every afternoon at four o'clock, their grandfather drives to the elementary school to pick up the children.",
+        "zh": "每天下午四点，他们的祖父都会开车去小学接孩子们放学。",
+        "blankTarget": "pick up"
+      }
+    ]
+  },
+  {
+    "id": "u03-0358-step-in",
+    "term": "step in",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "介入",
+    "textbookFocus": "不及物动词短语，意为“介入，干预（以解决争端或危机）；临时顶替”，常接 to do sth 说明介入目的。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 3,
+        "section": "Text C",
+        "bookPage": 237,
+        "orderInSection": 64,
+        "meaningBook": "介入",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "step in to help",
+        "zh": "介入帮忙"
+      },
+      {
+        "en": "step in to resolve a dispute",
+        "zh": "介入调解争端"
+      }
+    ],
+    "memory": {
+      "tip": "字面“迈步走入（step in）”，画面感十足：局势失控或出现空缺时走上前介入处理。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "interfere in",
+        "pos": "",
+        "meaning": "干涉，插手（多含贬义）",
+        "diff": "step in 多为中性或褒义，指在必要时出面调停、施援；interfere in 多含贬义，指未经允许、多管闲事地干涉。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "When the debate between the two student clubs grew heated, the faculty advisor had to step in to restore order.",
+        "zh": "当两个学生社团之间的辩论变得激烈时，指导老师不得不出面介入以恢复秩序。",
+        "blankTarget": "step in"
+      }
+    ]
+  },
+  {
+    "id": "u03-0359-actually",
+    "term": "actually",
+    "category": "word",
+    "pos": "adv.",
+    "ipaUk": "/ˈæktʃuəli/",
+    "ipaUs": "/ˈæktʃuəli/",
+    "meaning": "实际上；真实地",
+    "textbookFocus": "副词，意为“实际上，事实上”，常用于礼貌地纠正对方误解、补充出人意料的事实或强调真实情况。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 1,
+        "meaningBook": "实际上；真实地",
+        "posBook": "adv.",
+        "ipaBook": "/'æktʃʊəlɪ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "actually happen",
+        "zh": "真实发生"
+      },
+      {
+        "en": "not actually true",
+        "zh": "其实并非如此"
+      }
+    ],
+    "memory": {
+      "roots": "actual (实际的，源自拉丁语 actus 行为/事实) + -ly (副词后缀)",
+      "tip": "口语中常置于句首（Actually, ...）委婉转折，相当于“其实嘛……”。"
+    },
+    "wordForms": [
+      {
+        "form": "actual",
+        "pos": "adj.",
+        "meaning": "实际的；真实的"
+      },
+      {
+        "form": "actuality",
+        "pos": "n.",
+        "meaning": "现实，实际情况"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "currently",
+        "pos": "adv.",
+        "meaning": "目前，当前",
+        "diff": "警惕受法语/西语迁移影响的误区：actually 表示“事实上”，绝不表示“目前”（“目前”用 currently）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Although the novel looks intimidatingly thick, its conversational style makes it actually quite easy to read.",
+        "zh": "尽管这本小说厚得吓人，但它的口语化文风让它读起来其实相当轻松。",
+        "blankTarget": "actually"
+      }
+    ]
+  },
+  {
+    "id": "u03-0360-architect",
+    "term": "architect",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈɑːkɪtekt/",
+    "ipaUs": "/ˈɑːrkɪtekt/",
+    "meaning": "建筑师；设计师",
+    "textbookFocus": "可数名词，意为“建筑师”，也可引申为重要计划、制度的“缔造者，设计师（the architect of the reform）”。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3,
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 2,
+        "meaningBook": "建筑师；设计师",
+        "posBook": "n.",
+        "ipaBook": "/'ɑːkɪtekt/",
+        "cefr": null,
+        "syllabusLevel": null
+      },
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 30,
+        "meaningBook": "建筑师",
+        "posBook": "n.",
+        "ipaBook": "/ˈɑːkɪtekt/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "chief architect",
+        "zh": "总设计师；首席建筑师"
+      },
+      {
+        "en": "landscape architect",
+        "zh": "景观设计师"
+      }
+    ],
+    "memory": {
+      "roots": "希腊语 arkhi- (首要的、主) + tekton (建造者、木匠) → 主持建造的大师，即“建筑师”",
+      "tip": "注意 ch 发 /k/ 音而非 /tʃ/；名词“建筑学/建筑风格”为 architecture。"
+    },
+    "wordForms": [
+      {
+        "form": "architecture",
+        "pos": "n.",
+        "meaning": "建筑学；建筑风格；架构"
+      },
+      {
+        "form": "architectural",
+        "pos": "adj.",
+        "meaning": "建筑学的；建筑上的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "engineer",
+        "pos": "n.",
+        "meaning": "工程师",
+        "diff": "architect 侧重建筑物的空间美学、功能规划与整体设计；engineer 侧重结构力学、材料施工等工程技术实现。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The renowned architect designed the new student center to maximize natural daylight and minimize energy use.",
+        "zh": "那位著名建筑师在设计新学生活动中心时，力求最大限度利用自然采光并降低能耗。",
+        "blankTarget": "architect"
+      }
+    ]
+  },
+  {
+    "id": "u03-0361-baseball",
+    "term": "baseball",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈbeɪsbɔːl/",
+    "ipaUs": "/ˈbeɪsbɔːl/",
+    "meaning": "棒球；棒球运动",
+    "textbookFocus": "名词，作“棒球运动”讲时不可数（play baseball，不加 the），作具体“棒球（球体）”讲时可数（a baseball）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 3,
+        "meaningBook": "棒球；棒球运动",
+        "posBook": "n.",
+        "ipaBook": "/'beɪsbɔːl/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "play baseball",
+        "zh": "打棒球"
+      },
+      {
+        "en": "a baseball cap",
+        "zh": "棒球帽"
+      }
+    ],
+    "memory": {
+      "roots": "base (垒、基地) + ball (球) → 跑垒得分的球类运动",
+      "tip": "英语球类运动与 play 连用时均不加冠词：play baseball / soccer / basketball。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "softball",
+        "pos": "n.",
+        "meaning": "垒球",
+        "diff": "baseball（棒球）球较小较硬、投球多为上手抛投；softball（垒球）球较大、场地略小、采用下手投球。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "On warm Saturday afternoons, fathers and children often gather at the community field to play baseball.",
+        "zh": "在温暖的周六下午，父亲们和孩子们常聚在社区球场上打棒球。",
+        "blankTarget": "baseball"
+      }
+    ]
+  },
+  {
+    "id": "u03-0362-bathe",
+    "term": "bathe",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/beɪð/",
+    "ipaUs": "/beɪð/",
+    "meaning": "给…洗澡；洗浴",
+    "textbookFocus": "动词，意为“给…洗澡（常用于婴儿、病人或宠物）；洗浴；（美式）沐浴；（光等）笼罩”。注意尾音发浊辅音 /ð/。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 4,
+        "meaningBook": "给…洗澡；洗浴",
+        "posBook": "v.",
+        "ipaBook": "/beɪð/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "bathe a baby",
+        "zh": "给婴儿洗澡"
+      },
+      {
+        "en": "bathed in sunlight",
+        "zh": "沐浴在阳光中"
+      }
+    ],
+    "memory": {
+      "tip": "巧辨词尾 e：名词 bath 末尾无 e、发清音 /θ/；动词 bathe 末尾加 e、元音拉长发 /eɪ/、尾音浊化为 /ð/（同 breath/breathe）。"
+    },
+    "wordForms": [
+      {
+        "form": "bath",
+        "pos": "n.",
+        "meaning": "洗澡；浴缸"
+      },
+      {
+        "form": "bather",
+        "pos": "n.",
+        "meaning": "游泳者；沐浴者"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "bath",
+        "pos": "n.",
+        "meaning": "洗澡；浴盆",
+        "diff": "bath 主要是名词（take/have a bath）；bathe 是动词，在英式英语中多指“给婴儿/伤口洗浴”或“下海游泳”，美式也泛指“洗澡”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Every night before bedtime, the young couple took turns to bathe their newborn twins and read them a short story.",
+        "zh": "每天睡前，这对年轻夫妇都会轮流给刚出生的双胞胎洗澡，并给他们读一个小故事。",
+        "blankTarget": "bathe"
+      }
+    ]
+  },
+  {
+    "id": "u03-0363-blond",
+    "term": "blond",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/blɒnd/",
+    "ipaUs": "/blɑːnd/",
+    "meaning": "（头发）金黄色的",
+    "textbookFocus": "形容词，意为“（头发）金黄色的；金发的”，现代英语中 blond 可通用，传统上指女性金发也常拼作 blonde。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 5,
+        "meaningBook": "（头发）金黄色的",
+        "posBook": "adj.",
+        "ipaBook": "/blɒnd/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "blond hair",
+        "zh": "金发"
+      },
+      {
+        "en": "natural blond",
+        "zh": "天生金发（者）"
+      }
+    ],
+    "memory": {
+      "tip": "法语借词保留了阴阳性拼写习惯：blond 通用或指男性，blonde 常指金发女性，发音完全相同。"
+    },
+    "wordForms": [
+      {
+        "form": "blonde",
+        "pos": "adj. / n.",
+        "meaning": "金发的；金发女子"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "fair",
+        "pos": "adj.",
+        "meaning": "（头发）浅色的；（皮肤）白皙的",
+        "diff": "blond 特指金黄色头发；fair 范围更广，可形容浅黄、浅棕色头发或白皙肤色。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The toddler inherited her mother's curly blond hair and her father's bright green eyes.",
+        "zh": "这个幼儿遗传了母亲的金色卷发和父亲明亮的绿眼睛。",
+        "blankTarget": "blond"
+      }
+    ]
+  },
+  {
+    "id": "u03-0364-burden",
+    "term": "burden",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈbɜːdn/",
+    "ipaUs": "/ˈbɜːrdn/",
+    "meaning": "负担；重载",
+    "textbookFocus": "名词，本单元核心义为“负担，重担”（多指经济、心理或照料责任上的负担），常与 financial / emotional / heavy / shoulder 搭配；也可作动词。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 6,
+        "meaningBook": "负担；重载",
+        "posBook": "n.",
+        "ipaBook": "/'bɜːdn/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "financial burden",
+        "zh": "经济负担"
+      },
+      {
+        "en": "ease the burden",
+        "zh": "减轻负担"
+      }
+    ],
+    "memory": {
+      "tip": "与动词 bear（承受、背负）同源：需要肩负（bear）的重物就是 burden（负担）；高频搭配 be a burden on sb。"
+    },
+    "wordForms": [
+      {
+        "form": "burdensome",
+        "pos": "adj.",
+        "meaning": "繁重的；令人不堪重负的"
+      },
+      {
+        "form": "overburdened",
+        "pos": "adj.",
+        "meaning": "负担过重的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "load",
+        "pos": "n.",
+        "meaning": "负载；工作量",
+        "diff": "load 中性，既可指卡车装载量也可指常规工作量（workload）；burden 带有沉重、令人吃力或不愿承受的感情色彩。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Expanded public childcare programs can significantly reduce the financial burden on working parents.",
+        "zh": "扩大公共托育项目能够显著减轻双职工父母的经济负担。",
+        "blankTarget": "burden"
+      }
+    ]
+  },
+  {
+    "id": "u03-0365-chef",
+    "term": "chef",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ʃef/",
+    "ipaUs": "/ʃef/",
+    "meaning": "厨师",
+    "textbookFocus": "可数名词，意为“（餐厅、酒店的）专业厨师，主厨”，注意法语借词 ch 发 /ʃ/ 音，不要误读成 /tʃ/。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 7,
+        "meaningBook": "厨师",
+        "posBook": "n.",
+        "ipaBook": "/ʃef/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "head chef",
+        "zh": "主厨，行政总厨"
+      },
+      {
+        "en": "pastry chef",
+        "zh": "糕点师"
+      }
+    ],
+    "memory": {
+      "roots": "法语 chef（首领、主管，源自拉丁语 caput 头），原为 chef de cuisine（厨房主管）的简称",
+      "tip": "与 chief（首领）同源；区分 chef（专业厨师/主厨）与 cook（泛指做饭的人，可以是家庭主妇或厨师）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "cook",
+        "pos": "n.",
+        "meaning": "厨师；做饭的人",
+        "diff": "chef 特指受过专业训练、在餐厅或酒店掌勺的专业厨师或主厨；cook 泛指任何会做饭的人（a good cook）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "After training in culinary school in Lyon, he returned home to work as the head chef of a bistro.",
+        "zh": "在里昂的烹饪学校受训后，他回到家乡担任一家小酒馆的主厨。",
+        "blankTarget": "chef"
+      }
+    ]
+  },
+  {
+    "id": "u03-0366-crash",
+    "term": "crash",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/kræʃ/",
+    "ipaUs": "/kræʃ/",
+    "meaning": "坠毁；撞击",
+    "textbookFocus": "动词，本单元义为“（飞机）坠毁；（车辆）猛烈撞击”，常与 into 连用；现代英语中也极常指“（电脑/系统）崩溃”或“（股市）暴跌”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 8,
+        "meaningBook": "坠毁；撞击",
+        "posBook": "v.",
+        "ipaBook": "/kræʃ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "crash into a tree",
+        "zh": "撞到树上"
+      },
+      {
+        "en": "plane crash",
+        "zh": "飞机失事，空难"
+      }
+    ],
+    "memory": {
+      "tip": "拟声词记忆：模拟物体猛烈撞击碎裂的“哗啦”巨响；引申为系统死机（system crash）和股市崩盘（market crash）。"
+    },
+    "wordForms": [
+      {
+        "form": "crash",
+        "pos": "n.",
+        "meaning": "撞车事故；坠毁；崩溃；暴跌"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "crush",
+        "pos": "v.",
+        "meaning": "压碎，碾碎；镇压",
+        "diff": "一字之差：crash（字母 a）是高速“撞击、坠毁、崩溃”；crush（字母 u）是用力“压扁、碾碎、击垮”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Thick fog severely reduced visibility on the highway, causing two delivery vans to crash near the exit.",
+        "zh": "浓雾严重降低了高速公路上的能见度，导致两辆送货面包车在出口附近相撞。",
+        "blankTarget": "crash"
+      }
+    ]
+  },
+  {
+    "id": "u03-0367-cute",
+    "term": "cute",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/kjuːt/",
+    "ipaUs": "/kjuːt/",
+    "meaning": "逗人喜爱的；娇小可爱的",
+    "textbookFocus": "形容词，意为“可爱的，逗人喜爱的；精巧迷人的”，口语中常用来夸赞小孩、小动物或小巧精致的物件。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 9,
+        "meaningBook": "逗人喜爱的；娇小可爱的",
+        "posBook": "adj.",
+        "ipaBook": "/kjuːt/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a cute puppy",
+        "zh": "可爱的小狗"
+      },
+      {
+        "en": "a cute little café",
+        "zh": "一家精致可爱的小咖啡馆"
+      }
+    ],
+    "memory": {
+      "tip": "由 acute（机敏的）截去首字母 a 演变而来，原意“机灵讨喜”，后专指小孩、动物等“娇小可爱”。"
+    },
+    "wordForms": [
+      {
+        "form": "cuteness",
+        "pos": "n.",
+        "meaning": "可爱，娇俏"
+      },
+      {
+        "form": "cutely",
+        "pos": "adv.",
+        "meaning": "可爱地"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "adorable",
+        "pos": "adj.",
+        "meaning": "极其可爱的，讨人疼爱的",
+        "diff": "cute 最日常通用；adorable 情感更强烈，表示可爱到让人忍不住疼爱。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Everyone at the family reunion wanted to take a photo with the cute triplets dressed in matching sweaters.",
+        "zh": "家庭聚会上的每个人都想和穿着同款毛衣的可爱三胞胎合影。",
+        "blankTarget": "cute"
+      }
+    ]
+  },
+  {
+    "id": "u03-0368-divorced",
+    "term": "divorced",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/dɪˈvɔːst/",
+    "ipaUs": "/dɪˈvɔːrst/",
+    "meaning": "离婚的",
+    "textbookFocus": "形容词，意为“离婚的”，表状态用 be divorced (from sb)，表动作“办理离婚”常用 get divorced。注意词尾 -ed 在清音 /s/ 后读 /t/。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 10,
+        "meaningBook": "离婚的",
+        "posBook": "adj.",
+        "ipaBook": "/dɪ'vɔːsd/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "get divorced",
+        "zh": "离婚"
+      },
+      {
+        "en": "divorced parents",
+        "zh": "离异的父母"
+      }
+    ],
+    "memory": {
+      "roots": "di- (分开) + vertere (拉丁语：转) → 两人转向相反方向，即“离婚”",
+      "tip": "注意常见发音纠错：divorced 词尾 -ced 发 /st/，不是 /sd/。"
+    },
+    "wordForms": [
+      {
+        "form": "divorce",
+        "pos": "n. / v.",
+        "meaning": "离婚；使分离"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "separated",
+        "pos": "adj.",
+        "meaning": "分居的",
+        "diff": "separated 指夫妻分居但法律婚姻关系尚未解除；divorced 指已经依法正式解除婚姻关系。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Even though her parents got divorced when she was ten, they continued to cooperate closely on her education.",
+        "zh": "尽管父母在她十岁时离了婚，但他们在她的教育问题上依然密切配合。",
+        "blankTarget": "divorced"
+      }
+    ]
+  },
+  {
+    "id": "u03-0369-fluent",
+    "term": "fluent",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈfluːənt/",
+    "ipaUs": "/ˈfluːənt/",
+    "meaning": "流畅的；流利的",
+    "textbookFocus": "形容词，意为“（语言或表达）流利的，流畅的”，表示“能流利说某门语言”的固定结构为 be fluent in + 语言。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 11,
+        "meaningBook": "流畅的；流利的",
+        "posBook": "adj.",
+        "ipaBook": "/'flu(ː)ənt/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "be fluent in Spanish",
+        "zh": "能讲一口流利的西班牙语"
+      },
+      {
+        "en": "speak fluent English",
+        "zh": "说流利的英语"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 fluere (流动) + -ent (形容词后缀) → 说话如流水般顺畅，即“流利的”",
+      "tip": "与 fluid（液体）、influence（影响）同词根 flu-（流动）；介词搭配牢记 be fluent in。"
+    },
+    "wordForms": [
+      {
+        "form": "fluency",
+        "pos": "n.",
+        "meaning": "流利，流畅"
+      },
+      {
+        "form": "fluently",
+        "pos": "adv.",
+        "meaning": "流利地，通畅地"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "articulate",
+        "pos": "adj.",
+        "meaning": "表达清晰有力的，口齿伶俐的",
+        "diff": "fluent 侧重外语或言语连贯顺畅、不卡顿；articulate 侧重逻辑清晰、措辞精准、善于表达观点。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Having grown up in a bilingual household, Maya is fluent in both Mandarin and French.",
+        "zh": "在双语家庭中长大，玛雅的普通话和法语都说得十分流利。",
+        "blankTarget": "fluent"
+      }
+    ]
+  },
+  {
+    "id": "u03-0370-gymnastics",
+    "term": "gymnastics",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/dʒɪmˈnæstɪks/",
+    "ipaUs": "/dʒɪmˈnæstɪks/",
+    "meaning": "体操",
+    "textbookFocus": "不可数名词（形复实单），意为“体操；体操运动”，作主语时谓语动词用单数；搭配动词用 do（do gymnastics）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 12,
+        "meaningBook": "体操",
+        "posBook": "n.",
+        "ipaBook": "/dʒɪm'næstɪks/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "do gymnastics",
+        "zh": "练体操"
+      },
+      {
+        "en": "artistic gymnastics",
+        "zh": "竞技体操"
+      }
+    ],
+    "memory": {
+      "roots": "源自希腊语 gymnazein（锻炼身体）+ -ics（学科/运动后缀）",
+      "tip": "以 -ics 结尾表运动或学科的名词（gymnastics, physics, economics）通常作单数用。"
+    },
+    "wordForms": [
+      {
+        "form": "gymnast",
+        "pos": "n.",
+        "meaning": "体操运动员"
+      },
+      {
+        "form": "gymnasium",
+        "pos": "n.",
+        "meaning": "体育馆，健身房（简称 gym）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "athletics",
+        "pos": "n.",
+        "meaning": "田径运动；（美）体育运动",
+        "diff": "gymnastics 特指需要柔韧性、平衡与器械技巧的“体操”；athletics 在英式指“田径（跑跳投）”，美式泛指校际体育运动。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Practicing gymnastics from the age of six gave her extraordinary balance, discipline, and core strength.",
+        "zh": "从六岁开始练习体操赋予了她非凡的平衡能力、自律精神和核心力量。",
+        "blankTarget": "gymnastics"
+      }
+    ]
+  },
+  {
+    "id": "u03-0371-kid",
+    "term": "kid",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/kɪd/",
+    "ipaUs": "/kɪd/",
+    "meaning": "孩子",
+    "textbookFocus": "名词，口语高频词，意为“孩子，小孩”；作动词时常见于口语“开玩笑，戏弄”（You're kidding! / No kidding!）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 13,
+        "meaningBook": "孩子",
+        "posBook": "n.",
+        "ipaBook": "/kɪd/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "raise kids",
+        "zh": "抚养孩子"
+      },
+      {
+        "en": "just kidding",
+        "zh": "开玩笑而已"
+      }
+    ],
+    "memory": {
+      "tip": "原义指“小山羊”，因小孩像小羊羔般活泼好动而引申为“孩子”；正式学术写作宜改用 child/children。"
+    },
+    "wordForms": [
+      {
+        "form": "kiddie",
+        "pos": "n.",
+        "meaning": "小家伙，小孩（昵称）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "child",
+        "pos": "n.",
+        "meaning": "儿童，孩子",
+        "diff": "child 中性正式，适用于所有语境；kid 偏口语随和，多用于日常对话和新闻特写。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Balancing a demanding full-time job while raising three energetic kids requires careful daily coordination.",
+        "zh": "一边应付繁重的全职工作，一边抚养三个精力充沛的孩子，需要每天精心的统筹安排。",
+        "blankTarget": "kids"
+      }
+    ]
+  },
+  {
+    "id": "u03-0372-multiple",
+    "term": "multiple",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈmʌltɪpl/",
+    "ipaUs": "/ˈmʌltɪpl/",
+    "meaning": "多倍的；复合的；多个的",
+    "textbookFocus": "形容词，意为“多个的，多种的；复合的”，本单元在多胞胎语境中也常见于 multiple births（多胎分娩），常修饰复数名词。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3,
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 14,
+        "meaningBook": "多倍的；复合的",
+        "posBook": "adj.",
+        "ipaBook": "/'mʌltɪpl/",
+        "cefr": null,
+        "syllabusLevel": null
+      },
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 53,
+        "meaningBook": "多个的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈmʌltɪpl/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "multiple births",
+        "zh": "多胎分娩"
+      },
+      {
+        "en": "multiple factors",
+        "zh": "多重因素"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 multi- (多) + -plex (重、倍) → 多重的、多个的",
+      "tip": "与 multiply（乘、倍增）同源；英语四六级阅读常考 multiple-choice question（多项选择题）。"
+    },
+    "wordForms": [
+      {
+        "form": "multiply",
+        "pos": "v.",
+        "meaning": "乘；成倍增加；繁殖"
+      },
+      {
+        "form": "multiple",
+        "pos": "n.",
+        "meaning": "倍数"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "various",
+        "pos": "adj.",
+        "meaning": "各种各样的",
+        "diff": "multiple 强调数量上“不止一个、多重的”（可相同也可不同）；various 强调种类繁多、各不相同。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Modern fertility treatments have led to a noticeable increase in multiple births over the past few decades.",
+        "zh": "在过去几十年里，现代辅助生殖技术使多胎分娩率出现了明显上升。",
+        "blankTarget": "multiple"
+      }
+    ]
+  },
+  {
+    "id": "u03-0373-originally",
+    "term": "originally",
+    "category": "word",
+    "pos": "adv.",
+    "ipaUk": "/əˈrɪdʒənəli/",
+    "ipaUs": "/əˈrɪdʒənəli/",
+    "meaning": "最初；开始",
+    "textbookFocus": "副词，意为“最初，起初，原本”，常用于叙述计划变更、历史渊源或籍贯（be originally from）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 15,
+        "meaningBook": "最初；开始",
+        "posBook": "adv.",
+        "ipaBook": "/ə'rɪdʒɪnəlɪ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "be originally from",
+        "zh": "原籍是…；最初来自…"
+      },
+      {
+        "en": "originally planned",
+        "zh": "原计划的"
+      }
+    ],
+    "memory": {
+      "roots": "origin (起源，源自拉丁语 oriri 升起、产生) + -al + -ly → 从源头算起，即“最初”",
+      "tip": "常与 but now / later 呼应，形成“原本……但后来……”的清晰叙事对比。"
+    },
+    "wordForms": [
+      {
+        "form": "origin",
+        "pos": "n.",
+        "meaning": "起源；出身"
+      },
+      {
+        "form": "original",
+        "pos": "adj.",
+        "meaning": "最初的；原创的；n. 原件"
+      },
+      {
+        "form": "originality",
+        "pos": "n.",
+        "meaning": "独创性，新意"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "initially",
+        "pos": "adv.",
+        "meaning": "起初，开始时",
+        "diff": "initially 侧重某一过程或事件“刚开始的阶段”；originally 除“起初”外，还常强调事物“本来的用途、出身或籍贯”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The historic building was originally constructed as a textile warehouse before being converted into university studios.",
+        "zh": "这座历史建筑最初是作为纺织品仓库建造的，后来才被改建为大学工作室。",
+        "blankTarget": "originally"
+      }
+    ]
+  },
+  {
+    "id": "u03-0374-prefer",
+    "term": "prefer",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/prɪˈfɜː(r)/",
+    "ipaUs": "/prɪˈfɜːr/",
+    "meaning": "更喜欢；宁愿",
+    "textbookFocus": "及物动词，意为“更喜欢，宁愿”，过去式/分词需双写 r（preferred）；核心句型：prefer A to B、prefer doing to doing、prefer to do rather than do。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 16,
+        "meaningBook": "更喜欢；宁愿",
+        "posBook": "v.",
+        "ipaBook": "/prɪ'fɜː/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "prefer A to B",
+        "zh": "比起B更喜欢A"
+      },
+      {
+        "en": "prefer to work independently",
+        "zh": "更倾向于独立工作"
+      }
+    ],
+    "memory": {
+      "roots": "pre- (在…之前) + ferre (拉丁语：携带、放) → 把某物放在其他选项前面，即“更偏爱”",
+      "tip": "语法铁律：prefer 比较两者时用介词 to，绝不能用 than（正：prefer tea to coffee；误：prefer tea than coffee）。"
+    },
+    "wordForms": [
+      {
+        "form": "preference",
+        "pos": "n.",
+        "meaning": "偏爱；优先选择"
+      },
+      {
+        "form": "preferable",
+        "pos": "adj.",
+        "meaning": "更可取的；更好的"
+      },
+      {
+        "form": "preferably",
+        "pos": "adv.",
+        "meaning": "最好是；更可取地"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "favor",
+        "pos": "v.",
+        "meaning": "赞成；偏袒；有利于",
+        "diff": "prefer 表达个人在对比中的主观喜好；favor 除“偏爱”外，常用于正式场合表“支持某政策”或“偏袒某方”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Many commuters prefer taking the high-speed train to driving during holiday weekends to avoid traffic jams.",
+        "zh": "为避开交通拥堵，许多通勤者在节假日周末更喜欢乘高铁而不是开车。",
+        "blankTarget": "prefer"
+      }
+    ]
+  },
+  {
+    "id": "u03-0375-quadruplet",
+    "term": "quadruplet",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈkwɒdrʊplət/",
+    "ipaUs": "/kwɑːˈdruːplət/",
+    "meaning": "四胞胎",
+    "textbookFocus": "可数名词，意为“四胞胎之一”，常用复数 quadruplets 指“四胞胎”；与 triplet（三胞胎）、quintuplet（五胞胎）成套记忆。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 17,
+        "meaningBook": "四胞胎",
+        "posBook": "n.",
+        "ipaBook": "/'kwɒdrʊplɪt/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "identical quadruplets",
+        "zh": "同卵四胞胎"
+      },
+      {
+        "en": "give birth to quadruplets",
+        "zh": "生下四胞胎"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 quadru- (四) + -plet (多胞胎后缀，源自 triplet)",
+      "tip": "数词前缀串联记：tri-（3）triplet，quadru-（4）quadruplet，quintu-（5）quintuplet。"
+    },
+    "wordForms": [
+      {
+        "form": "quadruple",
+        "pos": "v. / adj.",
+        "meaning": "成四倍；四倍的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "triplet",
+        "pos": "n.",
+        "meaning": "三胞胎（之一）",
+        "diff": "词根数字不同：triplet 含 tri- 表示三胞胎，quadruplet 含 quadru- 表示四胞胎。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Local volunteers organized a meal-delivery rota to support the new parents after their quadruplets came home from the hospital.",
+        "zh": "四胞胎从医院回家后，当地志愿者组织了送餐轮班表来帮助这对新手父母。",
+        "blankTarget": "quadruplets"
+      }
+    ]
+  },
+  {
+    "id": "u03-0376-quintuplet",
+    "term": "quintuplet",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈkwɪntjʊplət/",
+    "ipaUs": "/kwɪnˈtʌplət/",
+    "meaning": "五胞胎",
+    "textbookFocus": "可数名词，意为“五胞胎之一”，常用复数 quintuplets 指“五胞胎”（口语中常简称为 quints）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 18,
+        "meaningBook": "五胞胎",
+        "posBook": "n.",
+        "ipaBook": "/'kwɪntjʊplɪt/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "raise quintuplets",
+        "zh": "抚养五胞胎"
+      },
+      {
+        "en": "a set of quintuplets",
+        "zh": "一胎五胞胎"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 quintu- (五，来自 quintus 第五) + -plet (多胞胎后缀)",
+      "tip": "记住拉丁数词前缀 quint- 表“五”（如 quintet 五重奏、quintuplet 五胞胎）。"
+    },
+    "wordForms": [
+      {
+        "form": "quintuple",
+        "pos": "v. / adj.",
+        "meaning": "成五倍；五倍的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "quadruplet",
+        "pos": "n.",
+        "meaning": "四胞胎（之一）",
+        "diff": "quadruplet 表四胞胎（quad- 四），quintuplet 表五胞胎（quint- 五）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The arrival of healthy quintuplets made headlines across the province and transformed the family's quiet household overnight.",
+        "zh": "五胞胎健康降生的消息登上了全省各大头条，也让这个原本宁静的家庭一夜之间发生了巨变。",
+        "blankTarget": "quintuplets"
+      }
+    ]
+  },
+  {
+    "id": "u03-0377-soccer",
+    "term": "soccer",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈsɒkə(r)/",
+    "ipaUs": "/ˈsɑːkər/",
+    "meaning": "足球",
+    "textbookFocus": "不可数名词，意为“足球（美式英语常用词）”，英式英语中同一运动称为 football，而在美式英语中 football 指美式橄榄球。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 19,
+        "meaningBook": "足球",
+        "posBook": "n.",
+        "ipaBook": "/'sɒkə/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "play soccer",
+        "zh": "踢足球"
+      },
+      {
+        "en": "a soccer match",
+        "zh": "一场足球比赛"
+      }
+    ],
+    "memory": {
+      "tip": "源自19世纪牛津大学学生对 Association Football（英式协会足球）中 assoc. 的缩写加 -er，并非美国人凭空造出的词。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "football",
+        "pos": "n.",
+        "meaning": "（英）足球；（美）美式橄榄球",
+        "diff": "在英国等多数地区称足球为 football；在美国、加拿大、澳大利亚为避免与橄榄球混淆，普遍称足球为 soccer。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Joining the university soccer club helped the exchange student make close friends within his first month on campus.",
+        "zh": "加入大学足球社团帮助这名交换生在入校第一个月就交到了要好的朋友。",
+        "blankTarget": "soccer"
+      }
+    ]
+  },
+  {
+    "id": "u03-0378-thunder",
+    "term": "thunder",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈθʌndə(r)/",
+    "ipaUs": "/ˈθʌndər/",
+    "meaning": "雷；雷声",
+    "textbookFocus": "不可数名词，意为“雷，雷声”，表示“一声惊雷”需用数量词 a clap / roll / peal of thunder；也可作动词表“打雷；轰鸣”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 20,
+        "meaningBook": "雷；雷声",
+        "posBook": "n.",
+        "ipaBook": "/'θʌndə/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a clap of thunder",
+        "zh": "一声霹雳/响雷"
+      },
+      {
+        "en": "thunder and lightning",
+        "zh": "电闪雷鸣"
+      }
+    ],
+    "memory": {
+      "tip": "注意不可数性：不能直接说 a thunder，要说 a clap of thunder 或 a loud roll of thunder。"
+    },
+    "wordForms": [
+      {
+        "form": "thunderstorm",
+        "pos": "n.",
+        "meaning": "雷暴，雷雨"
+      },
+      {
+        "form": "thunderous",
+        "pos": "adj.",
+        "meaning": "雷鸣般的（如 thunderous applause）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "lightning",
+        "pos": "n.",
+        "meaning": "闪电",
+        "diff": "thunder 是听到的“雷声”，lightning 是看到的“闪电”，两者常并列成 thunder and lightning。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "A sudden crash of thunder rattled the bedroom windows and woke the children in the middle of the night.",
+        "zh": "一声突如其来的惊雷震得卧室窗户咯咯作响，半夜把孩子们惊醒了。",
+        "blankTarget": "thunder"
+      }
+    ]
+  },
+  {
+    "id": "u03-0379-triplet",
+    "term": "triplet",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈtrɪplət/",
+    "ipaUs": "/ˈtrɪplət/",
+    "meaning": "三胞胎",
+    "textbookFocus": "可数名词，意为“三胞胎之一”，常用复数 triplets 指“三胞胎”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 21,
+        "meaningBook": "三胞胎",
+        "posBook": "n.",
+        "ipaBook": "/'trɪplɪt/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "identical triplets",
+        "zh": "同卵三胞胎"
+      },
+      {
+        "en": "give birth to triplets",
+        "zh": "生下三胞胎"
+      }
+    ],
+    "memory": {
+      "roots": "triple (三倍的，源自拉丁语 tri- 三 + -plus 倍) + -et (指代人或小物的后缀)",
+      "tip": "结合 twin（双胞胎）递进记忆：twin (2) → triplet (3) → quadruplet (4) → quintuplet (5)。"
+    },
+    "wordForms": [
+      {
+        "form": "triple",
+        "pos": "adj. / v.",
+        "meaning": "三倍的；变成三倍"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "twin",
+        "pos": "n.",
+        "meaning": "双胞胎（之一）",
+        "diff": "twin 指双胞胎，triplet 指三胞胎。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Although the triplets share the same birthday, each of them has developed a strikingly different personality.",
+        "zh": "虽然三胞胎同一天出生，但他们每个人都养成了截然不同的性格。",
+        "blankTarget": "triplets"
+      }
+    ]
+  },
+  {
+    "id": "u03-0380-all-night-long",
+    "term": "all night long",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "整夜",
+    "textbookFocus": "时间副词短语，意为“整夜，通宵达旦”，用于强调动作或状态持续贯穿整个夜晚，通常位于句末。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 22,
+        "meaningBook": "整夜",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "stay awake all night long",
+        "zh": "整夜未眠"
+      },
+      {
+        "en": "rain all night long",
+        "zh": "雨下了一整夜"
+      }
+    ],
+    "memory": {
+      "tip": "结构 all + 时间名词 + long 强调“整整一段时间内不停歇”，同类表达还有 all day long（整整一天）、all year long（一整年）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "overnight",
+        "pos": "adv.",
+        "meaning": "在夜间；一夜之间，突然",
+        "diff": "all night long 强调持续整晚不间断；overnight 可指“过夜（stay overnight）”或比喻“一夜之间迅速发生（become famous overnight）”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "With the newborn crying every two hours, the exhausted parents barely slept all night long.",
+        "zh": "由于新生儿每隔两小时就哭一次，精疲力竭的父母几乎整夜没合眼。",
+        "blankTarget": "all night long"
+      }
+    ]
+  },
+  {
+    "id": "u03-0381-at-the-same-time",
+    "term": "at the same time",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "同时",
+    "textbookFocus": "高频短语，有两层核心用法：① 表时间“同时”（= simultaneously）；② 表转折让步“与此同时，然而，不过”（常放句首连接相反视角）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 23,
+        "meaningBook": "同时",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "happen at the same time",
+        "zh": "同时发生"
+      },
+      {
+        "en": "At the same time, however",
+        "zh": "然而与此同时"
+      }
+    ],
+    "memory": {
+      "tip": "写作利器：在议论文中可用于引出硬币的另一面（“与此同时，我们也应看到……”）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "in the meantime",
+        "pos": "",
+        "meaning": "在此期间，与此同时",
+        "diff": "in the meantime 侧重两件事之间的一段过渡时间；at the same time 既表完全同步，又常用来引出对照或补充观点。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Remote work offers greater flexibility for families; at the same time, it can blur the boundary between office and home.",
+        "zh": "远程办公为家庭提供了更大的灵活性；但与此同时，它也可能模糊工作与家庭之间的界限。",
+        "blankTarget": "at the same time"
+      }
+    ]
+  },
+  {
+    "id": "u03-0382-calm-down",
+    "term": "calm down",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "冷静下来，镇定下来",
+    "textbookFocus": "动词短语，既可作不及物动词表示“（自己）冷静下来”，也可作及物动词表示“使某人/局势平静下来”（calm sb down）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 24,
+        "meaningBook": "冷静下来，镇定下来",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "calm down and think clearly",
+        "zh": "冷静下来理清思路"
+      },
+      {
+        "en": "calm the crowd down",
+        "zh": "安抚人群情绪"
+      }
+    ],
+    "memory": {
+      "tip": "作及物短语接人称代词时，代词放中间：calm him down（让他冷静下来）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "settle down",
+        "pos": "",
+        "meaning": "安顿下来；安静下来开始专注",
+        "diff": "calm down 针对愤怒、恐慌、激动等强烈情绪的平复；settle down 侧重在某地定居成家，或让吵闹的课堂安静下来进入状态。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Before responding to the frustrating email, she took a brisk walk around the block to calm down.",
+        "zh": "在回复那封令人恼火的邮件之前，她绕着街区快步走了一圈让自己冷静下来。",
+        "blankTarget": "calm down"
+      }
+    ]
+  },
+  {
+    "id": "u03-0383-come-over",
+    "term": "come over",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "顺便访问；过来",
+    "textbookFocus": "口语高频动词短语，本单元核心义为“顺便来访，过来（到说话人所在处）”，常用搭配 come over for dinner / to my place。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 25,
+        "meaningBook": "顺便访问；过来",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "come over for dinner",
+        "zh": "过来吃晚饭"
+      },
+      {
+        "en": "come over to our house",
+        "zh": "到我们家来做客"
+      }
+    ],
+    "memory": {
+      "tip": "方向感记忆：over 表示跨越一小段距离，come over 即“从那边过来（串门/拜访）”。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "come across",
+        "pos": "",
+        "meaning": "偶然遇见；给人以…印象",
+        "diff": "come over 意为“顺路来访、过来”；come across 意为“无意中碰到/发现”或“（给别人）留下某种印象”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Her aunt often comes over on Sunday mornings to help fold laundry and cook a big pot of soup.",
+        "zh": "她的姑姑常在周日上午过来串门，帮忙叠衣服并煮上一大锅汤。",
+        "blankTarget": "comes over"
+      }
+    ]
+  },
+  {
+    "id": "u03-0384-fall-ill",
+    "term": "fall ill",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "生病，得病",
+    "textbookFocus": "系表动词短语，意为“生病，病倒”，强调从健康转为生病的“动作/变化”（非延续性），不可与 for three days 等时间段连用。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 26,
+        "meaningBook": "生病，得病",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "suddenly fall ill",
+        "zh": "突然病倒"
+      },
+      {
+        "en": "fall seriously ill",
+        "zh": "身患重病"
+      }
+    ],
+    "memory": {
+      "tip": "fall 作连系动词表“陷入某种状态”，如 fall asleep（入睡）、fall silent（沉默）、fall ill（生病）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "be ill",
+        "pos": "",
+        "meaning": "生病（处于生病状态）",
+        "diff": "fall ill 是瞬间变化动词短语（强调“病倒”那一刻）；be ill 表持续状态，可搭配时间段（has been ill for a week）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "When her grandmother unexpectedly fell ill last winter, the entire family rearranged their schedules to care for her.",
+        "zh": "去年冬天祖母意外病倒时，全家人重新调整了日程安排来照料她。",
+        "blankTarget": "fell ill"
+      }
+    ]
+  },
+  {
+    "id": "u03-0385-in-all",
+    "term": "in all",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "总计，一共",
+    "textbookFocus": "介词短语，意为“总计，总共”，通常紧跟在数量短语之后或置于句尾，相当于 altogether / in total。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 27,
+        "meaningBook": "总计，一共",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "twenty participants in all",
+        "zh": "总计二十名参与者"
+      },
+      {
+        "en": "in all, it took three hours",
+        "zh": "总共花了三个小时"
+      }
+    ],
+    "memory": {
+      "tip": "与易混短语对比记：in all（总计）；after all（毕竟）；above all（最重要的是）；all in all（总而言之）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "all in all",
+        "pos": "",
+        "meaning": "总而言之，总的来说",
+        "diff": "in all 用于计算数字总和（总计）；all in all 用于综合权衡后下总体结论（总的来说）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Counting cousins and in-laws, there were thirty-six family members gathered around the banquet table in all.",
+        "zh": "把表亲和姻亲都算在内，围坐在宴会桌旁的家庭成员总计有三十六位。",
+        "blankTarget": "in all"
+      }
+    ]
+  },
+  {
+    "id": "u03-0386-none-of-one-s-business",
+    "term": "none of one's business",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "不关某人的事",
+    "textbookFocus": "口语习语，意为“不关某人的事，别多管闲事”，使用时 one's 须随语境替换为 your / my / his / their 等，语气较直接强硬。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 28,
+        "meaningBook": "不关某人的事",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "It's none of your business",
+        "zh": "这不关你的事"
+      },
+      {
+        "en": "consider it none of one's business",
+        "zh": "认为此事与己无关"
+      }
+    ],
+    "memory": {
+      "tip": "business 在此不指“商业”，而指“个人的分内事/私事”；常和 mind your own business（管好你自己的事）联记。"
+    },
+    "wordForms": [],
+    "confusables": [],
+    "examples": [
+      {
+        "en": "She politely reminded her intrusive neighbor that how she raised her children was none of his business.",
+        "zh": "她礼貌地提醒那位爱打听的邻居，她如何教育孩子不关他的事。",
+        "blankTarget": "none of his business"
+      }
+    ]
+  },
+  {
+    "id": "u03-0387-wipe-off",
+    "term": "wipe off",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "擦拭；去掉",
+    "textbookFocus": "动词短语，意为“擦掉，抹去（表面污渍、水滴或表情）”，常用于 wipe off the table 或 wipe sth off sth。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 29,
+        "meaningBook": "擦拭；去掉",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "wipe off the dust",
+        "zh": "擦掉灰尘"
+      },
+      {
+        "en": "wipe off the counter",
+        "zh": "把台面擦干净"
+      }
+    ],
+    "memory": {
+      "tip": "wipe（擦拭）+ off（脱离表面）＝ 把附着在物体表面的东西擦掉。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "wipe out",
+        "pos": "",
+        "meaning": "彻底消灭；摧毁；使精疲力竭",
+        "diff": "wipe off 指擦去表面的灰尘、污渍等；wipe out 指彻底铲除、消灭某群体或使人筋疲力尽。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "After dinner, the twins always take turns to load the dishwasher and wipe off the kitchen table.",
+        "zh": "晚饭后，双胞胎总是轮流把餐具放进洗碗机，并把餐桌擦干净。",
+        "blankTarget": "wipe off"
+      }
+    ]
+  },
+  {
+    "id": "u03-0388-chore",
+    "term": "chore",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/tʃɔː(r)/",
+    "ipaUs": "/tʃɔːr/",
+    "meaning": "家务杂事",
+    "textbookFocus": "可数名词，意为“家务杂事；日常繁琐乏味的工作”，常用复数 chores，搭配动词用 do（do household chores）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 2",
+        "bookPage": 228,
+        "orderInSection": 30,
+        "meaningBook": "家务杂事",
+        "posBook": "n.",
+        "ipaBook": "/tʃɔː/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "household chores",
+        "zh": "家务杂事"
+      },
+      {
+        "en": "share the chores",
+        "zh": "分担家务"
+      }
+    ],
+    "memory": {
+      "tip": "读音与 shore（海岸）押韵，常以复数出现；也可比喻任何枯燥却不得不做的苦差事（a real chore）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "housework",
+        "pos": "n.",
+        "meaning": "家务劳动",
+        "diff": "housework 是不可数名词，专指家务活；chore 是可数名词，除指具体的一项项家务杂事外，还可泛指农场杂活或枯燥琐事。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Assigning age-appropriate chores teaches children responsibility and helps the whole household run more smoothly.",
+        "zh": "给孩子分配适合其年龄的家务杂事既能培养责任感，也能让整个家庭运转得更顺畅。",
+        "blankTarget": "chores"
+      }
+    ]
+  },
+  {
+    "id": "u03-0389-ex-husband",
+    "term": "ex-husband",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˌeks ˈhʌzbənd/",
+    "ipaUs": "/ˌeks ˈhʌzbənd/",
+    "meaning": "前夫",
+    "textbookFocus": "复合可数名词，意为“前夫”，由前缀 ex-（前任的）与 husband 加连字符构成，口语中亦可简称 ex。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 2",
+        "bookPage": 228,
+        "orderInSection": 31,
+        "meaningBook": "前夫",
+        "posBook": "n.",
+        "ipaBook": "/ˌeks'hʌzbənd/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "co-parent with an ex-husband",
+        "zh": "与前夫共同抚养孩子"
+      },
+      {
+        "en": "remain on friendly terms with one's ex-husband",
+        "zh": "与前夫保持友好关系"
+      }
+    ],
+    "memory": {
+      "roots": "ex- (前任的、以前的) + husband (丈夫)",
+      "tip": "前缀 ex- 广泛用于构成“前任”类名词，且通常带连字符，如 ex-wife（前妻）、ex-president（前总统）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "late husband",
+        "pos": "",
+        "meaning": "已故的丈夫",
+        "diff": "ex-husband 指离婚后的“前夫”；late husband 指已经去世的“亡夫”，切勿混用。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "For the sake of their daughter, she and her ex-husband agreed to live within the same school district.",
+        "zh": "为了女儿着想，她和前夫商定住在同一个学区内。",
+        "blankTarget": "ex-husband"
+      }
+    ]
+  },
+  {
+    "id": "u03-0390-fund",
+    "term": "fund",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/fʌnd/",
+    "ipaUs": "/fʌnd/",
+    "meaning": "基金；专款",
+    "textbookFocus": "名词，意为“基金，专款”；复数 funds 常指“资金，现款”；也可作及物动词表示“为…提供资金，资助”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 2",
+        "bookPage": 228,
+        "orderInSection": 32,
+        "meaningBook": "基金；专款",
+        "posBook": "n.",
+        "ipaBook": "/fʌnd/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "college fund",
+        "zh": "大学教育基金"
+      },
+      {
+        "en": "raise funds",
+        "zh": "筹集资金"
+      }
+    ],
+    "memory": {
+      "roots": "源自拉丁语 fundus（底部、根基、资产）",
+      "tip": "单数 a fund 多指有特定用途的“专项基金”（如 emergency fund 应急基金）；复数 funds 多泛指可用资金。"
+    },
+    "wordForms": [
+      {
+        "form": "funding",
+        "pos": "n.",
+        "meaning": "拨款；资助资金"
+      },
+      {
+        "form": "fundraiser",
+        "pos": "n.",
+        "meaning": "筹款活动；筹款人"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "found",
+        "pos": "v.",
+        "meaning": "建立，创办",
+        "diff": "拼写与词义极易混淆：fund 作动词是“资助、拨款”（过去式 funded）；found 是“创立、兴建”（过去式 founded）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Soon after their son was born, the couple set up a dedicated savings fund to cover his future university tuition.",
+        "zh": "儿子出生不久，这对夫妇就设立了一笔专项储蓄基金，用来支付他未来的大学学费。",
+        "blankTarget": "fund"
+      }
+    ]
+  },
+  {
+    "id": "u03-0391-hectic",
+    "term": "hectic",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈhektɪk/",
+    "ipaUs": "/ˈhektɪk/",
+    "meaning": "紧张忙碌的；激动的，兴奋的",
+    "textbookFocus": "形容词，意为“紧张忙碌的，忙得不可开交的”，常修饰 schedule, pace, lifestyle, week 等名词。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 2",
+        "bookPage": 228,
+        "orderInSection": 33,
+        "meaningBook": "紧张忙碌的；激动的，兴奋的",
+        "posBook": "adj.",
+        "ipaBook": "/'hektɪk/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a hectic schedule",
+        "zh": "排得满满当当的日程"
+      },
+      {
+        "en": "a hectic pace of life",
+        "zh": "紧张忙碌的生活节奏"
+      }
+    ],
+    "memory": {
+      "roots": "源自希腊语 hektikos（持续发作的，旧时指持续发热的状态，后引申为“像发烧一样忙乱紧张的”）",
+      "tip": "比 busy 程度更深，带有“节奏快、喘不过气、略显慌乱”的画面感，是写作描写现代生活压力的亮点词。"
+    },
+    "wordForms": [
+      {
+        "form": "hectically",
+        "pos": "adv.",
+        "meaning": "忙碌地；慌乱地"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "busy",
+        "pos": "adj.",
+        "meaning": "忙碌的；繁忙的",
+        "diff": "busy 最通用中性；hectic 程度更强，专指行程紧凑、纷乱匆忙到让人疲于奔命的状态。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "After a hectic week of midterm exams and part-time shifts, she spent all Sunday afternoon reading quietly in the park.",
+        "zh": "在经历了期中考试和兼职轮班交织的忙碌一周后，她整个周日下午都在公园里静静看书。",
+        "blankTarget": "hectic"
+      }
+    ]
+  },
+  {
+    "id": "u03-0392-household",
+    "term": "household",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈhaʊshəʊld/",
+    "ipaUs": "/ˈhaʊshoʊld/",
+    "meaning": "家庭的",
+    "textbookFocus": "本单元作定语形容词，意为“家庭的，家用的”（如 household chores / income / name）；也可作可数名词指“一家人，户”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 2",
+        "bookPage": 228,
+        "orderInSection": 34,
+        "meaningBook": "家庭的",
+        "posBook": "adj.",
+        "ipaBook": "/'haʊshəʊld/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "household income",
+        "zh": "家庭收入"
+      },
+      {
+        "en": "a household name",
+        "zh": "家喻户晓的名字"
+      }
+    ],
+    "memory": {
+      "roots": "house (房屋、家) + hold (维系、掌管) → 共同维系运转的“一家人；家庭的”",
+      "tip": "记住地道习语 a household name（家喻户晓的人物或品牌）。"
+    },
+    "wordForms": [
+      {
+        "form": "householder",
+        "pos": "n.",
+        "meaning": "户主；房主"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "domestic",
+        "pos": "adj.",
+        "meaning": "国内的；家庭的；驯养的",
+        "diff": "household 多指日常居家生活、家庭收支或家用物品；domestic 既可指“国内的（与国际相对）”，也可指家庭事务（如 domestic violence）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "According to the latest survey, rising utility bills now account for a larger share of monthly household expenses.",
+        "zh": "最新调查显示，不断上涨的水电燃气账单如今在家庭月度开支中占了更大比重。",
+        "blankTarget": "household"
+      }
+    ]
+  },
+  {
+    "id": "u03-0393-independently",
+    "term": "independently",
+    "category": "word",
+    "pos": "adv.",
+    "ipaUk": "/ˌɪndɪˈpendəntli/",
+    "ipaUs": "/ˌɪndɪˈpendəntli/",
+    "meaning": "独立地；自立地",
+    "textbookFocus": "副词，意为“独立地，自立地；不依赖他人地”，可修饰 live, work, think 等动词，亦可与 of 连用（independently of）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 2",
+        "bookPage": 228,
+        "orderInSection": 35,
+        "meaningBook": "独立地；自立地",
+        "posBook": "adv.",
+        "ipaBook": "/ɪndɪ'pendəntlɪ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "live independently",
+        "zh": "独立生活"
+      },
+      {
+        "en": "think independently",
+        "zh": "独立思考"
+      }
+    ],
+    "memory": {
+      "roots": "in- (不) + de- (向下) + pendere (拉丁语：悬挂) + -ent + -ly → 不依附悬挂于他人，即“独立地”",
+      "tip": "拼写高频易错点：注意三个元音全是 e——indepEndEntly，切勿误写成 independant。"
+    },
+    "wordForms": [
+      {
+        "form": "independent",
+        "pos": "adj.",
+        "meaning": "独立的；自主的"
+      },
+      {
+        "form": "independence",
+        "pos": "n.",
+        "meaning": "独立；自主权"
+      },
+      {
+        "form": "depend",
+        "pos": "v.",
+        "meaning": "依赖；取决于"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "alone",
+        "pos": "adv.",
+        "meaning": "独自地，单独地",
+        "diff": "alone 强调身边没有他人陪伴；independently 强调经济、思想或能力上自主自立，不依附于人。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Most young graduates look forward to earning a steady salary so that they can live independently from their parents.",
+        "zh": "大多数年轻毕业生都期待挣到稳定薪水，以便能够脱离父母独立生活。",
+        "blankTarget": "independently"
+      }
+    ]
+  },
+  {
+    "id": "u03-0394-in-law",
+    "term": "in-law",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈɪn lɔː/",
+    "ipaUs": "/ˈɪn lɔː/",
+    "meaning": "姻亲",
+    "textbookFocus": "可数名词，意为“姻亲（通过婚姻结成的亲属）”，常用复数 in-laws 指公婆或岳父母；复合称谓如 mother-in-law 的复数为 mothers-in-law。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 2",
+        "bookPage": 228,
+        "orderInSection": 36,
+        "meaningBook": "姻亲",
+        "posBook": "n.",
+        "ipaBook": "/ɪn'lɔː/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "visit one's in-laws",
+        "zh": "拜访公婆/岳父母"
+      },
+      {
+        "en": "stay with the in-laws",
+        "zh": "和公婆/岳父母住在一起"
+      }
+    ],
+    "memory": {
+      "roots": "in + law (法律) → 并非血缘、而是通过婚姻“法律关系”确立的亲属",
+      "tip": "英语用 -in-law 一招解决所有姻亲称谓：father-in-law（公公/岳父）、sister-in-law（嫂子/弟妹/大姑姐/小姨子）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "relative",
+        "pos": "n.",
+        "meaning": "亲戚（含血亲与姻亲）",
+        "diff": "relative 涵盖血亲和姻亲；in-law 专指配偶一方的家人（姻亲）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "During the Spring Festival, the newlyweds split their vacation between visiting her parents and spending time with her in-laws.",
+        "zh": "春节期间，这对新婚夫妇把假期一分为二，一半陪她父母，一半去陪公婆。",
+        "blankTarget": "in-laws"
+      }
+    ]
+  },
+  {
+    "id": "u03-0395-interfere",
+    "term": "interfere",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ˌɪntəˈfɪə(r)/",
+    "ipaUs": "/ˌɪntərˈfɪr/",
+    "meaning": "干涉，干预",
+    "textbookFocus": "不及物动词，意为“干涉，干预；妨碍”，必须加介词接宾语：interfere in（干涉他人事务）、interfere with（妨碍、干扰信号或正常运转）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 2",
+        "bookPage": 228,
+        "orderInSection": 37,
+        "meaningBook": "干涉，干预",
+        "posBook": "v.",
+        "ipaBook": "/ˌɪntə'fɪə/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "interfere in family matters",
+        "zh": "干涉家庭事务"
+      },
+      {
+        "en": "interfere with sleep",
+        "zh": "干扰睡眠"
+      }
+    ],
+    "memory": {
+      "roots": "inter- (在…之间) + ferire (拉丁语：打击、碰撞) → 横插在中间相撞，即“干涉、干扰”",
+      "tip": "牢记两个介词区别：interfere in + 事务（多管闲事）；interfere with + 正常活动/信号（妨碍、干扰）。"
+    },
+    "wordForms": [
+      {
+        "form": "interference",
+        "pos": "n.",
+        "meaning": "干涉；干扰"
+      },
+      {
+        "form": "interfering",
+        "pos": "adj.",
+        "meaning": "爱管闲事的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "intervene",
+        "pos": "v.",
+        "meaning": "介入，干预（多为调解或阻止恶化）",
+        "diff": "interfere 常带贬义，指不受欢迎地插手或造成妨碍；intervene 多为中性或褒义，指为了化解冲突或控制危机而出面干预。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Wise grandparents offer advice when asked, yet know better than to interfere in their adult children's marriages.",
+        "zh": "明智的长辈会在被问及意见时给出建议，但懂得不去干涉已成年子女的婚姻。",
+        "blankTarget": "interfere"
+      }
+    ]
+  },
+  {
+    "id": "u03-0396-jog",
+    "term": "jog",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/dʒɒɡ/",
+    "ipaUs": "/dʒɑːɡ/",
+    "meaning": "慢跑",
+    "textbookFocus": "动词，意为“慢跑”，过去式和现在分词需双写 g（jogged, jogging）；固定短语 go jogging（去慢跑）、jog one's memory（唤起某人记忆）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 2",
+        "bookPage": 228,
+        "orderInSection": 38,
+        "meaningBook": "慢跑",
+        "posBook": "v.",
+        "ipaBook": "/dʒɒg/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "go jogging",
+        "zh": "去慢跑"
+      },
+      {
+        "en": "jog along the river",
+        "zh": "沿河慢跑"
+      }
+    ],
+    "memory": {
+      "tip": "注意重读闭音节单辅音结尾须双写 g：jog → jogged → jogging；熟词僻义 jog sb's memory 表示“提醒/唤起记忆”。"
+    },
+    "wordForms": [
+      {
+        "form": "jogging",
+        "pos": "n.",
+        "meaning": "慢跑锻炼"
+      },
+      {
+        "form": "jogger",
+        "pos": "n.",
+        "meaning": "慢跑者"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "sprint",
+        "pos": "v.",
+        "meaning": "全速冲刺，短跑",
+        "diff": "jog 指为了锻炼身体而保持舒缓、均匀步调的“慢跑”；sprint 指短距离竭尽全力的“高速冲刺”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "To clear his mind before lectures, Daniel likes to jog three kilometers around the campus lake every morning.",
+        "zh": "为了在上课前清醒头脑，丹尼尔喜欢每天早晨绕着校园湖慢跑三公里。",
+        "blankTarget": "jog"
+      }
+    ]
+  },
+  {
+    "id": "u03-0397-occasion",
+    "term": "occasion",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/əˈkeɪʒn/",
+    "ipaUs": "/əˈkeɪʒn/",
+    "meaning": "场合；机会",
+    "textbookFocus": "可数名词，意为“（重要或特殊的）场合，庆典；时刻；机会”，高频介词搭配为 on this/that occasion 和 on occasion（有时，偶尔）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 2",
+        "bookPage": 228,
+        "orderInSection": 39,
+        "meaningBook": "场合；机会",
+        "posBook": "n.",
+        "ipaBook": "/ə'keɪʒən/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "on special occasions",
+        "zh": "在特殊场合"
+      },
+      {
+        "en": "on occasion",
+        "zh": "偶尔，有时"
+      }
+    ],
+    "memory": {
+      "roots": "源自拉丁语 occasio（时机、机缘：ob- 朝向 + cadere 落下 → 机缘凑巧落到眼前）",
+      "tip": "拼写注意双 c 单 s（o-cc-a-s-ion）；搭配介词用 on（on that occasion），不用 in。"
+    },
+    "wordForms": [
+      {
+        "form": "occasional",
+        "pos": "adj.",
+        "meaning": "偶尔的；不时的"
+      },
+      {
+        "form": "occasionally",
+        "pos": "adv.",
+        "meaning": "偶尔，间或"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "opportunity",
+        "pos": "n.",
+        "meaning": "机会，良机",
+        "diff": "opportunity 侧重有利的契机（career opportunity）；occasion 侧重特定时间点、社交聚会或重大仪式场合（wedding occasion）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The extended family rarely sees one another during the year, except on major occasions such as weddings and anniversaries.",
+        "zh": "这个大家庭平时一年到头很少见面，只有在婚礼和周年纪念等重要场合才会聚在一起。",
+        "blankTarget": "occasions"
+      }
+    ]
+  },
+  {
+    "id": "u03-0398-similarity",
+    "term": "similarity",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˌsɪməˈlærəti/",
+    "ipaUs": "/ˌsɪməˈlærəti/",
+    "meaning": "相似；近似",
+    "textbookFocus": "名词，意为“相似，类似；相似之处”，常用搭配 bear a striking similarity to 和 similarities between A and B。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 2",
+        "bookPage": 228,
+        "orderInSection": 40,
+        "meaningBook": "相似；近似",
+        "posBook": "n.",
+        "ipaBook": "/ˌsɪmɪ'lærɪtɪ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "bear a close similarity to",
+        "zh": "与…极为相似"
+      },
+      {
+        "en": "similarities and differences",
+        "zh": "异同点"
+      }
+    ],
+    "memory": {
+      "roots": "similar (相似的，源自拉丁语 similis) + -ity (抽象名词后缀)",
+      "tip": "写作对比类作文必备高频词，与 difference 成对使用；复数形式为 similarities。"
+    },
+    "wordForms": [
+      {
+        "form": "similar",
+        "pos": "adj.",
+        "meaning": "相似的，类似的"
+      },
+      {
+        "form": "similarly",
+        "pos": "adv.",
+        "meaning": "同样地，类似地"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "resemblance",
+        "pos": "n.",
+        "meaning": "相像（尤指外表相似）",
+        "diff": "similarity 可指外貌、结构、观点、经历等各方面的相似；resemblance 多指人或物在“外观、长相”上的相像。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Researchers found a remarkable similarity in how teenagers across different cultures navigate peer pressure.",
+        "zh": "研究人员发现，不同文化背景下的青少年应对同伴压力的方式有着惊人的相似之处。",
+        "blankTarget": "similarity"
+      }
+    ]
+  },
+  {
+    "id": "u03-0399-sociologist",
+    "term": "sociologist",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˌsəʊsiˈɒlədʒɪst/",
+    "ipaUs": "/ˌsoʊsiˈɑːlədʒɪst/",
+    "meaning": "社会学家",
+    "textbookFocus": "可数名词，意为“社会学家”，在大学英语阅读与听力中常作为研究家庭结构、代际关系、城市化等议题的权威引述来源。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 2",
+        "bookPage": 228,
+        "orderInSection": 41,
+        "meaningBook": "社会学家",
+        "posBook": "n.",
+        "ipaBook": "/ˌsəʊsɪə'lɒdʒɪst/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "according to sociologists",
+        "zh": "据社会学家称"
+      },
+      {
+        "en": "urban sociologist",
+        "zh": "城市社会学家"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 socius (同伴、社会) + 希腊语 -logia (学科、研究) + -ist (专家、学者)",
+      "tip": "拆分记学科家族：sociology（社会学）→ sociological（社会学的）→ sociologist（社会学家）。"
+    },
+    "wordForms": [
+      {
+        "form": "sociology",
+        "pos": "n.",
+        "meaning": "社会学"
+      },
+      {
+        "form": "sociological",
+        "pos": "adj.",
+        "meaning": "社会学的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "psychologist",
+        "pos": "n.",
+        "meaning": "心理学家",
+        "diff": "sociologist 研究群体、制度、阶层与社会关系；psychologist 研究个体心智、情绪与行为机制。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Sociologists have observed that multigenerational households are becoming more common again in expensive metropolitan areas.",
+        "zh": "社会学家观察到，在生活成本高昂的大都市地区，多代同堂的家庭正重新变得普遍。",
+        "blankTarget": "Sociologists"
+      }
+    ]
+  },
+  {
+    "id": "u03-0400-stuff",
+    "term": "stuff",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/stʌf/",
+    "ipaUs": "/stʌf/",
+    "meaning": "东西；材料；物品，东西，玩意儿",
+    "textbookFocus": "不可数名词（绝对不加 -s 变复数），口语高频词，意为“东西，物品；事情，材料”；也可作动词意为“塞满，填满”。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3,
+      5
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 2",
+        "bookPage": 228,
+        "orderInSection": 42,
+        "meaningBook": "东西；材料",
+        "posBook": "n.",
+        "ipaBook": "/stʌf/",
+        "cefr": null,
+        "syllabusLevel": null
+      },
+      {
+        "glossary": "reading",
+        "unit": 5,
+        "section": "Text C",
+        "bookPage": 239,
+        "orderInSection": 89,
+        "meaningBook": "物品，东西，玩意儿",
+        "posBook": "n.",
+        "ipaBook": "/stʌf/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "pack one's stuff",
+        "zh": "收拾自己的东西"
+      },
+      {
+        "en": "and stuff like that",
+        "zh": "以及诸如此类的东西"
+      }
+    ],
+    "memory": {
+      "tip": "语法铁律：stuff 永远是不可数名词（a lot of stuff，绝不能写 stuffs）；口语极常用，但正式论文应改用 items / belongings / materials。"
+    },
+    "wordForms": [
+      {
+        "form": "stuffy",
+        "pos": "adj.",
+        "meaning": "闷热的，不透气的；古板的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "staff",
+        "pos": "n.",
+        "meaning": "全体职员，员工",
+        "diff": "一字之差极易拼混：stuff（字母 u）是“东西，杂物”；staff（字母 a）是“全体员工”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Before moving out of the dorm, he spent two days sorting through boxes of old textbooks and personal stuff.",
+        "zh": "搬离宿舍前，他花了两天时间整理一箱箱旧课本和个人杂物。",
+        "blankTarget": "stuff"
+      }
+    ]
+  },
+  {
+    "id": "u03-0401-talkative",
+    "term": "talkative",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈtɔːkətɪv/",
+    "ipaUs": "/ˈtɔːkətɪv/",
+    "meaning": "健谈的；多嘴的",
+    "textbookFocus": "形容词，意为“健谈的，爱说话的；多嘴的”，既可中性/褒义地形容人开朗健谈，也可在语境中指话说得太多。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 2",
+        "bookPage": 228,
+        "orderInSection": 43,
+        "meaningBook": "健谈的；多嘴的",
+        "posBook": "adj.",
+        "ipaBook": "/'tɔːkətɪv/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a talkative person",
+        "zh": "健谈的人"
+      },
+      {
+        "en": "become unusually talkative",
+        "zh": "变得格外健谈"
+      }
+    ],
+    "memory": {
+      "roots": "talk (说话) + -ative (倾向于…的，形容词后缀) → 爱说话的、健谈的",
+      "tip": "后缀 -ative 表“有…倾向的”，同类词如 imaginative（富于想象力的）、creative（有创造力的）。"
+    },
+    "wordForms": [
+      {
+        "form": "talkativeness",
+        "pos": "n.",
+        "meaning": "健谈；多话"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "outgoing",
+        "pos": "adj.",
+        "meaning": "外向的，善于交际的",
+        "diff": "talkative 专指爱说话、话多；outgoing 侧重性格开朗外向、乐于主动结交朋友（不一定话多）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Although quiet in large lectures, Leo becomes remarkably talkative during small seminar discussions.",
+        "zh": "虽然利奥在大班讲座上很安静，但在小型研讨会讨论时却变得格外健谈。",
+        "blankTarget": "talkative"
+      }
+    ]
+  },
+  {
+    "id": "u03-0402-unfortunately",
+    "term": "unfortunately",
+    "category": "word",
+    "pos": "adv.",
+    "ipaUk": "/ʌnˈfɔːtʃənətli/",
+    "ipaUs": "/ʌnˈfɔːrtʃənətli/",
+    "meaning": "不幸地",
+    "textbookFocus": "句子副词，意为“不幸地，遗憾地”，通常置于句首并加逗号，用来引出令人遗憾的转折或负面结果。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 2",
+        "bookPage": 228,
+        "orderInSection": 44,
+        "meaningBook": "不幸地",
+        "posBook": "adv.",
+        "ipaBook": "/ʌn'fɔːtʃənɪtlɪ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "Unfortunately, however",
+        "zh": "然而不幸的是"
+      },
+      {
+        "en": "end unfortunately",
+        "zh": "遗憾地收场"
+      }
+    ],
+    "memory": {
+      "roots": "un- (不) + fortunate (幸运的，来自 fortune 运气) + -ly (副词后缀)",
+      "tip": "写作与口语转折高频词，相当于 sadly / regrettably，注意反义词为 fortunately。"
+    },
+    "wordForms": [
+      {
+        "form": "unfortunate",
+        "pos": "adj.",
+        "meaning": "不幸的；令人遗憾的"
+      },
+      {
+        "form": "fortunate",
+        "pos": "adj.",
+        "meaning": "幸运的"
+      },
+      {
+        "form": "fortune",
+        "pos": "n.",
+        "meaning": "运气；巨额财富"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "unluckily",
+        "pos": "adv.",
+        "meaning": "不凑巧地，倒霉地",
+        "diff": "unluckily 较口语化，偏重运气不好；unfortunately 语气更正式得体，常用于礼貌拒绝对方或陈述客观遗憾。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Unfortunately, the grant application missed the deadline by two hours due to a sudden campus network outage.",
+        "zh": "遗憾的是，由于校园网络突发故障，那份资助申请比截止时间晚了两个小时。",
+        "blankTarget": "Unfortunately"
+      }
+    ]
+  },
+  {
+    "id": "u03-0403-whereas",
+    "term": "whereas",
+    "category": "word",
+    "pos": "conj.",
+    "ipaUk": "/ˌweərˈæz/",
+    "ipaUs": "/ˌwerˈæz/",
+    "meaning": "然而；但是",
+    "textbookFocus": "从属连词，意为“然而，而，反之”，用于在同一句中鲜明对比两个相对的事实，常置于句中（前加逗号），正式程度高于 while。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 2",
+        "bookPage": 228,
+        "orderInSection": 45,
+        "meaningBook": "然而；但是",
+        "posBook": "conj.",
+        "ipaBook": "/weə'æz/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "A prefers X, whereas B prefers Y",
+        "zh": "A偏好X，而B偏好Y"
+      },
+      {
+        "en": "whereas in contrast",
+        "zh": "而相比之下"
+      }
+    ],
+    "memory": {
+      "roots": "where (在…之处) + as (正如) → 转指“反观另一面，然而”",
+      "tip": "写作高分连词！注意 whereas 是连词（连接两个分句），不是副词，切勿像 however 那样在它后面加逗号。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "however",
+        "pos": "adv.",
+        "meaning": "然而，不过",
+        "diff": "however 是副词，常另起一句或用分号隔开并加逗号；whereas 是从属连词，直接引导对比状语从句，后不加逗号。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Urban residents often value proximity to public transit, whereas suburban families tend to prioritize larger living spaces.",
+        "zh": "城市居民通常看重靠近公共交通，而郊区家庭则更倾向于优先考虑更大的居住空间。",
+        "blankTarget": "whereas"
+      }
+    ]
+  },
+  {
+    "id": "u03-0404-at-the-present-time",
+    "term": "at the present time",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "目前",
+    "textbookFocus": "较正式的时间状语短语，意为“目前，现阶段”，相当于 at present / currently，常置于句首或句尾。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 2",
+        "bookPage": 228,
+        "orderInSection": 47,
+        "meaningBook": "目前",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "at the present time, we cannot confirm",
+        "zh": "目前我们尚无法确认"
+      },
+      {
+        "en": "available at the present time",
+        "zh": "现阶段可用的"
+      }
+    ],
+    "memory": {
+      "tip": "同义表达按正式度递增：now → currently → at present → at the present time。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "for the time being",
+        "pos": "",
+        "meaning": "暂时，眼下",
+        "diff": "at the present time 客观陈述“目前/现阶段”；for the time being 强烈暗示现状只是权宜之计，不久后将会改变。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "At the present time, the department has no plans to raise dormitory fees for incoming undergraduate students.",
+        "zh": "目前，学校相关部门没有提高大一新生宿舍费的计划。",
+        "blankTarget": "At the present time"
+      }
+    ]
+  },
+  {
+    "id": "u03-0405-end-up",
+    "term": "end up",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "告终，结束",
+    "textbookFocus": "高频动词短语，意为“最终成为，以…告终（常带出乎意料的结果）”，核心搭配：end up doing sth、end up + 介词短语/形容词/名词。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 2",
+        "bookPage": 228,
+        "orderInSection": 48,
+        "meaningBook": "告终，结束",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "end up doing sth",
+        "zh": "最终竟然做了某事"
+      },
+      {
+        "en": "end up in the same city",
+        "zh": "最终落脚在同一座城市"
+      }
+    ],
+    "memory": {
+      "tip": "语法必考：end up 后接动词必须用动名词 doing（end up staying），不可接不定式 to do。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "turn out",
+        "pos": "",
+        "meaning": "结果是，原来是",
+        "diff": "end up 强调人或事物经历一番波折后最终落得某种境地（end up doing）；turn out 强调事实揭晓后“结果证明是”（turn out to be）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "She initially enrolled in economics, yet she ended up specializing in environmental law after taking one elective course.",
+        "zh": "她最初报读的是经济学，但上了一门选修课后，最终却专攻了环境法。",
+        "blankTarget": "ended up"
+      }
+    ]
+  },
+  {
+    "id": "u03-0406-first-of-all",
+    "term": "first of all",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "首先",
+    "textbookFocus": "过渡衔接短语，意为“首先，第一”，常用于句首引出首要论点、第一步骤或最核心的原因，口语和写作均极高频。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 2",
+        "bookPage": 228,
+        "orderInSection": 49,
+        "meaningBook": "首先",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "First of all, let's clarify",
+        "zh": "首先，让我们澄清一下"
+      },
+      {
+        "en": "first of all, thank you for coming",
+        "zh": "首先，感谢各位莅临"
+      }
+    ],
+    "memory": {
+      "tip": "演讲与议论文开篇三板斧之一：First of all, ... / Secondly, ... / Finally, ...。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "above all",
+        "pos": "",
+        "meaning": "最重要的是，尤其是",
+        "diff": "first of all 侧重列举顺序上的“第一点”；above all 侧重重要性上的“首要、高于一切”，常放在最后作压轴强调。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "First of all, both partners need to agree on a realistic monthly budget before buying their first home.",
+        "zh": "首先，在购买第一套住房之前，夫妻双方需要就切实可行的月度预算达成一致。",
+        "blankTarget": "First of all"
+      }
+    ]
+  },
+  {
+    "id": "u03-0407-in-general",
+    "term": "in general",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "大体上，一般而言",
+    "textbookFocus": "介词短语，意为“大体上，一般而言，总体来说”，可置于句首作评注状语（= generally speaking），也可置于名词后（the public in general）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 2",
+        "bookPage": 228,
+        "orderInSection": 50,
+        "meaningBook": "大体上，一般而言",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "in general, students prefer",
+        "zh": "总体而言，学生更喜欢"
+      },
+      {
+        "en": "society in general",
+        "zh": "整个社会大众"
+      }
+    ],
+    "memory": {
+      "tip": "两个高频位置：放句首表“一般而言”（In general, ...）；放名词后表“泛指整个群体”（people in general）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "in particular",
+        "pos": "",
+        "meaning": "尤其，特别",
+        "diff": "反义对照：in general 表“总体而言、泛泛而论”；in particular 表“特别是、具体到某一点”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "In general, students who review lecture notes within twenty-four hours retain significantly more information.",
+        "zh": "总体而言，在二十四小时内复习课堂笔记的学生记住的内容要多得多。",
+        "blankTarget": "In general"
+      }
+    ]
+  },
+  {
+    "id": "u03-0408-interfere-in",
+    "term": "interfere in",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "干涉，干预",
+    "textbookFocus": "动词短语，意为“干涉，干预（他人的私事、事务或他国内政）”，通常带有未经许可、多管闲事的负面语气。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 2",
+        "bookPage": 228,
+        "orderInSection": 51,
+        "meaningBook": "干涉，干预",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "interfere in personal affairs",
+        "zh": "干涉私人事务"
+      },
+      {
+        "en": "interfere in domestic politics",
+        "zh": "干涉内政"
+      }
+    ],
+    "memory": {
+      "tip": "对比短语：interfere in 接“别人家的事务/政治”（干涉）；interfere with 接“计划/工作/信号”（妨碍、干扰）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "interfere with",
+        "pos": "",
+        "meaning": "妨碍；干扰；弄乱",
+        "diff": "interfere in 指不请自来地插手干涉他人事务；interfere with 指阻碍某事正常进行（如噪音干扰学习）或乱动机器设备。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Even when she disagreed with her brother's career choices, she made a conscious effort not to interfere in his decisions.",
+        "zh": "即使不认同哥哥的职业选择，她也刻意克制自己，不去干涉他的决定。",
+        "blankTarget": "interfere in"
+      }
+    ]
+  },
+  {
+    "id": "u03-0409-or-something",
+    "term": "or something",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "或是…之类",
+    "textbookFocus": "口语模糊限制语，置于句尾表示“或是…之类，或者别的什么”，用于不确定细节、随便举例或缓和语气。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 3,
+    "units": [
+      3
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 3,
+        "section": "Lesson 2",
+        "bookPage": 228,
+        "orderInSection": 52,
+        "meaningBook": "或是…之类",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "coffee or something",
+        "zh": "咖啡或者别的什么"
+      },
+      {
+        "en": "caught a cold or something",
+        "zh": "大概是感冒了之类的"
+      }
+    ],
+    "memory": {
+      "tip": "地道口语表达，完整说法常为 or something like that；仅适用于日常对话，正式书面语应避免使用。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "and so on",
+        "pos": "",
+        "meaning": "等等，诸如此类",
+        "diff": "and so on 用于列举多项后省略同类事物，书面口语皆可；or something 仅用于口语，表达不确定或随口一提的备选。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "If you are free after Friday's seminar, we could grab a quick lunch or something at the café across the street.",
+        "zh": "如果周五研讨会后你有空，我们可以去街对面的咖啡馆随便吃顿快餐什么的。",
+        "blankTarget": "or something"
+      }
+    ]
+  }
+]

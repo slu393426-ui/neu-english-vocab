@@ -1,0 +1,68 @@
+{
+  "totalUniqueEntries": 1225,
+  "totalRawTextbookItems": 1306,
+  "readingRawItems": 755,
+  "listeningRawItems": 551,
+  "unitCounts": {
+    "1": {
+      "unique": 147,
+      "primary": 147,
+      "reading": 94,
+      "listening": 53
+    },
+    "2": {
+      "unique": 154,
+      "primary": 150,
+      "reading": 76,
+      "listening": 81
+    },
+    "3": {
+      "unique": 115,
+      "primary": 112,
+      "reading": 64,
+      "listening": 52
+    },
+    "4": {
+      "unique": 120,
+      "primary": 119,
+      "reading": 62,
+      "listening": 59
+    },
+    "5": {
+      "unique": 183,
+      "primary": 177,
+      "reading": 111,
+      "listening": 74
+    },
+    "6": {
+      "unique": 110,
+      "primary": 96,
+      "reading": 70,
+      "listening": 43
+    },
+    "7": {
+      "unique": 130,
+      "primary": 121,
+      "reading": 80,
+      "listening": 52
+    },
+    "8": {
+      "unique": 108,
+      "primary": 100,
+      "reading": 70,
+      "listening": 39
+    },
+    "9": {
+      "unique": 117,
+      "primary": 107,
+      "reading": 70,
+      "listening": 51
+    },
+    "10": {
+      "unique": 104,
+      "primary": 96,
+      "reading": 58,
+      "listening": 47
+    }
+  }
+}

@@ -1,0 +1,7128 @@
+[
+  {
+    "id": "u09-1023-elicit",
+    "term": "elicit",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ɪˈlɪsɪt/",
+    "ipaUs": "/ɪˈlɪsɪt/",
+    "meaning": "引出，诱发",
+    "textbookFocus": "正式动词，常搭配 response、reaction、information，表示通过提问或刺激“引出、诱发”反应或信息。",
+    "cefr": null,
+    "syllabusLevel": "higher",
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text A",
+        "bookPage": 242,
+        "orderInSection": 1,
+        "meaningBook": "引出，诱发",
+        "posBook": "v.",
+        "ipaBook": "/ɪˈlɪsɪt/",
+        "cefr": null,
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "elicit a strong response",
+        "zh": "引起强烈反响"
+      },
+      {
+        "en": "elicit information from witnesses",
+        "zh": "从目击者那里套出/获取信息"
+      }
+    ],
+    "memory": {
+      "roots": "e-（出）+ licere/lacere（诱引，引出）→ 把隐藏的反应或信息“引出来”",
+      "tip": "与形近音同词 illicit（非法的）对比：e- 开头联想 evoke（唤起）和 extract（提取），意为“引出”。"
+    },
+    "wordForms": [
+      {
+        "form": "elicitation",
+        "pos": "n.",
+        "meaning": "引出；诱导"
+      },
+      {
+        "form": "elicited",
+        "pos": "v.",
+        "meaning": "引出，诱发（过去式/过去分词）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "illicit",
+        "pos": "adj.",
+        "meaning": "非法的，违禁的",
+        "diff": "与 elicit 读音相同，但 illicit 是形容词（il- 表否定），表示“不合法的”；elicit 是动词，表示“引出、诱发”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The survey was carefully designed to elicit honest feedback about urban commuting habits.",
+        "zh": "这项调查经过精心设计，旨在引出关于城市通勤习惯的真实反馈。",
+        "blankTarget": "elicit"
+      }
+    ]
+  },
+  {
+    "id": "u09-1024-emotional",
+    "term": "emotional",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ɪˈməʊʃənl/",
+    "ipaUs": "/ɪˈmoʊʃənl/",
+    "meaning": "情绪（上）的，情感（上）的",
+    "textbookFocus": "既可指“情绪上的、情感上的”（如 emotional support/stress），也可指“容易激动的、感人的”。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text A",
+        "bookPage": 242,
+        "orderInSection": 2,
+        "meaningBook": "情绪（上）的，情感（上）的",
+        "posBook": "adj.",
+        "ipaBook": "/ɪˈməʊʃənl/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "emotional well-being",
+        "zh": "情绪健康，心理健康"
+      },
+      {
+        "en": "an emotional attachment",
+        "zh": "情感依恋"
+      }
+    ],
+    "memory": {
+      "roots": "e-（向外）+ mot（动，源自拉丁语 movere）+ -ion + -al → 内心向外涌动的感觉 → 情绪上的",
+      "tip": "由名词 emotion（情绪）加形容词后缀 -al 构成，记住 emotion 即情绪波动。"
+    },
+    "wordForms": [
+      {
+        "form": "emotion",
+        "pos": "n.",
+        "meaning": "情绪，情感"
+      },
+      {
+        "form": "emotionally",
+        "pos": "adv.",
+        "meaning": "在情绪上；激动地"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "sentimental",
+        "pos": "adj.",
+        "meaning": "多愁善感的，怀旧的",
+        "diff": "emotional 泛指任何强烈情绪或与情感有关的；sentimental 偏指因怀旧、温情而产生的感伤或伤感。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Long daily commutes in heavy traffic often take a serious emotional toll on office workers.",
+        "zh": "每天在拥堵交通中长时间通勤，常常会给上班族带来严重的情绪消耗。",
+        "blankTarget": "emotional"
+      }
+    ]
+  },
+  {
+    "id": "u09-1025-enthusiastic",
+    "term": "enthusiastic",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ɪnˌθjuːziˈæstɪk/",
+    "ipaUs": "/ɪnˌθuːziˈæstɪk/",
+    "meaning": "热情的",
+    "textbookFocus": "常与介词 about 搭配（be enthusiastic about），表达对某事充满热情和兴趣。",
+    "cefr": "B2",
+    "syllabusLevel": "higher",
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text A",
+        "bookPage": 242,
+        "orderInSection": 3,
+        "meaningBook": "热情的",
+        "posBook": "adj.",
+        "ipaBook": "/ɪnˌθjuːzɪˈæstɪk/",
+        "cefr": "B2",
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "be enthusiastic about cycling",
+        "zh": "对骑行充满热情"
+      },
+      {
+        "en": "an enthusiastic supporter",
+        "zh": "热情的支持者"
+      }
+    ],
+    "memory": {
+      "roots": "源自希腊语 en-（在内）+ theos（神）→ 古希腊原指“受神灵启迪、心潮澎湃的”，演变为“满腔热情的”",
+      "tip": "重音在 -as- 上，注意搭配介词 about，名词形式是 enthusiasm。"
+    },
+    "wordForms": [
+      {
+        "form": "enthusiasm",
+        "pos": "n.",
+        "meaning": "热情，热忱"
+      },
+      {
+        "form": "enthusiast",
+        "pos": "n.",
+        "meaning": "爱好者，热衷者"
+      },
+      {
+        "form": "enthusiastically",
+        "pos": "adv.",
+        "meaning": "热情地，满腔热忱地"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "passionate",
+        "pos": "adj.",
+        "meaning": "充满激情的，热烈的",
+        "diff": "enthusiastic 强调对活动、计划或想法兴致勃勃；passionate 情感更深沉强烈，常涉及信念、艺术或爱情。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Local residents were surprisingly enthusiastic about the new bike-sharing lanes across the city.",
+        "zh": "当地居民对全市新建的共享单车道表现出出人意料的热情。",
+        "blankTarget": "enthusiastic"
+      }
+    ]
+  },
+  {
+    "id": "u09-1026-expenditure",
+    "term": "expenditure",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ɪkˈspendɪtʃə(r)/",
+    "ipaUs": "/ɪkˈspendɪtʃər/",
+    "meaning": "耗费，花费",
+    "textbookFocus": "正式用词，指资金、时间或精力的“支出、耗费”，常用于财政、科研或家庭预算语境，搭配介词 on。",
+    "cefr": null,
+    "syllabusLevel": "higher",
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text A",
+        "bookPage": 242,
+        "orderInSection": 4,
+        "meaningBook": "耗费，花费",
+        "posBook": "n.",
+        "ipaBook": "/ɪksˈpendɪtʃə/",
+        "cefr": null,
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "public expenditure on transport",
+        "zh": "交通方面的公共开支"
+      },
+      {
+        "en": "energy expenditure",
+        "zh": "能量消耗"
+      }
+    ],
+    "memory": {
+      "roots": "ex-（向外）+ pend（称重，支付）+ -iture（名词后缀）→ 向外支付出去的钱或精力 → 支出，耗费",
+      "tip": "与动词 expend（花费、消耗）和形容词 expensive（昂贵的）同源，常见搭配 expenditure on sth.。"
+    },
+    "wordForms": [
+      {
+        "form": "expend",
+        "pos": "v.",
+        "meaning": "花费，消耗"
+      },
+      {
+        "form": "expense",
+        "pos": "n.",
+        "meaning": "费用，开支"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "expense",
+        "pos": "n.",
+        "meaning": "费用，开销",
+        "diff": "expenditure 偏正式、宏观，常指政府、企业或总体的开支或精力耗费；expense 更日常，常指具体一笔开销（如 travel expenses）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Switching from a private car to public transit significantly reduced her monthly expenditure on fuel and parking.",
+        "zh": "从私家车改乘公共交通大大减少了她每月在燃油和停车上的开销。",
+        "blankTarget": "expenditure"
+      }
+    ]
+  },
+  {
+    "id": "u09-1027-frequency",
+    "term": "frequency",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈfriːkwənsi/",
+    "ipaUs": "/ˈfriːkwənsi/",
+    "meaning": "频度，次数",
+    "textbookFocus": "表示某事发生的“频度、频率、次数”，在交通语境中常指班次频率（如 service frequency）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text A",
+        "bookPage": 242,
+        "orderInSection": 5,
+        "meaningBook": "频度，次数",
+        "posBook": "n.",
+        "ipaBook": "/ˈfriːkwənsɪ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "increase the frequency of buses",
+        "zh": "增加公交车发车频率"
+      },
+      {
+        "en": "with alarming frequency",
+        "zh": "以令人担忧的频率"
+      }
+    ],
+    "memory": {
+      "roots": "frequens（拉丁语：频繁的，拥挤的）+ -cy（名词后缀）→ 频繁的程度 → 频度，频率",
+      "tip": "由常见形容词 frequent（频繁的）把 -t 变为 -cy 构成名词。"
+    },
+    "wordForms": [
+      {
+        "form": "frequent",
+        "pos": "adj.",
+        "meaning": "频繁的，经常发生的"
+      },
+      {
+        "form": "frequently",
+        "pos": "adv.",
+        "meaning": "频繁地，经常地"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "rate",
+        "pos": "n.",
+        "meaning": "比率，速度",
+        "diff": "frequency 强调单位时间内“发生多少次”；rate 强调变化快慢或两者比例（如 crime rate、heart rate）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The transit authority promised to double the frequency of subway trains during morning rush hour.",
+        "zh": "交通部门承诺在早高峰期间将地铁列车的发车频率提高一倍。",
+        "blankTarget": "frequency"
+      }
+    ]
+  },
+  {
+    "id": "u09-1028-frustrate",
+    "term": "frustrate",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/frʌˈstreɪt/",
+    "ipaUs": "/ˈfrʌstreɪt/",
+    "meaning": "使沮丧",
+    "textbookFocus": "及物动词，意为“使沮丧、使懊恼”，也可指“挫败（计划或努力）”，注意其主动意义是“令某人沮丧”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text A",
+        "bookPage": 242,
+        "orderInSection": 6,
+        "meaningBook": "使沮丧",
+        "posBook": "v.",
+        "ipaBook": "/frʌsˈtreɪt/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "frustrate passengers with delays",
+        "zh": "延误让乘客感到沮丧"
+      },
+      {
+        "en": "frustrate someone's efforts",
+        "zh": "挫败某人的努力"
+      }
+    ],
+    "memory": {
+      "roots": "源自拉丁语 frustrari（欺骗，落空，源自 frustra“徒劳地”）+ -ate → 让努力落空 → 使沮丧，挫败",
+      "tip": "记住主语通常是“令人烦心的事”而非“感到沮丧的人”：The delay frustrated us（而非 We frustrated）。"
+    },
+    "wordForms": [
+      {
+        "form": "frustrated",
+        "pos": "adj.",
+        "meaning": "感到沮丧的，懊恼的"
+      },
+      {
+        "form": "frustrating",
+        "pos": "adj.",
+        "meaning": "令人沮丧的"
+      },
+      {
+        "form": "frustration",
+        "pos": "n.",
+        "meaning": "沮丧，挫败感"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "disappoint",
+        "pos": "v.",
+        "meaning": "使失望",
+        "diff": "disappoint 侧重结果未达预期而失落；frustrate 侧重因受阻或无能为力而焦躁、懊恼。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Repeated flight cancellations and a lack of clear updates began to frustrate everyone waiting at the gate.",
+        "zh": "接连不断的航班取消加上缺乏明确通知，开始让在登机口等候的所有人感到懊恼。",
+        "blankTarget": "frustrate"
+      }
+    ]
+  },
+  {
+    "id": "u09-1029-invest",
+    "term": "invest",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ɪnˈvest/",
+    "ipaUs": "/ɪnˈvest/",
+    "meaning": "投资，投入",
+    "textbookFocus": "常与介词 in 连用（invest ... in ...），既可指资金“投资”，也可指时间、精力的“投入”。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text A",
+        "bookPage": 242,
+        "orderInSection": 7,
+        "meaningBook": "投资，投入",
+        "posBook": "v.",
+        "ipaBook": "/ɪnˈvest/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "invest heavily in infrastructure",
+        "zh": "大力投资基础设施"
+      },
+      {
+        "en": "invest time and effort",
+        "zh": "投入时间和精力"
+      }
+    ],
+    "memory": {
+      "roots": "in-（进入）+ vest（源自拉丁语 vestire“穿衣、赋予”）→ 原指为资金换上新形态，后专指“投资、投入”",
+      "tip": "记住核心结构 invest (money/time/energy) in sth.，注意名词是 investment。"
+    },
+    "wordForms": [
+      {
+        "form": "investment",
+        "pos": "n.",
+        "meaning": "投资；投入"
+      },
+      {
+        "form": "investor",
+        "pos": "n.",
+        "meaning": "投资者"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "fund",
+        "pos": "v.",
+        "meaning": "资助，提供资金",
+        "diff": "invest 强调投入以期获得回报或长期收益；fund 侧重为某个项目或机构提供运作资金，不一定追求盈利。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Many European cities choose to invest heavily in protected cycling networks rather than wider highways.",
+        "zh": "许多欧洲城市选择大力投资有隔离保护的自行车道网络，而不是拓宽高速公路。",
+        "blankTarget": "invest"
+      }
+    ]
+  },
+  {
+    "id": "u09-1030-journal",
+    "term": "journal",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈdʒɜːnl/",
+    "ipaUs": "/ˈdʒɜːrnl/",
+    "meaning": "期刊",
+    "textbookFocus": "在大学英语与学术语境中首要指专业“期刊、杂志”（如 academic/medical journal），也指“日志、日记”。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text A",
+        "bookPage": 242,
+        "orderInSection": 8,
+        "meaningBook": "期刊",
+        "posBook": "n.",
+        "ipaBook": "/ˈdʒɜːnl/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "an academic journal",
+        "zh": "学术期刊"
+      },
+      {
+        "en": "keep a travel journal",
+        "zh": "记旅行日志"
+      }
+    ],
+    "memory": {
+      "roots": "源自法语 journal / 拉丁语 diurnalis（每日的，与 journey“一天的行程”同源）→ 定期记录的刊物或日志",
+      "tip": "和 journey（旅程）、journalist（记者）同源，核心概念都来自古法语的“日”（jour）。"
+    },
+    "wordForms": [
+      {
+        "form": "journalist",
+        "pos": "n.",
+        "meaning": "新闻记者"
+      },
+      {
+        "form": "journalism",
+        "pos": "n.",
+        "meaning": "新闻业；新闻学"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "magazine",
+        "pos": "n.",
+        "meaning": "杂志，画报",
+        "diff": "journal 偏学术、专业或行业期刊，面向专业读者；magazine 面向大众，内容偏通俗娱乐或生活。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The study on commuter satisfaction was published last month in a leading transportation research journal.",
+        "zh": "这项关于通勤者满意度的研究上个月发表在一本顶尖的交通研究期刊上。",
+        "blankTarget": "journal"
+      }
+    ]
+  },
+  {
+    "id": "u09-1031-mode",
+    "term": "mode",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/məʊd/",
+    "ipaUs": "/moʊd/",
+    "meaning": "方式",
+    "textbookFocus": "本单元高频搭配 mode of transportation（交通方式），泛指做事的“方式、模式”或设备的工作“模式”。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text A",
+        "bookPage": 242,
+        "orderInSection": 9,
+        "meaningBook": "方式",
+        "posBook": "n.",
+        "ipaBook": "/məʊd/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "mode of transportation",
+        "zh": "交通方式"
+      },
+      {
+        "en": "airplane mode",
+        "zh": "飞行模式"
+      }
+    ],
+    "memory": {
+      "roots": "源自拉丁语 modus（尺度，方式，样式）→ 方式，模式",
+      "tip": "与 modern（现代的）、modify（修改）、model（模型）共享拉丁词源 modus，日常可联想手机的 airplane mode。"
+    },
+    "wordForms": [
+      {
+        "form": "modal",
+        "pos": "adj.",
+        "meaning": "模式的；情态的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "method",
+        "pos": "n.",
+        "meaning": "方法，办法",
+        "diff": "mode 侧重某种运行样式、状态或大类方式（如交通方式 mode of transport）；method 侧重有步骤、可操作的具体做法。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "For short urban trips, cycling is often faster and more predictable than any other mode of travel.",
+        "zh": "对于城市短途出行而言，骑自行车往往比其他任何出行方式都更快、更可控。",
+        "blankTarget": "mode"
+      }
+    ]
+  },
+  {
+    "id": "u09-1032-negative",
+    "term": "negative",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈneɡətɪv/",
+    "ipaUs": "/ˈneɡətɪv/",
+    "meaning": "负面的，消极的",
+    "textbookFocus": "常用于评价影响、态度或情绪，表示“负面的、消极的”；在科学语境中还可表示“阴性的、负的”。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text A",
+        "bookPage": 242,
+        "orderInSection": 10,
+        "meaningBook": "负面的，消极的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈnegətɪv/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "have a negative impact on",
+        "zh": "对……产生负面影响"
+      },
+      {
+        "en": "a negative attitude",
+        "zh": "消极的态度"
+      }
+    ],
+    "memory": {
+      "roots": "neg（否认，源自拉丁语 negare）+ -ative（形容词后缀）→ 否定的 → 负面的，消极的",
+      "tip": "与反义词 positive（积极的、正面的）成对记忆，写作中常搭配 effect、impact、consequence。"
+    },
+    "wordForms": [
+      {
+        "form": "negatively",
+        "pos": "adv.",
+        "meaning": "消极地；负面地"
+      },
+      {
+        "form": "negativity",
+        "pos": "n.",
+        "meaning": "消极情绪；否定性"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "adverse",
+        "pos": "adj.",
+        "meaning": "不利的，有害的",
+        "diff": "negative 泛指消极、负面或否定；adverse 更正式，专指外部条件或后果“不利的、逆向的”（如 adverse weather）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Unpredictable train delays can leave commuters with a lasting negative impression of public transit.",
+        "zh": "难以预料的列车延误可能会给通勤者留下对公共交通挥之不去的负面印象。",
+        "blankTarget": "negative"
+      }
+    ]
+  },
+  {
+    "id": "u09-1033-oppose",
+    "term": "oppose",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/əˈpəʊz/",
+    "ipaUs": "/əˈpoʊz/",
+    "meaning": "反对",
+    "textbookFocus": "及物动词，直接接反对对象（oppose a plan/policy），其过去分词结构 be opposed to 后接名词或动名词。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text A",
+        "bookPage": 242,
+        "orderInSection": 11,
+        "meaningBook": "反对",
+        "posBook": "v.",
+        "ipaBook": "/əˈpəʊz/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "strongly oppose the proposal",
+        "zh": "强烈反对这项提议"
+      },
+      {
+        "en": "be opposed to higher fares",
+        "zh": "反对提高票价"
+      }
+    ],
+    "memory": {
+      "roots": "op-（= ob-，对着、反对）+ pos（放置，源自拉丁语/法语 poser）→ 放在对立面 → 反对",
+      "tip": "易错点：主动语态直接用 oppose sth.（不加 to），被动/形容词结构才用 be opposed to (doing) sth.。"
+    },
+    "wordForms": [
+      {
+        "form": "opposed",
+        "pos": "adj.",
+        "meaning": "反对的；截然不同的"
+      },
+      {
+        "form": "opposition",
+        "pos": "n.",
+        "meaning": "反对；反对派"
+      },
+      {
+        "form": "opponent",
+        "pos": "n.",
+        "meaning": "对手；反对者"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "object",
+        "pos": "v.",
+        "meaning": "反对",
+        "diff": "oppose 是及物动词（oppose a policy）；object 是不及物动词，必须加介词 to（object to a policy）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Several neighborhood associations decided to oppose the plan to convert the pedestrian street into a highway.",
+        "zh": "几个社区协会决定反对将步行街改建为公路的计划。",
+        "blankTarget": "oppose"
+      }
+    ]
+  },
+  {
+    "id": "u09-1034-previous",
+    "term": "previous",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈpriːviəs/",
+    "ipaUs": "/ˈpriːviəs/",
+    "meaning": "以前的，先前的",
+    "textbookFocus": "表示时间或顺序上“先前的、以前的”，常修饰名词（previous experience/studies）或搭配介词 to（previous to）。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text A",
+        "bookPage": 242,
+        "orderInSection": 12,
+        "meaningBook": "以前的，先前的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈpriːvjəs/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "previous studies",
+        "zh": "先前的研究"
+      },
+      {
+        "en": "previous to departure",
+        "zh": "在出发之前"
+      }
+    ],
+    "memory": {
+      "roots": "pre-（在前）+ vi（道路，源自拉丁语 via）+ -ous → 走在前面的路 → 先前的，以前的",
+      "tip": "结合介词 via（经由）记住词根 vi = 路，pre- + vi = 走在前面，即“先前的”。"
+    },
+    "wordForms": [
+      {
+        "form": "previously",
+        "pos": "adv.",
+        "meaning": "先前，以前"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "former",
+        "pos": "adj.",
+        "meaning": "前任的；从前的",
+        "diff": "previous 强调时间顺序上“紧接着的上一个或更早的”（previous day/research）；former 常指曾经担任某身份（former president）或“前者”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The new survey reached a very different conclusion from previous studies on urban commuting stress.",
+        "zh": "这项新调查得出的结论与先前关于城市通勤压力的研究大相径庭。",
+        "blankTarget": "previous"
+      }
+    ]
+  },
+  {
+    "id": "u09-1035-randomly",
+    "term": "randomly",
+    "category": "word",
+    "pos": "adv.",
+    "ipaUk": "/ˈrændəmli/",
+    "ipaUs": "/ˈrændəmli/",
+    "meaning": "随机地",
+    "textbookFocus": "常用于科研调查或抽样语境（randomly selected/assigned），表示“随机地、任意地”。",
+    "cefr": null,
+    "syllabusLevel": "higher",
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text A",
+        "bookPage": 242,
+        "orderInSection": 13,
+        "meaningBook": "随机地",
+        "posBook": "adv.",
+        "ipaBook": "/ˈrændəmlɪ/",
+        "cefr": null,
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "randomly selected participants",
+        "zh": "随机抽取的参与者"
+      },
+      {
+        "en": "assign seats randomly",
+        "zh": "随机分配座位"
+      }
+    ],
+    "memory": {
+      "tip": "由 random（随机的）加副词后缀 -ly 构成；固定短语 at random 也表示“随机地”。"
+    },
+    "wordForms": [
+      {
+        "form": "random",
+        "pos": "adj.",
+        "meaning": "随机的，任意的"
+      },
+      {
+        "form": "randomness",
+        "pos": "n.",
+        "meaning": "随机性"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "casually",
+        "pos": "adv.",
+        "meaning": "随意地，漫不经心地",
+        "diff": "randomly 强调没有固定规律或人为挑选（客观随机）；casually 强调人的态度轻松、不正式或漫不经心。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "To avoid bias, the researchers randomly selected five hundred commuters from different subway lines.",
+        "zh": "为避免偏差，研究人员从不同的地铁线路中随机抽取了五百名通勤者。",
+        "blankTarget": "randomly"
+      }
+    ]
+  },
+  {
+    "id": "u09-1036-rider",
+    "term": "rider",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈraɪdə(r)/",
+    "ipaUs": "/ˈraɪdər/",
+    "meaning": "骑行者",
+    "textbookFocus": "本单元中指自行车或摩托车的“骑行者”，在美式英语交通语境中也常指公交或地铁的“乘客”。",
+    "cefr": "B1",
+    "syllabusLevel": "extra",
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text A",
+        "bookPage": 242,
+        "orderInSection": 14,
+        "meaningBook": "骑行者",
+        "posBook": "n.",
+        "ipaBook": "/ˈraɪdə/",
+        "cefr": "B1",
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a bicycle rider",
+        "zh": "自行车骑行者"
+      },
+      {
+        "en": "daily transit riders",
+        "zh": "每日公交乘客"
+      }
+    ],
+    "memory": {
+      "tip": "由动词 ride（骑；乘坐）加表示人的后缀 -er 构成；在新闻里也常见派生词 ridership（客流量）。"
+    },
+    "wordForms": [
+      {
+        "form": "ride",
+        "pos": "v./n.",
+        "meaning": "骑；乘车；行程"
+      },
+      {
+        "form": "ridership",
+        "pos": "n.",
+        "meaning": "（公共交通的）乘客人数，客流量"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "cyclist",
+        "pos": "n.",
+        "meaning": "骑自行车的人",
+        "diff": "cyclist 专指骑自行车的人；rider 范围更广，可指骑马、骑摩托车/自行车的人，也可指公交地铁乘客。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Every rider is encouraged to wear a helmet and use front lights when commuting after dark.",
+        "zh": "鼓励每位骑行者在天黑后通勤时佩戴头盔并开启前车灯。",
+        "blankTarget": "rider"
+      }
+    ]
+  },
+  {
+    "id": "u09-1037-significant",
+    "term": "significant",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/sɪɡˈnɪfɪkənt/",
+    "ipaUs": "/sɪɡˈnɪfɪkənt/",
+    "meaning": "重要的",
+    "textbookFocus": "学术与新闻高频词，意为“重要的、显著的、有重大意义的”，常用于描述数据变化或研究发现。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text A",
+        "bookPage": 242,
+        "orderInSection": 15,
+        "meaningBook": "重要的",
+        "posBook": "adj.",
+        "ipaBook": "/sɪgˈnɪfɪkənt/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a significant difference",
+        "zh": "显著差异"
+      },
+      {
+        "en": "play a significant role in",
+        "zh": "在……中起重要作用"
+      }
+    ],
+    "memory": {
+      "roots": "sign（记号，标志）+ -fic-（做，产生）+ -ant → 产生重要标志或意义的 → 重要的，显著的",
+      "tip": "记住词根 sign（标志）+ signify（表明、意味）→ significant（有重大意义的、显著的），反义词 insignificant。"
+    },
+    "wordForms": [
+      {
+        "form": "significantly",
+        "pos": "adv.",
+        "meaning": "显著地，大大地"
+      },
+      {
+        "form": "significance",
+        "pos": "n.",
+        "meaning": "重要性，意义"
+      },
+      {
+        "form": "signify",
+        "pos": "v.",
+        "meaning": "表示，意味"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "important",
+        "pos": "adj.",
+        "meaning": "重要的",
+        "diff": "important 偏通用口语；significant 更偏学术正式，既可表示“重大”，也常指数量、程度或统计学上的“显著”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Improving bus punctuality led to a significant increase in passenger satisfaction over the past year.",
+        "zh": "提高公交车准点率在过去一年中带来了乘客满意度的显著提升。",
+        "blankTarget": "significant"
+      }
+    ]
+  },
+  {
+    "id": "u09-1038-transportation",
+    "term": "transportation",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˌtrænspɔːˈteɪʃn/",
+    "ipaUs": "/ˌtrænspɔːrˈteɪʃn/",
+    "meaning": "交通；运输",
+    "textbookFocus": "不可数名词，美式英语中常用 public transportation 指“公共交通”，也可指货物或人员的“运输”。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text A",
+        "bookPage": 242,
+        "orderInSection": 16,
+        "meaningBook": "交通",
+        "posBook": "n.",
+        "ipaBook": "/ˌtrænspɔːˈteɪʃən/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      },
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 1",
+        "bookPage": 232,
+        "orderInSection": 26,
+        "meaningBook": "运输",
+        "posBook": "n.",
+        "ipaBook": "/ˌtrænspɔːˈteɪʃən/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "public transportation",
+        "zh": "公共交通"
+      },
+      {
+        "en": "a transportation hub",
+        "zh": "交通枢纽"
+      }
+    ],
+    "memory": {
+      "roots": "trans-（跨越，转移）+ port（搬运，源自拉丁语 portare）+ -ation → 从一处搬运到另一处 → 运输，交通",
+      "tip": "英式英语常用 public transport，美式英语更常用 public transportation。"
+    },
+    "wordForms": [
+      {
+        "form": "transport",
+        "pos": "v./n.",
+        "meaning": "运输；交通工具"
+      },
+      {
+        "form": "transporter",
+        "pos": "n.",
+        "meaning": "运输工具；运输公司"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "traffic",
+        "pos": "n.",
+        "meaning": "交通流量，来往车辆",
+        "diff": "transportation 指交通系统、运输方式或运输过程；traffic 指道路上行驶的车辆、行人或交通流量（如 heavy traffic）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Reliable public transportation allows students to explore the city without owning a car.",
+        "zh": "可靠的公共交通让学生不用买车就能畅游城市。",
+        "blankTarget": "transportation"
+      }
+    ]
+  },
+  {
+    "id": "u09-1039-as-opposed-to",
+    "term": "as opposed to",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "相对于",
+    "textbookFocus": "对比连接短语，意为“相对于……，而不是……”，用于清晰对照两个平行概念（名词、动名词或介词短语）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text A",
+        "bookPage": 243,
+        "orderInSection": 17,
+        "meaningBook": "相对于",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "driving as opposed to cycling",
+        "zh": "开车而非骑车"
+      },
+      {
+        "en": "book online as opposed to by phone",
+        "zh": "在线预订而非电话预订"
+      }
+    ],
+    "memory": {
+      "tip": "字面即“与……相对立”，写作中可用来替换 rather than，前后成分尽量保持词性平行。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "instead of",
+        "meaning": "代替，而不是",
+        "diff": "as opposed to 偏正式书面，重在对比两者的性质差异；instead of 更日常，重在强调“取此代彼”的替代动作。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The study examined active commuters, such as cyclists, as opposed to people who drive to work alone.",
+        "zh": "这项研究考察了骑行者等主动通勤群体，以区别于独自开车上班的人。",
+        "blankTarget": "as opposed to"
+      }
+    ]
+  },
+  {
+    "id": "u09-1040-contrary-to",
+    "term": "contrary to",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "与…相反",
+    "textbookFocus": "常置于句首引导转折背景，最经典搭配为 contrary to popular belief（与普遍看法相反）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text A",
+        "bookPage": 243,
+        "orderInSection": 18,
+        "meaningBook": "与…相反",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "contrary to popular belief",
+        "zh": "与普遍看法相反"
+      },
+      {
+        "en": "contrary to expectations",
+        "zh": "与预期相反"
+      }
+    ],
+    "memory": {
+      "tip": "contrary（相反的）+ to，记住是介词短语，后面直接接名词或名词短语，不能直接接完整句子。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "on the contrary",
+        "meaning": "恰恰相反",
+        "diff": "contrary to 后必须接宾语（contrary to expectation）；on the contrary 是独立副词短语，后直接加逗号接句子。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Contrary to popular belief, cycling to work often leaves people feeling more energetic than driving.",
+        "zh": "与普遍看法相反，骑车上班往往比开车让人感到更有精力。",
+        "blankTarget": "Contrary to"
+      }
+    ]
+  },
+  {
+    "id": "u09-1041-in-the-first-place",
+    "term": "in the first place",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "首先",
+    "textbookFocus": "有两个常用义：放句首表列举理由“首先”；放句尾（常与否定/疑问句连用）表“当初、本来”。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text A",
+        "bookPage": 243,
+        "orderInSection": 19,
+        "meaningBook": "首先",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "shouldn't have done it in the first place",
+        "zh": "当初本就不该这么做"
+      },
+      {
+        "en": "in the first place, it saves money",
+        "zh": "首先，它能省钱"
+      }
+    ],
+    "memory": {
+      "tip": "看位置辨含义：句首作连接词 ≈ first of all（首先）；句尾常带责备或反思语气，译作“当初、一开始”。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "at first",
+        "meaning": "起初，起先",
+        "diff": "at first 强调时间前后对比（起初……后来……）；in the first place 强调理由排序“首先”或反思“本来就不该……”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Airlines could avoid many disputes if they did not oversell seats in the first place.",
+        "zh": "如果航空公司一开始就不超售座位，本可以避免许多纠纷。",
+        "blankTarget": "in the first place"
+      }
+    ]
+  },
+  {
+    "id": "u09-1042-stem-from",
+    "term": "stem from",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "源自于",
+    "textbookFocus": "正式动词短语，表示问题、现象或情绪“源自于、起因于”，主语是结果，from 后接根源。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text A",
+        "bookPage": 243,
+        "orderInSection": 20,
+        "meaningBook": "源自于",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "stem from a misunderstanding",
+        "zh": "源自一场误会"
+      },
+      {
+        "en": "stem from poor planning",
+        "zh": "起因于规划不善"
+      }
+    ],
+    "memory": {
+      "tip": "stem 本义是植物的“茎干”，像枝叶从茎干生长出来一样，stem from 即“根源于、源自于”。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "result in",
+        "meaning": "导致，造成",
+        "diff": "因果方向正好相反：A stems from B 表示“A 源自 B（B 是原因）”；A results in B 表示“A 导致 B（B 是结果）”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Much of the commuters' frustration seemed to stem from the lack of real-time delay notifications.",
+        "zh": "通勤者的许多不满似乎源于缺乏实时的延误通知。",
+        "blankTarget": "stem from"
+      }
+    ]
+  },
+  {
+    "id": "u09-1043-accidentally",
+    "term": "accidentally",
+    "category": "word",
+    "pos": "adv.",
+    "ipaUk": "/ˌæksɪˈdentəli/",
+    "ipaUs": "/ˌæksɪˈdentəli/",
+    "meaning": "意外地",
+    "textbookFocus": "副词，意为“意外地、偶然地、不小心”，强调非故意发生，反义词为 deliberately/intentionally。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text B",
+        "bookPage": 243,
+        "orderInSection": 21,
+        "meaningBook": "意外地",
+        "posBook": "adv.",
+        "ipaBook": "/ˌæksɪˈdentəlɪ/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "accidentally hit the lever",
+        "zh": "不小心碰到了操纵杆"
+      },
+      {
+        "en": "accidentally delete a file",
+        "zh": "误删了一个文件"
+      }
+    ],
+    "memory": {
+      "roots": "ac-（向）+ cid（落下，源自拉丁语 cadere）+ -ent + -al + -ly → 意料之外落到头上的 → 意外地",
+      "tip": "由 accident（意外）→ accidental（意外的）→ accidentally（意外地），注意拼写是 -ally 而非 -ly。"
+    },
+    "wordForms": [
+      {
+        "form": "accident",
+        "pos": "n.",
+        "meaning": "事故；意外"
+      },
+      {
+        "form": "accidental",
+        "pos": "adj.",
+        "meaning": "意外的，偶然的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "incidentally",
+        "pos": "adv.",
+        "meaning": "顺便提一下；附带地",
+        "diff": "accidentally 指无意中出错或偶然发生；incidentally 多用于引出附带话题（“顺便说一句”），或指次要、附带地发生。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The pilot accidentally bumped a switch while reaching for his coffee cup in the cockpit.",
+        "zh": "飞行员在驾驶舱伸手拿咖啡杯时不小心碰到了一个开关。",
+        "blankTarget": "accidentally"
+      }
+    ]
+  },
+  {
+    "id": "u09-1044-cockpit",
+    "term": "cockpit",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈkɒkpɪt/",
+    "ipaUs": "/ˈkɑːkpɪt/",
+    "meaning": "（飞机的）驾驶舱",
+    "textbookFocus": "航空与交通核心词，特指飞机或赛车的“驾驶舱”，与乘客所在的客舱（cabin）相对。",
+    "cefr": null,
+    "syllabusLevel": "highest",
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text B",
+        "bookPage": 243,
+        "orderInSection": 22,
+        "meaningBook": "（飞机的）驾驶舱",
+        "posBook": "n.",
+        "ipaBook": "/ˈkɒkpɪt/",
+        "cefr": null,
+        "syllabusLevel": "highest"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "the cockpit crew",
+        "zh": "驾驶舱机组人员"
+      },
+      {
+        "en": "cockpit voice recorder",
+        "zh": "驾驶舱话音记录器（黑匣子之一）"
+      }
+    ],
+    "memory": {
+      "tip": "cock（公鸡）+ pit（坑）：历史上原指斗鸡坑，后来航海和航空界借用来形容狭小封闭的“驾驶舱”。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "cabin",
+        "pos": "n.",
+        "meaning": "（飞机）客舱；（船）舱室",
+        "diff": "cockpit 专指飞行员操控飞机的驾驶舱；cabin 指乘客乘坐和空乘服务的客舱。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "For security reasons, passengers are strictly prohibited from entering the cockpit during a flight.",
+        "zh": "出于安全原因，飞行期间严禁乘客进入驾驶舱。",
+        "blankTarget": "cockpit"
+      }
+    ]
+  },
+  {
+    "id": "u09-1045-cruise",
+    "term": "cruise",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/kruːz/",
+    "ipaUs": "/kruːz/",
+    "meaning": "乘船游览",
+    "textbookFocus": "本单元作名词指“乘船游览、邮轮旅行”（如 go on a cruise），作动词也可指船、车、飞机“巡航”。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text B",
+        "bookPage": 243,
+        "orderInSection": 23,
+        "meaningBook": "乘船游览",
+        "posBook": "n.",
+        "ipaBook": "/kruːz/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "go on a Mediterranean cruise",
+        "zh": "去地中海乘邮轮旅游"
+      },
+      {
+        "en": "a luxury cruise ship",
+        "zh": "豪华邮轮"
+      }
+    ],
+    "memory": {
+      "tip": "源自荷兰语 kruisen（交叉航行），可结合熟悉的 cruise ship（邮轮）和汽车的 cruise control（定速巡航）记忆。"
+    },
+    "wordForms": [
+      {
+        "form": "cruise",
+        "pos": "v.",
+        "meaning": "乘船游览；巡航，平稳行驶"
+      },
+      {
+        "form": "cruiser",
+        "pos": "n.",
+        "meaning": "巡洋舰；游艇"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "voyage",
+        "pos": "n.",
+        "meaning": "长途航行，航海",
+        "diff": "cruise 专指以休闲观光为目的的“邮轮游览”；voyage 泛指长途海上或太空航行，不限于观光。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "After retiring from teaching, my grandparents booked a two-week cruise along the Norwegian coast.",
+        "zh": "从教学岗位退休后，我的祖父母预订了一趟沿着挪威海岸为期两周的邮轮之旅。",
+        "blankTarget": "cruise"
+      }
+    ]
+  },
+  {
+    "id": "u09-1046-lever",
+    "term": "lever",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈliːvə(r)/",
+    "ipaUs": "/ˈlevər/",
+    "meaning": "操纵杆",
+    "textbookFocus": "机械与驾驶场景名词，指“操纵杆、控制杆”，在物理学中也指“杠杆”。注意英美发音差异。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text B",
+        "bookPage": 243,
+        "orderInSection": 24,
+        "meaningBook": "操纵杆",
+        "posBook": "n.",
+        "ipaBook": "/ˈlevə/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "pull the emergency lever",
+        "zh": "拉动紧急操纵杆"
+      },
+      {
+        "en": "a gear lever",
+        "zh": "变速杆，换挡杆"
+      }
+    ],
+    "memory": {
+      "roots": "源自拉丁语 levare（举起，抬高，与 elevate“提升”同源）→ 用来撬动或抬起的杆 → 杠杆，操纵杆",
+      "tip": "注意英音读 /ˈliːvə(r)/，美音常读 /ˈlevər/；与派生词 leverage（杠杆作用、影响力）一起记。"
+    },
+    "wordForms": [
+      {
+        "form": "leverage",
+        "pos": "n./v.",
+        "meaning": "杠杆作用；影响力；充分利用"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "level",
+        "pos": "n.",
+        "meaning": "水平，等级",
+        "diff": "拼写只差最后一个字母：lever（-r 结尾）是“操纵杆、杠杆”；level（-l 结尾）是“水平、层级”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The engineer pulled the brake lever firmly to bring the freight train to a complete stop.",
+        "zh": "火车司机用力拉动制动操纵杆，使货运列车完全停了下来。",
+        "blankTarget": "lever"
+      }
+    ]
+  },
+  {
+    "id": "u09-1047-route",
+    "term": "route",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ruːt/",
+    "ipaUs": "/ruːt/",
+    "meaning": "路，路线；路途",
+    "textbookFocus": "指交通工具行驶的固定“路线、航线”或通往目的地的“路途”；美音中除 /ruːt/ 外也常见 /raʊt/。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text B",
+        "bookPage": 243,
+        "orderInSection": 27,
+        "meaningBook": "路线",
+        "posBook": "n.",
+        "ipaBook": "/ruːt/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      },
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 1",
+        "bookPage": 232,
+        "orderInSection": 22,
+        "meaningBook": "路，路线；路途",
+        "posBook": "n.",
+        "ipaBook": "/ruːt/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "take an alternative route",
+        "zh": "改走备用路线"
+      },
+      {
+        "en": "a major shipping route",
+        "zh": "主要航运路线"
+      }
+    ],
+    "memory": {
+      "tip": "联想无线路由器 router（把数据沿路线转发的设备），即可牢记 route 为“路线、航线”。"
+    },
+    "wordForms": [
+      {
+        "form": "route",
+        "pos": "v.",
+        "meaning": "按某路线发送，规划路线"
+      },
+      {
+        "form": "router",
+        "pos": "n.",
+        "meaning": "路由器"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "routine",
+        "pos": "n.",
+        "meaning": "日常惯例，常规",
+        "diff": "两者同源（走惯了的路线），但 route 指空间上的“路线、航线”；routine 指生活或工作中的“常规、惯例”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Because of the snowstorm, the airline had to divert the flight onto a southern route.",
+        "zh": "由于暴风雪，航空公司不得不让该航班改道向南飞行。",
+        "blankTarget": "route"
+      }
+    ]
+  },
+  {
+    "id": "u09-1048-runaway",
+    "term": "runaway",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈrʌnəweɪ/",
+    "ipaUs": "/ˈrʌnəweɪ/",
+    "meaning": "失控的",
+    "textbookFocus": "作前置定语形容词时指车辆、通货膨胀等“失控的”，如 runaway train（失控列车）；也可指“逃跑的”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text B",
+        "bookPage": 243,
+        "orderInSection": 28,
+        "meaningBook": "失控的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈrʌnəweɪ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a runaway train",
+        "zh": "失控的列车"
+      },
+      {
+        "en": "runaway inflation",
+        "zh": "失控的通货膨胀"
+      }
+    ],
+    "memory": {
+      "tip": "由短语 run away（跑掉、失控）合并成复合词，注意作形容词连写且不加连字符：runaway。"
+    },
+    "wordForms": [
+      {
+        "form": "runaway",
+        "pos": "n.",
+        "meaning": "离家出走者；逃跑者"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "runway",
+        "pos": "n.",
+        "meaning": "（机场）跑道",
+        "diff": "拼写极易混淆！runaway 多一个 a（run+away），意为“失控的/逃跑的”；runway 没有 a，意为“机场跑道”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Quick-thinking rail operators switched the tracks to stop the runaway train before it reached the station.",
+        "zh": "反应迅速的铁路调度员切换了道岔，在失控列车到达车站前将其拦停。",
+        "blankTarget": "runaway"
+      }
+    ]
+  },
+  {
+    "id": "u09-1049-sanitation",
+    "term": "sanitation",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˌsænɪˈteɪʃn/",
+    "ipaUs": "/ˌsænɪˈteɪʃn/",
+    "meaning": "卫生",
+    "textbookFocus": "侧重公共设施层面的“环境卫生、卫生设施”（如排污、垃圾清理、供水卫生），与个人卫生 hygiene 区分。",
+    "cefr": null,
+    "syllabusLevel": "highest",
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text B",
+        "bookPage": 243,
+        "orderInSection": 29,
+        "meaningBook": "卫生",
+        "posBook": "n.",
+        "ipaBook": "/sænɪˈteɪʃən/",
+        "cefr": null,
+        "syllabusLevel": "highest"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "sanitation standards",
+        "zh": "卫生标准"
+      },
+      {
+        "en": "improve public sanitation",
+        "zh": "改善公共卫生设施"
+      }
+    ],
+    "memory": {
+      "roots": "sanit（健康，清洁，源自拉丁语 sanitas）+ -ation → 保持环境健康清洁的系统 → 卫生，卫生设施",
+      "tip": "和常见词 sanitizer（消毒液，如 hand sanitizer）同源，一看就能联想到“消毒、卫生”。"
+    },
+    "wordForms": [
+      {
+        "form": "sanitary",
+        "pos": "adj.",
+        "meaning": "卫生的，清洁的"
+      },
+      {
+        "form": "sanitize",
+        "pos": "v.",
+        "meaning": "给……消毒，使卫生"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "hygiene",
+        "pos": "n.",
+        "meaning": "个人卫生，卫生习惯",
+        "diff": "sanitation 侧重公共环境的排污、清运与卫生条件（如邮轮卫生检查）；hygiene 侧重个人洗手、刷牙等卫生习惯。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Health inspectors temporarily halted the cruise ship after finding several serious sanitation violations.",
+        "zh": "卫生检查员在发现几项严重的卫生违规问题后，暂时叫停了这艘邮轮的航行。",
+        "blankTarget": "sanitation"
+      }
+    ]
+  },
+  {
+    "id": "u09-1050-spokesperson",
+    "term": "spokesperson",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈspəʊkspɜːsn/",
+    "ipaUs": "/ˈspoʊkspɜːrsn/",
+    "meaning": "发言人",
+    "textbookFocus": "新闻报道高频词，指机构、公司或政府的性别中立“发言人”（替代传统的 spokesman/spokeswoman）。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text B",
+        "bookPage": 243,
+        "orderInSection": 30,
+        "meaningBook": "发言人",
+        "posBook": "n.",
+        "ipaBook": "/ˈspəʊkspɜːsn/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "an airline spokesperson",
+        "zh": "航空公司发言人"
+      },
+      {
+        "en": "a company spokesperson confirmed",
+        "zh": "公司发言人证实"
+      }
+    ],
+    "memory": {
+      "tip": "spoke（speak 的过去式，“说”）+ s + person（人）→ 代表官方发声的人 → 发言人。"
+    },
+    "wordForms": [
+      {
+        "form": "spokesman",
+        "pos": "n.",
+        "meaning": "男发言人"
+      },
+      {
+        "form": "spokeswoman",
+        "pos": "n.",
+        "meaning": "女发言人"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "representative",
+        "pos": "n.",
+        "meaning": "代表，代理人",
+        "diff": "spokesperson 专门负责对外发布声明、回应媒体；representative 泛指代表机构处理业务、谈判或客服的人员。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "An airline spokesperson apologized for the technical failure and promised full refunds to affected travelers.",
+        "zh": "一位航空公司发言人对技术故障表示歉意，并承诺向受影响的旅客全额退款。",
+        "blankTarget": "spokesperson"
+      }
+    ]
+  },
+  {
+    "id": "u09-1051-en-route",
+    "term": "en route",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "/ˌɒn ˈruːt/",
+    "ipaUs": "/ˌɑːn ˈruːt/",
+    "meaning": "在路上",
+    "textbookFocus": "法语借词短语，意为“在途中、在路上”，常搭配介词 to（en route to + 目的地）或 from。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text B",
+        "bookPage": 243,
+        "orderInSection": 31,
+        "meaningBook": "在路上",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "en route to London",
+        "zh": "在前往伦敦的途中"
+      },
+      {
+        "en": "make a brief stop en route",
+        "zh": "途中作短暂经停"
+      }
+    ],
+    "memory": {
+      "tip": "法语 en（在……中）+ route（路线）= 在路上；注意 en 读作类似 /ɒn/ 或 /ɑːn/，不要读成英文字母 e。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "on the way",
+        "meaning": "在路上，即将到来",
+        "diff": "两者意思相近，但 en route 更正式，多见于航空、航海、物流和新闻报道，且通常不加所有格（不说 on my en route）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The passenger plane encountered severe turbulence en route to Chicago and requested a lower altitude.",
+        "zh": "这架客机在飞往芝加哥的途中遭遇了强烈气流，于是请求降低飞行高度。",
+        "blankTarget": "en route"
+      }
+    ]
+  },
+  {
+    "id": "u09-1052-on-board",
+    "term": "on board",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "在（到）船、飞机或车上",
+    "textbookFocus": "意为“在（或登上）船、飞机、火车上”，可作表语或后置定语（如 passengers on board），也可引申为“加入、赞同”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text B",
+        "bookPage": 243,
+        "orderInSection": 32,
+        "meaningBook": "在（到）船、飞机或车上",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "welcome passengers on board",
+        "zh": "欢迎乘客登机/登船"
+      },
+      {
+        "en": "everyone on board",
+        "zh": "机上/船上的所有人"
+      }
+    ],
+    "memory": {
+      "tip": "board 原指船侧的木板（船舷），on board 就是“踏上甲板/进入机舱”；作前置定语时常合写为 onboard（如 onboard Wi-Fi）。"
+    },
+    "wordForms": [
+      {
+        "form": "onboard",
+        "pos": "adj.",
+        "meaning": "机上的，船上的，车载的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "abroad",
+        "pos": "adv.",
+        "meaning": "在国外，到国外",
+        "diff": "拼写极易与 aboard（在船/飞机上，≈ on board）混淆：on board/aboard 与交通工具相关，abroad 与“出国”相关。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "All 180 passengers on board remained calm while the crew prepared for an unscheduled landing.",
+        "zh": "在机组人员准备计划外降落时，机上全部180名乘客都保持了冷静。",
+        "blankTarget": "on board"
+      }
+    ]
+  },
+  {
+    "id": "u09-1053-additional",
+    "term": "additional",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/əˈdɪʃənl/",
+    "ipaUs": "/əˈdɪʃənl/",
+    "meaning": "外加的，附加的",
+    "textbookFocus": "正式高频形容词，意为“附加的、额外的”，常搭配 fee、charge、cost、information、support。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text C",
+        "bookPage": 243,
+        "orderInSection": 34,
+        "meaningBook": "外加的，附加的",
+        "posBook": "adj.",
+        "ipaBook": "/əˈdɪʃənl/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "an additional charge",
+        "zh": "额外收费"
+      },
+      {
+        "en": "provide additional information",
+        "zh": "提供补充信息"
+      }
+    ],
+    "memory": {
+      "roots": "ad-（向）+ dit（给，放）+ -ion + -al → 额外加进去的 → 附加的，外加的",
+      "tip": "add（添加）→ addition（添加物）→ additional（附加的），比 extra 更正式。"
+    },
+    "wordForms": [
+      {
+        "form": "addition",
+        "pos": "n.",
+        "meaning": "添加；附加物"
+      },
+      {
+        "form": "additionally",
+        "pos": "adv.",
+        "meaning": "此外，另外"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "extra",
+        "pos": "adj.",
+        "meaning": "额外的",
+        "diff": "meaning 基本一致，但 additional 更正式书面（常用于合同、航空条款），extra 更口语日常。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Passengers carrying oversized luggage must pay an additional fee at the check-in counter.",
+        "zh": "携带超尺寸行李的乘客必须在值机柜台支付额外费用。",
+        "blankTarget": "additional"
+      }
+    ]
+  },
+  {
+    "id": "u09-1054-assignment",
+    "term": "assignment",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/əˈsaɪnmənt/",
+    "ipaUs": "/əˈsaɪnmənt/",
+    "meaning": "分配",
+    "textbookFocus": "本单元航空语境中特指“（座位的）分配”（seat assignment），也常指大学里的“作业、任务”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text C",
+        "bookPage": 243,
+        "orderInSection": 36,
+        "meaningBook": "分配",
+        "posBook": "n.",
+        "ipaBook": "/əˈsaɪnmənt/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "seat assignment",
+        "zh": "座位分配"
+      },
+      {
+        "en": "complete a written assignment",
+        "zh": "完成书面作业"
+      }
+    ],
+    "memory": {
+      "roots": "as-（= ad-，向）+ sign（标记，指定）+ -ment → 通过标记指定给某人 → 分配，任务",
+      "tip": "先记动词 assign（分配、指派），注意 g 不发音；在机场看到 seat assignment 就是“指定座位”。"
+    },
+    "wordForms": [
+      {
+        "form": "assign",
+        "pos": "v.",
+        "meaning": "分配，指派"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "allocation",
+        "pos": "n.",
+        "meaning": "拨款，配额分配",
+        "diff": "assignment 侧重把具体任务、岗位或座位分派给个人；allocation 侧重把有限资源、资金或名额按份额划拨。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Passengers who check in late may not receive their preferred seat assignment near the window.",
+        "zh": "较晚办理值机的乘客可能无法获得他们偏好的靠窗座位分配。",
+        "blankTarget": "assignment"
+      }
+    ]
+  },
+  {
+    "id": "u09-1055-bin",
+    "term": "bin",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/bɪn/",
+    "ipaUs": "/bɪn/",
+    "meaning": "箱柜",
+    "textbookFocus": "本单元航空场景中特指客舱头顶的“行李箱柜”（overhead bin）；在英式日常英语中也常指“垃圾桶”。",
+    "cefr": "B1",
+    "syllabusLevel": "highest",
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text C",
+        "bookPage": 243,
+        "orderInSection": 37,
+        "meaningBook": "箱柜",
+        "posBook": "n.",
+        "ipaBook": "/bɪn/",
+        "cefr": "B1",
+        "syllabusLevel": "highest"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "overhead bin",
+        "zh": "（飞机客舱）头顶行李箱"
+      },
+      {
+        "en": "a storage bin",
+        "zh": "储物箱"
+      }
+    ],
+    "memory": {
+      "tip": "短小精悍的词，结合本单元高频组合 overhead bin（飞机头顶行李舱）和 recycling bin（回收箱）记忆。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "compartment",
+        "pos": "n.",
+        "meaning": "隔间，行李舱",
+        "diff": "overhead bin 和 overhead compartment 都可指飞机头顶行李架，bin 更简洁口语化，compartment 更强调封闭分隔的空间。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Flight attendants asked passengers to place smaller backpacks under the seat to save room in the overhead bin.",
+        "zh": "空乘人员请乘客将较小的背包放在座椅下方，以节省头顶行李箱的空间。",
+        "blankTarget": "bin"
+      }
+    ]
+  },
+  {
+    "id": "u09-1056-bump",
+    "term": "bump",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/bʌmp/",
+    "ipaUs": "/bʌmp/",
+    "meaning": "挤掉某人的座位",
+    "textbookFocus": "航空术语高频动词：因航班超售而被“挤掉座位、改签下一班”（get bumped from a flight）；本义为“碰撞”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text C",
+        "bookPage": 243,
+        "orderInSection": 38,
+        "meaningBook": "挤掉某人的座位",
+        "posBook": "v.",
+        "ipaBook": "/bʌmp/",
+        "cefr": null,
+        "syllabusLevel": null
+      },
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 1",
+        "bookPage": 232,
+        "orderInSection": 9,
+        "meaningBook": "挤掉某人的座位",
+        "posBook": "v.",
+        "ipaBook": "/bʌmp/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "be bumped from a flight",
+        "zh": "被挤下航班（因超售无法登机）"
+      },
+      {
+        "en": "bump a passenger to the next flight",
+        "zh": "把乘客改签到下一班航班"
+      }
+    ],
+    "memory": {
+      "tip": "从本义“撞开、挤开”引申出航空里的“（因超售）挤掉某人的座位”，常见被动语态 get bumped。"
+    },
+    "wordForms": [
+      {
+        "form": "bumpy",
+        "pos": "adj.",
+        "meaning": "颠簸的，崎岖不平的"
+      },
+      {
+        "form": "bumper",
+        "pos": "n.",
+        "meaning": "（汽车）保险杠"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "evict",
+        "pos": "v.",
+        "meaning": "驱逐，赶出（房屋等）",
+        "diff": "bump 用于航班超售时把旅客安排到后续航班（通常伴随赔偿）；evict 多指依法将租户赶出住所。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Because the holiday flight was heavily overbooked, three passengers were bumped to a later departure.",
+        "zh": "由于这趟假期航班严重超售，三名乘客被挤掉座位并改签到较晚起飞的航班。",
+        "blankTarget": "bumped"
+      }
+    ]
+  },
+  {
+    "id": "u09-1057-cargo",
+    "term": "cargo",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈkɑːɡəʊ/",
+    "ipaUs": "/ˈkɑːrɡoʊ/",
+    "meaning": "货物",
+    "textbookFocus": "特指用船、飞机或卡车长途运输的“货物”，常见搭配 cargo hold（货舱）、cargo plane（货机）。",
+    "cefr": "C2",
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text C",
+        "bookPage": 243,
+        "orderInSection": 39,
+        "meaningBook": "货物",
+        "posBook": "n.",
+        "ipaBook": "/ˈkɑːgəʊ/",
+        "cefr": "C2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a cargo plane",
+        "zh": "货运飞机"
+      },
+      {
+        "en": "the aircraft's cargo hold",
+        "zh": "飞机的货舱"
+      }
+    ],
+    "memory": {
+      "tip": "源自西班牙语 cargo（装载物），与 charge（装载、收费）同源；复数形式为 cargoes 或 cargos。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "luggage",
+        "pos": "n.",
+        "meaning": "行李",
+        "diff": "cargo 指商业运输的大宗货物；luggage/baggage 指旅客随身或托运的个人行李。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Oversized musical instruments are sometimes placed in the pressurized cargo hold rather than the cabin.",
+        "zh": "超大件乐器有时会被放置在加压货舱而不是客舱中。",
+        "blankTarget": "cargo"
+      }
+    ]
+  },
+  {
+    "id": "u09-1058-carrier",
+    "term": "carrier",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈkæriə(r)/",
+    "ipaUs": "/ˈkæriər/",
+    "meaning": "航空公司",
+    "textbookFocus": "航空与物流专指“航空公司、承运商”（如 low-cost carrier 廉价航空公司、major carrier 主流航司）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text C",
+        "bookPage": 243,
+        "orderInSection": 40,
+        "meaningBook": "航空公司",
+        "posBook": "n.",
+        "ipaBook": "/ˈkærɪə/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a low-cost carrier",
+        "zh": "廉价航空公司"
+      },
+      {
+        "en": "a major international carrier",
+        "zh": "大型国际航空公司"
+      }
+    ],
+    "memory": {
+      "tip": "carry（运载）+ -er（承载者）→ 运载旅客或货物的公司 → 航空公司、承运商（也可指通信运营商或航空母舰）。"
+    },
+    "wordForms": [
+      {
+        "form": "carry",
+        "pos": "v.",
+        "meaning": "携带，运载"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "airline",
+        "pos": "n.",
+        "meaning": "航空公司",
+        "diff": "airline 专指航空公司；carrier 含义更广，在航空业与 airline 互换使用，也可指海运、快递公司或移动通信运营商。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Each carrier sets its own weight and size limits for luggage brought into the passenger cabin.",
+        "zh": "每家航空公司都对带入客舱的行李制定了各自的重量和尺寸限制。",
+        "blankTarget": "carrier"
+      }
+    ]
+  },
+  {
+    "id": "u09-1059-carry-on",
+    "term": "carry-on",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈkæri ɒn/",
+    "ipaUs": "/ˈkæri ɑːn/",
+    "meaning": "手提行李",
+    "textbookFocus": "航空出行高频词，作名词指可带入客舱的“手提行李、登机箱”，也可作形容词（carry-on baggage），与托运行李（checked baggage）相对。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text C",
+        "bookPage": 243,
+        "orderInSection": 41,
+        "meaningBook": "手提行李",
+        "posBook": "n.",
+        "ipaBook": "/ˈkærɪɒn/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "bring a carry-on aboard",
+        "zh": "带一件手提行李登机"
+      },
+      {
+        "en": "carry-on size restrictions",
+        "zh": "手提行李尺寸限制"
+      }
+    ],
+    "memory": {
+      "tip": "由动词短语 carry on（带上去）加连字符转为名词/形容词：随身带进客舱的包就是 carry-on。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "checked baggage",
+        "meaning": "托运行李",
+        "diff": "carry-on 指旅客随身提进客舱放在头顶行李架或座位下的包；checked baggage 指在值机柜台办理托运、放进货舱的大件行李。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Traveling with only a single carry-on lets you walk straight past the baggage claim area upon arrival.",
+        "zh": "只带一件手提行李出行能让你在抵达后直接走过行李提取区。",
+        "blankTarget": "carry-on"
+      }
+    ]
+  },
+  {
+    "id": "u09-1060-check-in",
+    "term": "check-in",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈtʃek ɪn/",
+    "ipaUs": "/ˈtʃek ɪn/",
+    "meaning": "（机场、旅馆等）手续办理处",
+    "textbookFocus": "带连字符作名词，指机场“值机柜台/手续办理处”或酒店“前台登记处/入住手续”；不带连字符 check in 是动词短语。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text C",
+        "bookPage": 243,
+        "orderInSection": 42,
+        "meaningBook": "（机场、旅馆等）手续办理处",
+        "posBook": "n.",
+        "ipaBook": "/ˈtʃekɪn/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "at the check-in counter",
+        "zh": "在值机/登记柜台"
+      },
+      {
+        "en": "online check-in",
+        "zh": "网上值机"
+      }
+    ],
+    "memory": {
+      "tip": "区分词性：动词短语分开写 check in（办理值机/入住），名词或前置定语加连字符 check-in（如 check-in desk）。"
+    },
+    "wordForms": [
+      {
+        "form": "check in",
+        "pos": "v.",
+        "meaning": "办理登机/入住手续"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "check-out",
+        "pos": "n.",
+        "meaning": "退房手续；收银台",
+        "diff": "check-in 是抵达酒店或机场时“办理入住/值机”；check-out 是离开酒店时“办理退房”或在商店结账。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "International travelers are advised to arrive at the check-in desk at least three hours before departure.",
+        "zh": "建议国际旅客至少在起飞前三小时抵达值机柜台。",
+        "blankTarget": "check-in"
+      }
+    ]
+  },
+  {
+    "id": "u09-1061-compensate",
+    "term": "compensate",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ˈkɒmpenseɪt/",
+    "ipaUs": "/ˈkɑːmpenseɪt/",
+    "meaning": "赔偿",
+    "textbookFocus": "常用于两种句型：compensate sb. for sth.（就某事赔偿某人）；compensate for sth.（弥补、补偿某缺憾）。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text C",
+        "bookPage": 243,
+        "orderInSection": 44,
+        "meaningBook": "赔偿",
+        "posBook": "v.",
+        "ipaBook": "/ˈkɒmpənseɪt/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "compensate passengers for delays",
+        "zh": "因延误向乘客赔偿"
+      },
+      {
+        "en": "compensate for a loss",
+        "zh": "弥补损失"
+      }
+    ],
+    "memory": {
+      "roots": "com-（共同，一起）+ pens（称重，支付，源自拉丁语 pendere）+ -ate → 放在天平另一端配平重量 → 赔偿，补偿",
+      "tip": "记住介词搭配 for：及物用 compensate sb. for sth.，不及物用 compensate for sth.。"
+    },
+    "wordForms": [
+      {
+        "form": "compensation",
+        "pos": "n.",
+        "meaning": "赔偿；补偿金"
+      },
+      {
+        "form": "compensatory",
+        "pos": "adj.",
+        "meaning": "赔偿的，补偿性的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "refund",
+        "pos": "v.",
+        "meaning": "退款",
+        "diff": "refund 只是退还原先支付的票款或货款；compensate 范围更广，指针对损失、延误或不便给予额外赔付或弥补。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Under aviation regulations, the airline had to compensate bumped travelers with cash or travel vouchers.",
+        "zh": "根据航空法规，该航空公司必须以现金或代金券赔偿被挤掉座位的旅客。",
+        "blankTarget": "compensate"
+      }
+    ]
+  },
+  {
+    "id": "u09-1062-compensation",
+    "term": "compensation",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˌkɒmpenˈseɪʃn/",
+    "ipaUs": "/ˌkɑːmpenˈseɪʃn/",
+    "meaning": "赔偿",
+    "textbookFocus": "不可数名词，指因损失、延误或伤害获得的“赔偿、补偿金”，常搭配 claim/receive/offer compensation for。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text C",
+        "bookPage": 243,
+        "orderInSection": 45,
+        "meaningBook": "赔偿",
+        "posBook": "n.",
+        "ipaBook": "/kɒmpenˈseɪʃən/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "claim compensation for lost luggage",
+        "zh": "就丢失行李申请赔偿"
+      },
+      {
+        "en": "financial compensation",
+        "zh": "经济赔偿"
+      }
+    ],
+    "memory": {
+      "roots": "com-（共同）+ pens（称重，支付）+ -ation → 配平损失的支付 → 赔偿金",
+      "tip": "动词 compensate 去 e 加 -ion 变名词，常与动词 claim、demand、receive、offer 搭配。"
+    },
+    "wordForms": [
+      {
+        "form": "compensate",
+        "pos": "v.",
+        "meaning": "赔偿，弥补"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "reimbursement",
+        "pos": "n.",
+        "meaning": "报销，偿还垫付款",
+        "diff": "reimbursement 指报销你已经垫付的实际费用（如住宿餐饮票据）；compensation 指对不便、违约或伤害的赔偿。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Travelers whose flights are delayed by more than four hours may be eligible for financial compensation.",
+        "zh": "航班延误超过四小时的旅客可能有资格获得经济赔偿。",
+        "blankTarget": "compensation"
+      }
+    ]
+  },
+  {
+    "id": "u09-1063-complaint",
+    "term": "complaint",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/kəmˈpleɪnt/",
+    "ipaUs": "/kəmˈpleɪnt/",
+    "meaning": "投诉",
+    "textbookFocus": "名词“投诉、抱怨”，注意拼写比动词 complain 多一个字母 t；高频动宾搭配为 file/lodge/make a complaint。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text C",
+        "bookPage": 243,
+        "orderInSection": 46,
+        "meaningBook": "投诉",
+        "posBook": "n.",
+        "ipaBook": "/kəmˈpleɪnt/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "file a formal complaint",
+        "zh": "提交正式投诉"
+      },
+      {
+        "en": "handle customer complaints",
+        "zh": "处理客户投诉"
+      }
+    ],
+    "memory": {
+      "tip": "动词 complain（抱怨）加 t 变成名词 complaint（投诉），同理对比 restrain → restraint（克制）。"
+    },
+    "wordForms": [
+      {
+        "form": "complain",
+        "pos": "v.",
+        "meaning": "抱怨，投诉"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "complain",
+        "pos": "v.",
+        "meaning": "抱怨，投诉",
+        "diff": "词性不同且拼写差一字母：complain 是动词（complain about sth.）；complaint 是名词（make a complaint about sth.）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "After waiting two hours for her damaged suitcase, she submitted a formal complaint to the airline's customer service desk.",
+        "zh": "等了两个小时才拿到受损的行李箱后，她向航空公司客服柜台提交了正式投诉。",
+        "blankTarget": "complaint"
+      }
+    ]
+  },
+  {
+    "id": "u09-1064-entitle",
+    "term": "entitle",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ɪnˈtaɪtl/",
+    "ipaUs": "/ɪnˈtaɪtl/",
+    "meaning": "给予权利（或资格）",
+    "textbookFocus": "常见结构为 entitle sb. to sth./to do sth. 及被动 be entitled to sth.，表示“给予某人权利或资格”；另可指给书/文章“定名”。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text C",
+        "bookPage": 243,
+        "orderInSection": 47,
+        "meaningBook": "给予权利（或资格）",
+        "posBook": "v.",
+        "ipaBook": "/ɪnˈtaɪtl/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "entitle passengers to a full refund",
+        "zh": "赋予乘客全额退款的权利"
+      },
+      {
+        "en": "be entitled to free meals",
+        "zh": "有权享用免费餐食"
+      }
+    ],
+    "memory": {
+      "roots": "en-（使……）+ title（头衔，名义，权利凭证）→ 使拥有名正言顺的资格 → 给予权利/资格",
+      "tip": "记住固定介词 to：be entitled to sth. 中的 to 是介词，接名词；也可以接不定式 be entitled to do sth.。"
+    },
+    "wordForms": [
+      {
+        "form": "entitlement",
+        "pos": "n.",
+        "meaning": "权利，应得权益"
+      },
+      {
+        "form": "entitled",
+        "pos": "adj.",
+        "meaning": "有资格的；名为……的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "authorize",
+        "pos": "v.",
+        "meaning": "授权，批准",
+        "diff": "entitle 侧重规则或身份赋予某人应享有的“权益或资格”；authorize 侧重上级或官方正式批准某行为。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "A confirmed business-class ticket will entitle you to access the airport lounge prior to boarding.",
+        "zh": "一张已确认的公务舱机票将使您有权在登机前使用机场贵宾休息室。",
+        "blankTarget": "entitle"
+      }
+    ]
+  },
+  {
+    "id": "u09-1065-familiarize",
+    "term": "familiarize",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/fəˈmɪliəraɪz/",
+    "ipaUs": "/fəˈmɪljəraɪz/",
+    "meaning": "熟悉，了解",
+    "textbookFocus": "及物动词，最常用反身结构 familiarize oneself with sth.，表示“使自己熟悉、了解某事物”（英式亦可拼作 familiarise）。",
+    "cefr": null,
+    "syllabusLevel": "extra",
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text C",
+        "bookPage": 243,
+        "orderInSection": 48,
+        "meaningBook": "熟悉，了解",
+        "posBook": "v.",
+        "ipaBook": "/fəˈmɪljəraɪz/",
+        "cefr": null,
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "familiarize yourself with the safety rules",
+        "zh": "让自己熟悉安全规则"
+      },
+      {
+        "en": "familiarize passengers with baggage policies",
+        "zh": "让乘客了解行李政策"
+      }
+    ],
+    "memory": {
+      "roots": "familiar（熟悉的）+ -ize（动词后缀，使……化）→ 使熟悉",
+      "tip": "注意它是及物动词，不能直接说 familiarize with sth.，必须加宾语（常为反身代词）：familiarize yourself with sth.。"
+    },
+    "wordForms": [
+      {
+        "form": "familiar",
+        "pos": "adj.",
+        "meaning": "熟悉的，常见的"
+      },
+      {
+        "form": "familiarity",
+        "pos": "n.",
+        "meaning": "熟悉，通晓"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "acquaint",
+        "pos": "v.",
+        "meaning": "使认识，使了解",
+        "diff": "acquaint oneself with 与 familiarize oneself with 意思很近，acquaint 略偏正式且侧重初步了解，familiarize 侧重深入了解至熟练。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Before flying internationally, travelers should familiarize themselves with customs regulations at their destination.",
+        "zh": "乘坐国际航班前，旅客应当让自己熟悉目的地的海关规定。",
+        "blankTarget": "familiarize"
+      }
+    ]
+  },
+  {
+    "id": "u09-1066-inconvenience",
+    "term": "inconvenience",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ˌɪnkənˈviːniəns/",
+    "ipaUs": "/ˌɪnkənˈviːniəns/",
+    "meaning": "使不便，麻烦",
+    "textbookFocus": "注意本单元收录词性为动词（v.）“使不便、麻烦某人”，直接接人作宾语；作名词时也极常用（apologize for the inconvenience）。",
+    "cefr": null,
+    "syllabusLevel": "extra",
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text C",
+        "bookPage": 243,
+        "orderInSection": 49,
+        "meaningBook": "使不便，麻烦",
+        "posBook": "v.",
+        "ipaBook": "/ˌɪnkənˈviːnjəns/",
+        "cefr": null,
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "sorry to inconvenience you",
+        "zh": "很抱歉给您添麻烦"
+      },
+      {
+        "en": "inconvenience thousands of travelers",
+        "zh": "给数千名旅客带来不便"
+      }
+    ],
+    "memory": {
+      "roots": "in-（否定）+ con-（一起）+ ven（来，源自拉丁语 venire）+ -ience → 合不来、不顺手 → 不便，使不便",
+      "tip": "熟词辟义/词性拓展：不仅可作名词“不便”，还可直接作及物动词用，如 I hope this change doesn't inconvenience you。"
+    },
+    "wordForms": [
+      {
+        "form": "inconvenient",
+        "pos": "adj.",
+        "meaning": "不方便的，带来麻烦的"
+      },
+      {
+        "form": "convenience",
+        "pos": "n.",
+        "meaning": "方便，便利"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "disturb",
+        "pos": "v.",
+        "meaning": "打扰，妨碍",
+        "diff": "inconvenience 礼貌且正式，特指给别人的行程或事务造成不便；disturb 侧重打断别人正在进行的休息、工作或平静状态。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The sudden gate change severely inconvenienced elderly passengers who had to walk across the terminal.",
+        "zh": "登机口的突然变更给不得不横穿航站楼的老年乘客带来了极大不便。",
+        "blankTarget": "inconvenienced"
+      }
+    ]
+  },
+  {
+    "id": "u09-1067-irritate",
+    "term": "irritate",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ˈɪrɪteɪt/",
+    "ipaUs": "/ˈɪrɪteɪt/",
+    "meaning": "激怒",
+    "textbookFocus": "及物动词，指因反复干扰或糟糕服务而“激怒、使烦躁”；在医学上也指“刺激（皮肤、眼睛等）”。",
+    "cefr": "C1",
+    "syllabusLevel": "higher",
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text C",
+        "bookPage": 243,
+        "orderInSection": 50,
+        "meaningBook": "激怒",
+        "posBook": "v.",
+        "ipaBook": "/ˈɪrɪteɪt/",
+        "cefr": "C1",
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "irritate waiting passengers",
+        "zh": "激怒候机乘客"
+      },
+      {
+        "en": "be deeply irritated by the delay",
+        "zh": "对延误深感恼火"
+      }
+    ],
+    "memory": {
+      "roots": "源自拉丁语 irritare（激怒，刺激）+ -ate → 激怒，使烦躁",
+      "tip": "区别形容词：irritated（人感到烦躁恼火的）vs. irritating（事情令人恼火的）。"
+    },
+    "wordForms": [
+      {
+        "form": "irritated",
+        "pos": "adj.",
+        "meaning": "恼怒的，烦躁的"
+      },
+      {
+        "form": "irritating",
+        "pos": "adj.",
+        "meaning": "令人恼火的，烦人的"
+      },
+      {
+        "form": "irritation",
+        "pos": "n.",
+        "meaning": "恼怒；刺激"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "annoy",
+        "pos": "v.",
+        "meaning": "使烦恼，打搅",
+        "diff": "annoy 语气较轻，偏日常“让人讨厌/烦”；irritate 程度稍强，带有明显焦躁、上火或生理刺激感。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Hidden fees and unhelpful automated phone menus tend to irritate travelers who need urgent rebooking.",
+        "zh": "隐藏收费和无济于事的自动语音菜单往往会激怒急需改签的旅客。",
+        "blankTarget": "irritate"
+      }
+    ]
+  },
+  {
+    "id": "u09-1068-overhead",
+    "term": "overhead",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˌəʊvəˈhed/",
+    "ipaUs": "/ˌoʊvərˈhed/",
+    "meaning": "在头顶上的",
+    "textbookFocus": "作形容词指“在头顶上的、架空的”（如 overhead bin/compartment/lights）；作名词（常复数 overheads）还可指企业“日常管理费”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text C",
+        "bookPage": 243,
+        "orderInSection": 51,
+        "meaningBook": "在头顶上的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈəʊvəhed/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "overhead storage bin",
+        "zh": "头顶行李储物箱"
+      },
+      {
+        "en": "overhead lights",
+        "zh": "头顶照明灯"
+      }
+    ],
+    "memory": {
+      "tip": "over（在上方）+ head（头）= 在头顶上的；读音重音在作定语时常前移至 /ˈəʊvəhed/，作副词放句尾时读 /ˌəʊvəˈhed/。"
+    },
+    "wordForms": [
+      {
+        "form": "overhead",
+        "pos": "adv.",
+        "meaning": "在头顶上方，在空中"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "overseas",
+        "pos": "adj./adv.",
+        "meaning": "海外的，在国外",
+        "diff": "都是 over- 复合词：overhead 是“在头顶上方的”；overseas 是“跨越大海的、海外的”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Please make sure your carry-on bag fits securely inside the overhead compartment before takeoff.",
+        "zh": "请在起飞前确保您的手提行李稳妥放入头顶行李舱内。",
+        "blankTarget": "overhead"
+      }
+    ]
+  },
+  {
+    "id": "u09-1069-oversell",
+    "term": "oversell",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ˌəʊvəˈsel/",
+    "ipaUs": "/ˌoʊvərˈsel/",
+    "meaning": "销售过多，超售",
+    "textbookFocus": "航空与票务高频词，意为“超售（机票或座位）”，即售出票数超过实际座位数；过去式/过去分词为 oversold。",
+    "cefr": null,
+    "syllabusLevel": "extra",
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text C",
+        "bookPage": 243,
+        "orderInSection": 52,
+        "meaningBook": "销售过多，超售",
+        "posBook": "v.",
+        "ipaBook": "/ˈəʊvəˈsel/",
+        "cefr": null,
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "oversell a flight",
+        "zh": "超售某趟航班的机票"
+      },
+      {
+        "en": "deliberately oversell seats",
+        "zh": "有意超售座位"
+      }
+    ],
+    "memory": {
+      "roots": "over-（超过，过度）+ sell（销售）→ 卖得超过限额 → 超售",
+      "tip": "注意不规则变化：oversell → oversold → oversold；还可引申为“过分吹捧（某产品或想法）”。"
+    },
+    "wordForms": [
+      {
+        "form": "oversold",
+        "pos": "adj./v.",
+        "meaning": "超售的；oversell 的过去式和过去分词"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "overbook",
+        "pos": "v.",
+        "meaning": "超额预订（航班、酒店等）",
+        "diff": "在航空语境中两者几乎同义：oversell 侧重商业售票行为“超卖”；overbook 侧重接受的预订名额超出接待能力（酒店、餐厅、航班均适用）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Airlines routinely oversell seats on popular routes because statistical models predict that some ticket holders will not show up.",
+        "zh": "航空公司通常会在热门航线上超售座位，因为统计模型预测部分持票人不会按时现身。",
+        "blankTarget": "oversell"
+      }
+    ]
+  },
+  {
+    "id": "u09-1070-ramp",
+    "term": "ramp",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ræmp/",
+    "ipaUs": "/ræmp/",
+    "meaning": "移动式舷梯",
+    "textbookFocus": "本单元航空场景中指供登机或装卸的“移动式舷梯、斜坡道”；日常也指无障碍轮椅坡道（wheelchair ramp）和高速匝道（exit ramp）。",
+    "cefr": null,
+    "syllabusLevel": "highest",
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text C",
+        "bookPage": 243,
+        "orderInSection": 53,
+        "meaningBook": "移动式舷梯",
+        "posBook": "n.",
+        "ipaBook": "/ræmp/",
+        "cefr": null,
+        "syllabusLevel": "highest"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a boarding ramp",
+        "zh": "登机斜坡/舷梯"
+      },
+      {
+        "en": "a wheelchair ramp",
+        "zh": "轮椅无障碍坡道"
+      }
+    ],
+    "memory": {
+      "tip": "所有含义都围绕“连接不同高度的斜坡”：登机舷梯、货车装卸坡板、高速上下匝道都叫 ramp。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "stairs",
+        "pos": "n.",
+        "meaning": "楼梯，台阶",
+        "diff": "stairs 是有阶梯的楼梯；ramp 是平滑倾斜、没有台阶的坡道或移动式登机舷梯。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Ground staff rolled a mobile ramp up to the aircraft door so passengers could disembark safely.",
+        "zh": "地勤人员将移动式舷梯推到机舱门口，以便乘客安全下机。",
+        "blankTarget": "ramp"
+      }
+    ]
+  },
+  {
+    "id": "u09-1071-repeatedly",
+    "term": "repeatedly",
+    "category": "word",
+    "pos": "adv.",
+    "ipaUk": "/rɪˈpiːtɪdli/",
+    "ipaUs": "/rɪˈpiːtɪdli/",
+    "meaning": "再三地",
+    "textbookFocus": "副词，意为“再三地、屡次地、反复地”，常用于强调警告、通知或错误发生多次。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text C",
+        "bookPage": 243,
+        "orderInSection": 54,
+        "meaningBook": "再三地",
+        "posBook": "adv.",
+        "ipaBook": "/rɪˈpiːtɪdlɪ/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "warn passengers repeatedly",
+        "zh": "再三提醒乘客"
+      },
+      {
+        "en": "call repeatedly for volunteers",
+        "zh": "反复征集志愿者"
+      }
+    ],
+    "memory": {
+      "roots": "re-（再次）+ peat（寻求，源自拉丁语 petere）+ -ed + -ly → 一再重复地 → 再三地",
+      "tip": "由 repeat（重复）→ repeated（反复的）→ repeatedly（反复地），注意中间保留 -ed-。"
+    },
+    "wordForms": [
+      {
+        "form": "repeat",
+        "pos": "v./n.",
+        "meaning": "重复"
+      },
+      {
+        "form": "repeated",
+        "pos": "adj.",
+        "meaning": "反复的，多次的"
+      },
+      {
+        "form": "repetition",
+        "pos": "n.",
+        "meaning": "重复，反复"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "constantly",
+        "pos": "adv.",
+        "meaning": "不断地，持续地",
+        "diff": "repeatedly 强调同一件事一次又一次地“重复发生”；constantly 强调几乎没有间断地“持续发生”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The gate agent repeatedly announced that the flight was completely full and asked for volunteers.",
+        "zh": "登机口工作人员再三广播通知航班已完全满员，并征集改签志愿者。",
+        "blankTarget": "repeatedly"
+      }
+    ]
+  },
+  {
+    "id": "u09-1072-representative",
+    "term": "representative",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˌreprɪˈzentətɪv/",
+    "ipaUs": "/ˌreprɪˈzentətɪv/",
+    "meaning": "代表",
+    "textbookFocus": "本单元作名词指公司、机构或客服部门的“代表、代理人”（customer service representative）；作形容词意为“有代表性的”。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text C",
+        "bookPage": 243,
+        "orderInSection": 55,
+        "meaningBook": "代表",
+        "posBook": "n.",
+        "ipaBook": "/ˌreprɪˈzentətɪv/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a customer service representative",
+        "zh": "客户服务代表"
+      },
+      {
+        "en": "an airline representative",
+        "zh": "航空公司代表"
+      }
+    ],
+    "memory": {
+      "roots": "re-（再次）+ present（呈现，出席）+ -ative（……的人/的）→ 代他人出席并呈现立场的人 → 代表",
+      "tip": "来自核心动词 represent（代表），在口语和职场中常简称为 rep（如 sales rep）。"
+    },
+    "wordForms": [
+      {
+        "form": "represent",
+        "pos": "v.",
+        "meaning": "代表；象征"
+      },
+      {
+        "form": "representation",
+        "pos": "n.",
+        "meaning": "代表；表现，陈述"
+      },
+      {
+        "form": "representative",
+        "pos": "adj.",
+        "meaning": "有代表性的，典型的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "delegate",
+        "pos": "n.",
+        "meaning": "（会议）代表",
+        "diff": "representative 泛指代表企业、客户服务或选民的人；delegate 多指被正式委派参加大会、谈判或国际会议的代表。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "A helpful airline representative rebooked our missed connection and arranged a nearby hotel for the night.",
+        "zh": "一位热心的航空公司代表为我们改签了错过的联程航班，并安排了附近的酒店过夜。",
+        "blankTarget": "representative"
+      }
+    ]
+  },
+  {
+    "id": "u09-1073-responsibility",
+    "term": "responsibility",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/rɪˌspɒnsəˈbɪləti/",
+    "ipaUs": "/rɪˌspɑːnsəˈbɪləti/",
+    "meaning": "职责",
+    "textbookFocus": "高频名词“职责、责任”，核心动宾搭配为 take/assume/accept/bear responsibility for sth.。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text C",
+        "bookPage": 243,
+        "orderInSection": 56,
+        "meaningBook": "职责",
+        "posBook": "n.",
+        "ipaBook": "/rɪsˌpɒnsəˈbɪlɪtɪ/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "take responsibility for delays",
+        "zh": "对延误承担责任"
+      },
+      {
+        "en": "a sense of responsibility",
+        "zh": "责任感"
+      }
+    ],
+    "memory": {
+      "roots": "re-（回）+ spons（承诺，回答，源自拉丁语 respondere）+ -ibility → 能够回应并兑现承诺 → 责任，职责",
+      "tip": "由 responsible（负责任的）去 -le 加 -ility 构成名词，写作中牢记搭配 responsibility for (doing) sth.。"
+    },
+    "wordForms": [
+      {
+        "form": "responsible",
+        "pos": "adj.",
+        "meaning": "负责任的；造成……的"
+      },
+      {
+        "form": "responsibly",
+        "pos": "adv.",
+        "meaning": "负责任地"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "obligation",
+        "pos": "n.",
+        "meaning": "义务，法定责任",
+        "diff": "responsibility 侧重岗位职责或道义担当；obligation 侧重法律、合同或规则强制要求的“必须履行的义务”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "It is the passenger's responsibility to ensure that their passport remains valid for at least six months.",
+        "zh": "确保护照仍有至少六个月的有效期是乘客自身的职责。",
+        "blankTarget": "responsibility"
+      }
+    ]
+  },
+  {
+    "id": "u09-1074-restriction",
+    "term": "restriction",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/rɪˈstrɪkʃn/",
+    "ipaUs": "/rɪˈstrɪkʃn/",
+    "meaning": "限制",
+    "textbookFocus": "表示规则、政策或条件设定的“限制、约束”，常与介词 on 搭配（impose/lift restrictions on sth.）。",
+    "cefr": "C2",
+    "syllabusLevel": "extra",
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text C",
+        "bookPage": 243,
+        "orderInSection": 57,
+        "meaningBook": "限制",
+        "posBook": "n.",
+        "ipaBook": "/rɪsˈtrɪkʃən/",
+        "cefr": "C2",
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "baggage weight restrictions",
+        "zh": "行李重量限制"
+      },
+      {
+        "en": "impose strict restrictions on",
+        "zh": "对……施加严格限制"
+      }
+    ],
+    "memory": {
+      "roots": "re-（向后）+ strict（拉紧，源自拉丁语 stringere）+ -ion → 向后拉紧绳索不让越界 → 限制",
+      "tip": "看词根 strict（严格的）就能记牢 restrict（限制）和 restriction（限制条件），搭配介词 on。"
+    },
+    "wordForms": [
+      {
+        "form": "restrict",
+        "pos": "v.",
+        "meaning": "限制，限定"
+      },
+      {
+        "form": "restrictive",
+        "pos": "adj.",
+        "meaning": "限制性的，约束的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "limit",
+        "pos": "n.",
+        "meaning": "限度，上限",
+        "diff": "limit 侧重具体的数值界限或极限（如 speed limit）；restriction 侧重人为制定的规章限制或禁令（如 travel restrictions）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Due to tight liquid restrictions at airport security, bottles over 100 milliliters must be packed in checked luggage.",
+        "zh": "由于机场安检对液体有严格限制，超过100毫升的瓶装液体必须装入托运行李。",
+        "blankTarget": "restrictions"
+      }
+    ]
+  },
+  {
+    "id": "u09-1075-segment",
+    "term": "segment",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈseɡmənt/",
+    "ipaUs": "/ˈseɡmənt/",
+    "meaning": "部分",
+    "textbookFocus": "指整体划分出的一个“部分、片段”，在航空与旅行语境中特指多段行程中的某一“航段”（flight segment）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text C",
+        "bookPage": 243,
+        "orderInSection": 58,
+        "meaningBook": "部分",
+        "posBook": "n.",
+        "ipaBook": "/ˈsegmənt/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a flight segment",
+        "zh": "一个航段"
+      },
+      {
+        "en": "a market segment",
+        "zh": "细分市场"
+      }
+    ],
+    "memory": {
+      "roots": "seg-（= sec-，切割，源自拉丁语 secare）+ -ment → 切下来的一段 → 部分，片段",
+      "tip": "与 section（部分）、sector（部门）同源，核心词根都是“切分”，切出来的一节就是 segment。"
+    },
+    "wordForms": [
+      {
+        "form": "segment",
+        "pos": "v.",
+        "meaning": "分割，划分"
+      },
+      {
+        "form": "segmentation",
+        "pos": "n.",
+        "meaning": "分割；市场细分"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "section",
+        "pos": "n.",
+        "meaning": "章节，区域，部门",
+        "diff": "section 侧重书本章节或空间区块；segment 更强调从连续整体（如航线、节目、人群、圆弧）切分出的独立一段。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The first segment of our journey from Beijing to Frankfurt ran smoothly, but the connecting flight was delayed.",
+        "zh": "我们从北京飞往法兰克福的第一航段非常顺利，但后续联程航班延误了。",
+        "blankTarget": "segment"
+      }
+    ]
+  },
+  {
+    "id": "u09-1076-specified",
+    "term": "specified",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈspesɪfaɪd/",
+    "ipaUs": "/ˈspesɪfaɪd/",
+    "meaning": "指定的，明确指出的",
+    "textbookFocus": "动词 specify 的过去分词作形容词，意为“指定的、明确规定的”，常见于正式规章、合同与航空须知中。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text C",
+        "bookPage": 243,
+        "orderInSection": 59,
+        "meaningBook": "指定的，明确指出的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈspesɪfaɪd/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "within the specified time",
+        "zh": "在规定时间内"
+      },
+      {
+        "en": "at a specified location",
+        "zh": "在指定地点"
+      }
+    ],
+    "memory": {
+      "roots": "spec（种类，看）+ -ify（使……）+ -ed → 明确指明具体款式的 → 指定的，明确指出的",
+      "tip": "记住动词 specify（具体说明、明确指定）→ 过去分词 specified（明确指定的），反义词 unspecified（未指明的）。"
+    },
+    "wordForms": [
+      {
+        "form": "specify",
+        "pos": "v.",
+        "meaning": "具体说明，明确指定"
+      },
+      {
+        "form": "specific",
+        "pos": "adj.",
+        "meaning": "具体的，特定的"
+      },
+      {
+        "form": "specification",
+        "pos": "n.",
+        "meaning": "规格，详细说明"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "specific",
+        "pos": "adj.",
+        "meaning": "具体的，特定的",
+        "diff": "specific 强调事物本身“具体、明确”；specified 带有动作含义，强调是条文、合同或人“事先明确规定好的”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Passengers who fail to arrive at the boarding gate by the specified deadline risk losing their seats.",
+        "zh": "未能在规定截止时间前抵达登机口的乘客可能会失去座位。",
+        "blankTarget": "specified"
+      }
+    ]
+  },
+  {
+    "id": "u09-1077-standpoint",
+    "term": "standpoint",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈstændpɔɪnt/",
+    "ipaUs": "/ˈstændpɔɪnt/",
+    "meaning": "立场，观点",
+    "textbookFocus": "正式议论文高频词，意为“立场、观点、角度”，最常用于短语 from the standpoint of ...（从……的角度来看）。",
+    "cefr": "C2",
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text C",
+        "bookPage": 243,
+        "orderInSection": 61,
+        "meaningBook": "立场，观点",
+        "posBook": "n.",
+        "ipaBook": "/ˈstændpɔɪnt/",
+        "cefr": "C2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "from a financial standpoint",
+        "zh": "从财务角度来看"
+      },
+      {
+        "en": "from the passenger's standpoint",
+        "zh": "站在乘客的立场上"
+      }
+    ],
+    "memory": {
+      "tip": "stand（站立）+ point（点）= 你站立观察的位置 → 立场，观点。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "viewpoint",
+        "pos": "n.",
+        "meaning": "观点，看法",
+        "diff": "两者常可互换；standpoint 更常用于分析问题时限定评估维度（from an economic/practical standpoint），viewpoint 偏重个人意见。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "From a safety standpoint, loose luggage must never block the emergency exit rows.",
+        "zh": "从安全角度来看，未固定的行李绝不能堵塞紧急出口排。",
+        "blankTarget": "standpoint"
+      }
+    ]
+  },
+  {
+    "id": "u09-1078-stow",
+    "term": "stow",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/stəʊ/",
+    "ipaUs": "/stoʊ/",
+    "meaning": "储存，储藏",
+    "textbookFocus": "航空与航海高频动词，意为“妥善收好、安放、储存（行李或货物）”，如客舱广播常说 stow your bags。",
+    "cefr": null,
+    "syllabusLevel": "extra",
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text C",
+        "bookPage": 243,
+        "orderInSection": 62,
+        "meaningBook": "储存，储藏",
+        "posBook": "v.",
+        "ipaBook": "/stəʊ/",
+        "cefr": null,
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "stow luggage in the overhead bin",
+        "zh": "把行李安放在头顶行李箱里"
+      },
+      {
+        "en": "stow tray tables upright",
+        "zh": "将小桌板收起放直"
+      }
+    ],
+    "memory": {
+      "tip": "每次坐飞机都能听到空乘提醒 stow your carry-on bags（收好手提行李）；延伸词 stowaway 指“偷渡者（躲进货舱的人）”。"
+    },
+    "wordForms": [
+      {
+        "form": "stowage",
+        "pos": "n.",
+        "meaning": "装载，存放空间"
+      },
+      {
+        "form": "stowaway",
+        "pos": "n.",
+        "meaning": "偷渡者"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "store",
+        "pos": "v.",
+        "meaning": "储存，存放",
+        "diff": "store 泛指长期存放物品或数据；stow 专指把行李、器材等整齐紧凑地安放进舱位、柜子或狭小空间里。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Cabin crew instructed passengers to stow all laptops and handbags beneath the seat in front of them.",
+        "zh": "客舱乘务员指示乘客将所有笔记本电脑和手提包收放在前排座椅下方。",
+        "blankTarget": "stow"
+      }
+    ]
+  },
+  {
+    "id": "u09-1079-variable",
+    "term": "variable",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈveəriəbl/",
+    "ipaUs": "/ˈveriəbl/",
+    "meaning": "变量",
+    "textbookFocus": "本单元作名词指影响结果的不确定“变量、可变因素”（如 weather variables）；作形容词意为“多变的、可变的”。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text C",
+        "bookPage": 243,
+        "orderInSection": 63,
+        "meaningBook": "变量",
+        "posBook": "n.",
+        "ipaBook": "/ˈveərɪəbl/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a key variable",
+        "zh": "关键变量"
+      },
+      {
+        "en": "account for every variable",
+        "zh": "把每个可变因素考虑在内"
+      }
+    ],
+    "memory": {
+      "roots": "vari（变化，源自拉丁语 variare）+ -able → 能够发生变化的因素 → 变量",
+      "tip": "与 vary（变化）、various（各种各样的）、variety（多样性）同族，在科学和统计语境中高频出现。"
+    },
+    "wordForms": [
+      {
+        "form": "vary",
+        "pos": "v.",
+        "meaning": "变化，不同"
+      },
+      {
+        "form": "variable",
+        "pos": "adj.",
+        "meaning": "多变的，可变的"
+      },
+      {
+        "form": "variability",
+        "pos": "n.",
+        "meaning": "可变性，波动性"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "factor",
+        "pos": "n.",
+        "meaning": "因素，要素",
+        "diff": "factor 泛指促成结果的任何条件（可固定也可变化）；variable 强调该因素的数值或状态会不断变化并影响结果。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Weather conditions remain the most unpredictable variable when airlines estimate arrival times.",
+        "zh": "航空公司估算抵达时间时，天气状况仍然是最难以预测的变量。",
+        "blankTarget": "variable"
+      }
+    ]
+  },
+  {
+    "id": "u09-1080-at-the-risk-of",
+    "term": "at the risk of",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "冒（可能出某事）的危险",
+    "textbookFocus": "固定介词短语，意为“冒着（可能发生某坏结果）的危险”，后接名词或动名词（at the risk of doing sth.）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text C",
+        "bookPage": 243,
+        "orderInSection": 64,
+        "meaningBook": "冒（可能出某事）的危险",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "at the risk of missing the flight",
+        "zh": "冒着误机的风险"
+      },
+      {
+        "en": "at the risk of sounding rude",
+        "zh": "冒着听起来粗鲁的风险"
+      }
+    ],
+    "memory": {
+      "tip": "注意介词是 at，of 后必须接名词或 -ing 形式，常放在句首作状语缓冲语气，如 At the risk of repeating myself..."
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "at risk",
+        "meaning": "处于危险中",
+        "diff": "at risk 后不接 of doing，意为“面临危险”（passengers at risk）；at the risk of doing sth. 意为“冒着……的风险去做某事”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "He stayed at the office to finish the report, even at the risk of missing the last airport shuttle.",
+        "zh": "他留在办公室完成了报告，甚至冒着错过末班机场大巴的风险。",
+        "blankTarget": "at the risk of"
+      }
+    ]
+  },
+  {
+    "id": "u09-1081-be-supposed-to",
+    "term": "be supposed to",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "被期待或要求做某事；被期望或被要求做某事",
+    "textbookFocus": "高频表达，表示按规则、计划或常理“应当、理应、被要求做某事”，过去式 was/were supposed to 常暗含“本该做却未做到”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text C",
+        "bookPage": 243,
+        "orderInSection": 65,
+        "meaningBook": "被期待或要求做某事",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      },
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 49,
+        "meaningBook": "被期望或被要求做某事",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "be supposed to depart at 8 a.m.",
+        "zh": "原定于上午八点起飞"
+      },
+      {
+        "en": "not supposed to bring liquids",
+        "zh": "按规定不允许携带液体"
+      }
+    ],
+    "memory": {
+      "tip": "口语与听力必考结构：否定 be not supposed to 委婉表示“按规定不能”；was supposed to 往往引出后面的转折 but..."
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "have to",
+        "meaning": "不得不，必须",
+        "diff": "have to 强调客观强制“必须做”；be supposed to 强调“按规定、约定或大家期望应该做”，且常用来对比实际并未实现的情况。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The express train was supposed to reach the terminal by noon, but signal repairs caused a forty-minute delay.",
+        "zh": "这趟特快列车本应在中午前到达终点站，但信号维修造成了四十分钟的延误。",
+        "blankTarget": "was supposed to"
+      }
+    ]
+  },
+  {
+    "id": "u09-1082-by-the-book",
+    "term": "by the book",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "照规矩办事",
+    "textbookFocus": "习语，意为“严格照规章办事、按部就班”，常见搭配 do everything by the book、play/go by the book。",
+    "cefr": "C2",
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text C",
+        "bookPage": 243,
+        "orderInSection": 66,
+        "meaningBook": "照规矩办事",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": "C2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "do everything by the book",
+        "zh": "事事按规矩办事"
+      },
+      {
+        "en": "play by the book",
+        "zh": "严格按章程行事"
+      }
+    ],
+    "memory": {
+      "tip": "the book 这里特指“规章手册（rulebook）”，by the book 就是“完全照着规章手册来办”。"
+    },
+    "wordForms": [],
+    "confusables": [],
+    "examples": [
+      {
+        "en": "The gate supervisor handled the overbooking dispute strictly by the book to ensure every passenger received fair compensation.",
+        "zh": "登机口主管严格按规章处理了超售纠纷，以确保每位乘客都获得公平赔偿。",
+        "blankTarget": "by the book"
+      }
+    ]
+  },
+  {
+    "id": "u09-1083-entitle-to",
+    "term": "entitle to",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "赋予…权利",
+    "textbookFocus": "固定搭配，多用于主动 entitle sb. to sth. 或被动 be entitled to sth.，意为“赋予某人……权利/资格”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text C",
+        "bookPage": 243,
+        "orderInSection": 67,
+        "meaningBook": "赋予…权利",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "be entitled to a meal voucher",
+        "zh": "有权领取餐券"
+      },
+      {
+        "en": "entitle ticket holders to priority boarding",
+        "zh": "赋予持票人优先登机权"
+      }
+    ],
+    "memory": {
+      "tip": "实际造句中记住宾语夹在中间（entitle sb. to sth.），或直接用被动形式 be entitled to sth.。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "qualify for",
+        "meaning": "有资格获得",
+        "diff": "qualify for 侧重通过条件考核“具备资格”；be entitled to 侧重依法、依规或凭票据“理应享有的权益”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Passengers involuntarily denied boarding are generally entitled to cash compensation under federal rules.",
+        "zh": "根据联邦规定，被非自愿拒绝登机的乘客通常有权获得现金赔偿。",
+        "blankTarget": "entitled to"
+      }
+    ]
+  },
+  {
+    "id": "u09-1084-make-sense",
+    "term": "make sense",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "合乎情理",
+    "textbookFocus": "高频习语，意为“合乎情理、讲得通、有意义”；加 of 构成 make sense of sth.（理解、弄懂某事）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text C",
+        "bookPage": 243,
+        "orderInSection": 68,
+        "meaningBook": "合乎情理",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "make complete sense",
+        "zh": "完全合乎情理"
+      },
+      {
+        "en": "make sense to book early",
+        "zh": "提前预订是明智的"
+      }
+    ],
+    "memory": {
+      "tip": "牢记两个常用结构：It makes sense to do sth.（做某事是合情合理的）；make sense of sth.（搞懂某事）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "make sense of",
+        "meaning": "理解，弄懂",
+        "diff": "make sense 主语是“事情/道理”（That makes sense 讲得通）；make sense of 主语是“人”（I can't make sense of this timetable 我看不懂这张时刻表）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "It makes sense to check your flight status online before leaving for the airport during winter storms.",
+        "zh": "冬季暴风雪期间，出发去机场前先在网上查看航班状态是合乎情理的。",
+        "blankTarget": "makes sense"
+      }
+    ]
+  },
+  {
+    "id": "u09-1085-show-up",
+    "term": "show up",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "到达，露面",
+    "textbookFocus": "口语与阅读高频短语动词，意为“按时到达、露面、现身”；航空业中未按时登机的旅客被称为 no-show。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text C",
+        "bookPage": 243,
+        "orderInSection": 69,
+        "meaningBook": "到达，露面",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "show up at the gate on time",
+        "zh": "按时出现在登机口"
+      },
+      {
+        "en": "fail to show up for a flight",
+        "zh": "未能按时乘机（误机/爽约）"
+      }
+    ],
+    "memory": {
+      "tip": "字面“向上显现出来”→ 露面、到场；常替代正式动词 arrive 或 appear。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "turn up",
+        "meaning": "出现，露面",
+        "diff": "两者在“露面、到达”义上近义，show up 在美式英语中更常用（且常带“按约定现身”意味）；turn up 还可指丢失的东西“意外找到”或“调大音量”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Problems arise when every single passenger with a confirmed ticket decides to show up for an overbooked flight.",
+        "zh": "当超售航班上每一位已确认机票的乘客都按时现身时，问题就出现了。",
+        "blankTarget": "show up"
+      }
+    ]
+  },
+  {
+    "id": "u09-1086-turn-away",
+    "term": "turn away",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "不让…进来",
+    "textbookFocus": "动词短语，及物用法 turn sb. away 意为“拒绝让某人进入、把……拒之门外”；不及物也可指“转身离开、把脸转开”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text C",
+        "bookPage": 243,
+        "orderInSection": 70,
+        "meaningBook": "不让…进来",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "turn away late passengers",
+        "zh": "拒绝迟到乘客登机/入内"
+      },
+      {
+        "en": "be turned away at the door",
+        "zh": "被拒之门外"
+      }
+    ],
+    "memory": {
+      "tip": "把某人“转走（away）”→ 不让进来、拒之门外；注意宾语是代词时须放中间：turn them away。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "turn down",
+        "meaning": "拒绝（请求、提议）；调低",
+        "diff": "turn away 侧重把“人”挡在门外不让进入；turn down 侧重拒绝“申请、邀请或提议”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Because the boarding doors had already closed, staff had to turn away two passengers who arrived late.",
+        "zh": "由于登机舱门已经关闭，工作人员不得不将两名迟到的乘客拒之门外。",
+        "blankTarget": "turn away"
+      }
+    ]
+  },
+  {
+    "id": "u09-1087-abnormal",
+    "term": "abnormal",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/æbˈnɔːml/",
+    "ipaUs": "/æbˈnɔːrml/",
+    "meaning": "反常的",
+    "textbookFocus": "表示偏离正常标准的“反常的、异常的”，常修饰天气、数据、行为或机械状况，带一定负面或警示意味。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 1",
+        "bookPage": 232,
+        "orderInSection": 1,
+        "meaningBook": "反常的",
+        "posBook": "adj.",
+        "ipaBook": "/æbˈnɔːməl/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "abnormal weather conditions",
+        "zh": "反常的天气状况"
+      },
+      {
+        "en": "detect abnormal engine noise",
+        "zh": "检测到异常的发动机噪音"
+      }
+    ],
+    "memory": {
+      "roots": "ab-（偏离，离开）+ normal（正常的）→ 偏离正常状态 → 反常的，异常的",
+      "tip": "前缀 ab- 表示“离开、偏离”（如 absent 缺席），加在 normal 前即“不正常、反常的”。"
+    },
+    "wordForms": [
+      {
+        "form": "abnormally",
+        "pos": "adv.",
+        "meaning": "反常地，异常地"
+      },
+      {
+        "form": "abnormality",
+        "pos": "n.",
+        "meaning": "异常，反常现象"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "unusual",
+        "pos": "adj.",
+        "meaning": "不寻常的，罕见的",
+        "diff": "unusual 偏中性，仅表示少见或特别；abnormal 多指偏离健康、安全或常规标准，常暗含存在故障或问题。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Mechanics delayed the takeoff immediately after instruments recorded an abnormal drop in cabin pressure.",
+        "zh": "在仪表记录到客舱气压出现异常下降后，机械师立即推迟了起飞。",
+        "blankTarget": "abnormal"
+      }
+    ]
+  },
+  {
+    "id": "u09-1088-aisle",
+    "term": "aisle",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/aɪl/",
+    "ipaUs": "/aɪl/",
+    "meaning": "（座位间的）过道，通道",
+    "textbookFocus": "旅行与日常高频词，指飞机、火车、影院、超市货架间或教堂中的“过道、通道”，高频搭配 aisle seat（靠过道座位）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 1",
+        "bookPage": 232,
+        "orderInSection": 2,
+        "meaningBook": "（座位间的）过道，通道",
+        "posBook": "n.",
+        "ipaBook": "/aɪl/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "an aisle seat",
+        "zh": "靠过道的座位"
+      },
+      {
+        "en": "keep the aisle clear",
+        "zh": "保持过道畅通"
+      }
+    ],
+    "memory": {
+      "tip": "注意拼写中的字母 s 不发音，读作 /aɪl/，与 isle（小岛）同音；坐飞机选座必问：Window or aisle?（靠窗还是靠过道？）"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "isle",
+        "pos": "n.",
+        "meaning": "岛，小岛",
+        "diff": "读音完全相同（/aɪl/），但 aisle 多一个开头的 a，表示“过道、走道”；isle 表示“岛屿”（如 the British Isles）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "I prefer an aisle seat on long-haul flights so I can stretch my legs without disturbing my neighbors.",
+        "zh": "我在长途航班上更喜欢靠过道的座位，这样就可以伸展双腿而不打扰邻座。",
+        "blankTarget": "aisle"
+      }
+    ]
+  },
+  {
+    "id": "u09-1089-arrange",
+    "term": "arrange",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/əˈreɪndʒ/",
+    "ipaUs": "/əˈreɪndʒ/",
+    "meaning": "筹备；安排",
+    "textbookFocus": "意为“安排、筹备”（arrange a trip/meeting、arrange to do sth.），也可指将物品“整理、排列”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 1",
+        "bookPage": 232,
+        "orderInSection": 3,
+        "meaningBook": "筹备；安排",
+        "posBook": "v.",
+        "ipaBook": "/əˈreɪndʒ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "arrange airport transportation",
+        "zh": "安排机场接送交通"
+      },
+      {
+        "en": "arrange for a shuttle bus",
+        "zh": "安排一辆摆渡车"
+      }
+    ],
+    "memory": {
+      "roots": "ar-（= ad-，向）+ range（排列，范围）→ 把事情排好顺序 → 安排，筹备",
+      "tip": "注意常见用法：arrange to do sth. 和 arrange for sb. to do sth.（不说 arrange sb. to do sth.）。"
+    },
+    "wordForms": [
+      {
+        "form": "arrangement",
+        "pos": "n.",
+        "meaning": "安排，筹备；排列"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "schedule",
+        "pos": "v.",
+        "meaning": "安排时间，列入日程",
+        "diff": "schedule 专门强调把事情定在具体时间点上；arrange 范围更广，指统筹规划人、车、住宿等各方细节。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The travel agency helped arrange a private van to take our group directly from the airport to the hotel.",
+        "zh": "旅行社帮忙安排了一辆专车，将我们一行人直接从机场送到酒店。",
+        "blankTarget": "arrange"
+      }
+    ]
+  },
+  {
+    "id": "u09-1090-assist",
+    "term": "assist",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/əˈsɪst/",
+    "ipaUs": "/əˈsɪst/",
+    "meaning": "帮助",
+    "textbookFocus": "比 help 更正式的动词，意为“协助、帮助”，常用搭配 assist sb. with sth. 或 assist sb. in doing sth.。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 1",
+        "bookPage": 232,
+        "orderInSection": 4,
+        "meaningBook": "帮助",
+        "posBook": "v.",
+        "ipaBook": "/əˈsɪst/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "assist passengers with boarding",
+        "zh": "协助乘客登机"
+      },
+      {
+        "en": "assist in finding lost luggage",
+        "zh": "协助寻找丢失行李"
+      }
+    ],
+    "memory": {
+      "roots": "as-（= ad-，在旁边）+ sist（站立，源自拉丁语 sistere）→ 站在身旁搭把手 → 协助，帮助",
+      "tip": "注意固定搭配：assist sb. with sth. / assist sb. in (doing) sth.，不可接 assist sb. do sth.。"
+    },
+    "wordForms": [
+      {
+        "form": "assistance",
+        "pos": "n.",
+        "meaning": "帮助，援助"
+      },
+      {
+        "form": "assistant",
+        "pos": "n.",
+        "meaning": "助手，助理"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "help",
+        "pos": "v.",
+        "meaning": "帮助",
+        "diff": "help 日常通用，可直接接动词原形（help me carry it）；assist 较正式，常用于职场、客服或专业服务场景，多搭配 with 或 in doing。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Airport staff are always ready to assist travelers with mobility needs during security checks and boarding.",
+        "zh": "机场工作人员随时准备在安检和登机过程中协助行动不便的旅客。",
+        "blankTarget": "assist"
+      }
+    ]
+  },
+  {
+    "id": "u09-1091-atlas",
+    "term": "atlas",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈætləs/",
+    "ipaUs": "/ˈætləs/",
+    "meaning": "地图集，地图册",
+    "textbookFocus": "指装订成册的“地图集、地图册”（如 road atlas 公路地图册、world atlas 世界地图集），复数为 atlases。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 1",
+        "bookPage": 232,
+        "orderInSection": 5,
+        "meaningBook": "地图集，地图册",
+        "posBook": "n.",
+        "ipaBook": "/ˈætləs/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a road atlas",
+        "zh": "公路地图册"
+      },
+      {
+        "en": "consult a world atlas",
+        "zh": "查阅世界地图集"
+      }
+    ],
+    "memory": {
+      "tip": "源自希腊神话中双肩扛起苍穹的泰坦巨人 Atlas，16世纪著名地图集封面印有他的雕像，此后 atlas 就成了“地图集”的代名词。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "map",
+        "pos": "n.",
+        "meaning": "地图",
+        "diff": "map 指单张或单个区域的地图；atlas 指汇集了许多张地图并装订成书的“地图集”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Before GPS navigation became standard, drivers always kept a printed road atlas in the glove box.",
+        "zh": "在GPS导航普及之前，司机总会在手套箱里放一本纸质公路地图册。",
+        "blankTarget": "atlas"
+      }
+    ]
+  },
+  {
+    "id": "u09-1092-automatically",
+    "term": "automatically",
+    "category": "word",
+    "pos": "adv.",
+    "ipaUk": "/ˌɔːtəˈmætɪkli/",
+    "ipaUs": "/ˌɔːtəˈmætɪkli/",
+    "meaning": "自动地",
+    "textbookFocus": "副词，意为“自动地”（无须人工干预）或“自然而然地、下意识地”，常用于系统预订、扣款和设备运作语境。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 1",
+        "bookPage": 232,
+        "orderInSection": 6,
+        "meaningBook": "自动地",
+        "posBook": "adv.",
+        "ipaBook": "/ˌɔːtəˈmætɪkəlɪ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "automatically update flight info",
+        "zh": "自动更新航班信息"
+      },
+      {
+        "en": "rebook passengers automatically",
+        "zh": "自动为乘客改签"
+      }
+    ],
+    "memory": {
+      "roots": "auto-（自己，自动）+ mat（动）+ -ic + -ally → 自己运行地 → 自动地",
+      "tip": "形容词 automatic 以 -ic 结尾，变副词时加 -ally（不是直接加 -ly），写作和拼写题常考。"
+    },
+    "wordForms": [
+      {
+        "form": "automatic",
+        "pos": "adj.",
+        "meaning": "自动的；无意识的"
+      },
+      {
+        "form": "automate",
+        "pos": "v.",
+        "meaning": "使自动化"
+      },
+      {
+        "form": "automation",
+        "pos": "n.",
+        "meaning": "自动化"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "mechanically",
+        "pos": "adv.",
+        "meaning": "机械地，呆板地",
+        "diff": "automatically 强调无需人工操作自动执行或顺理成章发生；mechanically 侧重依靠机械装置或人做事缺乏思考、生硬呆板。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Once your payment is confirmed, the reservation system automatically sends an electronic ticket to your inbox.",
+        "zh": "一旦付款确认，预订系统会自动向您的收件箱发送电子客票。",
+        "blankTarget": "automatically"
+      }
+    ]
+  },
+  {
+    "id": "u09-1093-boast",
+    "term": "boast",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/bəʊst/",
+    "ipaUs": "/boʊst/",
+    "meaning": "扬言",
+    "textbookFocus": "既可指人“吹嘘、扬言、自夸”（boast about/of sth.），也常用于旅游与新闻写作中表示某地或机构“自豪地拥有（优势、设施等）”（及物，主语常为城市、酒店、列车等）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 1",
+        "bookPage": 232,
+        "orderInSection": 7,
+        "meaningBook": "扬言",
+        "posBook": "v.",
+        "ipaBook": "/bəʊst/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "boast the fastest rail network",
+        "zh": "拥有最快的铁路网"
+      },
+      {
+        "en": "boast about one's achievements",
+        "zh": "吹嘘自己的成就"
+      }
+    ],
+    "memory": {
+      "tip": "一词两面：主语是“人”时常带贬义“吹嘘、扬言”；主语是“城市/产品/航司”时是褒义或客观的“以拥有……为傲”。"
+    },
+    "wordForms": [
+      {
+        "form": "boastful",
+        "pos": "adj.",
+        "meaning": "自夸的，爱吹嘘的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "brag",
+        "pos": "v.",
+        "meaning": "吹牛，炫耀",
+        "diff": "brag 较口语且几乎总是贬义“吹牛”；boast 既可指自夸，也可在正式介绍中表示“拥有令人自豪的特色/纪录”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The newly opened international airport terminal boasts sleek architecture and automated baggage handling.",
+        "zh": "新启用的国际机场航站楼拥有时尚的建筑设计和自动化行李处理系统。",
+        "blankTarget": "boasts"
+      }
+    ]
+  },
+  {
+    "id": "u09-1094-bullet",
+    "term": "bullet",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈbʊlɪt/",
+    "ipaUs": "/ˈbʊlɪt/",
+    "meaning": "子弹",
+    "textbookFocus": "本义为“子弹”，在交通单元中高频出现于复合词 bullet train（高速列车、子弹头列车）；排版中也可指“项目符号”（bullet point）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 1",
+        "bookPage": 232,
+        "orderInSection": 8,
+        "meaningBook": "子弹",
+        "posBook": "n.",
+        "ipaBook": "/ˈbʊlɪt/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a bullet train",
+        "zh": "高速列车，子弹头列车"
+      },
+      {
+        "en": "bullet points",
+        "zh": "要点，项目符号"
+      }
+    ],
+    "memory": {
+      "tip": "记住短元音 /ʊ/（同 full、pull），本单元重点关注 bullet train（高铁/动车）。"
+    },
+    "wordForms": [
+      {
+        "form": "bulletproof",
+        "pos": "adj.",
+        "meaning": "防弹的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "bulletin",
+        "pos": "n.",
+        "meaning": "简报，新闻快报，公告",
+        "diff": "同源自法语 boule（圆球/印章），但 bullet 是“子弹/项目符号”，bulletin 是“新闻简报、公告”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Taking the bullet train between the two cities is now faster door-to-door than flying.",
+        "zh": "现在在这两座城市之间乘坐高铁，门到门的时间比坐飞机还快。",
+        "blankTarget": "bullet"
+      }
+    ]
+  },
+  {
+    "id": "u09-1095-claim",
+    "term": "claim",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/kleɪm/",
+    "ipaUs": "/kleɪm/",
+    "meaning": "要求",
+    "textbookFocus": "本单元作名词指“要求、索赔”（如 file a claim、insurance claim），也常用于机场标识 baggage claim（行李提取处）；亦可指“主张、声称”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 1",
+        "bookPage": 232,
+        "orderInSection": 10,
+        "meaningBook": "要求",
+        "posBook": "n.",
+        "ipaBook": "/kleɪm/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "baggage claim",
+        "zh": "行李提取处"
+      },
+      {
+        "en": "submit an insurance claim",
+        "zh": "提交保险索赔要求"
+      }
+    ],
+    "memory": {
+      "roots": "源自拉丁语 clamare（大喊，宣称）→ 公开提出权利或要求 → 要求，索赔，声称",
+      "tip": "在机场看到 Baggage Claim 不要直译成“行李要求”，而是“认领行李的地方（行李提取处）”。"
+    },
+    "wordForms": [
+      {
+        "form": "claim",
+        "pos": "v.",
+        "meaning": "声称；认领；索赔"
+      },
+      {
+        "form": "claimant",
+        "pos": "n.",
+        "meaning": "索赔人，申请者"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "demand",
+        "pos": "n.",
+        "meaning": "强烈要求；需求",
+        "diff": "claim 侧重基于权利、损失或保险条款提出的“索赔/认领/主张”；demand 语气更强硬，指坚决要求或市场需求。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Travelers whose suitcases go missing should submit a written claim before leaving the airport.",
+        "zh": "行李箱丢失的旅客应在离开机场前提交书面索赔要求。",
+        "blankTarget": "claim"
+      }
+    ]
+  },
+  {
+    "id": "u09-1096-consistent",
+    "term": "consistent",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/kənˈsɪstənt/",
+    "ipaUs": "/kənˈsɪstənt/",
+    "meaning": "持续的",
+    "textbookFocus": "既可指服务、表现“一贯的、持续稳定的”，也可指说法、数据“前后一致的”（常搭配介词 with：be consistent with）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 1",
+        "bookPage": 232,
+        "orderInSection": 11,
+        "meaningBook": "持续的",
+        "posBook": "adj.",
+        "ipaBook": "/kənˈsɪstənt/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "consistent service quality",
+        "zh": "持续稳定的服务质量"
+      },
+      {
+        "en": "be consistent with safety standards",
+        "zh": "符合安全标准"
+      }
+    ],
+    "memory": {
+      "roots": "con-（共同）+ sist（站立）+ -ent → 始终稳稳站在一起、不矛盾 → 持续的，一致的",
+      "tip": "记住两种语境义：修饰“表现/质量/努力”译作“一贯的、持续稳定的”；搭配 with 译作“与……一致”。"
+    },
+    "wordForms": [
+      {
+        "form": "consistently",
+        "pos": "adv.",
+        "meaning": "一贯地，持续地"
+      },
+      {
+        "form": "consistency",
+        "pos": "n.",
+        "meaning": "一致性；连贯性"
+      },
+      {
+        "form": "inconsistent",
+        "pos": "adj.",
+        "meaning": "不一致的，反复无常的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "constant",
+        "pos": "adj.",
+        "meaning": "不断的，恒定的",
+        "diff": "constant 侧重时间上“连续不断、始终不变”；consistent 侧重品质或标准上“稳定不波动、前后一致”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Passengers value airlines that maintain consistent punctuality across both peak and off-peak seasons.",
+        "zh": "乘客看重那些无论旺季还是淡季都能保持持续准点率的航空公司。",
+        "blankTarget": "consistent"
+      }
+    ]
+  },
+  {
+    "id": "u09-1097-debut",
+    "term": "debut",
+    "category": "word",
+    "pos": "n./v.",
+    "ipaUk": "/ˈdeɪbjuː/",
+    "ipaUs": "/deɪˈbjuː/",
+    "meaning": "初次露面，首秀",
+    "textbookFocus": "法语借词，作名词指新车型、新航线或艺人的“首次亮相、首秀”（make one's debut），作动词指“初次登场”。注意末尾字母 t 不发音。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 1",
+        "bookPage": 232,
+        "orderInSection": 12,
+        "meaningBook": "初次露面，首秀",
+        "posBook": "n./v.",
+        "ipaBook": "/ˈdebju/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "make its commercial debut",
+        "zh": "完成商业首秀"
+      },
+      {
+        "en": "a debut flight",
+        "zh": "首航"
+      }
+    ],
+    "memory": {
+      "tip": "法语词，词尾 t 静音！英音重音在第一音节 /ˈdeɪbjuː/，美音重音常在第二音节 /deɪˈbjuː/，最常见搭配 make one's/its debut。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "launch",
+        "pos": "n./v.",
+        "meaning": "发射；推出，投放市场",
+        "diff": "launch 侧重公司主动把新产品或航线“推向市场/启动”；debut 侧重人或新事物本身面向公众的“首次登台亮相”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The next-generation electric airliner is scheduled to make its commercial debut on regional routes next spring.",
+        "zh": "新一代电动客机计划于明年春季在支线航线上完成商业首秀。",
+        "blankTarget": "debut"
+      }
+    ]
+  },
+  {
+    "id": "u09-1098-delta",
+    "term": "delta",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈdeltə/",
+    "ipaUs": "/ˈdeltə/",
+    "meaning": "（河口的）三角洲",
+    "textbookFocus": "地理名词，指河流泥沙冲积形成的“（河口）三角洲”（如 the Yangtze River Delta 长江三角洲）；也指希腊字母 Δ（常表变化量）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 1",
+        "bookPage": 232,
+        "orderInSection": 13,
+        "meaningBook": "（河口的）三角洲",
+        "posBook": "n.",
+        "ipaBook": "/ˈdeltə/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a river delta",
+        "zh": "河口三角洲"
+      },
+      {
+        "en": "the Pearl River Delta",
+        "zh": "珠江三角洲"
+      }
+    ],
+    "memory": {
+      "tip": "希腊字母大写 Δ（delta）呈三角形，古希腊人看到尼罗河入海口冲积成的三角形平原，便直接用 delta 命名“三角洲”。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "estuary",
+        "pos": "n.",
+        "meaning": "河口湾，入海口",
+        "diff": "delta 指河流泥沙淤积形成的扇形/三角形陆地（三角洲）；estuary 指淡水与海水交汇的喇叭形河口水域。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "A dense network of high-speed railways and bridges now connects major ports across the river delta.",
+        "zh": "如今，密集的高铁和桥梁网络将该河口三角洲的各大港口连接了起来。",
+        "blankTarget": "delta"
+      }
+    ]
+  },
+  {
+    "id": "u09-1099-departure",
+    "term": "departure",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/dɪˈpɑːtʃə(r)/",
+    "ipaUs": "/dɪˈpɑːrtʃər/",
+    "meaning": "分离，离开",
+    "textbookFocus": "交通出行核心词，指航班、列车的“出发、起飞、离站”（如 departure time/gate/lounge），与 arrival（抵达）相对。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 1",
+        "bookPage": 232,
+        "orderInSection": 14,
+        "meaningBook": "分离，离开",
+        "posBook": "n.",
+        "ipaBook": "/dɪˈpɑːtʃə/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "departure lounge",
+        "zh": "候机室，出发大厅"
+      },
+      {
+        "en": "scheduled departure time",
+        "zh": "计划起飞/发车时间"
+      }
+    ],
+    "memory": {
+      "roots": "de-（离开）+ part（分开，部分）+ -ure（名词后缀）→ 分开离去 → 离开，启程",
+      "tip": "机场大屏上永远成对出现两个词：Departures（出发/出港）和 Arrivals（抵达/进港）。"
+    },
+    "wordForms": [
+      {
+        "form": "depart",
+        "pos": "v.",
+        "meaning": "离开，出发，起程"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "arrival",
+        "pos": "n.",
+        "meaning": "到达，抵达",
+        "diff": "反义词配对：departure 表示“出发、离港”，arrival 表示“到达、进港”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Passengers should double-check the departure board frequently because gate assignments can change at short notice.",
+        "zh": "乘客应经常核对出发信息屏，因为登机口分配可能会在短时间内变动。",
+        "blankTarget": "departure"
+      }
+    ]
+  },
+  {
+    "id": "u09-1100-limousine",
+    "term": "limousine",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˌlɪməˈziːn/",
+    "ipaUs": "/ˈlɪməziːn/",
+    "meaning": "豪华轿车",
+    "textbookFocus": "指配专职司机的“豪华加长轿车”，在北美机场也常指往返机场与市区的“高级机场接送专车”（airport limousine），口语常简称为 limo。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 1",
+        "bookPage": 232,
+        "orderInSection": 15,
+        "meaningBook": "豪华轿车",
+        "posBook": "n.",
+        "ipaBook": "/ˌlɪməˈziːn/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "an airport limousine",
+        "zh": "机场豪华接送车"
+      },
+      {
+        "en": "hire a stretch limousine",
+        "zh": "租一辆加长豪华轿车"
+      }
+    ],
+    "memory": {
+      "tip": "源自法国 Limousin（利穆赞）地区牧民穿的带兜帽斗篷，早期带独立驾驶顶棚的豪华轿车因形似而得名；口语简称 limo。"
+    },
+    "wordForms": [
+      {
+        "form": "limo",
+        "pos": "n.",
+        "meaning": "豪华轿车（非正式简称）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "sedan",
+        "pos": "n.",
+        "meaning": "普通三厢轿车",
+        "diff": "sedan 指日常家用四门轿车；limousine 指空间宽大、常由专职司机驾驶的豪华轿车或加长礼宾车。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The hotel offered a complimentary limousine service to pick up VIP guests from the international terminal.",
+        "zh": "该酒店提供免费的豪华轿车接送服务，负责从国际航站楼接载贵宾。",
+        "blankTarget": "limousine"
+      }
+    ]
+  },
+  {
+    "id": "u09-1101-online",
+    "term": "online",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˌɒnˈlaɪn/",
+    "ipaUs": "/ˌɑːnˈlaɪn/",
+    "meaning": "联机的；在线的",
+    "textbookFocus": "作形容词指“在线的、联机的、网上的”（online booking/check-in），也可作副词（book tickets online）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 1",
+        "bookPage": 232,
+        "orderInSection": 17,
+        "meaningBook": "联机的；在线的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈɔːnˌlaɪn/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "online booking system",
+        "zh": "在线预订系统"
+      },
+      {
+        "en": "online check-in",
+        "zh": "网上值机"
+      }
+    ],
+    "memory": {
+      "tip": "on（在……上）+ line（网络线路）= 连在线路上 → 在线的，反义词 offline（离线的）。"
+    },
+    "wordForms": [
+      {
+        "form": "online",
+        "pos": "adv.",
+        "meaning": "在网上，在线地"
+      },
+      {
+        "form": "offline",
+        "pos": "adj./adv.",
+        "meaning": "离线的，线下的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "virtual",
+        "pos": "adj.",
+        "meaning": "虚拟的",
+        "diff": "online 强调通过互联网连接进行（如 online shopping）；virtual 强调非实体、由计算机模拟生成的（如 virtual reality）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Most travelers now complete online check-in twenty-four hours in advance to choose better seats.",
+        "zh": "如今大多数旅客都会提前24小时完成网上值机，以便挑选更好的座位。",
+        "blankTarget": "online"
+      }
+    ]
+  },
+  {
+    "id": "u09-1102-overbook",
+    "term": "overbook",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ˌəʊvəˈbʊk/",
+    "ipaUs": "/ˌoʊvərˈbʊk/",
+    "meaning": "使（航班，旅馆等）订位超员",
+    "textbookFocus": "航空、酒店与旅游业高频动词，意为“超额预订、使订位超员”，常用于被动语态（The flight is overbooked）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 1",
+        "bookPage": 232,
+        "orderInSection": 19,
+        "meaningBook": "使（航班，旅馆等）订位超员",
+        "posBook": "v.",
+        "ipaBook": "/əʊvəˈbʊk/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "an overbooked flight",
+        "zh": "超售/订位超员的航班"
+      },
+      {
+        "en": "overbook hotel rooms",
+        "zh": "超额接受酒店客房预订"
+      }
+    ],
+    "memory": {
+      "roots": "over-（超过）+ book（预订）→ 接受的预订超过容量 → 超额预订",
+      "tip": "book 作动词是“预订（机票、房间）”，加上 over- 就是“订超了”，与本单元的 oversell 互为近义词。"
+    },
+    "wordForms": [
+      {
+        "form": "overbooking",
+        "pos": "n.",
+        "meaning": "超额预订，机票超售"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "oversell",
+        "pos": "v.",
+        "meaning": "超售，卖得过多",
+        "diff": "在航空业两者常互换，但 overbook 更广泛用于酒店、餐厅、航班等“预订超员”；oversell 还可指“过度推销/吹捧”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Because the holiday resort had accidentally overbooked its suites, our family was upgraded to a villa at no extra cost.",
+        "zh": "由于这家度假村不小心超额预订了套房，我们一家免费升级到了别墅。",
+        "blankTarget": "overbooked"
+      }
+    ]
+  },
+  {
+    "id": "u09-1103-rental",
+    "term": "rental",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈrentl/",
+    "ipaUs": "/ˈrentl/",
+    "meaning": "租赁",
+    "textbookFocus": "作名词指“租赁行为、租金”或“租来的车/房”（如 car rental 租车服务），也可直接作定语（a rental car 租来的车）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 1",
+        "bookPage": 232,
+        "orderInSection": 20,
+        "meaningBook": "租赁",
+        "posBook": "n.",
+        "ipaBook": "/ˈrentl/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a car rental agency",
+        "zh": "汽车租赁公司"
+      },
+      {
+        "en": "return a rental car",
+        "zh": "归还租赁汽车"
+      }
+    ],
+    "memory": {
+      "tip": "动词/名词 rent（租、租金）加名词/形容词后缀 -al 构成；机场常见标志 Car Rental（租车处）。"
+    },
+    "wordForms": [
+      {
+        "form": "rent",
+        "pos": "v./n.",
+        "meaning": "租用，出租；租金"
+      },
+      {
+        "form": "renter",
+        "pos": "n.",
+        "meaning": "承租人，租客"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "lease",
+        "pos": "n./v.",
+        "meaning": "（长期）租约，租赁",
+        "diff": "rental 常指短期租车、租房或租赁服务；lease 偏正式法律用语，通常指签有长期合同的房屋、设备或车辆租赁。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Before driving the car off the rental lot, inspect the body carefully and photograph any existing scratches.",
+        "zh": "把车开出租车场前，要仔细检查车身，并拍下任何原有的划痕。",
+        "blankTarget": "rental"
+      }
+    ]
+  },
+  {
+    "id": "u09-1104-reservation",
+    "term": "reservation",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˌrezəˈveɪʃn/",
+    "ipaUs": "/ˌrezərˈveɪʃn/",
+    "meaning": "保留的座位、住处等；（座位、住处等的）预定",
+    "textbookFocus": "旅行核心词，指酒店、餐厅、机票的“预订、保留座位”（make/confirm/cancel a reservation）；作抽象名词还可指“保留意见、顾虑”（have reservations about）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 1",
+        "bookPage": 232,
+        "orderInSection": 21,
+        "meaningBook": "保留的座位、住处等；（座位、住处等的）预定",
+        "posBook": "n.",
+        "ipaBook": "/ˌrezəˈveɪʃən/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "confirm a flight reservation",
+        "zh": "确认航班预订"
+      },
+      {
+        "en": "cancel a hotel reservation",
+        "zh": "取消酒店预订"
+      }
+    ],
+    "memory": {
+      "roots": "re-（向后，保留）+ serv（保存，守卫，源自拉丁语 servare）+ -ation → 提前保留下来 → 预订",
+      "tip": "记住动词 reserve（预订、保留），再记它的“一词两义”：订座预订（make a reservation）与心里存疑（have reservations）。"
+    },
+    "wordForms": [
+      {
+        "form": "reserve",
+        "pos": "v./n.",
+        "meaning": "预订；保留；储备"
+      },
+      {
+        "form": "reserved",
+        "pos": "adj.",
+        "meaning": "已预订的；矜持寡言的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "booking",
+        "pos": "n.",
+        "meaning": "预订，订票",
+        "diff": "两者在“预订”义上可互换：英式英语极常用 booking，美式英语在酒店、餐馆、机票场景中更偏爱 reservation。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Please provide your passport and booking reference number so we can locate your reservation.",
+        "zh": "请出示您的护照和预订参考号，以便我们查找您的预订记录。",
+        "blankTarget": "reservation"
+      }
+    ]
+  },
+  {
+    "id": "u09-1105-safari",
+    "term": "safari",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/səˈfɑːri/",
+    "ipaUs": "/səˈfɑːri/",
+    "meaning": "游猎；陆路旅行（尤指在东非或中非）",
+    "textbookFocus": "旅游文化词，特指前往非洲（尤其是东非、南非）观赏野生动物的“野生动物园游览/陆路探险旅行”，常用搭配 go on (a) safari。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 1",
+        "bookPage": 232,
+        "orderInSection": 23,
+        "meaningBook": "游猎；陆路旅行（尤指在东非或中非）",
+        "posBook": "n.",
+        "ipaBook": "/səˈfɑːrɪ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "go on a wildlife safari",
+        "zh": "去参加野生动物观赏之旅"
+      },
+      {
+        "en": "a safari park",
+        "zh": "野生动物园"
+      }
+    ],
+    "memory": {
+      "tip": "源自斯瓦希里语 safari（旅行，追根来自阿拉伯语 safar“旅程”）；联想苹果浏览器的名字 Safari（象征探索之旅）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "expedition",
+        "pos": "n.",
+        "meaning": "探险，远征，科学考察",
+        "diff": "expedition 泛指有明确目标的科考、登山或极地远征；safari 专指观赏（历史上亦含狩猎）非洲野生动物的旅行。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "During their summer safari in Kenya, the students photographed elephants and giraffes across the savanna.",
+        "zh": "在肯尼亚的暑期游猎旅行中，学生们在稀树草原上拍摄了大象和长颈鹿。",
+        "blankTarget": "safari"
+      }
+    ]
+  },
+  {
+    "id": "u09-1106-seasick",
+    "term": "seasick",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈsiːsɪk/",
+    "ipaUs": "/ˈsiːsɪk/",
+    "meaning": "晕船的",
+    "textbookFocus": "指乘船时因颠簸而感到恶心的“晕船的”，常与系动词 get/feel 搭配（get/feel seasick）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 1",
+        "bookPage": 232,
+        "orderInSection": 24,
+        "meaningBook": "晕船的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈsiːsɪk/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "feel seasick on the ferry",
+        "zh": "在渡轮上感到晕船"
+      },
+      {
+        "en": "seasick tablets",
+        "zh": "晕船药"
+      }
+    ],
+    "memory": {
+      "tip": "sea（海）+ sick（恶心不适的）= 晕船的；同理可记一组旅行词：carsick（晕车）、airsick（晕机）、homesick（想家）。"
+    },
+    "wordForms": [
+      {
+        "form": "seasickness",
+        "pos": "n.",
+        "meaning": "晕船"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "airsick",
+        "pos": "adj.",
+        "meaning": "晕机的",
+        "diff": "seasick 专指乘船晕船；airsick 指坐飞机晕机；motion sickness 则泛指一切“晕动症”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Even experienced sailors can feel seasick when a ferry crosses rough waters during a storm.",
+        "zh": "当渡轮在暴风雨中穿过汹涌的海面时，连经验丰富的水手都可能感到晕船。",
+        "blankTarget": "seasick"
+      }
+    ]
+  },
+  {
+    "id": "u09-1107-sophisticated",
+    "term": "sophisticated",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/səˈfɪstɪkeɪtɪd/",
+    "ipaUs": "/səˈfɪstɪkeɪtɪd/",
+    "meaning": "复杂的",
+    "textbookFocus": "修饰系统、仪器或技术时意为“精密复杂的、尖端的”（褒义）；修饰人、品味或艺术时意为“世故的、高雅老练的”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 1",
+        "bookPage": 232,
+        "orderInSection": 25,
+        "meaningBook": "复杂的",
+        "posBook": "adj.",
+        "ipaBook": "/səˈfɪstɪkeɪtɪd/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a sophisticated navigation system",
+        "zh": "精密复杂的导航系统"
+      },
+      {
+        "en": "sophisticated software",
+        "zh": "先进的精密软件"
+      }
+    ],
+    "memory": {
+      "roots": "源自希腊语 sophos（智慧，与 philosophy“哲学”同源）→ 凝结高深智慧的 → 精密复杂的，高雅老练的",
+      "tip": "记住它修饰科技/系统时强调“高端精密”（褒义），不像 complicated 那样带有“繁琐难懂”的负面感。"
+    },
+    "wordForms": [
+      {
+        "form": "sophistication",
+        "pos": "n.",
+        "meaning": "精密程度；老练，高雅"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "complicated",
+        "pos": "adj.",
+        "meaning": "复杂的，难懂的",
+        "diff": "complicated 偏指结构繁杂、让人头疼难理解；sophisticated 强调设计精妙、技术先进或品味高雅。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Modern aircraft rely on sophisticated autopilot systems to maintain fuel efficiency and flight stability.",
+        "zh": "现代飞机依赖精密复杂的自动驾驶系统来维持燃油效率和飞行稳定性。",
+        "blankTarget": "sophisticated"
+      }
+    ]
+  },
+  {
+    "id": "u09-1108-trunk",
+    "term": "trunk",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/trʌŋk/",
+    "ipaUs": "/trʌŋk/",
+    "meaning": "（汽车后部的）后备箱",
+    "textbookFocus": "美式英语高频词，指汽车后部的“后备箱”（英式称 boot）；另外还常指“树干”、“大衣箱”和“象鼻”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 1",
+        "bookPage": 232,
+        "orderInSection": 27,
+        "meaningBook": "（汽车后部的）后备箱",
+        "posBook": "n.",
+        "ipaBook": "/trʌŋk/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "pop open the trunk",
+        "zh": "打开汽车后备箱"
+      },
+      {
+        "en": "pack suitcases into the trunk",
+        "zh": "把行李箱装进后备箱"
+      }
+    ],
+    "memory": {
+      "tip": "一词多义联系记忆：大树干（trunk）→ 古时用木头做的旅行大箱（trunk）→ 挂在汽车尾部的行李箱，即今天的“后备箱”（美式 trunk / 英式 boot）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "boot",
+        "pos": "n.",
+        "meaning": "（英式）汽车后备箱；靴子",
+        "diff": "表示汽车后备箱时，美式英语用 trunk，英式英语用 boot。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The taxi driver helped us lift three heavy suitcases into the trunk before heading to the airport.",
+        "zh": "在开往机场之前，出租车司机帮我们把三个沉重的行李箱搬进了后备箱。",
+        "blankTarget": "trunk"
+      }
+    ]
+  },
+  {
+    "id": "u09-1109-by-the-way",
+    "term": "by the way",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "顺便说（问）一下",
+    "textbookFocus": "日常对话高频插入语，用于自然转换话题或补充刚想到的信息，意为“顺便说/问一下”（聊天中常缩写为 BTW）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 1",
+        "bookPage": 232,
+        "orderInSection": 29,
+        "meaningBook": "顺便说（问）一下",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "by the way, did you book the hotel?",
+        "zh": "顺便问一下，你订酒店了吗？"
+      },
+      {
+        "en": "mention something by the way",
+        "zh": "顺带提起某事"
+      }
+    ],
+    "memory": {
+      "tip": "顺着说话的路（way）顺带提一句 → 顺便说一下；注意通常用逗号与主句隔开。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "in the way",
+        "meaning": "挡道，妨碍",
+        "diff": "介词不同含义全变：by the way 是“顺便提一下”；in the way 是“挡路、碍事”；on the way 是“在路上”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "By the way, remember to download your digital boarding pass before we leave for the station.",
+        "zh": "顺便提醒一下，我们动身去车站前记得下载你的电子登机牌。",
+        "blankTarget": "By the way"
+      }
+    ]
+  },
+  {
+    "id": "u09-1110-by-mistake",
+    "term": "by mistake",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "错误地",
+    "textbookFocus": "介词短语作状语，意为“错误地、不小心、弄错地”，通常置于句尾，相当于 accidentally 或 by accident。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 1",
+        "bookPage": 232,
+        "orderInSection": 30,
+        "meaningBook": "错误地",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "take someone else's bag by mistake",
+        "zh": "错拿了别人的包"
+      },
+      {
+        "en": "book the wrong date by mistake",
+        "zh": "不小心订错了日期"
+      }
+    ],
+    "memory": {
+      "tip": "牢记固定结构中 mistake 前没有冠词 a，直接说 by mistake（对比：make a mistake 犯错）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "by accident",
+        "meaning": "偶然地，意外地",
+        "diff": "两者常可互换，但 by mistake 侧重“判断或操作失误（搞错了）”；by accident 侧重“纯属巧合、无意碰到”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "At the baggage carousel, another traveler picked up my black suitcase by mistake because ours looked identical.",
+        "zh": "在行李转盘处，另一位旅客不小心拿错了我的黑色行李箱，因为我们的箱子看起来一模一样。",
+        "blankTarget": "by mistake"
+      }
+    ]
+  },
+  {
+    "id": "u09-1111-express-train-bus",
+    "term": "express train/bus",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "特快火车/汽车",
+    "textbookFocus": "交通出行常用搭配，express 作定语表示“特快的、直达的、停站极少的”，因此 express train/bus 即“特快列车/特快巴士”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 1",
+        "bookPage": 232,
+        "orderInSection": 31,
+        "meaningBook": "特快火车/汽车",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "an airport express train",
+        "zh": "机场快线列车"
+      },
+      {
+        "en": "catch the express bus downtown",
+        "zh": "赶乘开往市中心的特快巴士"
+      }
+    ],
+    "memory": {
+      "tip": "express 除了作动词“表达”，作形容词和名词就是“特快、快递”（如 FedEx 联邦快递、airport express 机场快轨）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "local train",
+        "meaning": "普通慢车（站站停列车）",
+        "diff": "express train/bus 仅停靠大站或直达终点、速度快；local train/bus 沿途站站停靠。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Taking the airport express train cuts the trip to the city center down to just twenty minutes.",
+        "zh": "乘坐机场特快列车能把前往市中心的行程缩短到短短二十分钟。",
+        "blankTarget": "express train"
+      }
+    ]
+  },
+  {
+    "id": "u09-1112-make-a-reservation",
+    "term": "make a reservation",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "预定",
+    "textbookFocus": "最地道的“预订（机票、酒店、餐位）”固定动宾短语，注意搭配动词用 make（不可直译为 book a reservation）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 1",
+        "bookPage": 232,
+        "orderInSection": 33,
+        "meaningBook": "预定",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "make a reservation in advance",
+        "zh": "提前预订"
+      },
+      {
+        "en": "make a reservation for two",
+        "zh": "预订两个人的位子"
+      }
+    ],
+    "memory": {
+      "tip": "记住动词固定搭配 make：make a reservation（预订）= book a room/table/flight，切忌混搭成 book a reservation。"
+    },
+    "wordForms": [],
+    "confusables": [],
+    "examples": [
+      {
+        "en": "During the national holiday, it is essential to make a reservation at least a month ahead.",
+        "zh": "国庆假期期间，至少提前一个月进行预订非常有必要。",
+        "blankTarget": "make a reservation"
+      }
+    ]
+  },
+  {
+    "id": "u09-1113-on-time",
+    "term": "on time",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "准时",
+    "textbookFocus": "意为“准时、按时刻表（不早不晚）”，是描述列车、航班和会议守时的核心短语，与 in time（及时）区分。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 1",
+        "bookPage": 232,
+        "orderInSection": 34,
+        "meaningBook": "准时",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "arrive on time",
+        "zh": "准时抵达"
+      },
+      {
+        "en": "on-time performance",
+        "zh": "准点率"
+      }
+    ],
+    "memory": {
+      "tip": "踩在时间点上（on time）= 准时；赶在截止时间里面（in time）= 及时、来得及。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "in time",
+        "meaning": "及时，来得及",
+        "diff": "on time 强调严格按照预定时间表“准点”；in time 强调赶在最后期限或坏事发生之前“来得及”（如 in time to catch the flight）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Despite the light rain, our morning flight departed on time and landed ten minutes ahead of schedule.",
+        "zh": "尽管下着小雨，我们早上的航班仍准时起飞，并比原定时间提前十分钟降落。",
+        "blankTarget": "on time"
+      }
+    ]
+  },
+  {
+    "id": "u09-1114-alliance",
+    "term": "alliance",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/əˈlaɪəns/",
+    "ipaUs": "/əˈlaɪəns/",
+    "meaning": "联盟，联合",
+    "textbookFocus": "指国家、组织或企业间的“联盟、联合”，在航空业特指航空公司联盟（airline alliance，如星空联盟 Star Alliance）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 2",
+        "bookPage": 232,
+        "orderInSection": 35,
+        "meaningBook": "联盟，联合",
+        "posBook": "n.",
+        "ipaBook": "/əˈlaɪəns/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "an airline alliance",
+        "zh": "航空公司联盟"
+      },
+      {
+        "en": "form a strategic alliance",
+        "zh": "结成战略联盟"
+      }
+    ],
+    "memory": {
+      "roots": "al-（= ad-，向）+ li（捆绑，连接，源自拉丁语 ligare）+ -ance → 绑在一起的共同体 → 联盟",
+      "tip": "先记核心词 ally（盟友；结盟），把 y 变 i 加 -ance 即为 alliance（联盟）。"
+    },
+    "wordForms": [
+      {
+        "form": "ally",
+        "pos": "n./v.",
+        "meaning": "盟友，同盟者；结盟"
+      },
+      {
+        "form": "allied",
+        "pos": "adj.",
+        "meaning": "结盟的，联合的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "association",
+        "pos": "n.",
+        "meaning": "协会，社团",
+        "diff": "alliance 强调各方为共同利益、合作共享航线或防务而结成的“同盟”；association 侧重行业或兴趣团体组成的“协会”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Joining a global airline alliance enables frequent flyers to earn and redeem miles across partner carriers.",
+        "zh": "加入全球航空公司联盟后，常旅客可以在合作航司之间通积通兑里程。",
+        "blankTarget": "alliance"
+      }
+    ]
+  },
+  {
+    "id": "u09-1115-assistance",
+    "term": "assistance",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/əˈsɪstəns/",
+    "ipaUs": "/əˈsɪstəns/",
+    "meaning": "帮助",
+    "textbookFocus": "正式不可数名词，意为“帮助、援助”，机场与客服高频句型：offer/provide assistance、be of assistance。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 2",
+        "bookPage": 232,
+        "orderInSection": 36,
+        "meaningBook": "帮助",
+        "posBook": "n.",
+        "ipaBook": "/əˈsɪstəns/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "need special assistance",
+        "zh": "需要特殊协助"
+      },
+      {
+        "en": "offer immediate assistance",
+        "zh": "提供即时帮助"
+      }
+    ],
+    "memory": {
+      "roots": "as-（在旁）+ sist（站立）+ -ance（名词后缀）→ 站在身旁给予支持 → 帮助，援助",
+      "tip": "注意拼写区分：assistance（-ce 结尾，指“帮助”这项行为，不可数）vs. assistant（-t 结尾，指“助手”这个人，可数）。"
+    },
+    "wordForms": [
+      {
+        "form": "assist",
+        "pos": "v.",
+        "meaning": "协助，帮助"
+      },
+      {
+        "form": "assistant",
+        "pos": "n.",
+        "meaning": "助手，助理"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "assistant",
+        "pos": "n.",
+        "meaning": "助手，店员",
+        "diff": "词尾一字母之差：assistance 是抽象名词“帮助、援助”；assistant 是具体指人的名词“助理、助手”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Please press the call button above your seat if you require any assistance from the flight crew.",
+        "zh": "如果您需要机组人员的任何帮助，请按下座位上方的呼叫按钮。",
+        "blankTarget": "assistance"
+      }
+    ]
+  },
+  {
+    "id": "u09-1116-board",
+    "term": "board",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/bɔːd/",
+    "ipaUs": "/bɔːrd/",
+    "meaning": "上（船、火车、飞机等）",
+    "textbookFocus": "本单元重点为动词用法，表示“登（机）、上（船、火车、巴士）”，为及物动词，直接接交通工具（board the plane），也可作不及物动词（Flight 202 is now boarding）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 2",
+        "bookPage": 232,
+        "orderInSection": 37,
+        "meaningBook": "上（船、火车、飞机等）",
+        "posBook": "v.",
+        "ipaBook": "/bɔːd/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "board the aircraft",
+        "zh": "登上飞机"
+      },
+      {
+        "en": "priority boarding",
+        "zh": "优先登机"
+      }
+    ],
+    "memory": {
+      "tip": "由“木板/船舷”引申出“踏上船板/登机”，常见派生搭配 boarding gate（登机口）、boarding pass（登机牌）。"
+    },
+    "wordForms": [
+      {
+        "form": "boarding",
+        "pos": "n.",
+        "meaning": "登机，上船；寄宿"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "get on",
+        "meaning": "上（车、船等）",
+        "diff": "board 更正式，是机场、港口和铁路广播的标准用词；get on 更口语日常（get on the bus）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Passengers traveling with small children were invited to board the plane before general seating began.",
+        "zh": "携带年幼儿童的旅客受邀在普通登机开始前优先登机。",
+        "blankTarget": "board"
+      }
+    ]
+  },
+  {
+    "id": "u09-1117-business-class",
+    "term": "business-class",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈbɪznəs klɑːs/",
+    "ipaUs": "/ˈbɪznəs klæs/",
+    "meaning": "公务舱",
+    "textbookFocus": "航空舱位等级名词，指介于头等舱（first class）与经济舱（economy class）之间的“公务舱、商务舱”，也可加连字符作定语（a business-class ticket）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 2",
+        "bookPage": 232,
+        "orderInSection": 38,
+        "meaningBook": "公务舱",
+        "posBook": "n.",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "upgrade to business-class",
+        "zh": "升舱至公务舱"
+      },
+      {
+        "en": "a business-class lounge",
+        "zh": "公务舱休息室"
+      }
+    ],
+    "memory": {
+      "tip": "航空三大经典舱位对比记：first class（头等舱）> business class（公务舱）> economy class（经济舱）；作定语时常加连字符。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "economy class",
+        "meaning": "经济舱",
+        "diff": "business-class 座椅更宽敞、常可平躺并含贵宾厅服务，票价远高于普通 economy class（经济舱）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Because she flies overseas every month for negotiations, her company books her in business-class for overnight flights.",
+        "zh": "由于她每个月都要飞往海外参加谈判，公司会为她的过夜航班预订公务舱。",
+        "blankTarget": "business-class"
+      }
+    ]
+  },
+  {
+    "id": "u09-1118-depart",
+    "term": "depart",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/dɪˈpɑːt/",
+    "ipaUs": "/dɪˈpɑːrt/",
+    "meaning": "离开",
+    "textbookFocus": "正式动词，指航班、列车或旅客“离开、出发、起程”，常搭配介词 from（从某地出发）或 for（前往某地）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 2",
+        "bookPage": 232,
+        "orderInSection": 39,
+        "meaningBook": "离开",
+        "posBook": "v.",
+        "ipaBook": "/dɪˈpɑːt/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "depart from Gate 14",
+        "zh": "从14号登机口出发"
+      },
+      {
+        "en": "depart for Tokyo",
+        "zh": "启程前往东京"
+      }
+    ],
+    "memory": {
+      "roots": "de-（离开）+ part（分开）→ 分开而去 → 离开，启程",
+      "tip": "记住介词方向：depart from + 起点，depart for + 目的地；其名词形式是本单元的 departure。"
+    },
+    "wordForms": [
+      {
+        "form": "departure",
+        "pos": "n.",
+        "meaning": "出发，离开，起飞"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "leave",
+        "pos": "v.",
+        "meaning": "离开，出发",
+        "diff": "leave 日常通用，直接接起点或 leave for + 目的地；depart 更正式，多用于交通时刻表、航空广播和书面语。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Flight CA981 is scheduled to depart from Terminal 3 promptly at 1:00 p.m.",
+        "zh": "CA981次航班计划于下午1点整准时从3号航站楼起飞。",
+        "blankTarget": "depart"
+      }
+    ]
+  },
+  {
+    "id": "u09-1119-first-class",
+    "term": "first-class",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˌfɜːst ˈklɑːs/",
+    "ipaUs": "/ˌfɜːrst ˈklæs/",
+    "meaning": "头等舱",
+    "textbookFocus": "作名词指飞机、列车或邮轮最高级别的“头等舱”；作形容词也可泛指“一流的、顶级的”（first-class service）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 2",
+        "bookPage": 232,
+        "orderInSection": 40,
+        "meaningBook": "头等舱",
+        "posBook": "n.",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "fly first-class",
+        "zh": "乘头等舱飞行"
+      },
+      {
+        "en": "a first-class cabin",
+        "zh": "头等舱客舱"
+      }
+    ],
+    "memory": {
+      "tip": "first（第一的）+ class（等级、舱位）= 头等舱；引申义即“头等的、一流的”。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "business-class",
+        "pos": "n.",
+        "meaning": "公务舱",
+        "diff": "first-class 是航空公司最高级别的奢华舱位（部分航线配独立包间）；business-class 居于头等舱与经济舱之间。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Travelers who book first-class enjoy private suites, gourmet dining, and dedicated check-in counters.",
+        "zh": "预订头等舱的旅客可享受私密包间、精致餐饮和专属值机柜台。",
+        "blankTarget": "first-class"
+      }
+    ]
+  },
+  {
+    "id": "u09-1120-intermediate",
+    "term": "intermediate",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˌɪntəˈmiːdiət/",
+    "ipaUs": "/ˌɪntərˈmiːdiət/",
+    "meaning": "（时间、空间、程度等）介于（两人或物）之间的，居间的",
+    "textbookFocus": "意为“中间的、居间的、中级的”，在交通语境中常指“中途经停的”（intermediate stops），在学习领域指“中级水平”（intermediate level）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 2",
+        "bookPage": 232,
+        "orderInSection": 41,
+        "meaningBook": "（时间、空间、程度等）介于（两人或物）之间的，居间的",
+        "posBook": "adj.",
+        "ipaBook": "/ˌɪntəˈmiːdjət/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "an intermediate stop",
+        "zh": "中途经停站"
+      },
+      {
+        "en": "at an intermediate level",
+        "zh": "处于中级水平"
+      }
+    ],
+    "memory": {
+      "roots": "inter-（在……之间）+ medi（中间，源自拉丁语 medius）+ -ate → 处在两端之间的 → 居间的，中级的",
+      "tip": "与 medium（中等的）、Mediterranean（地中海）共享词根 medi（中间），位于起点与终点之间就是 intermediate。"
+    },
+    "wordForms": [
+      {
+        "form": "intermediary",
+        "pos": "n./adj.",
+        "meaning": "中间人，调解人；中间的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "immediate",
+        "pos": "adj.",
+        "meaning": "立即的，紧接的",
+        "diff": "拼写很像但词义完全不同：intermediate（inter- 在之间）是“中间的、中级的”；immediate（im- 不 + medi 中间，无间隔）是“即刻的、直接的”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Unlike a direct express service, this regional train makes six intermediate stops before reaching the capital.",
+        "zh": "与直达特快列车不同，这趟区域列车在抵达首都前要中途经停六站。",
+        "blankTarget": "intermediate"
+      }
+    ]
+  },
+  {
+    "id": "u09-1121-nightmare",
+    "term": "nightmare",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈnaɪtmeə(r)/",
+    "ipaUs": "/ˈnaɪtmer/",
+    "meaning": "噩梦",
+    "textbookFocus": "本义为“噩梦”，在日常与新闻中极常用于比喻极其糟糕、令人崩溃的经历（如 a travel/logistical nightmare 出行/调度噩梦）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 2",
+        "bookPage": 232,
+        "orderInSection": 42,
+        "meaningBook": "噩梦",
+        "posBook": "n.",
+        "ipaBook": "/ˈnaɪtmeə/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a travel nightmare",
+        "zh": "一场出行噩梦"
+      },
+      {
+        "en": "turn into a nightmare",
+        "zh": "变成一场噩梦"
+      }
+    ],
+    "memory": {
+      "tip": "night（夜晚）+ mare（源自古英语 mara，指夜间压在人胸口的恶灵，并非母马）→ 噩梦；口语高频用来形容糟透了的旅行或交通拥堵。"
+    },
+    "wordForms": [
+      {
+        "form": "nightmarish",
+        "pos": "adj.",
+        "meaning": "噩梦般的，可怕的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "disaster",
+        "pos": "n.",
+        "meaning": "灾难，彻底失败",
+        "diff": "disaster 强调造成实质性破坏或彻底搞砸的“灾难”；nightmare 侧重给人带来极度煎熬、混乱和心理压力的“噩梦般经历”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Losing both his passport and luggage during a tight layover turned his dream vacation into a complete nightmare.",
+        "zh": "在紧张的中转期间同时弄丢护照和行李，把他的梦想假期变成了一场彻底的噩梦。",
+        "blankTarget": "nightmare"
+      }
+    ]
+  },
+  {
+    "id": "u09-1122-non-stop",
+    "term": "non-stop",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˌnɒnˈstɒp/",
+    "ipaUs": "/ˌnɑːnˈstɑːp/",
+    "meaning": "直达的",
+    "textbookFocus": "航空与交通术语，意为“直飞的、不停站的”（non-stop flight，中途完全不经停）；也可引申为“不停歇的、连续不断的”（亦可拼作 nonstop）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 2",
+        "bookPage": 232,
+        "orderInSection": 43,
+        "meaningBook": "直达的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈnɒnstɒp/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a non-stop flight",
+        "zh": "直飞航班（中途不经停）"
+      },
+      {
+        "en": "fly non-stop to Paris",
+        "zh": "直飞巴黎"
+      }
+    ],
+    "memory": {
+      "roots": "non-（不，无）+ stop（停留）→ 中途不停留 → 直达的，不停歇的",
+      "tip": "航空小知识：non-stop flight 严格指从起点到终点中途不落地；direct flight 虽然航班号不变，但有时中途可能经停。"
+    },
+    "wordForms": [
+      {
+        "form": "non-stop",
+        "pos": "adv.",
+        "meaning": "直达地；不停地"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "direct",
+        "pos": "adj.",
+        "meaning": "直达的，直接的",
+        "diff": "在航空业，non-stop 保证中途绝不经停；direct 仅表示无需换乘航班号，但飞机可能在中途机场经停上下客。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Although a non-stop flight costs slightly more, it saves us four hours of waiting in a transit airport.",
+        "zh": "虽然直飞航班贵了一点，但它能帮我们省去在中转机场等候四小时的时间。",
+        "blankTarget": "non-stop"
+      }
+    ]
+  },
+  {
+    "id": "u09-1123-one-way",
+    "term": "one-way",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˌwʌnˈweɪ/",
+    "ipaUs": "/ˌwʌnˈweɪ/",
+    "meaning": "单行的；单程的",
+    "textbookFocus": "交通与票务双义词：修饰街道指“单行的”（one-way street）；修饰车票、机票指“单程的”（one-way ticket），与 round-trip（往返的）相对。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 44,
+        "meaningBook": "单行的；单程的",
+        "posBook": "adj.",
+        "ipaBook": "/ˌwʌnˈweɪ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a one-way ticket",
+        "zh": "单程票"
+      },
+      {
+        "en": "a one-way street",
+        "zh": "单行道"
+      }
+    ],
+    "memory": {
+      "tip": "one（单一）+ way（方向/路程）= 只去不回的（单程票）或只准单向通行的（单行道）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "round-trip",
+        "pos": "adj.",
+        "meaning": "往返的，来回的",
+        "diff": "买票反义词：one-way 是“单程的”，round-trip（英式常称 return）是“往返的”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Since she was not sure when her research project would finish, she bought a one-way ticket to Zurich.",
+        "zh": "由于不确定研究项目何时结束，她买了一张飞往苏黎世的单程机票。",
+        "blankTarget": "one-way"
+      }
+    ]
+  },
+  {
+    "id": "u09-1124-postpone",
+    "term": "postpone",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/pəˈspəʊn/",
+    "ipaUs": "/poʊˈspoʊn/",
+    "meaning": "推迟，延期",
+    "textbookFocus": "及物动词，意为“推迟、延期”，常搭配介词 until/to 表示推迟到某个时间，后接动词时必须用动名词（postpone doing sth.）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 45,
+        "meaningBook": "推迟，延期",
+        "posBook": "v.",
+        "ipaBook": "/pəʊstˈpəʊn/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "postpone a trip until next month",
+        "zh": "把行程推迟到下个月"
+      },
+      {
+        "en": "postpone departure due to fog",
+        "zh": "因大雾推迟出发"
+      }
+    ],
+    "memory": {
+      "roots": "post-（在……之后）+ pon（放置，源自拉丁语 ponere）→ 放到后面去做 → 推迟，延期",
+      "tip": "注意动词搭配：postpone doing sth.（接 -ing，不接不定式），同义短语为 put off。"
+    },
+    "wordForms": [
+      {
+        "form": "postponement",
+        "pos": "n.",
+        "meaning": "推迟，延期"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "delay",
+        "pos": "v.",
+        "meaning": "延误，耽搁",
+        "diff": "postpone 强调主动决定把原定计划改到以后的日期；delay 常指受天气、故障等外力耽搁而推迟（如航班延误）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Because the typhoon was approaching the coast, the organizers decided to postpone the ferry crossing until Friday.",
+        "zh": "由于台风正在逼近海岸，组织方决定将渡轮航程推迟到周五。",
+        "blankTarget": "postpone"
+      }
+    ]
+  },
+  {
+    "id": "u09-1125-proceed",
+    "term": "proceed",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/prəˈsiːd/",
+    "ipaUs": "/prəˈsiːd/",
+    "meaning": "进行，继续下去",
+    "textbookFocus": "机场广播与正式语境高频不及物动词，意为“继续进行、接着做（proceed with/to do sth.）”或“前往（proceed to Gate 12）”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 46,
+        "meaningBook": "进行，继续下去",
+        "posBook": "v.",
+        "ipaBook": "/prəˈsiːd/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "proceed to the boarding gate",
+        "zh": "前往登机口"
+      },
+      {
+        "en": "proceed with the check-in process",
+        "zh": "继续办理值机手续"
+      }
+    ],
+    "memory": {
+      "roots": "pro-（向前）+ ceed（走，源自拉丁语 cedere）→ 向前走下去 → 继续进行，前往",
+      "tip": "记住机场最经典的广播词：Please proceed immediately to Gate ...（请立即前往……号登机口）；注意与 precede（在……之前）区分。"
+    },
+    "wordForms": [
+      {
+        "form": "procedure",
+        "pos": "n.",
+        "meaning": "程序，步骤，手续"
+      },
+      {
+        "form": "proceedings",
+        "pos": "n.",
+        "meaning": "会议记录；诉讼程序；活动"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "precede",
+        "pos": "v.",
+        "meaning": "先于，在……之前发生",
+        "diff": "拼写和词根前缀不同：pro-（向前）+ ceed → proceed（继续前进）；pre-（在先）+ cede → precede（领先、在……之前）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "All passengers on Flight 405 are requested to proceed to Gate 22 immediately for final boarding.",
+        "zh": "请搭乘405次航班的所有乘客立即前往22号登机口进行最后登机。",
+        "blankTarget": "proceed"
+      }
+    ]
+  },
+  {
+    "id": "u09-1126-round-trip",
+    "term": "round-trip",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˌraʊnd ˈtrɪp/",
+    "ipaUs": "/ˌraʊnd ˈtrɪp/",
+    "meaning": "往返的，来回的",
+    "textbookFocus": "美式英语高频词，作形容词指“往返的、来回的”（round-trip ticket/fare），作名词也可写为 round trip（往返旅程）；英式常用 return ticket。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 47,
+        "meaningBook": "往返的，来回的",
+        "posBook": "adj.",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a round-trip ticket",
+        "zh": "往返票"
+      },
+      {
+        "en": "a round-trip fare",
+        "zh": "往返票价"
+      }
+    ],
+    "memory": {
+      "tip": "round（绕一圈回到原点）+ trip（旅程）= 去而复返的旅程 → 往返的，反义词 one-way（单程的）。"
+    },
+    "wordForms": [
+      {
+        "form": "round trip",
+        "pos": "n.",
+        "meaning": "往返旅行"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "one-way",
+        "pos": "adj.",
+        "meaning": "单程的；单行的",
+        "diff": "one-way 仅含去程；round-trip 包含去程和回程双程机票/车票。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Booking a round-trip ticket in advance is usually much cheaper than purchasing two separate single fares.",
+        "zh": "提前预订往返机票通常比分开购买两张单程票便宜得多。",
+        "blankTarget": "round-trip"
+      }
+    ]
+  },
+  {
+    "id": "u09-1127-volunteer",
+    "term": "volunteer",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˌvɒlənˈtɪə(r)/",
+    "ipaUs": "/ˌvɑːlənˈtɪr/",
+    "meaning": "志愿者",
+    "textbookFocus": "本单元航空场景中指超售航班上自愿让出座位以换取补偿的“志愿者”，也广泛指公益“志愿者”；作动词意为“自愿做（volunteer to do sth.）”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 48,
+        "meaningBook": "志愿者",
+        "posBook": "n.",
+        "ipaBook": "/vɒlənˈtɪə/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "ask for volunteers to give up seats",
+        "zh": "征集自愿让座的乘客"
+      },
+      {
+        "en": "volunteer to take a later flight",
+        "zh": "自愿改乘较晚的航班"
+      }
+    ],
+    "memory": {
+      "roots": "volunt（意愿，源自拉丁语 voluntas）+ -eer（从事……的人）→ 出于自愿的人 → 志愿者",
+      "tip": "与形容词 voluntary（自愿的）同源；航班超售时，航司通常会先广播征集 volunteer 换取现金券或酒店住宿。"
+    },
+    "wordForms": [
+      {
+        "form": "volunteer",
+        "pos": "v.",
+        "meaning": "自愿做，主动提出"
+      },
+      {
+        "form": "voluntary",
+        "pos": "adj.",
+        "meaning": "自愿的，志愿的"
+      },
+      {
+        "form": "voluntarily",
+        "pos": "adv.",
+        "meaning": "自愿地，主动地"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "voluntary",
+        "pos": "adj.",
+        "meaning": "自愿的，义务的",
+        "diff": "volunteer 是名词“志愿者”或动词“自愿做”；voluntary 是形容词“自愿的”（如 voluntary bump 自愿改签）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The airline offered a $500 travel voucher to any volunteer willing to take the next morning's flight.",
+        "zh": "航空公司向任何愿意改乘次日早班机的志愿者提供500美元旅行代金券。",
+        "blankTarget": "volunteer"
+      }
+    ]
+  },
+  {
+    "id": "u09-1128-boarding-pass",
+    "term": "boarding pass",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "登机卡",
+    "textbookFocus": "乘机必备词汇，指办理值机后领取的纸质或电子“登机牌、登机卡”，上面标有航班号、登机口与座位号。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 50,
+        "meaningBook": "登机卡",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "scan a mobile boarding pass",
+        "zh": "扫描电子登机牌"
+      },
+      {
+        "en": "print out a boarding pass",
+        "zh": "打印登机牌"
+      }
+    ],
+    "memory": {
+      "tip": "boarding（登机）+ pass（通行证）= 登机通行证 → 登机卡/登机牌。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "ticket",
+        "pos": "n.",
+        "meaning": "机票，车票",
+        "diff": "ticket 是购票凭证（付款后即有）；boarding pass 是值机选座后换取的、凭以通过安检和登机口的“登机牌”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Please have your passport and boarding pass ready as you approach the security checkpoint.",
+        "zh": "靠近安检通道时，请提前准备好您的护照和登机牌。",
+        "blankTarget": "boarding pass"
+      }
+    ]
+  },
+  {
+    "id": "u09-1129-turn-out",
+    "term": "turn out",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "结果是，原来是；生产，制造",
+    "textbookFocus": "多义高频短语动词：最常作系动词表“结果是、原来是”（turn out to be / It turns out that...）；作及物动词也可指工厂“生产、制造”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 9,
+    "units": [
+      9,
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 51,
+        "meaningBook": "结果是，原来是",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      },
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text C",
+        "bookPage": 244,
+        "orderInSection": 58,
+        "meaningBook": "生产，制造",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "turn out to be much faster",
+        "zh": "结果证明快得多"
+      },
+      {
+        "en": "turn out thousands of vehicles",
+        "zh": "生产数千辆汽车"
+      }
+    ],
+    "memory": {
+      "tip": "记住最常用的两个句型：sth. turns out (to be) + adj./n.；It turns out that + 从句（原来……），均为主动表结果，切勿用被动。"
+    },
+    "wordForms": [
+      {
+        "form": "turnout",
+        "pos": "n.",
+        "meaning": "出席人数，投票率；产量"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "work out",
+        "meaning": "解决；进展顺利；锻炼",
+        "diff": "turn out 侧重事情最终揭示出的“出人意料或客观结果”（好坏皆可）；work out 侧重“最终顺利解决或奏效”（Everything worked out fine）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The delay initially felt frustrating, but it turned out to be a blessing when we received a free upgrade.",
+        "zh": "最初这次延误让人很沮丧，但当我们获得免费升舱时，结果却成了因祸得福。",
+        "blankTarget": "turned out"
+      }
+    ]
+  }
+]

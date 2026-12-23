@@ -1,0 +1,6290 @@
+[
+  {
+    "id": "u10-1130-acting",
+    "term": "acting",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈæktɪŋ/",
+    "ipaUs": "/ˈæktɪŋ/",
+    "meaning": "表演；演技",
+    "textbookFocus": "单元核心词，作不可数名词表示“表演；演技”，也可引申指讨价还价时“装样子、演戏”般的策略。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text A",
+        "bookPage": 243,
+        "orderInSection": 1,
+        "meaningBook": "表演；演技",
+        "posBook": "n.",
+        "ipaBook": "/ˈæktɪŋ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a bit of acting",
+        "zh": "一点演技/装模作样"
+      },
+      {
+        "en": "acting skills",
+        "zh": "表演技巧"
+      }
+    ],
+    "memory": {
+      "roots": "act（表演；行动）+ -ing（名词后缀，表行为或职业）",
+      "tip": "由动词 act 加上 -ing 构成，既指舞台或银幕上的表演艺术，也常用于日常语境形容“装腔作势”。"
+    },
+    "wordForms": [
+      {
+        "form": "act",
+        "pos": "v./n.",
+        "meaning": "表演；行动"
+      },
+      {
+        "form": "actor",
+        "pos": "n.",
+        "meaning": "演员"
+      },
+      {
+        "form": "actress",
+        "pos": "n.",
+        "meaning": "女演员"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "performance",
+        "pos": "n.",
+        "meaning": "演出；表现",
+        "diff": "acting 特指演员的表演技艺或演戏本身；performance 泛指音乐、戏剧等各类演出或工作/机器的表现。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Effective bargaining at a local street market often requires a bit of convincing acting to hide your eagerness.",
+        "zh": "在当地集市上有效砍价往往需要一点逼真的演技，以掩饰你迫切想买的心情。",
+        "blankTarget": "acting"
+      }
+    ]
+  },
+  {
+    "id": "u10-1131-bargain",
+    "term": "bargain",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ˈbɑːɡən/",
+    "ipaUs": "/ˈbɑːrɡən/",
+    "meaning": "讨价还价",
+    "textbookFocus": "本单元重点动词，意为“讨价还价”，常与 over 或 with 连用；作名词时也高频表示“便宜货、划算的交易”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text A",
+        "bookPage": 243,
+        "orderInSection": 2,
+        "meaningBook": "讨价还价",
+        "posBook": "v.",
+        "ipaBook": "/ˈbɑːgɪn/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "bargain over the price",
+        "zh": "就价格讨价还价"
+      },
+      {
+        "en": "bargain with a vendor",
+        "zh": "和小贩砍价"
+      }
+    ],
+    "memory": {
+      "tip": "注意结尾 -ain 弱读为 /ən/ 而非 /eɪn/；搭配记忆 bargain with sb. over sth.（与某人就某事讨价还价）。"
+    },
+    "wordForms": [
+      {
+        "form": "bargaining",
+        "pos": "n.",
+        "meaning": "讨价还价；谈判"
+      },
+      {
+        "form": "bargainer",
+        "pos": "n.",
+        "meaning": "讨价还价者；谈判者"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "negotiate",
+        "pos": "v.",
+        "meaning": "谈判；协商",
+        "diff": "bargain 多用于日常购物砍价或劳资议价，语气偏口语；negotiate 更正式，常用于商务合同或外交谈判。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Tourists who take the time to bargain politely with local artisans can often lower the initial price by thirty percent.",
+        "zh": "愿意花时间和当地手工艺人礼貌讨价还价的游客，往往能把开价砍掉三成。",
+        "blankTarget": "bargain"
+      }
+    ]
+  },
+  {
+    "id": "u10-1132-discount",
+    "term": "discount",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈdɪskaʊnt/",
+    "ipaUs": "/ˈdɪskaʊnt/",
+    "meaning": "折扣",
+    "textbookFocus": "购物高频名词，意为“折扣”，常考搭配 at a discount 和 offer/give a discount；作动词时重音可在后，意为“打折”或“低估”。",
+    "cefr": "A2",
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text A",
+        "bookPage": 243,
+        "orderInSection": 3,
+        "meaningBook": "折扣",
+        "posBook": "n.",
+        "ipaBook": "/ˈdɪskaʊnt/",
+        "cefr": "A2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "at a discount",
+        "zh": "打折出售"
+      },
+      {
+        "en": "student discount",
+        "zh": "学生折扣"
+      }
+    ],
+    "memory": {
+      "roots": "dis-（去掉、减去）+ count（计算）",
+      "tip": "从原价里“减掉一部分来算”就是折扣。记准固定介词搭配 at a discount（打折）。"
+    },
+    "wordForms": [
+      {
+        "form": "discounted",
+        "pos": "adj.",
+        "meaning": "打折的；折价的"
+      },
+      {
+        "form": "discounter",
+        "pos": "n.",
+        "meaning": "折扣商店"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "rebate",
+        "pos": "n.",
+        "meaning": "回扣；部分退款",
+        "diff": "discount 是在付款时直接减免的价格；rebate 通常是先全额付款，事后再返还部分款项。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Members of the campus bookstore receive a fifteen percent discount on all required textbooks during the first week of term.",
+        "zh": "校园书店会员在开学第一周购买所有必修教材均可享受八五折优惠。",
+        "blankTarget": "discount"
+      }
+    ]
+  },
+  {
+    "id": "u10-1133-seller",
+    "term": "seller",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈselə(r)/",
+    "ipaUs": "/ˈselər/",
+    "meaning": "卖方",
+    "textbookFocus": "交易基础名词，指“卖方；销售者”，常与 buyer 对应出现，也在复合词 best-seller（畅销品）中高频使用。",
+    "cefr": null,
+    "syllabusLevel": "extra",
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text A",
+        "bookPage": 243,
+        "orderInSection": 5,
+        "meaningBook": "卖方",
+        "posBook": "n.",
+        "ipaBook": "/ˈselə/",
+        "cefr": null,
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "buyer and seller",
+        "zh": "买方与卖方"
+      },
+      {
+        "en": "a seller's market",
+        "zh": "卖方市场"
+      }
+    ],
+    "memory": {
+      "roots": "sell（卖）+ -er（表示人或物）",
+      "tip": "直接由动词 sell 派生，和 buyer（买方）成对记忆。"
+    },
+    "wordForms": [
+      {
+        "form": "sell",
+        "pos": "v.",
+        "meaning": "出售；售卖"
+      },
+      {
+        "form": "sale",
+        "pos": "n.",
+        "meaning": "销售；特价出售"
+      },
+      {
+        "form": "best-seller",
+        "pos": "n.",
+        "meaning": "畅销书；畅销品"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "vendor",
+        "pos": "n.",
+        "meaning": "摊贩；供应商",
+        "diff": "seller 泛指任何出售商品或服务的一方；vendor 多指街头小贩，或在商业语境中指软件、设备供应商。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Before transferring money on an online marketplace, always check the seller's verified ratings and return policy.",
+        "zh": "在网购平台转账前，务必先查看卖方的实名评价和退货政策。",
+        "blankTarget": "seller"
+      }
+    ]
+  },
+  {
+    "id": "u10-1134-agree-to",
+    "term": "agree to",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "同意",
+    "textbookFocus": "常考动词短语，意为“同意（某项计划、提议、条件或价格）”，后接名词或动词原形，注意与 agree with 区分。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text A",
+        "bookPage": 244,
+        "orderInSection": 6,
+        "meaningBook": "同意",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "agree to a proposal",
+        "zh": "同意一项提议"
+      },
+      {
+        "en": "agree to the terms",
+        "zh": "同意条款"
+      }
+    ],
+    "memory": {
+      "tip": "区分三大搭配：agree with 接人或观点，agree to 接计划/条件/价格，agree on 接双方达成一致的事项。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "agree with",
+        "meaning": "赞同某人/某观点",
+        "diff": "agree to 强调接受对方提出的条件、请求或方案；agree with 强调与某人看法一致，也可表示食物/气候适合某人。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "After twenty minutes of negotiation, the shopkeeper finally decided to agree to our offer for the vintage rug.",
+        "zh": "经过二十分钟的讨价还价，店主最终决定同意我们对那块复古地毯的出价。",
+        "blankTarget": "agree to"
+      }
+    ]
+  },
+  {
+    "id": "u10-1135-at-all",
+    "term": "at all",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "（用于否定句和疑问句，表示强调）根本，丝毫",
+    "textbookFocus": "高频强调短语，用于否定句（“根本不”）、疑问句（“究竟，到底”）及条件句（“哪怕一点点”），常置于句末。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text A",
+        "bookPage": 244,
+        "orderInSection": 7,
+        "meaningBook": "（用于否定句和疑问句，表示强调）根本，丝毫",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "not at all",
+        "zh": "一点也不；不客气"
+      },
+      {
+        "en": "if at all",
+        "zh": "即使有的话"
+      }
+    ],
+    "memory": {
+      "tip": "牢记典型句式 not ... at all（根本不）和 Do you ... at all?（你到底……吗？），不可用于普通肯定陈述句。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "in all",
+        "meaning": "总共，合计",
+        "diff": "at all 用于否定、疑问或条件句中加强语气；in all 用于陈述数量总计，相当于 altogether。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Although the clearance sale looked tempting, I did not regret walking away without buying anything at all.",
+        "zh": "尽管清仓大甩卖看起来很诱人，但我丝毫不后悔什么都没买就转身离开。",
+        "blankTarget": "at all"
+      }
+    ]
+  },
+  {
+    "id": "u10-1136-exchange-rate",
+    "term": "exchange rate",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "汇率",
+    "textbookFocus": "跨境消费与旅行核心词组，意为“汇率”，常与 fluctuate（波动）、favorable（优惠的）等词搭配。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text A",
+        "bookPage": 244,
+        "orderInSection": 8,
+        "meaningBook": "汇率",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": "B1",
+        "syllabusLevel": null
+      },
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 40,
+        "meaningBook": "汇率",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "foreign exchange rate",
+        "zh": "外汇汇率"
+      },
+      {
+        "en": "favorable exchange rate",
+        "zh": "划算的汇率"
+      }
+    ],
+    "memory": {
+      "tip": "exchange（兑换）+ rate（比率），即货币兑换的比率。读音注意 exchange 重音在第二音节 /ɪksˈtʃeɪndʒ/。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "interest rate",
+        "meaning": "利率",
+        "diff": "exchange rate 指两种货币之间的兑换比率；interest rate 指借贷或存款的利息比率。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Because the exchange rate had shifted overnight, my hotel bill ended up costing slightly more in dollars than expected.",
+        "zh": "由于汇率在一夜之间发生了变动，我的酒店账单折算成美元后比预期略高了一点。",
+        "blankTarget": "exchange rate"
+      }
+    ]
+  },
+  {
+    "id": "u10-1137-have-fun",
+    "term": "have fun",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "玩得开心",
+    "textbookFocus": "日常交际高频短语，意为“玩得开心；享受乐趣”，后接动词时须用动名词结构 have fun doing sth.。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text A",
+        "bookPage": 244,
+        "orderInSection": 9,
+        "meaningBook": "玩得开心",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "have fun doing sth.",
+        "zh": "做某事很开心"
+      },
+      {
+        "en": "have great fun",
+        "zh": "玩得非常尽兴"
+      }
+    ],
+    "memory": {
+      "tip": "fun 是不可数名词，前面不能加不定冠词 a，不能说 have a fun。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "make fun of",
+        "meaning": "取笑，嘲弄",
+        "diff": "have fun 是“玩得愉快”；make fun of 则是带有贬义的“拿……开玩笑、嘲笑”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Shopping at a weekend flea market is less about saving money and more about taking your time to have fun browsing.",
+        "zh": "逛周末跳蚤市场与其说是为了省钱，不如说是慢慢享受淘货的乐趣。",
+        "blankTarget": "have fun"
+      }
+    ]
+  },
+  {
+    "id": "u10-1138-aware",
+    "term": "aware",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/əˈweə(r)/",
+    "ipaUs": "/əˈwer/",
+    "meaning": "知道的",
+    "textbookFocus": "阅读与写作高频形容词，意为“知道的，意识到的”，通常只作表语，常考搭配 be aware of / be aware that。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text B",
+        "bookPage": 244,
+        "orderInSection": 10,
+        "meaningBook": "知道的",
+        "posBook": "adj.",
+        "ipaBook": "/əˈweə/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "be aware of",
+        "zh": "意识到；知道"
+      },
+      {
+        "en": "become acutely aware",
+        "zh": "敏锐地意识到"
+      }
+    ],
+    "memory": {
+      "roots": "a-（古英语前缀，加强语气）+ ware（警觉的、留心的）",
+      "tip": "和 beware（当心）同源，核心含义都是“留心、察觉”。常考反义词 unaware。"
+    },
+    "wordForms": [
+      {
+        "form": "awareness",
+        "pos": "n.",
+        "meaning": "意识；认识"
+      },
+      {
+        "form": "unaware",
+        "pos": "adj.",
+        "meaning": "未意识到的；不知道的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "conscious",
+        "pos": "adj.",
+        "meaning": "有意识的；神志清醒的",
+        "diff": "aware 侧重对外界事实或情况的了解和察觉；conscious 既可指心理上的自觉，也可指生理上的“清醒”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Consumers are not always aware of how subtly store layouts encourage them to make unplanned purchases.",
+        "zh": "消费者并不总是意识到商场布局在多大程度上悄然诱导他们进行计划外消费。",
+        "blankTarget": "aware"
+      }
+    ]
+  },
+  {
+    "id": "u10-1139-cue",
+    "term": "cue",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/kjuː/",
+    "ipaUs": "/kjuː/",
+    "meaning": "提示",
+    "textbookFocus": "课文消费心理学关键词，意为“提示，信号，暗示”，指触发某种情绪或消费行为的外界线索（如刷卡界面、灯光音乐）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text B",
+        "bookPage": 244,
+        "orderInSection": 11,
+        "meaningBook": "提示",
+        "posBook": "n.",
+        "ipaBook": "/kjuː/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "visual cue",
+        "zh": "视觉提示/线索"
+      },
+      {
+        "en": "take one's cue from",
+        "zh": "效仿；按……的暗示行事"
+      }
+    ],
+    "memory": {
+      "tip": "与字母 Q 同音；原指戏剧中提醒演员上场或接词的“提示信号”，引申为心理学中的行为触发线索。"
+    },
+    "wordForms": [
+      {
+        "form": "cued",
+        "pos": "adj.",
+        "meaning": "有提示的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "clue",
+        "pos": "n.",
+        "meaning": "线索；蛛丝马迹",
+        "diff": "cue 指触发行动或反应的“提示/信号”（如心理暗示、舞台提示）；clue 指帮助解开谜团或破案的“线索”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Without the physical cue of handing over paper bills, shoppers often underestimate how much they have spent.",
+        "zh": "没有递出纸币这一实体提示，购物者往往会低估自己已经花了多少钱。",
+        "blankTarget": "cue"
+      }
+    ]
+  },
+  {
+    "id": "u10-1140-debit",
+    "term": "debit",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈdebɪt/",
+    "ipaUs": "/ˈdebɪt/",
+    "meaning": "借记",
+    "textbookFocus": "金融与支付核心词，作名词意为“借记；借方记录”，最常见于 debit card（借记卡/储蓄卡），区别于 credit card（信用卡）。",
+    "cefr": "B2",
+    "syllabusLevel": "extra",
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text B",
+        "bookPage": 244,
+        "orderInSection": 12,
+        "meaningBook": "借记",
+        "posBook": "n.",
+        "ipaBook": "/ˈdebɪt/",
+        "cefr": "B2",
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "debit card",
+        "zh": "借记卡，储蓄卡"
+      },
+      {
+        "en": "direct debit",
+        "zh": "银行直接扣款"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 debitum（欠款、应付款），与 debt（债务）同源",
+      "tip": "和 debt 同源，但 debit 里的 b 要发音 /ˈdebɪt/，而 debt 中的 b 不发音 /det/。"
+    },
+    "wordForms": [
+      {
+        "form": "debited",
+        "pos": "v.",
+        "meaning": "从账户中扣除（过去式/过去分词）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "credit",
+        "pos": "n.",
+        "meaning": "信用；贷方",
+        "diff": "在银行卡和记账语境中，debit card 直接从账户余额扣款；credit card 则是先透支消费、后还款。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Using a debit card instead of cash still makes spending feel less tangible, even though the money leaves your account immediately.",
+        "zh": "即便钱会立刻从账户中扣除，使用借记卡而非现金依然会让人对花钱的实感变弱。",
+        "blankTarget": "debit"
+      }
+    ]
+  },
+  {
+    "id": "u10-1141-disconnect",
+    "term": "disconnect",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ˌdɪskəˈnekt/",
+    "ipaUs": "/ˌdɪskəˈnekt/",
+    "meaning": "使分离",
+    "textbookFocus": "课文核心动词，意为“使分离；切断连接”，本单元常用来表达电子支付让消费者与“花钱的痛感”相脱离。",
+    "cefr": null,
+    "syllabusLevel": "extra",
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text B",
+        "bookPage": 244,
+        "orderInSection": 13,
+        "meaningBook": "使分离",
+        "posBook": "v.",
+        "ipaBook": "/ˌdɪskəˈnekt/",
+        "cefr": null,
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "disconnect from reality",
+        "zh": "与现实脱节"
+      },
+      {
+        "en": "disconnect the power",
+        "zh": "切断电源"
+      }
+    ],
+    "memory": {
+      "roots": "dis-（否定、分开）+ connect（连接）",
+      "tip": "由 connect 加上否定前缀 dis- 构成，既可指物理上的断开电源/网络，也可指心理上的“脱离、脱节”。"
+    },
+    "wordForms": [
+      {
+        "form": "disconnection",
+        "pos": "n.",
+        "meaning": "断开；脱节"
+      },
+      {
+        "form": "disconnected",
+        "pos": "adj.",
+        "meaning": "断开的；不连贯的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "detach",
+        "pos": "v.",
+        "meaning": "拆下；使超脱",
+        "diff": "disconnect 强调切断原本相连的线路、关系或因果联系；detach 侧重把附着在主体上的部件取下或情感上抽离。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "One-click mobile payments tend to disconnect the pleasure of buying from the immediate pain of parting with money.",
+        "zh": "一键移动支付往往会把购物的愉悦感与花钱时即刻的肉痛感分离开来。",
+        "blankTarget": "disconnect"
+      }
+    ]
+  },
+  {
+    "id": "u10-1142-greenback",
+    "term": "greenback",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈɡriːnbæk/",
+    "ipaUs": "/ˈɡriːnbæk/",
+    "meaning": "美钞",
+    "textbookFocus": "美式英语特色名词，口语及财经报道中指“美钞、美元纸币”，因美元纸币背面呈绿色而得名。",
+    "cefr": null,
+    "syllabusLevel": "extra",
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text B",
+        "bookPage": 244,
+        "orderInSection": 14,
+        "meaningBook": "美钞",
+        "posBook": "n.",
+        "ipaBook": "/ˈgriːnbæk/",
+        "cefr": null,
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "pay in greenbacks",
+        "zh": "用美元现钞支付"
+      },
+      {
+        "en": "a stronger greenback",
+        "zh": "更坚挺的美元"
+      }
+    ],
+    "memory": {
+      "roots": "green（绿色的）+ back（背面）",
+      "tip": "合成词直观好记：美国南北战争时期发行的纸币背面印有绿色油墨，由此得名 greenback。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "buck",
+        "pos": "n.",
+        "meaning": "（美口语）美元，块钱",
+        "diff": "greenback 专指美元纸币或外汇市场上的美元货币本身；buck 是更日常的口语词，常跟数字连用（如 ten bucks）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Carrying crisp greenbacks in your wallet makes it much easier to track your daily budget than swiping a card.",
+        "zh": "比起刷卡，钱包里装着崭新的美钞会让你更容易把控每日预算。",
+        "blankTarget": "greenbacks"
+      }
+    ]
+  },
+  {
+    "id": "u10-1143-grocery",
+    "term": "grocery",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈɡrəʊsəri/",
+    "ipaUs": "/ˈɡroʊsəri/",
+    "meaning": "杂货店",
+    "textbookFocus": "日常生活高频词，单数常与 store 连用指“杂货店、食品超市”，复数 groceries 指购买的“食品杂货”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text B",
+        "bookPage": 244,
+        "orderInSection": 15,
+        "meaningBook": "杂货店",
+        "posBook": "n.",
+        "ipaBook": "/ˈgrəʊsərɪ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "grocery store",
+        "zh": "食品杂货店，超市"
+      },
+      {
+        "en": "grocery shopping",
+        "zh": "采购食品杂货"
+      }
+    ],
+    "memory": {
+      "tip": "区分单复数习惯：a grocery (store) 指店铺，而 buy groceries（用复数）指买菜、买食品日用品。"
+    },
+    "wordForms": [
+      {
+        "form": "grocer",
+        "pos": "n.",
+        "meaning": "食品杂货商"
+      },
+      {
+        "form": "groceries",
+        "pos": "n.",
+        "meaning": "食品杂货（常用复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "supermarket",
+        "pos": "n.",
+        "meaning": "大型超市",
+        "diff": "grocery (store) 既可指街角小杂货店，美式英语中也泛指买菜的超市；supermarket 侧重规模较大的自助式综合超市。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Going to the grocery store on an empty stomach almost always leads to a fuller cart and a higher bill.",
+        "zh": "空着肚子去食品杂货店，几乎总会让人装满购物车、花掉更多钱。",
+        "blankTarget": "grocery"
+      }
+    ]
+  },
+  {
+    "id": "u10-1144-lure",
+    "term": "lure",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/lʊə(r)/",
+    "ipaUs": "/lʊr/",
+    "meaning": "引诱，诱惑",
+    "textbookFocus": "消费营销语境核心动词，意为“引诱，诱惑”，常用于 lure sb. into doing sth.，描述商家用折扣吸引顾客。",
+    "cefr": "C2",
+    "syllabusLevel": "higher",
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text B",
+        "bookPage": 244,
+        "orderInSection": 16,
+        "meaningBook": "引诱，诱惑",
+        "posBook": "v.",
+        "ipaBook": "/ljʊə/",
+        "cefr": "C2",
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "lure customers into a store",
+        "zh": "吸引顾客进店"
+      },
+      {
+        "en": "lure sb. with discounts",
+        "zh": "用折扣诱惑某人"
+      }
+    ],
+    "memory": {
+      "tip": "原义指训鹰时用来召回猎鹰的“诱饵”，作动词即“用诱饵引诱”。常搭配介词 into。"
+    },
+    "wordForms": [
+      {
+        "form": "luring",
+        "pos": "adj.",
+        "meaning": "诱人的"
+      },
+      {
+        "form": "alluring",
+        "pos": "adj.",
+        "meaning": "迷人的；有吸引力的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "tempt",
+        "pos": "v.",
+        "meaning": "诱惑；使动心",
+        "diff": "lure 强调通过某种诱饵或手段把人“引到某处或诱入陷阱”；tempt 更侧重勾起内心想做某事的欲望。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Retailers frequently use limited-time flash sales to lure hesitant shoppers into completing an impulse checkout.",
+        "zh": "零售商经常利用限时秒杀活动，诱使犹豫不决的消费者冲动下单。",
+        "blankTarget": "lure"
+      }
+    ]
+  },
+  {
+    "id": "u10-1145-objective",
+    "term": "objective",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/əbˈdʒektɪv/",
+    "ipaUs": "/əbˈdʒektɪv/",
+    "meaning": "客观的",
+    "textbookFocus": "学术与议论文高频词，本单元作形容词意为“客观的”（反义词 subjective）；另注意作名词时意为“目标，目的”。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text B",
+        "bookPage": 244,
+        "orderInSection": 17,
+        "meaningBook": "客观的",
+        "posBook": "adj.",
+        "ipaBook": "/əbˈdʒektɪv/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "an objective assessment",
+        "zh": "客观的评估"
+      },
+      {
+        "en": "remain objective",
+        "zh": "保持客观"
+      }
+    ],
+    "memory": {
+      "roots": "ob-（朝向）+ ject（投掷、放置）+ -ive（形容词后缀）",
+      "tip": "词根 ject 意为“投”，像站在外部观察“摆在眼前的对象（object）”一样，不带个人偏见，即“客观的”。"
+    },
+    "wordForms": [
+      {
+        "form": "objectively",
+        "pos": "adv.",
+        "meaning": "客观地"
+      },
+      {
+        "form": "objectivity",
+        "pos": "n.",
+        "meaning": "客观性"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "subjective",
+        "pos": "adj.",
+        "meaning": "主观的",
+        "diff": "objective 基于事实与证据、不掺杂个人好恶；subjective 则基于个人感受、观点或偏好。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Reading independent product reviews helps buyers stay objective rather than getting swept up by flashy advertising.",
+        "zh": "阅读独立的产品评测有助于买家保持客观，而不被花哨的广告冲昏头脑。",
+        "blankTarget": "objective"
+      }
+    ]
+  },
+  {
+    "id": "u10-1146-purchase",
+    "term": "purchase",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈpɜːtʃəs/",
+    "ipaUs": "/ˈpɜːrtʃəs/",
+    "meaning": "购买物",
+    "textbookFocus": "本单元作名词意为“购买物；购买行为”，搭配 make a purchase；作及物动词时意为“购买”，比 buy 更正式。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text B",
+        "bookPage": 244,
+        "orderInSection": 18,
+        "meaningBook": "购买物",
+        "posBook": "n.",
+        "ipaBook": "/ˈpɜːtʃəs/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "make a purchase",
+        "zh": "进行购买"
+      },
+      {
+        "en": "impulse purchase",
+        "zh": "冲动消费/购买物"
+      }
+    ],
+    "memory": {
+      "tip": "比 buy 更正式，常用于商务、合同、小票及书面语；复数 purchases 常指“买回来的东西”。"
+    },
+    "wordForms": [
+      {
+        "form": "purchaser",
+        "pos": "n.",
+        "meaning": "购买者，买方"
+      },
+      {
+        "form": "purchasing",
+        "pos": "n.",
+        "meaning": "采购（如 purchasing power 购买力）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "buy",
+        "pos": "v./n.",
+        "meaning": "买；划算的买卖",
+        "diff": "purchase 语气正式，多用于大宗商品、正式交易或学术写作；buy 通俗自然，适用于一切日常购物场景。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "She waited forty-eight hours before finalizing the purchase to make sure she genuinely needed the laptop.",
+        "zh": "她等了四十八小时才最终拍板买下，以确保自己真的需要这台笔记本电脑。",
+        "blankTarget": "purchase"
+      }
+    ]
+  },
+  {
+    "id": "u10-1147-sake",
+    "term": "sake",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/seɪk/",
+    "ipaUs": "/seɪk/",
+    "meaning": "缘故",
+    "textbookFocus": "固定搭配核心名词，意为“缘故，理由，利益”，几乎只出现在 for the sake of ... 或 for one's sake 结构中。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text B",
+        "bookPage": 244,
+        "orderInSection": 19,
+        "meaningBook": "缘故",
+        "posBook": "n.",
+        "ipaBook": "/seɪk/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "for the sake of",
+        "zh": "为了……的缘故"
+      },
+      {
+        "en": "for your own sake",
+        "zh": "为了你自己好"
+      }
+    ],
+    "memory": {
+      "tip": "无需孤立背诵，直接绑定句型 for the sake of + 名词 / for ...'s sake 记忆。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "benefit",
+        "pos": "n.",
+        "meaning": "益处，好处",
+        "diff": "sake 仅用于 for ... sake 等固定习语中表“看在……的份上/为了……”；benefit 是可独立使用的普通名词。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Many households cut back on nonessential subscriptions for the sake of building an emergency savings fund.",
+        "zh": "许多家庭为了建立应急储蓄基金，削减了非必要的订阅服务。",
+        "blankTarget": "sake"
+      }
+    ]
+  },
+  {
+    "id": "u10-1148-transaction",
+    "term": "transaction",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/trænˈzækʃn/",
+    "ipaUs": "/trænˈzækʃn/",
+    "meaning": "交易",
+    "textbookFocus": "金融与电商核心词，意为“交易，业务办理”，多指银行转账、刷卡消费或商业买卖记录。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text B",
+        "bookPage": 244,
+        "orderInSection": 20,
+        "meaningBook": "交易",
+        "posBook": "n.",
+        "ipaBook": "/trænˈzækʃən/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "online transaction",
+        "zh": "在线交易"
+      },
+      {
+        "en": "transaction fee",
+        "zh": "交易手续费"
+      }
+    ],
+    "memory": {
+      "roots": "trans-（跨越、在双方之间）+ act（行动、办理）+ -ion（名词后缀）",
+      "tip": "在买卖双方之间“跨过去办完的一件事”就是一笔交易（transaction）。"
+    },
+    "wordForms": [
+      {
+        "form": "transact",
+        "pos": "v.",
+        "meaning": "办理；交易"
+      },
+      {
+        "form": "transactional",
+        "pos": "adj.",
+        "meaning": "交易性的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "deal",
+        "pos": "n.",
+        "meaning": "交易，协议",
+        "diff": "transaction 侧重具体的一笔付款、转账或商务操作流程；deal 侧重双方谈妥的买卖协议或划算价格。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Every contactless transaction is instantly logged in the banking app so users can review their monthly spending.",
+        "zh": "每一笔免密刷卡交易都会实时记录在银行应用里，方便用户核对月度支出。",
+        "blankTarget": "transaction"
+      }
+    ]
+  },
+  {
+    "id": "u10-1149-willing",
+    "term": "willing",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈwɪlɪŋ/",
+    "ipaUs": "/ˈwɪlɪŋ/",
+    "meaning": "乐意的",
+    "textbookFocus": "高频形容词，意为“乐意的，愿意的”，核心句型为 be willing to do sth.，常在消费意愿讨论中出现。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text B",
+        "bookPage": 244,
+        "orderInSection": 21,
+        "meaningBook": "乐意的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈwɪlɪŋ/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "be willing to pay",
+        "zh": "愿意支付"
+      },
+      {
+        "en": "a willing participant",
+        "zh": "心甘情愿的参与者"
+      }
+    ],
+    "memory": {
+      "roots": "will（意愿）+ -ing（形容词后缀）",
+      "tip": "由名词 will（意愿）转化而来，表示“有意愿的”。其反义词为 unwilling，名词为 willingness。"
+    },
+    "wordForms": [
+      {
+        "form": "willingly",
+        "pos": "adv.",
+        "meaning": "乐意地，欣然地"
+      },
+      {
+        "form": "willingness",
+        "pos": "n.",
+        "meaning": "意愿，乐意"
+      },
+      {
+        "form": "unwilling",
+        "pos": "adj.",
+        "meaning": "不情愿的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "eager",
+        "pos": "adj.",
+        "meaning": "渴望的，热切的",
+        "diff": "willing 表示“不反对、乐意配合”；eager 情感更强烈，表示“急切盼望、跃跃欲试”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Survey results show that younger consumers are willing to pay extra for sustainably packaged goods.",
+        "zh": "调查结果显示，年轻消费者愿意为采用环保包装的商品支付额外费用。",
+        "blankTarget": "willing"
+      }
+    ]
+  },
+  {
+    "id": "u10-1150-for-pete-s-sake",
+    "term": "for Pete's sake",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "看在老天的份上",
+    "textbookFocus": "口语感叹习语，意为“看在老天的份上；拜托”，用于表达不耐烦、惊讶或恳切劝阻，比 for God's sake 更委婉礼貌。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text B",
+        "bookPage": 244,
+        "orderInSection": 23,
+        "meaningBook": "看在老天的份上",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "For Pete's sake, stop!",
+        "zh": "拜托，别这样了！"
+      },
+      {
+        "en": "for Pete's sake, be careful",
+        "zh": "看在老天的份上，小心点"
+      }
+    ],
+    "memory": {
+      "tip": "英语中常见的委婉感叹语（以 Pete 替代宗教用语），多用于句首加强语气，注意 Pete's 的所有格撇号。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "for goodness' sake",
+        "meaning": "看在老天的份上；天哪",
+        "diff": "两者语气和功能几乎相同，都是委婉的口语感叹表达；for Pete's sake 偏美式口语，更具劝告或不耐烦意味。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "For Pete's sake, check the total on your credit card statement before ordering another pair of sneakers.",
+        "zh": "拜托，再买一双运动鞋之前，先看看你信用卡账单上的总额吧。",
+        "blankTarget": "For Pete's sake"
+      }
+    ]
+  },
+  {
+    "id": "u10-1151-hand-over",
+    "term": "hand over",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "把…交给",
+    "textbookFocus": "动词短语，意为“把……交给；移交”，在单元课文中既可指付现金时“递出钞票”，也常指移交权力或物品。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text B",
+        "bookPage": 244,
+        "orderInSection": 24,
+        "meaningBook": "把…交给",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "hand over cash",
+        "zh": "递出现金"
+      },
+      {
+        "en": "hand over control",
+        "zh": "移交控制权"
+      }
+    ],
+    "memory": {
+      "tip": "hand 作动词意为“递给”，加 over 表示“跨越到对方手中”。宾语是代词时须放中间：hand it over。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "hand in",
+        "meaning": "上交（作业、报告等）",
+        "diff": "hand over 泛指把某物、钱款或职责移交给他人；hand in 特指把作业、申请表等呈交给上级或老师。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Paying in cash forces you to physically hand over your money, which creates a stronger sense of cost.",
+        "zh": "用现金付款迫使你亲手把钱递出去，这会带来更强烈的消费实感。",
+        "blankTarget": "hand over"
+      }
+    ]
+  },
+  {
+    "id": "u10-1152-in-the-moment",
+    "term": "in the moment",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "此刻",
+    "textbookFocus": "心理与消费语境常用短语，意为“在当下，此刻”，常用来形容人在冲动或专注的瞬间只顾眼前、不计后果。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text B",
+        "bookPage": 244,
+        "orderInSection": 25,
+        "meaningBook": "此刻",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "live in the moment",
+        "zh": "活在当下"
+      },
+      {
+        "en": "caught up in the moment",
+        "zh": "沉浸在那一刻的情绪中"
+      }
+    ],
+    "memory": {
+      "tip": "对比 at the moment（目前、现阶段）；in the moment 更强调“身处那一刻的情境与情绪之中”。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "at the moment",
+        "meaning": "目前，眼下",
+        "diff": "at the moment 单纯表示“现在这段时间”（相当于 currently）；in the moment 强调“沉浸于当下瞬间的情绪或冲动”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Excited shoppers often make decisions in the moment and only realize weeks later that the item was overpriced.",
+        "zh": "兴头上的购物者常常在当下头脑一热就做了决定，几周后才意识到那件商品贵得离谱。",
+        "blankTarget": "in the moment"
+      }
+    ]
+  },
+  {
+    "id": "u10-1153-alert",
+    "term": "alert",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/əˈlɜːt/",
+    "ipaUs": "/əˈlɜːrt/",
+    "meaning": "警觉的，警惕的",
+    "textbookFocus": "安全与网购防护核心词，本单元作形容词意为“警觉的，警惕的”（be alert to sth.）；也可作动词“向……报警/提醒”和名词“警报”。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text C",
+        "bookPage": 244,
+        "orderInSection": 26,
+        "meaningBook": "警觉的，警惕的",
+        "posBook": "adj.",
+        "ipaBook": "/əˈlɜːt/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "stay alert to fraud",
+        "zh": "对诈骗保持警惕"
+      },
+      {
+        "en": "mentally alert",
+        "zh": "头脑敏锐清醒"
+      }
+    ],
+    "memory": {
+      "tip": "记住介词搭配 be alert to sth.（对……保持警觉）；手机系统里常见的安全弹窗提示也叫 alert。"
+    },
+    "wordForms": [
+      {
+        "form": "alertness",
+        "pos": "n.",
+        "meaning": "警觉性，机敏"
+      },
+      {
+        "form": "alertly",
+        "pos": "adv.",
+        "meaning": "警觉地，机敏地"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "cautious",
+        "pos": "adj.",
+        "meaning": "谨慎的，小心的",
+        "diff": "alert 强调感官和头脑敏锐、随时准备应对突发情况；cautious 强调行事稳重小心、尽量避免冒险。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Online shoppers must remain alert to phishing links that imitate legitimate e-commerce checkout pages.",
+        "zh": "网购者必须对仿冒正规电商结账页面的钓鱼链接保持警惕。",
+        "blankTarget": "alert"
+      }
+    ]
+  },
+  {
+    "id": "u10-1154-annum",
+    "term": "annum",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈænəm/",
+    "ipaUs": "/ˈænəm/",
+    "meaning": "年",
+    "textbookFocus": "财经及正式书面语高频词，意为“年”，几乎只用于固定短语 per annum（每年，缩写 p.a.），多见于年薪、利率或销售额统计。",
+    "cefr": null,
+    "syllabusLevel": "extra",
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text C",
+        "bookPage": 244,
+        "orderInSection": 27,
+        "meaningBook": "年",
+        "posBook": "n.",
+        "ipaBook": "/ˈænəm/",
+        "cefr": null,
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "per annum",
+        "zh": "每年，按年计"
+      },
+      {
+        "en": "interest per annum",
+        "zh": "年利率"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 annus（年），与 annual（每年的）、anniversary（周年）同源",
+      "tip": "看到词根 ann- 就想到“年”，在英语里几乎总是以 per annum 的形式出现，相当于 per year。"
+    },
+    "wordForms": [
+      {
+        "form": "annual",
+        "pos": "adj.",
+        "meaning": "每年的，年度的"
+      },
+      {
+        "form": "annually",
+        "pos": "adv.",
+        "meaning": "每年地"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "annual",
+        "pos": "adj.",
+        "meaning": "年度的，每年的",
+        "diff": "annum 是拉丁借词名词，仅用于 per annum；annual 是常规形容词，可直接修饰名词（如 annual income）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "During its early boom, the regional e-commerce sector expanded by more than twenty percent per annum.",
+        "zh": "在早期繁荣阶段，该地区的电子商务行业每年增长超过百分之二十。",
+        "blankTarget": "annum"
+      }
+    ]
+  },
+  {
+    "id": "u10-1155-auction",
+    "term": "auction",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈɔːkʃn/",
+    "ipaUs": "/ˈɔːkʃn/",
+    "meaning": "拍卖",
+    "textbookFocus": "电商与交易高频词，意为“拍卖”，常与 online 连用指网上拍卖（如 eBay 模式），也常见搭配 at auction / put up for auction。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text C",
+        "bookPage": 244,
+        "orderInSection": 28,
+        "meaningBook": "拍卖",
+        "posBook": "n.",
+        "ipaBook": "/ˈɔːkʃən/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "online auction",
+        "zh": "网上拍卖"
+      },
+      {
+        "en": "put up for auction",
+        "zh": "拿去拍卖"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 auctio（增长、抬价拍卖），来自 augere（增加）",
+      "tip": "拍卖的本质就是竞拍者不断“加价（increase）”，由此记住词源 auct- 的含义。注意拼写不要漏掉 u。"
+    },
+    "wordForms": [
+      {
+        "form": "auctioneer",
+        "pos": "n.",
+        "meaning": "拍卖师"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "caution",
+        "pos": "n.",
+        "meaning": "谨慎；警告",
+        "diff": "两词仅差首字母 c：auction 是“拍卖”，caution 是“小心谨慎”，阅读时切忌看混。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Rare collectibles that once appeared only in gallery catalogs now sell to global bidders through online auction sites.",
+        "zh": "过去只在画廊目录中出现的稀有收藏品，如今通过网上拍卖平台卖给了全球竞拍者。",
+        "blankTarget": "auction"
+      }
+    ]
+  },
+  {
+    "id": "u10-1156-coupon",
+    "term": "coupon",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈkuːpɒn/",
+    "ipaUs": "/ˈkuːpɑːn/",
+    "meaning": "优惠券",
+    "textbookFocus": "消费与促销高频词，意为“优惠券，代金券”，常与 redeem（兑换）、apply（使用）、digital（电子的）等词搭配。",
+    "cefr": null,
+    "syllabusLevel": "higher",
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text C",
+        "bookPage": 244,
+        "orderInSection": 29,
+        "meaningBook": "优惠券",
+        "posBook": "n.",
+        "ipaBook": "/ˈkuːpɒn/",
+        "cefr": null,
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "discount coupon",
+        "zh": "折扣优惠券"
+      },
+      {
+        "en": "redeem a coupon",
+        "zh": "兑换/使用优惠券"
+      }
+    ],
+    "memory": {
+      "tip": "源自法语 couper（剪下），早期优惠券常印在报纸杂志上需要“剪下来”使用。注意重音在第一音节。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "voucher",
+        "pos": "n.",
+        "meaning": "代金券；凭单",
+        "diff": "coupon 多指商家发放的满减券、打折券；voucher 常指具有固定面额、可当现金抵扣或兑换特定服务的礼券/凭证。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Entering a valid promotional coupon at checkout automatically deducted ten dollars from the shipping and handling cost.",
+        "zh": "在结账时输入有效的促销优惠券代码，系统自动减免了十美元的配送和手续费。",
+        "blankTarget": "coupon"
+      }
+    ]
+  },
+  {
+    "id": "u10-1157-craze",
+    "term": "craze",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/kreɪz/",
+    "ipaUs": "/kreɪz/",
+    "meaning": "风行一时的东西",
+    "textbookFocus": "阅读高频名词，意为“风行一时的东西；狂热”，常用于描述某种突然走红的购物或网络风潮（如 the latest craze）。",
+    "cefr": null,
+    "syllabusLevel": "extra",
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text C",
+        "bookPage": 244,
+        "orderInSection": 30,
+        "meaningBook": "风行一时的东西",
+        "posBook": "n.",
+        "ipaBook": "/kreɪz/",
+        "cefr": null,
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "the latest craze",
+        "zh": "最新风潮"
+      },
+      {
+        "en": "a passing craze",
+        "zh": "昙花一现的热潮"
+      }
+    ],
+    "memory": {
+      "tip": "和形容词 crazy（疯狂的）联想记忆：让人一时“疯狂”追捧的流行事物就是 craze。"
+    },
+    "wordForms": [
+      {
+        "form": "crazy",
+        "pos": "adj.",
+        "meaning": "疯狂的；狂热的"
+      },
+      {
+        "form": "crazed",
+        "pos": "adj.",
+        "meaning": "发狂的；极度痴迷的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "trend",
+        "pos": "n.",
+        "meaning": "趋势，动向",
+        "diff": "craze 强调短时间内狂热流行但往往很快退烧的热潮；trend 指较持久、有方向性的社会或市场发展趋势。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "What began as a niche online shopping craze quickly evolved into a mainstream habit for millions of families.",
+        "zh": "最初只是一股小众的网购风潮，很快就演变成了数百万家庭的主流消费习惯。",
+        "blankTarget": "craze"
+      }
+    ]
+  },
+  {
+    "id": "u10-1158-e-commerce",
+    "term": "e-commerce",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˌiːˈkɒmɜːs/",
+    "ipaUs": "/ˌiːˈkɑːmɜːrs/",
+    "meaning": "电子商务",
+    "textbookFocus": "本单元核心主题词，意为“电子商务”，指依托互联网开展的商品交易与商业活动，常作不可数名词或定语。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text C",
+        "bookPage": 244,
+        "orderInSection": 31,
+        "meaningBook": "电子商务",
+        "posBook": "n.",
+        "ipaBook": "/ˌiːˈkɒmɜːs/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "e-commerce platform",
+        "zh": "电子商务平台"
+      },
+      {
+        "en": "cross-border e-commerce",
+        "zh": "跨境电商"
+      }
+    ],
+    "memory": {
+      "roots": "e-（electronic 电子的）+ commerce（商业，贸易）",
+      "tip": "前缀 e- 代表 electronic（电子的），类似构词还有 e-mail、e-book、e-payment。"
+    },
+    "wordForms": [
+      {
+        "form": "commerce",
+        "pos": "n.",
+        "meaning": "商业，贸易"
+      },
+      {
+        "form": "commercial",
+        "pos": "adj.",
+        "meaning": "商业的，营利的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "e-business",
+        "pos": "n.",
+        "meaning": "电子业务，电子商业",
+        "diff": "e-commerce 侧重在线买卖商品与支付交易；e-business 范围更广，涵盖企业内部供应链、客服等全部数字化运营。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The rapid growth of e-commerce has forced traditional department stores to rethink their inventory and customer service.",
+        "zh": "电子商务的迅猛发展迫使传统百货商店重新审视自身的库存管理和客户服务。",
+        "blankTarget": "e-commerce"
+      }
+    ]
+  },
+  {
+    "id": "u10-1159-excessive",
+    "term": "excessive",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ɪkˈsesɪv/",
+    "ipaUs": "/ɪkˈsesɪv/",
+    "meaning": "过多的",
+    "textbookFocus": "四六级及阅读高频形容词，意为“过多的，过度的”，带明显贬义，常修饰消费、广告、费用或包装等名词。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text C",
+        "bookPage": 244,
+        "orderInSection": 32,
+        "meaningBook": "过多的",
+        "posBook": "adj.",
+        "ipaBook": "/ɪkˈsesɪv/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "excessive spending",
+        "zh": "过度消费"
+      },
+      {
+        "en": "excessive packaging",
+        "zh": "过度包装"
+      }
+    ],
+    "memory": {
+      "roots": "ex-（超出）+ cess（走，来自拉丁语 cedere）+ -ive（形容词后缀）",
+      "tip": "由名词 excess（过量、超出）加 -ive 构成，词根 cess 表示“走”，走过头了就是“过度的”。"
+    },
+    "wordForms": [
+      {
+        "form": "excess",
+        "pos": "n./adj.",
+        "meaning": "过量；超额的"
+      },
+      {
+        "form": "excessively",
+        "pos": "adv.",
+        "meaning": "过度地，过分地"
+      },
+      {
+        "form": "exceed",
+        "pos": "v.",
+        "meaning": "超过，超出"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "abundant",
+        "pos": "adj.",
+        "meaning": "丰富的，充裕的",
+        "diff": "excessive 强调超出合理限度、带来负面后果的“过多”；abundant 偏褒义或中性，指资源、数量“充沛丰富”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Financial advisors warn that relying on easy credit can trap young graduates in a cycle of excessive spending.",
+        "zh": "理财顾问警告称，依赖唾手可得的信贷可能会让年轻毕业生陷入过度消费的循环。",
+        "blankTarget": "excessive"
+      }
+    ]
+  },
+  {
+    "id": "u10-1160-grant",
+    "term": "grant",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ɡrɑːnt/",
+    "ipaUs": "/ɡrænt/",
+    "meaning": "承认",
+    "textbookFocus": "注意一词多义！本单元课文重点考查动词义项“承认（某事属实）”，常接 that 从句；此外也常考“授予，准予”及名词“助学金/拨款”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text C",
+        "bookPage": 244,
+        "orderInSection": 33,
+        "meaningBook": "承认",
+        "posBook": "v.",
+        "ipaBook": "/grɑːnt/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "grant that ...",
+        "zh": "承认……（虽然如此）"
+      },
+      {
+        "en": "grant permission",
+        "zh": "准予，批准"
+      }
+    ],
+    "memory": {
+      "tip": "熟记让步用法：I grant that ...（我承认……，但……），同时关联单元短语 take ... for granted（认为理所当然）。"
+    },
+    "wordForms": [
+      {
+        "form": "granted",
+        "pos": "conj./adv.",
+        "meaning": "诚然，固然"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "admit",
+        "pos": "v.",
+        "meaning": "承认；准许进入",
+        "diff": "grant 表示“姑且承认”对方论点中的某一部分，常用来引出转折；admit 多指不情愿地承认错误、缺点或事实。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Even critics of online retail must grant that digital platforms have drastically lowered barriers for small businesses.",
+        "zh": "即便是网上零售的批评者也不得不承认，数字平台大大降低了小企业的准入门槛。",
+        "blankTarget": "grant"
+      }
+    ]
+  },
+  {
+    "id": "u10-1161-mall",
+    "term": "mall",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/mɔːl/",
+    "ipaUs": "/mɔːl/",
+    "meaning": "购物中心",
+    "textbookFocus": "消费场景核心名词，意为“大型购物中心，商场”，美式英语最常用，常与 shopping 搭配为 shopping mall。",
+    "cefr": "B1",
+    "syllabusLevel": "higher",
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text C",
+        "bookPage": 244,
+        "orderInSection": 34,
+        "meaningBook": "购物中心",
+        "posBook": "n.",
+        "ipaBook": "/mɔːl/",
+        "cefr": "B1",
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "shopping mall",
+        "zh": "大型购物中心"
+      },
+      {
+        "en": "suburban mall",
+        "zh": "郊区购物中心"
+      }
+    ],
+    "memory": {
+      "tip": "英美发音通常都读作 /mɔːl/，注意在英式英语中也有人用 shopping centre 表达同一概念。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "department store",
+        "pos": "n.",
+        "meaning": "百货商店",
+        "diff": "mall 是容纳众多独立品牌店铺、餐饮和影院的大型商业综合体；department store 则是同一商家经营、分部门售货的大型商店。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "To compete with home delivery, the downtown mall renovated its top floor into a community dining and cinema hub.",
+        "zh": "为了与送货上门服务竞争，市中心这家购物中心将顶楼改造成了集餐饮与影院于一体的社区休闲中心。",
+        "blankTarget": "mall"
+      }
+    ]
+  },
+  {
+    "id": "u10-1162-millennium",
+    "term": "millennium",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/mɪˈleniəm/",
+    "ipaUs": "/mɪˈleniəm/",
+    "meaning": "一千年，千禧年",
+    "textbookFocus": "阅读常见时间名词，意为“一千年；千禧年”，常出现在短语 at the dawn of the new millennium 中，注意双 l 和双 n 拼写。",
+    "cefr": "C2",
+    "syllabusLevel": "extra",
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text C",
+        "bookPage": 244,
+        "orderInSection": 35,
+        "meaningBook": "一千年，千禧年",
+        "posBook": "n.",
+        "ipaBook": "/mɪˈlenjəm/",
+        "cefr": "C2",
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "the new millennium",
+        "zh": "新千禧年"
+      },
+      {
+        "en": "for millennia",
+        "zh": "数千年来"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 mille（千）+ annus（年，组合中变为 -ennium）",
+      "tip": "拼写易错点：两个 l、两个 n（mi-ll-e-nn-ium）；不规则复数为 millennia，规则复数 millenniums 也可接受。"
+    },
+    "wordForms": [
+      {
+        "form": "millennia",
+        "pos": "n.",
+        "meaning": "数千年（复数）"
+      },
+      {
+        "form": "millennial",
+        "pos": "adj./n.",
+        "meaning": "千禧年的；千禧一代"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "century",
+        "pos": "n.",
+        "meaning": "世纪，一百年",
+        "diff": "millennium 指一千年（1,000 years）；century 指一百年（100 years），decade 指十年。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "At the start of the new millennium, few traditional merchants anticipated how quickly online shopping would reshape retail.",
+        "zh": "在新千禧年之初，很少有传统商家预料到网购会如此迅速地重塑零售业。",
+        "blankTarget": "millennium"
+      }
+    ]
+  },
+  {
+    "id": "u10-1163-momentum",
+    "term": "momentum",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/məˈmentəm/",
+    "ipaUs": "/moʊˈmentəm/",
+    "meaning": "冲力，推进力",
+    "textbookFocus": "报刊及学术高频词，意为“冲力，势头，推进力”，常用于描述行业增长或改革趋势（gain/build/lose momentum）。",
+    "cefr": "C2",
+    "syllabusLevel": "higher",
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text C",
+        "bookPage": 244,
+        "orderInSection": 36,
+        "meaningBook": "冲力，推进力",
+        "posBook": "n.",
+        "ipaBook": "/məʊˈmentəm/",
+        "cefr": "C2",
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "gain momentum",
+        "zh": "势头增强，蓄势发展"
+      },
+      {
+        "en": "lose momentum",
+        "zh": "失去势头，后劲不足"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 momentum（运动、推动力），来自 movere（移动）",
+      "tip": "物理学里表示“动量”，在商业和经济报道中极常用来比喻“发展势头”。熟记 gain momentum。"
+    },
+    "wordForms": [
+      {
+        "form": "momentous",
+        "pos": "adj.",
+        "meaning": "重大的，极其重要的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "moment",
+        "pos": "n.",
+        "meaning": "片刻，瞬间",
+        "diff": "两词虽同源，但 moment 指极短的时间；momentum 指物体运动的动量或事物持续向前发展的“势头”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Once fast mobile networks became widespread, livestream shopping gained enormous momentum across major cities.",
+        "zh": "随着高速移动网络的普及，直播带货在各大城市迅速积聚起强劲的发展势头。",
+        "blankTarget": "momentum"
+      }
+    ]
+  },
+  {
+    "id": "u10-1164-precaution",
+    "term": "precaution",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/prɪˈkɔːʃn/",
+    "ipaUs": "/prɪˈkɔːʃn/",
+    "meaning": "预防（措施）",
+    "textbookFocus": "安全与风控高频词，意为“预防措施，防范”，常用复数，核心搭配为 take precautions (against sth. / to do sth.)。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text C",
+        "bookPage": 244,
+        "orderInSection": 37,
+        "meaningBook": "预防（措施）",
+        "posBook": "n.",
+        "ipaBook": "/prɪˈkɔːʃən/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "take precautions",
+        "zh": "采取预防措施"
+      },
+      {
+        "en": "safety precaution",
+        "zh": "安全防范措施"
+      }
+    ],
+    "memory": {
+      "roots": "pre-（预先，提前）+ caution（小心，谨慎）",
+      "tip": "提前（pre-）保持谨慎（caution），就是“预防措施”。注意和动词 take 搭配，不和 make 搭配。"
+    },
+    "wordForms": [
+      {
+        "form": "precautionary",
+        "pos": "adj.",
+        "meaning": "预防性的，防备的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "prevention",
+        "pos": "n.",
+        "meaning": "防止，预防",
+        "diff": "precaution 侧重为防万一而提前采取的具体“防范措施”（可数）；prevention 侧重“防止某坏事发生”这一整体行为或概念（不可数）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Enabling two-factor authentication is a simple precaution that shields your online banking account from unauthorized access.",
+        "zh": "开启双重身份验证是一项简单的预防措施，能保护你的网银账户免遭未经授权的访问。",
+        "blankTarget": "precaution"
+      }
+    ]
+  },
+  {
+    "id": "u10-1165-promotion",
+    "term": "promotion",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/prəˈməʊʃn/",
+    "ipaUs": "/prəˈmoʊʃn/",
+    "meaning": "促进",
+    "textbookFocus": "一词多义核心词，本单元主考“促进；促销宣传”，在商贸语境中指推广商品；在职场语境中则指“晋升，升职”。",
+    "cefr": "C1",
+    "syllabusLevel": "extra",
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text C",
+        "bookPage": 244,
+        "orderInSection": 38,
+        "meaningBook": "促进",
+        "posBook": "n.",
+        "ipaBook": "/prəˈməʊʃən/",
+        "cefr": "C1",
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "sales promotion",
+        "zh": "促销活动"
+      },
+      {
+        "en": "on promotion",
+        "zh": "正在促销中"
+      }
+    ],
+    "memory": {
+      "roots": "pro-（向前）+ mot（移动，来自拉丁语 movere）+ -ion（名词后缀）",
+      "tip": "向前（pro-）推动（mot）：推动销量是“促销/促进”，推动职位向上是“晋升”。"
+    },
+    "wordForms": [
+      {
+        "form": "promote",
+        "pos": "v.",
+        "meaning": "促进；促销；提拔"
+      },
+      {
+        "form": "promotional",
+        "pos": "adj.",
+        "meaning": "促销的；宣传的"
+      },
+      {
+        "form": "promoter",
+        "pos": "n.",
+        "meaning": "倡导者；促销员"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "advertisement",
+        "pos": "n.",
+        "meaning": "广告",
+        "diff": "promotion 范围更广，涵盖打折、赠品、公关及广告等一切促销或推广手段；advertisement 专指付费发布的广告。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The seasonal promotion boosted website traffic dramatically, though profit margins narrowed due to steep discounts.",
+        "zh": "此次换季促销大幅提升了网站流量，不过由于折扣力度过大，利润率有所收窄。",
+        "blankTarget": "promotion"
+      }
+    ]
+  },
+  {
+    "id": "u10-1166-retail",
+    "term": "retail",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈriːteɪl/",
+    "ipaUs": "/ˈriːteɪl/",
+    "meaning": "零售",
+    "textbookFocus": "商贸核心词，作名词意为“零售”，常作定语修饰 store、price、sector 等；也可作动词意为“以……价格零售”。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text C",
+        "bookPage": 244,
+        "orderInSection": 39,
+        "meaningBook": "零售",
+        "posBook": "n.",
+        "ipaBook": "/ˈriːteɪl/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "retail price",
+        "zh": "零售价"
+      },
+      {
+        "en": "retail therapy",
+        "zh": "购物疗法（借购物解压）"
+      }
+    ],
+    "memory": {
+      "roots": "源自古法语 retaillier（re- 再 + taillier 切，把大宗货物切分零卖）",
+      "tip": "把整批货物“切分成小份”卖给最终消费者就是零售（retail），与 wholesale（批发）相对。"
+    },
+    "wordForms": [
+      {
+        "form": "retailer",
+        "pos": "n.",
+        "meaning": "零售商"
+      },
+      {
+        "form": "retailing",
+        "pos": "n.",
+        "meaning": "零售业"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "wholesale",
+        "pos": "n./adj.",
+        "meaning": "批发；批发的",
+        "diff": "retail 是直接面向普通消费者的“零售”；wholesale 是向商家大批量供货的“批发”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Brick-and-mortar retail has had to integrate mobile apps and in-store pickup to keep pace with changing consumer habits.",
+        "zh": "实体零售业不得不整合手机应用和到店自提服务，以跟上不断变化的消费习惯。",
+        "blankTarget": "retail"
+      }
+    ]
+  },
+  {
+    "id": "u10-1167-retailer",
+    "term": "retailer",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈriːteɪlə(r)/",
+    "ipaUs": "/ˈriːteɪlər/",
+    "meaning": "零售商",
+    "textbookFocus": "商业阅读高频名词，指“零售商，零售企业”，注意标准重音在第一音节 /ˈriː-/（部分旧词表易误标在第二音节）。",
+    "cefr": "C2",
+    "syllabusLevel": "higher",
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text C",
+        "bookPage": 244,
+        "orderInSection": 40,
+        "meaningBook": "零售商",
+        "posBook": "n.",
+        "ipaBook": "/riːˈteɪlə/",
+        "cefr": "C2",
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "online retailer",
+        "zh": "网络零售商"
+      },
+      {
+        "en": "major retailer",
+        "zh": "大型零售商"
+      }
+    ],
+    "memory": {
+      "roots": "retail（零售）+ -er（表示人或机构）",
+      "tip": "由 retail 直接加 -er 构成，指面向终端顾客销售商品的商家或平台。"
+    },
+    "wordForms": [
+      {
+        "form": "retail",
+        "pos": "n./v.",
+        "meaning": "零售；零售价为"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "wholesaler",
+        "pos": "n.",
+        "meaning": "批发商",
+        "diff": "retailer 直接把商品卖给最终消费者；wholesaler 则把大宗商品卖给零售商而非个人顾客。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Every major retailer now analyzes browsing history to display personalized recommendations on its homepage.",
+        "zh": "如今每一家大型零售商都会分析浏览记录，以便在首页展示个性化商品推荐。",
+        "blankTarget": "retailer"
+      }
+    ]
+  },
+  {
+    "id": "u10-1168-saturate",
+    "term": "saturate",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ˈsætʃəreɪt/",
+    "ipaUs": "/ˈsætʃəreɪt/",
+    "meaning": "使充满",
+    "textbookFocus": "学术与经贸高频动词，意为“使充满；使饱和；浸透”，本单元多用于形容市场饱和或信息/广告充斥（be saturated with）。",
+    "cefr": null,
+    "syllabusLevel": "higher",
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text C",
+        "bookPage": 244,
+        "orderInSection": 41,
+        "meaningBook": "使充满",
+        "posBook": "v.",
+        "ipaBook": "/ˈsætʃəreɪt/",
+        "cefr": null,
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "saturate the market",
+        "zh": "使市场饱和"
+      },
+      {
+        "en": "saturate with ads",
+        "zh": "充斥着广告"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 satur（饱足的、充满的，与 satisfy 同源）+ -ate（动词后缀）",
+      "tip": "词根 sat- 表示“足够、满”（如 satisfy、satiate），saturate 即“充到不能再满、达到饱和”。"
+    },
+    "wordForms": [
+      {
+        "form": "saturated",
+        "pos": "adj.",
+        "meaning": "饱和的；浸透的"
+      },
+      {
+        "form": "saturation",
+        "pos": "n.",
+        "meaning": "饱和状态；饱和度"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "soak",
+        "pos": "v.",
+        "meaning": "浸泡，湿透",
+        "diff": "soak 多用于液体浸泡衣物或食物等日常语境；saturate 偏正式或学术，既可指液体浸透，更常比喻市场、媒体“饱和、充斥”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Aggressive holiday campaigns often saturate social media feeds with sponsored posts before November even begins.",
+        "zh": "声势浩大的节日营销活动往往在十一月还没到来之前，就让社交媒体信息流充斥着推广帖子。",
+        "blankTarget": "saturate"
+      }
+    ]
+  },
+  {
+    "id": "u10-1169-shipping",
+    "term": "shipping",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈʃɪpɪŋ/",
+    "ipaUs": "/ˈʃɪpɪŋ/",
+    "meaning": "运送",
+    "textbookFocus": "网购与物流核心词，意为“运送，配送；运费”，不仅指海运，在现代电商语境中泛指各种快递寄送服务。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text C",
+        "bookPage": 244,
+        "orderInSection": 42,
+        "meaningBook": "运送",
+        "posBook": "n.",
+        "ipaBook": "/ˈʃɪpɪŋ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "free shipping",
+        "zh": "免运费，包邮"
+      },
+      {
+        "en": "shipping address",
+        "zh": "收货地址"
+      }
+    ],
+    "memory": {
+      "roots": "ship（船；托运）+ -ing（动名词/名词后缀）",
+      "tip": "尽管源自 ship（船），现代英语中 ship 作动词已泛指陆空海各类“发货/寄送”，shipping 即配送与运费。"
+    },
+    "wordForms": [
+      {
+        "form": "ship",
+        "pos": "v./n.",
+        "meaning": "运送，发货；船"
+      },
+      {
+        "form": "shipment",
+        "pos": "n.",
+        "meaning": "一批托运货物；装运"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "delivery",
+        "pos": "n.",
+        "meaning": "递送，送货上门",
+        "diff": "shipping 侧重商家打包发出并经由物流运输的环节及运费；delivery 侧重包裹最终送达收件人手中的过程。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Many buyers add an extra small item to their cart simply to qualify for free shipping.",
+        "zh": "许多买家在购物车里多凑一件小商品，仅仅是为了达到免运费的门槛。",
+        "blankTarget": "shipping"
+      }
+    ]
+  },
+  {
+    "id": "u10-1170-along-with",
+    "term": "along with",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "和…一起",
+    "textbookFocus": "语法与写作高频介词短语，意为“和……一起；除……之外还”。注意主谓一致考点：A along with B 作主语时，谓语动词单复数由 A 决定。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text C",
+        "bookPage": 244,
+        "orderInSection": 44,
+        "meaningBook": "和…一起",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "along with other factors",
+        "zh": "连同其他因素一起"
+      },
+      {
+        "en": "come along with",
+        "zh": "随同……而来"
+      }
+    ],
+    "memory": {
+      "tip": "牢记语法规则：along with 连接两个名词作主语时采用“就远原则”，动词看前面主语，与 together with / as well as 用法一致。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "as well as",
+        "meaning": "以及，除……之外也",
+        "diff": "两者都遵循就远主谓一致原则；along with 更侧重空间或事件上的“伴随、连同”，as well as 侧重并列补充信息。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The original receipt, along with all unopened accessories, must be returned within thirty days for a full refund.",
+        "zh": "原始小票连同所有未拆封配件必须在三十天内退回，方可获得全额退款。",
+        "blankTarget": "along with"
+      }
+    ]
+  },
+  {
+    "id": "u10-1171-at-the-dawn-of",
+    "term": "at the dawn of",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "开始；在…之初",
+    "textbookFocus": "书面语及阅读常见比喻短语，意为“在……之初；在……的开端”，常修饰时代、世纪或某项新技术的发展起点。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text C",
+        "bookPage": 244,
+        "orderInSection": 45,
+        "meaningBook": "开始；在…之初",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "at the dawn of a new era",
+        "zh": "在一个新时代之初"
+      },
+      {
+        "en": "at the dawn of the internet age",
+        "zh": "在互联网时代初期"
+      }
+    ],
+    "memory": {
+      "tip": "dawn 本义是“黎明、破晓”，比喻某历史阶段或行业刚刚露出曙光的起点。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "at the turn of",
+        "meaning": "在……之交（如世纪之交）",
+        "diff": "at the dawn of 强调全新事物的诞生与开端，富有文学色彩；at the turn of 强调前后两个时间段交替的节点。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "At the dawn of online commerce, slow dial-up connections and security worries kept most shoppers away.",
+        "zh": "在网络商业兴起之初，缓慢的拨号上网和安全顾虑让大多数购物者望而却步。",
+        "blankTarget": "At the dawn of"
+      }
+    ]
+  },
+  {
+    "id": "u10-1172-at-the-rate-of",
+    "term": "at the rate of",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "以…速度",
+    "textbookFocus": "数据与图表作文高频短语，意为“以……的速度/比率”，后接具体数字或百分比，注意介词必须用 at。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text C",
+        "bookPage": 244,
+        "orderInSection": 46,
+        "meaningBook": "以…速度",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "grow at the rate of",
+        "zh": "以……的速度增长"
+      },
+      {
+        "en": "at the rate of 10% a year",
+        "zh": "以每年10%的比率"
+      }
+    ],
+    "memory": {
+      "tip": "表示速度、比率、价格时英语惯用介词 at（如 at a speed of / at the rate of / at a price of）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "at any rate",
+        "meaning": "无论如何，不管怎样",
+        "diff": "at the rate of 后接具体速率或比例数值；at any rate 是语气副词短语，意为“不管怎么说”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "During the peak holiday weekend, the fulfillment center processed packages at the rate of five thousand orders per hour.",
+        "zh": "在假日购物高峰周末，该物流履约中心以每小时五千单的速度处理包裹。",
+        "blankTarget": "at the rate of"
+      }
+    ]
+  },
+  {
+    "id": "u10-1173-be-become-saturated-with",
+    "term": "be/become saturated with",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "使充满",
+    "textbookFocus": "本单元阅读核心搭配，意为“充满……；充斥着……；被……浸透”，常用来形容市场、媒体或网络充斥大量广告或同类商品。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text C",
+        "bookPage": 244,
+        "orderInSection": 47,
+        "meaningBook": "使充满",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "be saturated with advertisements",
+        "zh": "充斥着广告"
+      },
+      {
+        "en": "become saturated with similar brands",
+        "zh": "充斥着同质品牌而趋于饱和"
+      }
+    ],
+    "memory": {
+      "tip": "记准介词 with：be/become saturated with sth.，强调多到已经装不下、令人应接不暇的饱和程度。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "be filled with",
+        "meaning": "装满，充满",
+        "diff": "be filled with 是中性普通表达；be saturated with 程度更重，往往带有“过度充斥、已达饱和极限”的含义。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Within a few years, the budget smartphone market had become saturated with nearly identical models.",
+        "zh": "短短几年间，平价智能手机市场就已充斥着几乎一模一样的机型，趋于饱和。",
+        "blankTarget": "become saturated with"
+      }
+    ]
+  },
+  {
+    "id": "u10-1174-be-amazed-at",
+    "term": "be amazed at",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "对…感到惊奇",
+    "textbookFocus": "高频情感表达短语，意为“对……感到惊奇/惊叹”，后接名词或动名词（也可用 by，接动词时用 be amazed to do sth.）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text C",
+        "bookPage": 244,
+        "orderInSection": 48,
+        "meaningBook": "对…感到惊奇",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "be amazed at the speed",
+        "zh": "对这速度感到惊叹"
+      },
+      {
+        "en": "be amazed at the variety",
+        "zh": "对种类之多感到惊奇"
+      }
+    ],
+    "memory": {
+      "tip": "注意 -ed 与 -ing 区分：人作主语用 be amazed at（感到惊奇），物作主语用 amazing（令人惊奇的）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "be surprised at",
+        "meaning": "对……感到惊讶",
+        "diff": "be amazed at 惊讶程度更强，常含佩服或惊叹之意；be surprised at 语气较轻，泛指意料之外的吃惊。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "First-time visitors are often amazed at how effortlessly mobile apps handle everything from transit fares to groceries.",
+        "zh": "初次到访的人常常惊叹于手机应用竟能如此轻松地包办从交通费到买菜的一切支付。",
+        "blankTarget": "amazed at"
+      }
+    ]
+  },
+  {
+    "id": "u10-1175-be-burdened-with",
+    "term": "be burdened with",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "负…重担；使麻烦",
+    "textbookFocus": "议论文高频短语，意为“背负……的重担；为……所累”，常用于描述消费者背负债务、或商家背负高额运营成本。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text C",
+        "bookPage": 244,
+        "orderInSection": 49,
+        "meaningBook": "负…重担；使麻烦",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "be burdened with debt",
+        "zh": "背负沉重债务"
+      },
+      {
+        "en": "be burdened with heavy costs",
+        "zh": "背负沉重的成本负担"
+      }
+    ],
+    "memory": {
+      "tip": "burden 作名词是“重担”，作动词是“使负重担”，被动结构 be burdened with 形象地表示“被某重负压身”。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "be loaded with",
+        "meaning": "装满；承载着",
+        "diff": "be burdened with 侧重沉重、令人不堪忍受的心理或经济负担；be loaded with 既可指货物装载满满，也可形容信息或功能极多。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Unlike physical stores, pure online sellers are not burdened with expensive downtown rent and showroom upkeep.",
+        "zh": "与实体店不同，纯线上卖家不需要背负昂贵的市中心租金和展厅维护重担。",
+        "blankTarget": "burdened with"
+      }
+    ]
+  },
+  {
+    "id": "u10-1176-be-flooded-with",
+    "term": "be flooded with",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "使泛滥",
+    "textbookFocus": "形象比喻短语，意为“充斥着……；被……淹没；收到大量……”，常用于形容海量订单、促销邮件或投诉涌入。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text C",
+        "bookPage": 244,
+        "orderInSection": 50,
+        "meaningBook": "使泛滥",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "be flooded with orders",
+        "zh": "订单如潮水般涌来"
+      },
+      {
+        "en": "be flooded with promotional emails",
+        "zh": "被促销邮件淹没"
+      }
+    ],
+    "memory": {
+      "tip": "flood 本义为“洪水”，被动结构 be flooded with 把蜂拥而至的邮件、订单、商品比作洪水淹没。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "be crowded with",
+        "meaning": "挤满了……",
+        "diff": "be flooded with 强调数量庞大、如潮水般涌来的动态冲击感（常接抽象或批量事物如订单、申请）；be crowded with 多指空间里挤满了人或物。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Every November, my inbox is flooded with countdown offers promising once-a-year savings.",
+        "zh": "每年十一月，我的收件箱都会被各种宣称全年最低价的倒计时促销邮件淹没。",
+        "blankTarget": "flooded with"
+      }
+    ]
+  },
+  {
+    "id": "u10-1177-compared-to",
+    "term": "compared to",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "与…相比",
+    "textbookFocus": "高频分词短语，意为“与……相比”，常置于句首或句中作状语（也常用 compared with），是图表分析与对比论证必备表达。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text C",
+        "bookPage": 244,
+        "orderInSection": 51,
+        "meaningBook": "与…相比",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "compared to last year",
+        "zh": "与去年相比"
+      },
+      {
+        "en": "compared to traditional retail",
+        "zh": "与传统零售相比"
+      }
+    ],
+    "memory": {
+      "tip": "作状语时必须用过去分词 compared（表示逻辑被动），切勿误写成 comparing to。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "in contrast to",
+        "meaning": "与……形成鲜明对比",
+        "diff": "compared to 泛指把两者放在一起衡量高低或异同；in contrast to 专门强调两者之间截然相反的差异。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Compared to brick-and-mortar boutiques, online outlets offer a broader selection but make judging fabric quality harder.",
+        "zh": "与实体精品店相比，网店提供的选择更丰富，但让人更难判断面料质感。",
+        "blankTarget": "Compared to"
+      }
+    ]
+  },
+  {
+    "id": "u10-1178-in-craze",
+    "term": "in craze",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "疯狂地",
+    "textbookFocus": "本单元教材词汇表收录短语，意为“疯狂地；热衷成风地”。日常地道英语中也常写作 in a craze / all the craze（风靡一时）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text C",
+        "bookPage": 244,
+        "orderInSection": 53,
+        "meaningBook": "疯狂地",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "shop in craze",
+        "zh": "疯狂地购物"
+      },
+      {
+        "en": "all the craze",
+        "zh": "风靡一时（更常见地道表达）"
+      }
+    ],
+    "memory": {
+      "tip": "结合名词 craze（狂热、风潮）记忆：处于狂热之中即“疯狂地”；写作中想表达“风靡一时”也可用 all the craze。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "in panic",
+        "meaning": "惊慌失措地",
+        "diff": "in craze 表示陷入狂热追捧的状态；in panic 表示陷入极度恐慌和慌乱的状态。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "When the limited-edition sneakers dropped at midnight, thousands of collectors rushed to click buy in craze.",
+        "zh": "限量版运动鞋在午夜发售时，数以千计的收藏爱好者疯狂地抢点购买。",
+        "blankTarget": "in craze"
+      }
+    ]
+  },
+  {
+    "id": "u10-1179-prior-to",
+    "term": "prior to",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "先于，在…之前",
+    "textbookFocus": "正式书面语高频介词短语，意为“先于，在……之前”，相当于 before，后接名词或动名词（不可直接接从句）。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text C",
+        "bookPage": 244,
+        "orderInSection": 54,
+        "meaningBook": "先于，在…之前",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "prior to checkout",
+        "zh": "在结账之前"
+      },
+      {
+        "en": "prior to departure",
+        "zh": "在出发之前"
+      }
+    ],
+    "memory": {
+      "tip": "注意 to 是介词而非不定式符号，后面若跟动词必须用 -ing 形式（如 prior to signing）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "before",
+        "pos": "prep./conj.",
+        "meaning": "在……之前",
+        "diff": "prior to 语气更正式，常见于合同、公告和学术文章，且只能作介词；before 既可作介词也可作连词接完整从句。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Customers are advised to review the warranty conditions carefully prior to completing any high-value order.",
+        "zh": "建议顾客在完成任何高额订单之前，仔细阅读保修条款。",
+        "blankTarget": "prior to"
+      }
+    ]
+  },
+  {
+    "id": "u10-1180-sign-up",
+    "term": "sign up",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "注册，报名",
+    "textbookFocus": "高频动词短语，意为“注册（账号/会员）；报名（课程/活动）”，接具体项目时常加介词 for（sign up for sth.）。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text C",
+        "bookPage": 244,
+        "orderInSection": 55,
+        "meaningBook": "注册，报名",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "sign up for a membership",
+        "zh": "注册会员"
+      },
+      {
+        "en": "sign up online",
+        "zh": "在线注册/报名"
+      }
+    ],
+    "memory": {
+      "tip": "原指“签字把名字登记上名单”，互联网时代成为注册账号和订阅邮件的最高频表达。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "sign in",
+        "meaning": "登录；签到",
+        "diff": "sign up 是初次“注册账号、报名参加”；sign in（或 log in）是指用已有账号“登录”或到场“签到”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "New shoppers receive a ten percent welcome coupon as soon as they sign up for the store's weekly newsletter.",
+        "zh": "新顾客只要注册订阅该店的每周电子简报，就会立刻获得一张九折新人优惠券。",
+        "blankTarget": "sign up"
+      }
+    ]
+  },
+  {
+    "id": "u10-1181-take-for-granted",
+    "term": "take ... for granted",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "认为…理所当然",
+    "textbookFocus": "四六级与读写必考习语，意为“认为……理所当然”，常见结构为 take sth. for granted 或用形式宾语 take it for granted that ...。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text C",
+        "bookPage": 244,
+        "orderInSection": 56,
+        "meaningBook": "认为…理所当然",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "take sth. for granted",
+        "zh": "把某事视为理所当然"
+      },
+      {
+        "en": "take it for granted that ...",
+        "zh": "理所当然地认为……"
+      }
+    ],
+    "memory": {
+      "tip": "字面意思是“把某事当作已经被白白赐予（granted）的”，引申为“习以为常、不知珍惜”。牢记形式宾语 it 用法。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "take seriously",
+        "meaning": "认真对待",
+        "diff": "take for granted 指因习以为常而忽视其价值；take seriously 恰恰相反，表示高度重视、认真对待。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Modern consumers often take next-day delivery for granted, forgetting the complex logistics network operating behind the scenes.",
+        "zh": "现代消费者常常把次日达视为理所当然，却忽略了幕后运转的庞大物流网络。",
+        "blankTarget": "take next-day delivery for granted"
+      }
+    ]
+  },
+  {
+    "id": "u10-1182-take-precautions-to",
+    "term": "take precautions to",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "警惕，防范",
+    "textbookFocus": "安全防范固定搭配，意为“采取预防措施以……；警惕，防范”，后接动词原形表示防范目的（也可用 take precautions against + 名词）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text C",
+        "bookPage": 244,
+        "orderInSection": 57,
+        "meaningBook": "警惕，防范",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "take precautions to protect data",
+        "zh": "采取措施保护数据"
+      },
+      {
+        "en": "take precautions against theft",
+        "zh": "采取措施防盗"
+      }
+    ],
+    "memory": {
+      "tip": "precaution 常用复数 precautions，结构为 take precautions to do sth.（防范以达成某目标）或 against sth.（防备某风险）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "take measures to",
+        "meaning": "采取措施以……",
+        "diff": "take precautions to 强调“防患于未然”的事前防范；take measures to 泛指为解决或改善问题而采取的各类举措（事前事后均可）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Travelers should take precautions to keep their bank cards separate from cash when visiting crowded tourist districts.",
+        "zh": "游客在前往拥挤的旅游区时应采取防范措施，将银行卡与现金分开放置。",
+        "blankTarget": "take precautions to"
+      }
+    ]
+  },
+  {
+    "id": "u10-1183-anymore",
+    "term": "anymore",
+    "category": "word",
+    "pos": "adv.",
+    "ipaUk": "/ˌeniˈmɔː(r)/",
+    "ipaUs": "/ˌeniˈmɔːr/",
+    "meaning": "不再，再也不",
+    "textbookFocus": "日常高频副词，意为“不再，再也不”，常置于否定句句末（与 not 呼应）；美式多连写为 anymore，英式常分写为 any more。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 1",
+        "bookPage": 233,
+        "orderInSection": 1,
+        "meaningBook": "不再，再也不",
+        "posBook": "adv.",
+        "ipaBook": "/ˈenɪmɔː/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "not ... anymore",
+        "zh": "不再……"
+      },
+      {
+        "en": "hardly ever ... anymore",
+        "zh": "几乎再也不……"
+      }
+    ],
+    "memory": {
+      "tip": "连写 anymore 表示时间上的“不再”；若是表示数量上的“更多”（如 any more money），英美英语均须分开写成 any more。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "no longer",
+        "meaning": "不再",
+        "diff": "anymore 用于否定句句末（not ... anymore），语气自然口语；no longer 通常放在句中（助动词/be 动词后、实义动词前），偏正式。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Since mobile wallets became universal, most commuters do not carry a bulky coin purse anymore.",
+        "zh": "自从移动钱包普及以来，大多数通勤者都不再随身携带沉重的零钱包了。",
+        "blankTarget": "anymore"
+      }
+    ]
+  },
+  {
+    "id": "u10-1184-cab",
+    "term": "cab",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/kæb/",
+    "ipaUs": "/kæb/",
+    "meaning": "出租汽车，计程车",
+    "textbookFocus": "出行高频名词，意为“出租汽车，计程车”，在口语中常与 taxi 互换，搭配 hail/take/call a cab；也指卡车或火车的驾驶室。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 1",
+        "bookPage": 233,
+        "orderInSection": 2,
+        "meaningBook": "出租汽车，计程车",
+        "posBook": "n.",
+        "ipaBook": "/kæb/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "hail a cab",
+        "zh": "招手拦出租车"
+      },
+      {
+        "en": "cab fare",
+        "zh": "出租车费"
+      }
+    ],
+    "memory": {
+      "tip": "源自19世纪马拉轻便双轮车 cabriolet 的缩略形式，现在是英语口语（尤其美式与伦敦黑出租语境）里最地道的“出租车”说法之一。"
+    },
+    "wordForms": [
+      {
+        "form": "cabbie",
+        "pos": "n.",
+        "meaning": "（口语）出租车司机"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "taxi",
+        "pos": "n.",
+        "meaning": "出租车",
+        "diff": "日常使用基本同义；cab 更短促口语化（如 catch a cab），在英国伦敦特指有执照的黑色出租车（black cab）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Rather than dragging two heavy suitcases onto the subway, we decided to split a cab directly to the airport terminal.",
+        "zh": "与其拖着两个沉重的行李箱挤地铁，我们决定合乘一辆出租车直奔机场航站楼。",
+        "blankTarget": "cab"
+      }
+    ]
+  },
+  {
+    "id": "u10-1185-camcorder",
+    "term": "camcorder",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈkæmkɔːdə(r)/",
+    "ipaUs": "/ˈkæmkɔːrdər/",
+    "meaning": "可携式摄像机",
+    "textbookFocus": "电子产品词汇，指“便携式摄像机”。注意纠错：部分教材音标误印为 /ˈkʌm-/，正确发音首音节为 /kæm/（同 camera）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 1",
+        "bookPage": 233,
+        "orderInSection": 3,
+        "meaningBook": "可携式摄像机",
+        "posBook": "n.",
+        "ipaBook": "/ˈkʌmkɔːdə/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "digital camcorder",
+        "zh": "数码摄像机"
+      },
+      {
+        "en": "handheld camcorder",
+        "zh": "手持式摄像机"
+      }
+    ],
+    "memory": {
+      "roots": "混成词：cam(era)（摄影机）+ (re)corder（记录器、录像机）",
+      "tip": "由 camera 和 recorder 拼接而成，所以开头读 /kæm/ 而不是 /kʌm/，一眼就能记住拼写与含义。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "camera",
+        "pos": "n.",
+        "meaning": "照相机；摄影机",
+        "diff": "camera 泛指照相机或各类镜头设备；camcorder 专指集摄像与录影功能于一体的便携式手持录像机。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Before smartphones offered stabilized 4K video, families packed a dedicated camcorder to film graduations and holidays.",
+        "zh": "在智能手机具备防抖4K录像功能之前，人们都会带上专门的便携式摄像机去记录毕业典礼和假期。",
+        "blankTarget": "camcorder"
+      }
+    ]
+  },
+  {
+    "id": "u10-1186-digital",
+    "term": "digital",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈdɪdʒɪtl/",
+    "ipaUs": "/ˈdɪdʒɪtl/",
+    "meaning": "数字的",
+    "textbookFocus": "科技与消费高频形容词，意为“数字的；数码的”，广泛用于描述电子设备、支付方式及媒体内容。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 1",
+        "bookPage": 233,
+        "orderInSection": 4,
+        "meaningBook": "数字的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈdɪdʒɪtl/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "digital payment",
+        "zh": "数字支付"
+      },
+      {
+        "en": "digital camera",
+        "zh": "数码相机"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 digitus（手指、阿拉伯数字）+ -al（形容词后缀）",
+      "tip": "人类最初用手指（digit）计数，计算机用 0 和 1 两个数字（digit）编码信息，因此“数字/数码的”就是 digital。"
+    },
+    "wordForms": [
+      {
+        "form": "digit",
+        "pos": "n.",
+        "meaning": "数字（0到9）；手指"
+      },
+      {
+        "form": "digitally",
+        "pos": "adv.",
+        "meaning": "以数字方式"
+      },
+      {
+        "form": "digitize",
+        "pos": "v.",
+        "meaning": "使数字化"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "electronic",
+        "pos": "adj.",
+        "meaning": "电子的",
+        "diff": "digital 强调采用数字信号/二进制编码技术（区别于模拟信号 analog）；electronic 泛指靠电子元件和电流工作的设备。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Most transit agencies now let passengers store digital tickets directly on their phones instead of printing paper passes.",
+        "zh": "如今大多数公共交通机构都允许乘客直接把电子票存在手机里，而无需打印纸质车票。",
+        "blankTarget": "digital"
+      }
+    ]
+  },
+  {
+    "id": "u10-1187-electronics",
+    "term": "electronics",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ɪˌlekˈtrɒnɪks/",
+    "ipaUs": "/ɪˌlekˈtrɑːnɪks/",
+    "meaning": "电子产品",
+    "textbookFocus": "购物与科技高频词，本单元主考“电子产品，电子设备”（多作复数使用，如 consumer electronics）；作单数时指“电子学”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 1",
+        "bookPage": 233,
+        "orderInSection": 5,
+        "meaningBook": "电子产品",
+        "posBook": "n.",
+        "ipaBook": "/ɪlekˈtrɒnɪks/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "consumer electronics",
+        "zh": "消费类电子产品"
+      },
+      {
+        "en": "electronics store",
+        "zh": "电器/数码商店"
+      }
+    ],
+    "memory": {
+      "roots": "希腊语 elektron（琥珀，古人发现摩擦琥珀起静电）+ -ics（学科或器具统称后缀）",
+      "tip": "作“电子学”讲时谓语用单数；作“电子设备/产品”讲时通常视为复数概念，如 Electronics are cheaper during holiday sales。"
+    },
+    "wordForms": [
+      {
+        "form": "electronic",
+        "pos": "adj.",
+        "meaning": "电子的"
+      },
+      {
+        "form": "electron",
+        "pos": "n.",
+        "meaning": "电子"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "appliances",
+        "pos": "n.",
+        "meaning": "家用电器",
+        "diff": "electronics 多指电脑、相机、手机、音响等数码电子产品；appliances 通常指冰箱、洗衣机、微波炉等日用家电。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Duty-free shops at international airports are popular stops for travelers hoping to compare prices on portable electronics.",
+        "zh": "国际机场的免税店是游客们常逛的地方，大家希望在那里比价购买便携式电子产品。",
+        "blankTarget": "electronics"
+      }
+    ]
+  },
+  {
+    "id": "u10-1188-euro",
+    "term": "euro",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈjʊərəʊ/",
+    "ipaUs": "/ˈjʊroʊ/",
+    "meaning": "欧元",
+    "textbookFocus": "国际货币常识词，意为“欧元”（符号 €），日常英语中复数一般加 -s（euros），但欧盟官方文件有时单复同形。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 1",
+        "bookPage": 233,
+        "orderInSection": 6,
+        "meaningBook": "欧元",
+        "posBook": "n.",
+        "ipaBook": "/ˈjʊərəʊ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "exchange dollars for euros",
+        "zh": "把美元兑换成欧元"
+      },
+      {
+        "en": "the eurozone",
+        "zh": "欧元区"
+      }
+    ],
+    "memory": {
+      "tip": "取自 Europe（欧洲）的前四个字母，开头读 /jʊə/ 而非 /uː/；作为货币单位通常小写（euro），位于句首才大写。"
+    },
+    "wordForms": [
+      {
+        "form": "eurozone",
+        "pos": "n.",
+        "meaning": "欧元区"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "pound",
+        "pos": "n.",
+        "meaning": "英镑；磅",
+        "diff": "euro 是欧元区多国通用的法定货币（€）；英国并不使用欧元，仍使用英镑（pound, £）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Traveling across France, Germany, and Italy is simpler for budget planning because all three countries use the euro.",
+        "zh": "游览法国、德国和意大利时做预算要省心很多，因为这三个国家都使用欧元。",
+        "blankTarget": "euro"
+      }
+    ]
+  },
+  {
+    "id": "u10-1189-fare",
+    "term": "fare",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/feə(r)/",
+    "ipaUs": "/fer/",
+    "meaning": "车费；运费",
+    "textbookFocus": "出行与消费辨析高频词，专指乘坐交通工具的“车费、船费、机票费；运费”，注意与 fee、charge、price 区分。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 1",
+        "bookPage": 233,
+        "orderInSection": 7,
+        "meaningBook": "车费；运费",
+        "posBook": "n.",
+        "ipaBook": "/feə/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "bus fare",
+        "zh": "公交车费"
+      },
+      {
+        "en": "airfare",
+        "zh": "机票费用"
+      }
+    ],
+    "memory": {
+      "tip": "与 fair（公平的/集市）同音异形：记住“坐车买票花 fare，办事公道叫 fair”。"
+    },
+    "wordForms": [
+      {
+        "form": "airfare",
+        "pos": "n.",
+        "meaning": "机票费"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "fee",
+        "pos": "n.",
+        "meaning": "专业服务费；学费；入场费",
+        "diff": "fare 专指乘坐公交、出租车、火车、飞机等交通工具的票价或运费；fee 指支付给律师、学校、医生或机构的专业服务费/会费。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Booking your train ticket two weeks early can cut the standard fare nearly in half.",
+        "zh": "提前两周预订火车票几乎能把标准车费省下一半。",
+        "blankTarget": "fare"
+      }
+    ]
+  },
+  {
+    "id": "u10-1190-gorgeous",
+    "term": "gorgeous",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈɡɔːdʒəs/",
+    "ipaUs": "/ˈɡɔːrdʒəs/",
+    "meaning": "极好的",
+    "textbookFocus": "口语与听力高频褒义形容词，意为“极好的，非常漂亮的，令人惊艳的”，可用于形容服饰、商品、风景、天气或食物。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 1",
+        "bookPage": 233,
+        "orderInSection": 8,
+        "meaningBook": "极好的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈɡɔːdʒəs/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a gorgeous dress",
+        "zh": "一条非常漂亮的裙子"
+      },
+      {
+        "en": "gorgeous scenery",
+        "zh": "壮丽迷人的风景"
+      }
+    ],
+    "memory": {
+      "tip": "注意读音中 -geous 读作 /dʒəs/，重音在首音节 /ˈɡɔː-/，比 nice/pretty 感情色彩更强烈。"
+    },
+    "wordForms": [
+      {
+        "form": "gorgeously",
+        "pos": "adv.",
+        "meaning": "华丽地，极美地"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "generous",
+        "pos": "adj.",
+        "meaning": "慷慨的，大方的",
+        "diff": "两词外形略似但含义无关：gorgeous 指外观或体验“极其美丽、棒极了”；generous 指为人“大方、慷慨”或分量充足。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "She spotted a gorgeous hand-woven scarf in the boutique window, yet hesitated because the price tag exceeded her budget.",
+        "zh": "她在精品店橱窗里看中了一条美得令人惊艳的手工编织围巾，但因为标价超出了预算而犹豫不决。",
+        "blankTarget": "gorgeous"
+      }
+    ]
+  },
+  {
+    "id": "u10-1191-peso",
+    "term": "peso",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈpeɪsəʊ/",
+    "ipaUs": "/ˈpeɪsoʊ/",
+    "meaning": "比索，一种主要在前西班牙殖民地国家所使用的货币单位",
+    "textbookFocus": "国际货币名词，意为“比索”，是墨西哥、菲律宾、阿根廷、智利、哥伦比亚等多个西班牙语系或相关国家的货币单位。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 1",
+        "bookPage": 233,
+        "orderInSection": 9,
+        "meaningBook": "比索，一种主要在前西班牙殖民地国家所使用的货币单位",
+        "posBook": "n.",
+        "ipaBook": "/ˈpeɪsəʊ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "Mexican peso",
+        "zh": "墨西哥比索"
+      },
+      {
+        "en": "Philippine peso",
+        "zh": "菲律宾比索"
+      }
+    ],
+    "memory": {
+      "tip": "源自西班牙语 peso（原义为“重量”，指一定重量的银币），复数直接加 -s（pesos）。"
+    },
+    "wordForms": [],
+    "confusables": [],
+    "examples": [
+      {
+        "en": "Before leaving the airport in Mexico City, we withdrew a small amount of cash in pesos for street food and local cabs.",
+        "zh": "离开墨西哥城机场前，我们取了少量比索现金，用来买街头小吃和坐当地出租车。",
+        "blankTarget": "pesos"
+      }
+    ]
+  },
+  {
+    "id": "u10-1192-scanner",
+    "term": "scanner",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈskænə(r)/",
+    "ipaUs": "/ˈskænər/",
+    "meaning": "扫描仪",
+    "textbookFocus": "办公与零售常见名词，意为“扫描仪；扫码器”，既可指办公文档扫描仪，也常指超市收银台条形码扫描器或安检仪。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 1",
+        "bookPage": 233,
+        "orderInSection": 10,
+        "meaningBook": "扫描仪",
+        "posBook": "n.",
+        "ipaBook": "/ˈskænə/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "barcode scanner",
+        "zh": "条形码扫描器"
+      },
+      {
+        "en": "document scanner",
+        "zh": "文档扫描仪"
+      }
+    ],
+    "memory": {
+      "roots": "scan（扫描，浏览）+ -er（表示仪器或人，重读闭音节双写 n）",
+      "tip": "动词 scan 双写 n 加 -er 构成仪器名词 scanner，商场自助结账台的扫码枪就叫 barcode scanner。"
+    },
+    "wordForms": [
+      {
+        "form": "scan",
+        "pos": "v./n.",
+        "meaning": "扫描；浏览"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "printer",
+        "pos": "n.",
+        "meaning": "打印机",
+        "diff": "scanner 是将纸质文档、图像或条码“输入”电脑的设备；printer 则是将电子文档“输出”到纸上的设备。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "At the self-checkout counter, the optical scanner read every barcode instantly and calculated the promotional discount.",
+        "zh": "在自助结账台，光学扫码器瞬间识别了每一个条形码并自动算出了促销折扣。",
+        "blankTarget": "scanner"
+      }
+    ]
+  },
+  {
+    "id": "u10-1193-credit-card",
+    "term": "credit card",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "信用卡",
+    "textbookFocus": "本单元核心消费词组，意为“信用卡”，常与 debit card（借记卡）、cash（现金）对比讨论现代消费心理与透支风险。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 1",
+        "bookPage": 233,
+        "orderInSection": 11,
+        "meaningBook": "信用卡",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "credit card bill",
+        "zh": "信用卡账单"
+      },
+      {
+        "en": "pay by credit card",
+        "zh": "用信用卡支付"
+      }
+    ],
+    "memory": {
+      "tip": "注意介词习惯：用信用卡付款说 pay by credit card（不加冠词）或 pay with a credit card。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "debit card",
+        "meaning": "借记卡，储蓄卡",
+        "diff": "credit card 先消费后还款、可透支信用额度；debit card 直接从个人银行活期账户余额中扣款。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Paying off your credit card balance in full every month lets you earn rewards without accumulating high-interest debt.",
+        "zh": "每月全额还清信用卡账单，既能赚取积分返现，又不会累积高息债务。",
+        "blankTarget": "credit card"
+      }
+    ]
+  },
+  {
+    "id": "u10-1194-go-with",
+    "term": "go with",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "同意，赞同；伴随；匹配",
+    "textbookFocus": "多义高频动词短语，本单元重点涵盖三层含义：① 选定/赞同（某个方案或商品）；② 与……相配（服饰搭配）；③ 伴随而来。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 1",
+        "bookPage": 233,
+        "orderInSection": 12,
+        "meaningBook": "同意，赞同；伴随；匹配",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "go with this option",
+        "zh": "选定/赞同这个方案"
+      },
+      {
+        "en": "go well with the jacket",
+        "zh": "和这件夹克很搭"
+      }
+    ],
+    "memory": {
+      "tip": "购物对话极常见：I'll go with the blue one.（我就选蓝色的那款了。）以及 Does this tie go with my shirt?（这条领带配我衬衫吗？）"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "match",
+        "pos": "v.",
+        "meaning": "相配，匹配",
+        "diff": "表示服饰颜色款式相配时，go with 更口语自然（常加 well）；match 既可指颜色搭配，也可指数量、能力或条件完全一致。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "After comparing battery life and warranty terms, she decided to go with the lighter model for her daily commute.",
+        "zh": "在比较了续航时间和保修条款之后，她决定选择更轻便的那款用于日常通勤。",
+        "blankTarget": "go with"
+      }
+    ]
+  },
+  {
+    "id": "u10-1195-save-on",
+    "term": "save on",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "节约，节省",
+    "textbookFocus": "消费理财高频短语，意为“在……方面节约、节省（开支/时间/能源）”，宾语通常是某类开销或资源（如 fuel、shipping、bills）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 1",
+        "bookPage": 233,
+        "orderInSection": 13,
+        "meaningBook": "节约，节省",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "save on electricity bills",
+        "zh": "节省电费"
+      },
+      {
+        "en": "save on travel expenses",
+        "zh": "节省差旅费"
+      }
+    ],
+    "memory": {
+      "tip": "对比 save money（直接接省下的钱）与 save on + 消费项目（在某项开支上省钱，如 save on groceries）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "save up",
+        "meaning": "存钱，攒钱",
+        "diff": "save on 指减少某方面的开销（节流）；save up 指把钱一点点积攒起来以备大额消费（储蓄）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Cooking meals at home during the semester is one of the easiest ways for students to save on living costs.",
+        "zh": "学期期间自己在家做饭，是学生们节省生活开支最简单的方法之一。",
+        "blankTarget": "save on"
+      }
+    ]
+  },
+  {
+    "id": "u10-1196-addiction",
+    "term": "addiction",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/əˈdɪkʃn/",
+    "ipaUs": "/əˈdɪkʃn/",
+    "meaning": "嗜好，上瘾",
+    "textbookFocus": "心理与社会话题核心词，意为“上瘾，成瘾；嗜好”，本单元多用于 shopping addiction（购物瘾），固定搭配介词 to（addiction to sth.）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 14,
+        "meaningBook": "嗜好，上瘾",
+        "posBook": "n.",
+        "ipaBook": "/əˈdɪkʃən/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "shopping addiction",
+        "zh": "购物瘾"
+      },
+      {
+        "en": "addiction to social media",
+        "zh": "对社交媒体成瘾"
+      }
+    ],
+    "memory": {
+      "roots": "ad-（朝向）+ dict（说、宣判，源自拉丁语 addicere“归附于、屈服于”）+ -ion（名词后缀）",
+      "tip": "牢记介词搭配：an addiction to sth. / be addicted to (doing) sth.，其中 to 是介词，后接名词或动名词。"
+    },
+    "wordForms": [
+      {
+        "form": "addicted",
+        "pos": "adj.",
+        "meaning": "上瘾的；沉迷的"
+      },
+      {
+        "form": "addictive",
+        "pos": "adj.",
+        "meaning": "使人上瘾的"
+      },
+      {
+        "form": "addict",
+        "pos": "n.",
+        "meaning": "有瘾的人；入迷的人"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "habit",
+        "pos": "n.",
+        "meaning": "习惯",
+        "diff": "habit 可好可坏，通常可以靠意志改变；addiction 强调难以自控的生理或心理依赖，带有明显负面含义。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Psychologists note that shopping addiction often serves as an unhealthy coping mechanism for loneliness or stress.",
+        "zh": "心理学家指出，购物瘾常常成为人们应对孤独或压力的一种不健康宣泄方式。",
+        "blankTarget": "addiction"
+      }
+    ]
+  },
+  {
+    "id": "u10-1197-apparently",
+    "term": "apparently",
+    "category": "word",
+    "pos": "adv.",
+    "ipaUk": "/əˈpærəntli/",
+    "ipaUs": "/əˈpærəntli/",
+    "meaning": "显然地",
+    "textbookFocus": "阅读与听力高频话语标记副词，意为“显然地；据我所知，表面看来”，常置于句首或句中，表示基于现有信息推断或听说。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 15,
+        "meaningBook": "显然地",
+        "posBook": "adv.",
+        "ipaBook": "/əˈpærəntlɪ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "apparently simple",
+        "zh": "表面上看起来简单的"
+      },
+      {
+        "en": "Apparently, ...",
+        "zh": "显然，……；据说，……"
+      }
+    ],
+    "memory": {
+      "roots": "来自拉丁语 apparens（显现的、显眼的），与 appear（出现）同源",
+      "tip": "记住两层语用色彩：既可表“显而易见地”，口语中也常表“听起来似乎如此（但不打包票）”。"
+    },
+    "wordForms": [
+      {
+        "form": "apparent",
+        "pos": "adj.",
+        "meaning": "显而易见的；表面上的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "obviously",
+        "pos": "adv.",
+        "meaning": "明显地，显而易见地",
+        "diff": "obviously 语气肯定，表示事实毋庸置疑；apparently 往往带有一丝“根据表面现象或传闻来看似乎如此”的保留意味。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The store's loyalty app was apparently redesigned to reward frequent visits rather than total spending.",
+        "zh": "这家商店的会员应用显然经过了重新设计，侧重奖励高频光顾而非消费总额。",
+        "blankTarget": "apparently"
+      }
+    ]
+  },
+  {
+    "id": "u10-1198-boost",
+    "term": "boost",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/buːst/",
+    "ipaUs": "/buːst/",
+    "meaning": "促进，提高",
+    "textbookFocus": "写作与报刊高频动词，意为“促进，提高，提振”，常搭配情绪、自信、销量或经济（boost confidence / sales / mood）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 16,
+        "meaningBook": "促进，提高",
+        "posBook": "v.",
+        "ipaBook": "/buːst/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "boost one's mood",
+        "zh": "提振情绪，让心情变好"
+      },
+      {
+        "en": "boost sales",
+        "zh": "促进销售"
+      }
+    ],
+    "memory": {
+      "tip": "可与 increase/promote 替换使用，用于写作表达“提升信心/销量/效率”时比 increase 更有力量感。"
+    },
+    "wordForms": [
+      {
+        "form": "booster",
+        "pos": "n.",
+        "meaning": "助推器；加强剂"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "boast",
+        "pos": "v.",
+        "meaning": "自夸，吹嘘；以拥有……为豪",
+        "diff": "仅一字母之差：boost（双 o）是“促进、提高”；boast（oa）是“吹嘘、引以为傲”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Buying a small treat may temporarily boost your mood, yet the emotional lift rarely lasts beyond the same afternoon.",
+        "zh": "买件小礼物或许能暂时提振你的情绪，但这种愉悦感很少能持续到当天下午之后。",
+        "blankTarget": "boost"
+      }
+    ]
+  },
+  {
+    "id": "u10-1199-compulsive",
+    "term": "compulsive",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/kəmˈpʌlsɪv/",
+    "ipaUs": "/kəmˈpʌlsɪv/",
+    "meaning": "冲动的",
+    "textbookFocus": "本单元消费心理核心词，意为“冲动的；强迫性的，难以克制的”，最常搭配 compulsive buying / shopping / shopper（强迫性购物/购物狂）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 17,
+        "meaningBook": "冲动的",
+        "posBook": "adj.",
+        "ipaBook": "/kəmˈpʌlsɪv/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "compulsive buying",
+        "zh": "强迫性/冲动性购物"
+      },
+      {
+        "en": "compulsive behavior",
+        "zh": "强迫性行为"
+      }
+    ],
+    "memory": {
+      "roots": "com-（共同、加强）+ puls（推、驱使，来自拉丁语 pellere）+ -ive（形容词后缀）",
+      "tip": "被内心一股力量不断“往前推（puls）”而停不下来，就是“强迫性的、难以克制的”。"
+    },
+    "wordForms": [
+      {
+        "form": "compulsion",
+        "pos": "n.",
+        "meaning": "强迫；强烈冲动"
+      },
+      {
+        "form": "compulsively",
+        "pos": "adv.",
+        "meaning": "强迫性地，难以自控地"
+      },
+      {
+        "form": "compel",
+        "pos": "v.",
+        "meaning": "强迫，迫使"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "compulsory",
+        "pos": "adj.",
+        "meaning": "义务的，强制性的（法规规定）",
+        "diff": "compulsive 指源自内心的“强迫性、控制不住的”（如 compulsive shopper）；compulsory 指外界制度规定的“必修的、强制的”（如 compulsory education）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Unlike occasional treats, compulsive shopping involves repeated urges that continue despite mounting financial trouble.",
+        "zh": "与偶尔犒劳自己不同，强迫性购物表现为反复出现的购物冲动，即便财务困境加剧也难以停止。",
+        "blankTarget": "compulsive"
+      }
+    ]
+  },
+  {
+    "id": "u10-1200-consumerism",
+    "term": "consumerism",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/kənˈsjuːmərɪzəm/",
+    "ipaUs": "/kənˈsuːmərɪzəm/",
+    "meaning": "消费主义",
+    "textbookFocus": "社会学与议论文核心概念词，意为“消费主义”（鼓励不断购买物质商品的社会风潮）；特定语境下也可指“消费者权益保护运动”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 18,
+        "meaningBook": "消费主义",
+        "posBook": "n.",
+        "ipaBook": "/kənˈsjuːmərɪzəm/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "modern consumerism",
+        "zh": "现代消费主义"
+      },
+      {
+        "en": "culture of consumerism",
+        "zh": "消费主义文化"
+      }
+    ],
+    "memory": {
+      "roots": "consume（消费）+ -er（表示人）+ -ism（主义、思潮）",
+      "tip": "由 consumer（消费者）加 -ism（主义）构成，写作中讨论过度消费、环保或物质主义时非常实用。"
+    },
+    "wordForms": [
+      {
+        "form": "consumer",
+        "pos": "n.",
+        "meaning": "消费者"
+      },
+      {
+        "form": "consume",
+        "pos": "v.",
+        "meaning": "消费；消耗"
+      },
+      {
+        "form": "consumption",
+        "pos": "n.",
+        "meaning": "消费量；消耗"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "materialism",
+        "pos": "n.",
+        "meaning": "物质主义，拜金主义",
+        "diff": "consumerism 侧重社会文化对持续购买和消费商品的推崇；materialism 更侧重个人价值观上重物质占有而轻精神追求。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Critics argue that relentless consumerism equates personal happiness with owning the newest gadgets and seasonal styles.",
+        "zh": "批评者认为，无休止的消费主义将个人幸福等同于拥有最新款的电子产品和当季潮流。",
+        "blankTarget": "consumerism"
+      }
+    ]
+  },
+  {
+    "id": "u10-1201-co-occur",
+    "term": "co-occur",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ˌkəʊəˈkɜː(r)/",
+    "ipaUs": "/ˌkoʊəˈkɜːr/",
+    "meaning": "同时发生",
+    "textbookFocus": "学术与心理学常见动词，意为“同时发生，并发”，本单元用来说明购物瘾常与焦虑、抑郁等情绪障碍并发（co-occur with）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 19,
+        "meaningBook": "同时发生",
+        "posBook": "v.",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "co-occur with anxiety",
+        "zh": "与焦虑症并发"
+      },
+      {
+        "en": "frequently co-occur",
+        "zh": "频繁同时发生"
+      }
+    ],
+    "memory": {
+      "roots": "co-（共同、一起）+ occur（发生）",
+      "tip": "前缀 co- 表“共同”，加上 occur（发生）即“同时发生”。注意过去式和现在分词须双写 r：co-occurred / co-occurring。"
+    },
+    "wordForms": [
+      {
+        "form": "co-occurrence",
+        "pos": "n.",
+        "meaning": "同时发生，共现"
+      },
+      {
+        "form": "occur",
+        "pos": "v.",
+        "meaning": "发生；出现"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "coincide",
+        "pos": "v.",
+        "meaning": "巧合；同时发生；一致",
+        "diff": "co-occur 偏科学、医学或语言学语境，指两种症状或现象客观上“伴随共现”；coincide 既可指时间巧合，也可指观点一致。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Clinical studies show that compulsive spending habits frequently co-occur with chronic anxiety or low self-esteem.",
+        "zh": "临床研究表明，强迫性消费习惯经常与长期焦虑或自卑情绪并发。",
+        "blankTarget": "co-occur"
+      }
+    ]
+  },
+  {
+    "id": "u10-1202-depression",
+    "term": "depression",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/dɪˈpreʃn/",
+    "ipaUs": "/dɪˈpreʃn/",
+    "meaning": "压抑",
+    "textbookFocus": "多义高频名词，本单元心理学语境下指“压抑，沮丧，抑郁症”；在经济语境下则指“经济大萧条”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 20,
+        "meaningBook": "压抑",
+        "posBook": "n.",
+        "ipaBook": "/dɪˈpreʃən/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "suffer from depression",
+        "zh": "患有抑郁症/陷入消沉"
+      },
+      {
+        "en": "economic depression",
+        "zh": "经济萧条"
+      }
+    ],
+    "memory": {
+      "roots": "de-（向下）+ press（压）+ -ion（名词后缀）",
+      "tip": "情绪被“向下压”就是压抑、抑郁；经济被“向下压”就是经济萧条；地形向下凹陷则是洼地。"
+    },
+    "wordForms": [
+      {
+        "form": "depress",
+        "pos": "v.",
+        "meaning": "使沮丧；使萧条"
+      },
+      {
+        "form": "depressed",
+        "pos": "adj.",
+        "meaning": "沮丧的；抑郁的"
+      },
+      {
+        "form": "depressing",
+        "pos": "adj.",
+        "meaning": "令人沮丧的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "recession",
+        "pos": "n.",
+        "meaning": "经济衰退",
+        "diff": "在经济领域，recession 是较短暂、程度较轻的衰退；depression 是持续时间更长、破坏力极强的严重大萧条。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Seeking professional counseling is far more effective for managing depression than relying on late-night online shopping.",
+        "zh": "比起依赖深夜网购，寻求专业心理咨询对缓解抑郁情绪要有效得多。",
+        "blankTarget": "depression"
+      }
+    ]
+  },
+  {
+    "id": "u10-1203-enjoyable",
+    "term": "enjoyable",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ɪnˈdʒɔɪəbl/",
+    "ipaUs": "/ɪnˈdʒɔɪəbl/",
+    "meaning": "令人愉快的",
+    "textbookFocus": "日常与写作常用形容词，意为“令人愉快的，有乐趣的”，通常修饰活动、经历、氛围或旅程。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 22,
+        "meaningBook": "令人愉快的",
+        "posBook": "adj.",
+        "ipaBook": "/ɪnˈdʒɔɪəbl/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "an enjoyable experience",
+        "zh": "一段愉快的经历"
+      },
+      {
+        "en": "make shopping enjoyable",
+        "zh": "让购物充满乐趣"
+      }
+    ],
+    "memory": {
+      "roots": "enjoy（享受）+ -able（形容词后缀，能够……的）",
+      "tip": "直接由 enjoy 派生，用来替换笼统的 good 或 fun，能让作文表达更地道自然。"
+    },
+    "wordForms": [
+      {
+        "form": "enjoy",
+        "pos": "v.",
+        "meaning": "享受，喜爱"
+      },
+      {
+        "form": "enjoyment",
+        "pos": "n.",
+        "meaning": "乐趣，享受"
+      },
+      {
+        "form": "enjoyably",
+        "pos": "adv.",
+        "meaning": "愉快地"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "pleasant",
+        "pos": "adj.",
+        "meaning": "令人愉快的；和蔼可亲的",
+        "diff": "enjoyable 侧重让人从中获得乐趣和享受的“活动或过程”；pleasant 用途更广，也可形容天气宜人、气味宜人或人很随和。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Friendly staff and spacious aisles can turn a routine weekend errand into a genuinely enjoyable afternoon.",
+        "zh": "友善的店员和宽敞的过道能把例行的周末采购变成一个真正愉快的下午。",
+        "blankTarget": "enjoyable"
+      }
+    ]
+  },
+  {
+    "id": "u10-1204-fro",
+    "term": "fro",
+    "category": "word",
+    "pos": "adv.",
+    "ipaUk": "/frəʊ/",
+    "ipaUs": "/froʊ/",
+    "meaning": "往，去",
+    "textbookFocus": "固定习语词汇，作副词意为“向后，往回，往/去”，现代英语中几乎只出现在固定短语 to and fro（来来回回地）中。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 23,
+        "meaningBook": "往，去",
+        "posBook": "adv.",
+        "ipaBook": "/frəʊ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "to and fro",
+        "zh": "来回地，往复地"
+      },
+      {
+        "en": "walk to and fro",
+        "zh": "来回踱步"
+      }
+    ],
+    "memory": {
+      "tip": "古词源上与 from 相关，与 to 配对组成 to and fro（相当于 back and forth），不可单独随意使用。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "from",
+        "pos": "prep.",
+        "meaning": "从，来自",
+        "diff": "fro 只作为副词留在习语 to and fro 中使用；from 则是日常高频介词。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Shoppers hurried to and fro between boutiques as the mall announced its final thirty minutes of business.",
+        "zh": "商场广播距离打烊只剩最后三十分钟时，顾客们在各家精品店之间来回穿梭。",
+        "blankTarget": "fro"
+      }
+    ]
+  },
+  {
+    "id": "u10-1205-hairdresser",
+    "term": "hairdresser",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈheədresə(r)/",
+    "ipaUs": "/ˈherdresər/",
+    "meaning": "理发师；美容师",
+    "textbookFocus": "生活服务职业名词，指“理发师，美发师”，其所有格 the hairdresser's 常用来指代“理发店/美发沙龙”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 24,
+        "meaningBook": "理发师；美容师",
+        "posBook": "n.",
+        "ipaBook": "/ˈheədresə/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "go to the hairdresser's",
+        "zh": "去理发店"
+      },
+      {
+        "en": "book an appointment with a hairdresser",
+        "zh": "预约理发师"
+      }
+    ],
+    "memory": {
+      "roots": "hair（头发）+ dress（打理、装扮）+ -er（从业者）",
+      "tip": "dress 除“穿衣”外还有“梳理、修饰”的意思，专门打理头发的人就是 hairdresser。"
+    },
+    "wordForms": [
+      {
+        "form": "hairdressing",
+        "pos": "n.",
+        "meaning": "美发业；理发手艺"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "barber",
+        "pos": "n.",
+        "meaning": "男式理发师",
+        "diff": "barber 传统上专指为男士理发、修面的理发师；hairdresser（或 hairstylist）多指男女皆宜、尤其擅长女士剪发烫染的美发师。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "She scheduled a visit to her regular hairdresser before the job interview to feel more polished and confident.",
+        "zh": "她在求职面试前预约了常去的理发师，希望让自己看起来更精神、更自信。",
+        "blankTarget": "hairdresser"
+      }
+    ]
+  },
+  {
+    "id": "u10-1206-persuasion",
+    "term": "persuasion",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/pəˈsweɪʒn/",
+    "ipaUs": "/pərˈsweɪʒn/",
+    "meaning": "说服，劝说",
+    "textbookFocus": "营销与交际高频名词，意为“说服，劝说；说服力”，常用于描述推销话术或广告对消费决策的影响。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 25,
+        "meaningBook": "说服，劝说",
+        "posBook": "n.",
+        "ipaBook": "/pə(ː)ˈsweɪʒən/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "powers of persuasion",
+        "zh": "说服力"
+      },
+      {
+        "en": "gentle persuasion",
+        "zh": "温和的劝说"
+      }
+    ],
+    "memory": {
+      "roots": "per-（彻底）+ suas（劝告，同 persuade 中的 suade）+ -ion（名词后缀）",
+      "tip": "对应动词 persuade（说服）；注意结尾 -sion 读作浊辅音 /ʒn/，不要读成 /ʃn/。"
+    },
+    "wordForms": [
+      {
+        "form": "persuade",
+        "pos": "v.",
+        "meaning": "说服，劝说"
+      },
+      {
+        "form": "persuasive",
+        "pos": "adj.",
+        "meaning": "有说服力的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "convincing",
+        "pos": "adj.",
+        "meaning": "令人信服的",
+        "diff": "persuasion 侧重通过言辞或技巧劝说对方采取行动；conviction/convincing 侧重靠事实和逻辑让人从内心相信某观点为真。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "With a bit of polite persuasion from the clerk, he ended up buying the extended warranty alongside the television.",
+        "zh": "在店员礼貌的几句劝说下，他最终在买电视的同时顺带买了延保服务。",
+        "blankTarget": "persuasion"
+      }
+    ]
+  },
+  {
+    "id": "u10-1207-process",
+    "term": "process",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈprəʊses/",
+    "ipaUs": "/ˈprɑːses/",
+    "meaning": "过程",
+    "textbookFocus": "全学科核心高频词，作名词意为“过程，流程，步骤”，常见搭配 in the process of；作动词意为“处理（订单/数据）、加工”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 26,
+        "meaningBook": "过程",
+        "posBook": "n.",
+        "ipaBook": "/ˈprəʊˌses/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "in the process of",
+        "zh": "在……的过程中"
+      },
+      {
+        "en": "decision-making process",
+        "zh": "决策过程"
+      }
+    ],
+    "memory": {
+      "roots": "pro-（向前）+ cess（走，来自拉丁语 cedere）",
+      "tip": "一步步“向前推进”就是过程（process）。注意英美读音差异：英音 /ˈprəʊses/，美音 /ˈprɑːses/。"
+    },
+    "wordForms": [
+      {
+        "form": "processor",
+        "pos": "n.",
+        "meaning": "处理器；加工者"
+      },
+      {
+        "form": "processed",
+        "pos": "adj.",
+        "meaning": "经过加工的（如 processed food）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "procedure",
+        "pos": "n.",
+        "meaning": "程序，手续，操作步骤",
+        "diff": "process 侧重自然演变或一连串推进的“过程”；procedure 侧重官方规定的、必须按顺序执行的“标准手续或操作规程”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "For compulsive buyers, the excitement often lies in the process of searching and choosing rather than owning the item.",
+        "zh": "对强迫性购物者而言，兴奋感往往在于挑选和下单的过程，而非真正拥有那件商品。",
+        "blankTarget": "process"
+      }
+    ]
+  },
+  {
+    "id": "u10-1208-promptly",
+    "term": "promptly",
+    "category": "word",
+    "pos": "adv.",
+    "ipaUk": "/ˈprɒmptli/",
+    "ipaUs": "/ˈprɑːmptli/",
+    "meaning": "迅速地",
+    "textbookFocus": "职场与客服高频副词，意为“迅速地，立即；准时地”，常用来修饰回复邮件、处理退款或发货等动作。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 27,
+        "meaningBook": "迅速地",
+        "posBook": "adv.",
+        "ipaBook": "/ˈprɒmptlɪ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "respond promptly",
+        "zh": "迅速回复"
+      },
+      {
+        "en": "arrive promptly at nine",
+        "zh": "九点准时到达"
+      }
+    ],
+    "memory": {
+      "roots": "来自拉丁语 promptus（随时准备好的）+ -ly（副词后缀）",
+      "tip": "形容词 prompt 既表“及时的、迅速的”，又表“准时的”；加 -ly 后在商务邮件中极其常用。"
+    },
+    "wordForms": [
+      {
+        "form": "prompt",
+        "pos": "adj./v.",
+        "meaning": "及时的，迅速的；促使"
+      },
+      {
+        "form": "promptness",
+        "pos": "n.",
+        "meaning": "敏捷；准时"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "immediately",
+        "pos": "adv.",
+        "meaning": "立刻，马上",
+        "diff": "immediately 强调零延迟的“立刻”；promptly 强调毫不拖延、高效且守时的“及时迅速”，褒义色彩更明显。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "After we reported the damaged parcel, the customer service team promptly issued a replacement at no extra charge.",
+        "zh": "在我们反馈包裹破损后，客服团队迅速免费补发了一件新货。",
+        "blankTarget": "promptly"
+      }
+    ]
+  },
+  {
+    "id": "u10-1209-range",
+    "term": "range",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/reɪndʒ/",
+    "ipaUs": "/reɪndʒ/",
+    "meaning": "范围",
+    "textbookFocus": "阅读与写作高频核心词，作名词意为“范围，幅度；一系列（产品）”，核心搭配 a wide range of / price range；作动词常考 range from A to B。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 28,
+        "meaningBook": "范围",
+        "posBook": "n.",
+        "ipaBook": "/reɪndʒ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a wide range of products",
+        "zh": "种类繁多的商品"
+      },
+      {
+        "en": "price range",
+        "zh": "价格区间"
+      }
+    ],
+    "memory": {
+      "tip": "写作替换神器：用 a wide range of 替换 a lot of，用 prices range from $20 to $200 精准描述价格区间。"
+    },
+    "wordForms": [
+      {
+        "form": "ranging",
+        "pos": "v.",
+        "meaning": "在……范围内变化（现在分词）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "scope",
+        "pos": "n.",
+        "meaning": "（研究、业务或权力的）范围，余地",
+        "diff": "range 强调从最低到最高的“跨度/区间”或“一系列种类”；scope 强调议题、活动或能力所涵盖的“领域边界”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The flagship store carries a broad range of winter coats suited to both mild coastal rain and freezing mountain winds.",
+        "zh": "这家旗舰店售卖品类丰富的冬装外套，既适合温和多雨的沿海气候，也适合严寒的山地大风。",
+        "blankTarget": "range"
+      }
+    ]
+  },
+  {
+    "id": "u10-1210-reliable",
+    "term": "reliable",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/rɪˈlaɪəbl/",
+    "ipaUs": "/rɪˈlaɪəbl/",
+    "meaning": "可靠的",
+    "textbookFocus": "评价商品、品牌与信息源的高频褒义形容词，意为“可靠的，可信赖的”，反义词为 unreliable。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 30,
+        "meaningBook": "可靠的",
+        "posBook": "adj.",
+        "ipaBook": "/rɪˈlaɪəbl/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a reliable brand",
+        "zh": "值得信赖的品牌"
+      },
+      {
+        "en": "reliable information",
+        "zh": "可靠的信息"
+      }
+    ],
+    "memory": {
+      "roots": "rely（依赖、信赖，变 y 为 i）+ -able（能够……的）",
+      "tip": "可以放心去 rely on（依靠）的人、品牌或数据，就是 reliable。"
+    },
+    "wordForms": [
+      {
+        "form": "rely",
+        "pos": "v.",
+        "meaning": "依靠，依赖"
+      },
+      {
+        "form": "reliability",
+        "pos": "n.",
+        "meaning": "可靠性"
+      },
+      {
+        "form": "unreliable",
+        "pos": "adj.",
+        "meaning": "不可靠的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "dependent",
+        "pos": "adj.",
+        "meaning": "依赖的，依靠他人的",
+        "diff": "reliable 表示“值得信赖、靠谱的”（主动让人信任）；dependent 表示“离不开别人的、依赖性的”（被动依靠他人）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Savvy buyers often prefer a reliable mid-priced appliance with strong after-sales support over an untested bargain.",
+        "zh": "精明的买家往往更青睐售后有保障、质量可靠的中等价位家电，而不是未经检验的便宜货。",
+        "blankTarget": "reliable"
+      }
+    ]
+  },
+  {
+    "id": "u10-1211-roomful",
+    "term": "roomful",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈruːmfʊl/",
+    "ipaUs": "/ˈruːmfʊl/",
+    "meaning": "满房间；一屋子人",
+    "textbookFocus": "量词性名词，意为“一满屋子（的人或物）”，常与 of 连用（a roomful of ...），生动形容堆积如山的商品或满屋子的顾客。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 31,
+        "meaningBook": "满房间；一屋子人",
+        "posBook": "n.",
+        "ipaBook": "/ˈrʊ(ː)mful/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a roomful of shoppers",
+        "zh": "一屋子购物者"
+      },
+      {
+        "en": "a roomful of unopened boxes",
+        "zh": "满屋子未拆封的快递箱"
+      }
+    ],
+    "memory": {
+      "roots": "room（房间）+ -ful（表示“满……的量”的名词后缀）",
+      "tip": "注意后缀 -ful 只有一个 l！同类词有 handful（一把）、mouthful（一口）、bagful（满袋）；复数为 roomfuls。"
+    },
+    "wordForms": [
+      {
+        "form": "roomfuls",
+        "pos": "n.",
+        "meaning": "一满屋子（复数）"
+      }
+    ],
+    "confusables": [],
+    "examples": [
+      {
+        "en": "After years of unchecked impulse buying, she was startled to realize she had accumulated a roomful of clothes with tags still attached.",
+        "zh": "经过多年毫无节制的冲动购物后，她惊讶地发现自己已经攒了满屋子连吊牌都没剪的衣服。",
+        "blankTarget": "roomful"
+      }
+    ]
+  },
+  {
+    "id": "u10-1212-salesclerk",
+    "term": "salesclerk",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈseɪlzklɑːk/",
+    "ipaUs": "/ˈseɪlzklɜːrk/",
+    "meaning": "售货员",
+    "textbookFocus": "美式英语高频职业词，意为“售货员，店员”，性别中立；在英式英语中更常说 shop assistant，注意 clerk 的英美发音差异。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 32,
+        "meaningBook": "售货员",
+        "posBook": "n.",
+        "ipaBook": "/ˈseɪlzklɜːk/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a helpful salesclerk",
+        "zh": "热心的售货员"
+      },
+      {
+        "en": "ask the salesclerk for help",
+        "zh": "向店员求助"
+      }
+    ],
+    "memory": {
+      "roots": "sales（销售）+ clerk（店员、职员）",
+      "tip": "注意 clerk 的读音差异：英音读 /klɑːk/，美音读 /klɜːrk/；salesclerk 本身偏美式用法，常直接读美音。"
+    },
+    "wordForms": [
+      {
+        "form": "clerk",
+        "pos": "n.",
+        "meaning": "职员；店员；接待员"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "cashier",
+        "pos": "n.",
+        "meaning": "收银员",
+        "diff": "salesclerk 负责在卖场介绍商品、协助试穿和促成交易；cashier 专指在收银台负责扫码收款找零的人员。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The attentive salesclerk checked the warehouse tablet and located the last pair of boots in my size.",
+        "zh": "细心的售货员查了一下库存平板，帮我找到了最后一双合脚的靴子。",
+        "blankTarget": "salesclerk"
+      }
+    ]
+  },
+  {
+    "id": "u10-1213-salesman",
+    "term": "salesman",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈseɪlzmən/",
+    "ipaUs": "/ˈseɪlzmən/",
+    "meaning": "售货员；推销员",
+    "textbookFocus": "职业名词，意为“男售货员；推销员”，复数为 salesmen。现代正式英语中强调性别中立时常用 salesperson 或 sales representative。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 33,
+        "meaningBook": "售货员；推销员",
+        "posBook": "n.",
+        "ipaBook": "/ˈseɪlzmən/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "door-to-door salesman",
+        "zh": "上门推销员"
+      },
+      {
+        "en": "used-car salesman",
+        "zh": "二手车推销员"
+      }
+    ],
+    "memory": {
+      "roots": "sales（销售）+ man（男子）",
+      "tip": "注意复合词尾 -man 弱读为 /mən/；复数变为 salesmen（发音基本同单数 /ˈseɪlzmən/）。"
+    },
+    "wordForms": [
+      {
+        "form": "salesmen",
+        "pos": "n.",
+        "meaning": "男售货员，推销员（复数）"
+      },
+      {
+        "form": "salesperson",
+        "pos": "n.",
+        "meaning": "销售人员（性别中立）"
+      },
+      {
+        "form": "salesmanship",
+        "pos": "n.",
+        "meaning": "推销技巧，销售才能"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "salesperson",
+        "pos": "n.",
+        "meaning": "销售员，售货员",
+        "diff": "salesman 特指男性推销员或店员；salesperson 不区分性别，更符合当代职场与学术写作规范。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "A persuasive salesman knows when to answer questions thoughtfully and when to give customers quiet space to decide.",
+        "zh": "一位有说服力的销售员懂得何时细致答疑，也懂得何时给顾客留出安静思考的空间。",
+        "blankTarget": "salesman"
+      }
+    ]
+  },
+  {
+    "id": "u10-1214-saleswoman",
+    "term": "saleswoman",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈseɪlzwʊmən/",
+    "ipaUs": "/ˈseɪlzwʊmən/",
+    "meaning": "女售货员",
+    "textbookFocus": "职业名词，意为“女售货员；女推销员”，复数为 saleswomen（注意复数发音变为 /ˈseɪlzwɪmɪn/）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 34,
+        "meaningBook": "女售货员",
+        "posBook": "n.",
+        "ipaBook": "/ˈseɪlzwumən/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a polite saleswoman",
+        "zh": "礼貌的女售货员"
+      },
+      {
+        "en": "a top saleswoman",
+        "zh": "金牌女销售"
+      }
+    ],
+    "memory": {
+      "roots": "sales（销售）+ woman（女子）",
+      "tip": "与 salesman 对应记忆；牢记不规则复数 saleswomen 的读音变化：/-wʊmən/ → /-wɪmɪn/。"
+    },
+    "wordForms": [
+      {
+        "form": "saleswomen",
+        "pos": "n.",
+        "meaning": "女售货员（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "salesclerk",
+        "pos": "n.",
+        "meaning": "售货员，店员",
+        "diff": "saleswoman 明确指代女性销售员（包括店员或外勤销售）；salesclerk 不区分性别，特指门店里的柜台/卖场店员。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The experienced saleswoman recommended a classic neutral coat that would stay wearable for several winters.",
+        "zh": "这位经验丰富的女售货员推荐了一件经典中性色大衣，可以连续穿好几个冬天都不过时。",
+        "blankTarget": "saleswoman"
+      }
+    ]
+  },
+  {
+    "id": "u10-1215-secondary",
+    "term": "secondary",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈsekəndri/",
+    "ipaUs": "/ˈsekənderi/",
+    "meaning": "第二的；次要的",
+    "textbookFocus": "阅读高频形容词，意为“次要的，第二位的”（反义词 primary），常搭配 secondary to sth.；在教育语境中则指“中学的”（secondary school）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 35,
+        "meaningBook": "第二的；次要的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈsekəndərɪ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "of secondary importance",
+        "zh": "次要的"
+      },
+      {
+        "en": "secondary school",
+        "zh": "中学"
+      }
+    ],
+    "memory": {
+      "roots": "来自拉丁语 secundus（第二的、随后的）+ -ary（形容词后缀）",
+      "tip": "与 primary（首要的、小学的）成对记忆：primary vs. secondary 既对应“主次”，也对应“小学与中学”。"
+    },
+    "wordForms": [
+      {
+        "form": "secondarily",
+        "pos": "adv.",
+        "meaning": "次要地；其次"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "minor",
+        "pos": "adj.",
+        "meaning": "较小的，轻微的",
+        "diff": "secondary 强调排序或地位上处于“第二位、从属于主要因素”；minor 强调本身规模、程度“微不足道、不严重”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "For compulsive shoppers, the practical usefulness of an item is often secondary to the brief thrill of buying it.",
+        "zh": "对于强迫性购物者来说，商品的实用价值往往次于买下它那一刻短暂的快感。",
+        "blankTarget": "secondary"
+      }
+    ]
+  },
+  {
+    "id": "u10-1216-stock",
+    "term": "stock",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/stɒk/",
+    "ipaUs": "/stɑːk/",
+    "meaning": "库存",
+    "textbookFocus": "商贸高频多义词，本单元主考“库存，现货”（常考 in stock / out of stock）；此外在金融领域还指“股票”（stock market）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 36,
+        "meaningBook": "库存",
+        "posBook": "n.",
+        "ipaBook": "/stɒk/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "out of stock",
+        "zh": "缺货，售罄"
+      },
+      {
+        "en": "keep a large stock of",
+        "zh": "保持大量……的库存"
+      }
+    ],
+    "memory": {
+      "tip": "购物场景牢记一对反义短语：in stock（有现货）与 out of stock（断货），均不加冠词。"
+    },
+    "wordForms": [
+      {
+        "form": "restock",
+        "pos": "v.",
+        "meaning": "补货，重新进货"
+      },
+      {
+        "form": "stockholder",
+        "pos": "n.",
+        "meaning": "股东"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "inventory",
+        "pos": "n.",
+        "meaning": "存货清单；库存总计",
+        "diff": "stock 日常购物和零售中极常用（如 in stock）；inventory 偏会计与企业管理术语，指详细的库存盘点与存货资产。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Because the popular headphones sold faster than anticipated, the store ran low on stock before the weekend ended.",
+        "zh": "由于这款热门耳机卖得比预期还快，周末还没结束店里就库存告急了。",
+        "blankTarget": "stock"
+      }
+    ]
+  },
+  {
+    "id": "u10-1217-tiresome",
+    "term": "tiresome",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈtaɪəsəm/",
+    "ipaUs": "/ˈtaɪərsəm/",
+    "meaning": "无聊的；烦人的",
+    "textbookFocus": "情感评价形容词，意为“无聊的，烦人的，令人厌倦的”，常形容重复繁琐的任务、排队等候或絮叨的推销。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 37,
+        "meaningBook": "无聊的；烦人的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈtaɪəsəm/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a tiresome chore",
+        "zh": "一件枯燥烦人的差事"
+      },
+      {
+        "en": "find sth. tiresome",
+        "zh": "觉得某事很烦人"
+      }
+    ],
+    "memory": {
+      "roots": "tire（使疲倦、厌烦）+ -some（形容词后缀，表“容易引起……的”）",
+      "tip": "注意和 tiring 的区别：tiring 是让人“体力累”，tiresome 是让人“心烦、腻味”。"
+    },
+    "wordForms": [
+      {
+        "form": "tire",
+        "pos": "v.",
+        "meaning": "使疲倦；厌烦"
+      },
+      {
+        "form": "tiresomely",
+        "pos": "adv.",
+        "meaning": "烦人地，令人厌倦地"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "tiring",
+        "pos": "adj.",
+        "meaning": "累人的，消耗体力的",
+        "diff": "tiring 侧重身体或精力上的疲惫（a tiring hike）；tiresome 侧重枯燥重复、令人不耐烦的厌倦感（a tiresome wait）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Standing in long holiday checkout lines can quickly make shopping feel tiresome rather than relaxing.",
+        "zh": "在节假日排着漫长的结账队伍，很快就会让购物变得令人心烦而非放松。",
+        "blankTarget": "tiresome"
+      }
+    ]
+  },
+  {
+    "id": "u10-1218-uppermost",
+    "term": "uppermost",
+    "category": "word",
+    "pos": "adv.",
+    "ipaUk": "/ˈʌpəməʊst/",
+    "ipaUs": "/ˈʌpərmoʊst/",
+    "meaning": "最初；首先",
+    "textbookFocus": "本单元词汇表标注为副词，意为“在最上面；最初，首先”，最常用于句型 be uppermost in one's mind（在脑海中最先想到/占据首要位置）；也可作形容词。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 38,
+        "meaningBook": "最初；首先",
+        "posBook": "adv.",
+        "ipaBook": "/ˈʌpəməʊst/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "uppermost in one's mind",
+        "zh": "在某人脑海中排在首位"
+      },
+      {
+        "en": "keep safety uppermost",
+        "zh": "把安全放在第一位"
+      }
+    ],
+    "memory": {
+      "roots": "upper（较上面的）+ -most（最高级后缀，表“最……”）",
+      "tip": "同类构词还有 foremost（最重要的）、innermost（内心最深处的）。核心搭配就是 uppermost in one's mind。"
+    },
+    "wordForms": [
+      {
+        "form": "upper",
+        "pos": "adj.",
+        "meaning": "上面的，较上的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "foremost",
+        "pos": "adj./adv.",
+        "meaning": "最重要的；首要地",
+        "diff": "foremost 常用于 first and foremost（首先、最重要的是）或修饰顶尖专家；uppermost 多与 in one's mind 连用，表示脑海里最优先考虑的事。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "When comparing student laptops, battery longevity and repair costs should stay uppermost in your mind.",
+        "zh": "在挑选学生用笔记本电脑时，电池续航和维修成本应该始终放在你脑海中的首要位置。",
+        "blankTarget": "uppermost"
+      }
+    ]
+  },
+  {
+    "id": "u10-1219-wander",
+    "term": "wander",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ˈwɒndə(r)/",
+    "ipaUs": "/ˈwɑːndər/",
+    "meaning": "漫步；徘徊",
+    "textbookFocus": "高频动词，意为“漫步，闲逛，徘徊；走神”，常与 around / through / into 连用，形容无目的地逛商场或街头。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 39,
+        "meaningBook": "漫步；徘徊",
+        "posBook": "v.",
+        "ipaBook": "/ˈwɒndə/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "wander around the mall",
+        "zh": "在商场里闲逛"
+      },
+      {
+        "en": "let one's mind wander",
+        "zh": "思绪游离/走神"
+      }
+    ],
+    "memory": {
+      "tip": "超级易混词对比：w-a-nder（带 a，像 walk）是“漫步、闲逛”；w-o-nder（带 o，像问号）是“想知道、感到惊奇”。"
+    },
+    "wordForms": [
+      {
+        "form": "wanderer",
+        "pos": "n.",
+        "meaning": "漫游者，流浪者"
+      },
+      {
+        "form": "wandering",
+        "pos": "adj.",
+        "meaning": "漫游的；漂泊的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "wonder",
+        "pos": "v./n.",
+        "meaning": "想知道；惊叹；奇迹",
+        "diff": "拼写仅差一字母：wander /ˈwɒndə(r)/ 意为“闲逛、漫步”；wonder /ˈwʌndə(r)/ 意为“好奇、想知道、奇迹”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "On rainy afternoons, many people wander through department stores with no shopping list and leave with bags they never planned to buy.",
+        "zh": "在雨天的下午，许多人没有购物清单就在百货商场里闲逛，最后却提着原本没打算买的大包小包离开。",
+        "blankTarget": "wander"
+      }
+    ]
+  },
+  {
+    "id": "u10-1220-in-advance",
+    "term": "in advance",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "预先",
+    "textbookFocus": "高频实用短语，意为“预先，提前”，常用于预订机票酒店、提前付款或提前通知（book / pay / notify in advance）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 41,
+        "meaningBook": "预先",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "book in advance",
+        "zh": "提前预订"
+      },
+      {
+        "en": "pay in advance",
+        "zh": "预付，提前付款"
+      }
+    ],
+    "memory": {
+      "tip": "advance 表示“前进、提前”，固定搭配 in advance（预先），也常见礼貌用语 Thank you in advance（先致谢意）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "ahead of time",
+        "meaning": "提前，提早",
+        "diff": "in advance 侧重“预先做好安排或付款”；ahead of time 既可表提前准备，也常指“比原定时间表提前完成/到达”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Reserving intercity train seats at least a week in advance usually guarantees lower fares and better window availability.",
+        "zh": "至少提前一周预订城际列车座位，通常既能拿到更低票价，也更容易选到靠窗座位。",
+        "blankTarget": "in advance"
+      }
+    ]
+  },
+  {
+    "id": "u10-1221-in-every-respect",
+    "term": "in every respect",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "在各个方面",
+    "textbookFocus": "书面语及评价类高频短语，意为“在各个方面，在每一个细节上”，这里 respect 不表示“尊重”，而是熟词僻义“方面”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 42,
+        "meaningBook": "在各个方面",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "satisfactory in every respect",
+        "zh": "在各方面都令人满意"
+      },
+      {
+        "en": "in this respect",
+        "zh": "在这个方面"
+      }
+    ],
+    "memory": {
+      "tip": "熟记 respect 的“方面”义项：in every respect（各方面）、in some respects（在某些方面）、with respect to（关于）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "in all respects",
+        "meaning": "在所有方面",
+        "diff": "含义与 in every respect 基本相同，注意 every 后接单数 respect，而 all 后接复数 respects。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The refurbished laptop performed identically to a brand-new unit in every respect while costing thirty percent less.",
+        "zh": "这台官翻笔记本电脑在各个方面的表现都与全新机无异，价格却便宜了百分之三十。",
+        "blankTarget": "in every respect"
+      }
+    ]
+  },
+  {
+    "id": "u10-1222-in-stock",
+    "term": "in stock",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "有库存，有现货",
+    "textbookFocus": "零售与网购高频短语，意为“有库存，有现货”，通常作表语（be in stock）或后置定语，反义短语为 out of stock。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 43,
+        "meaningBook": "有库存，有现货",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "back in stock",
+        "zh": "重新补货上架"
+      },
+      {
+        "en": "keep items in stock",
+        "zh": "保持商品有现货"
+      }
+    ],
+    "memory": {
+      "tip": "网购页面常见绿色提示 In Stock（有货）与灰色提示 Out of Stock（缺货），注意中间不加冠词 the 或 a。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "on sale",
+        "meaning": "打折促销；上市出售",
+        "diff": "in stock 只说明仓库或货架“有现货可供购买”；on sale 则指商品正在“打折特价”或刚刚“上市开售”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Before driving across town, I called the electronics outlet to verify that the wireless keyboard was still in stock.",
+        "zh": "在开车穿过城区之前，我打电话给那家数码卖场确认那款无线键盘还有现货。",
+        "blankTarget": "in stock"
+      }
+    ]
+  },
+  {
+    "id": "u10-1223-information-desk",
+    "term": "information desk",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "问讯处",
+    "textbookFocus": "公共场所与出行常用名词短语，意为“问讯处，咨询台”，常见于大型商场、机场、车站、图书馆及博物馆大厅。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 44,
+        "meaningBook": "问讯处",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "at the information desk",
+        "zh": "在问讯处"
+      },
+      {
+        "en": "check with the information desk",
+        "zh": "向咨询台询问"
+      }
+    ],
+    "memory": {
+      "tip": "information 为不可数名词（不可加 s），desk 指柜台；在机场和商场看到大大的字母 i 标志就是 information desk。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "front desk",
+        "meaning": "（酒店、公司）前台，总台",
+        "diff": "information desk 专门设在商场、车站或展馆提供指引与咨询；front desk（或 reception desk）多指酒店或办公楼办理入住和登记的前台。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "If you misplace a shopping bag inside the mall, report the details right away at the ground-floor information desk.",
+        "zh": "如果你在商场里弄丢了购物袋，请立即前往一楼问讯处登记详情。",
+        "blankTarget": "information desk"
+      }
+    ]
+  },
+  {
+    "id": "u10-1224-to-one-s-satisfaction",
+    "term": "to one's satisfaction",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "达到…满意",
+    "textbookFocus": "高频情绪结果短语，意为“令某人满意的是；达到某人满意的程度”，与 to one's surprise / delight 属同一经典结构。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 45,
+        "meaningBook": "达到…满意",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "resolved to one's satisfaction",
+        "zh": "问题得到令某人满意的解决"
+      },
+      {
+        "en": "to the customer's satisfaction",
+        "zh": "令顾客满意"
+      }
+    ],
+    "memory": {
+      "tip": "套用万能结构 to + 形容词性物主代词/所有格 + 抽象情绪名词（satisfaction / surprise / relief），作状语极地道。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "with satisfaction",
+        "meaning": "满意地（修饰主语动作神态）",
+        "diff": "to one's satisfaction 强调某结果“达到了令某人满意的标准”；with satisfaction 修饰主语做某事时“带着满意的神情”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The store manager stayed involved until the defective camera had been replaced to the customer's satisfaction.",
+        "zh": "店长全程跟进，直到这台有瑕疵的相机更换妥当、让顾客感到满意为止。",
+        "blankTarget": "to the customer's satisfaction"
+      }
+    ]
+  },
+  {
+    "id": "u10-1225-traveller-s-check",
+    "term": "traveller's check",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "旅行支票",
+    "textbookFocus": "国际旅行金融词组，意为“旅行支票”（英式常拼作 traveller's cheque，美式多拼作 traveler's check），曾是出境游防盗现金的经典支付工具。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 10,
+    "units": [
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 46,
+        "meaningBook": "旅行支票",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "cash a traveller's check",
+        "zh": "兑现旅行支票"
+      },
+      {
+        "en": "accept traveller's checks",
+        "zh": "接受旅行支票"
+      }
+    ],
+    "memory": {
+      "tip": "注意英美拼写习惯：英式双 l 加 cheque（traveller's cheque），美式单 l 加 check（traveler's check），教材此处采用混合拼法 traveller's check。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "personal check",
+        "meaning": "个人支票",
+        "diff": "traveller's check 预先印好固定面额、丢失可挂失补发，专为跨境旅行设计；personal check 由个人手写金额并从本地支票账户扣款。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Before international bank cards became widely accepted, tourists often carried a traveller's check that could be replaced if stolen.",
+        "zh": "在国际银行卡普及之前，游客常常携带旅行支票，因为即便被盗也能挂失补办。",
+        "blankTarget": "traveller's check"
+      }
+    ]
+  }
+]

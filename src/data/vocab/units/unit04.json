@@ -1,0 +1,8030 @@
+[
+  {
+    "id": "u04-0410-drastically",
+    "term": "drastically",
+    "category": "word",
+    "pos": "adv.",
+    "ipaUk": "/ˈdræstɪkli/",
+    "ipaUs": "/ˈdræstɪkli/",
+    "meaning": "巨大地",
+    "textbookFocus": "副词，强调变化、削减或影响的程度极大、剧烈；常修饰 change、reduce、cut、improve 等动词。",
+    "cefr": "C1",
+    "syllabusLevel": "higher",
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text A",
+        "bookPage": 237,
+        "orderInSection": 1,
+        "meaningBook": "巨大地",
+        "posBook": "adv.",
+        "ipaBook": "/'dræstɪkəlɪ/",
+        "cefr": "C1",
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "reduce costs drastically",
+        "zh": "大幅削减成本"
+      },
+      {
+        "en": "change drastically",
+        "zh": "发生巨变"
+      }
+    ],
+    "memory": {
+      "roots": "drastic（剧烈的，源自希腊语 drastikos 意为“有效的、行动的”）+ -ally（副词后缀）",
+      "tip": "由形容词 drastic 加 -ally 构成，常用于描述数据、局势或政策上的“大幅度”变化。"
+    },
+    "wordForms": [
+      {
+        "form": "drastic",
+        "pos": "adj.",
+        "meaning": "剧烈的；极端的；猛烈的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "dramatically",
+        "pos": "adv.",
+        "meaning": "显著地；戏剧性地",
+        "diff": "dramatically 侧重变化引人注目、出人意料；drastically 更强调手段猛烈或变化幅度极端。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Advances in renewable energy have drastically reduced the cost of solar power over the past decade.",
+        "zh": "过去十年里，可再生能源的进步大幅降低了太阳能的成本。",
+        "blankTarget": "drastically"
+      }
+    ]
+  },
+  {
+    "id": "u04-0411-compatriot",
+    "term": "compatriot",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/kəmˈpætriət/",
+    "ipaUs": "/kəmˈpeɪtriət/",
+    "meaning": "伙伴",
+    "textbookFocus": "名词，本意为“同胞、同国人”，在课文语境中可引申指“同行、伙伴”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text A",
+        "bookPage": 237,
+        "orderInSection": 2,
+        "meaningBook": "伙伴",
+        "posBook": "n.",
+        "ipaBook": "/kəm'pætrɪət/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "fellow compatriots",
+        "zh": "同胞们；伙伴们"
+      },
+      {
+        "en": "domestic compatriots",
+        "zh": "本土同行/国内同胞"
+      }
+    ],
+    "memory": {
+      "roots": "com-（共同）+ patri（祖国，源自拉丁语 patria）+ -ot（人）",
+      "tip": "来自同一祖国（patria）的人即“同胞”，在商业或职场语境中常延伸指同一阵营的“伙伴”。"
+    },
+    "wordForms": [
+      {
+        "form": "compatriots",
+        "pos": "n.",
+        "meaning": "同胞；伙伴（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "patriot",
+        "pos": "n.",
+        "meaning": "爱国者",
+        "diff": "patriot 强调热爱祖国的人；compatriot 带 com-（共同），指来自同一国家的同胞或同伴。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The startup outperformed its older compatriots by adopting cloud technology early.",
+        "zh": "这家初创公司因尽早采用云计算技术而超越了资历更老的同行伙伴。",
+        "blankTarget": "compatriots"
+      }
+    ]
+  },
+  {
+    "id": "u04-0412-institution",
+    "term": "institution",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˌɪnstɪˈtjuːʃn/",
+    "ipaUs": "/ˌɪnstɪˈtuːʃn/",
+    "meaning": "（大学、银行等）机构，团体",
+    "textbookFocus": "名词，指大型且重要的社会机构（如大学、银行、科研院所），也可指“制度”。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text A",
+        "bookPage": 237,
+        "orderInSection": 3,
+        "meaningBook": "（大学、银行等）机构，团体",
+        "posBook": "n.",
+        "ipaBook": "/ˌɪnstɪ'tjuːʃən/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "financial institution",
+        "zh": "金融机构"
+      },
+      {
+        "en": "higher education institution",
+        "zh": "高等教育机构"
+      }
+    ],
+    "memory": {
+      "roots": "in-（向内）+ stitut（建立，源自拉丁语 statuere）+ -ion（名词后缀）",
+      "tip": "由动词 institute（建立、设立）派生，记住“设立起来的正式组织”就是 institution。"
+    },
+    "wordForms": [
+      {
+        "form": "institute",
+        "pos": "n./v.",
+        "meaning": "研究所，学院；建立，制定"
+      },
+      {
+        "form": "institutional",
+        "pos": "adj.",
+        "meaning": "机构的；制度上的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "organization",
+        "pos": "n.",
+        "meaning": "组织，团体",
+        "diff": "organization 泛指任何有目的的组织；institution 特指规模较大、具公共职能或历史传统的机构（如大学、银行、医院）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Every major financial institution must comply with strict international auditing standards.",
+        "zh": "每一家大型金融机构都必须遵守严格的国际审计标准。",
+        "blankTarget": "institution"
+      }
+    ]
+  },
+  {
+    "id": "u04-0413-outdo",
+    "term": "outdo",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ˌaʊtˈduː/",
+    "ipaUs": "/ˌaʊtˈduː/",
+    "meaning": "胜过，超越",
+    "textbookFocus": "及物动词，意为“胜过、超越”，常用于竞争语境；注意不规则变化 outdid / outdone。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text A",
+        "bookPage": 237,
+        "orderInSection": 4,
+        "meaningBook": "胜过，超越",
+        "posBook": "v.",
+        "ipaBook": "/ˌaʊt'duː/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "outdo one's rivals",
+        "zh": "胜过竞争对手"
+      },
+      {
+        "en": "outdo oneself",
+        "zh": "超越自我"
+      }
+    ],
+    "memory": {
+      "roots": "out-（超过、胜过）+ do（做）",
+      "tip": "前缀 out- 表示“在……上超过”，做得比别人多或更好就是 outdo（胜过），类似 outperform、outlive。"
+    },
+    "wordForms": [
+      {
+        "form": "outdid",
+        "pos": "v.",
+        "meaning": "胜过（过去式）"
+      },
+      {
+        "form": "outdone",
+        "pos": "v.",
+        "meaning": "胜过（过去分词）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "surpass",
+        "pos": "v.",
+        "meaning": "超过，优于",
+        "diff": "surpass 更书面化，多用于数字、预期或纪录；outdo 侧重在行动或表现上压倒对手。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Tech companies constantly innovate to outdo their competitors in the global smartphone market.",
+        "zh": "科技公司不断创新，以在全球智能手机市场中胜过竞争对手。",
+        "blankTarget": "outdo"
+      }
+    ]
+  },
+  {
+    "id": "u04-0414-powerhouse",
+    "term": "powerhouse",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈpaʊəhaʊs/",
+    "ipaUs": "/ˈpaʊərhaʊs/",
+    "meaning": "权势集团",
+    "textbookFocus": "名词，比喻极具实力、影响力的“权势集团、巨头、强国或强队”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text A",
+        "bookPage": 237,
+        "orderInSection": 5,
+        "meaningBook": "权势集团",
+        "posBook": "n.",
+        "ipaBook": "/'paʊəˌhaʊs/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "economic powerhouse",
+        "zh": "经济强国/经济巨头"
+      },
+      {
+        "en": "industrial powerhouse",
+        "zh": "工业巨头/工业重镇"
+      }
+    ],
+    "memory": {
+      "roots": "power（电力；权力）+ house（房屋）",
+      "tip": "原指“发电厂”，引申为能量与实力源源不断的“强权集团、行业巨头”。"
+    },
+    "wordForms": [
+      {
+        "form": "powerhouses",
+        "pos": "n.",
+        "meaning": "权势集团；巨头（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "giant",
+        "pos": "n.",
+        "meaning": "巨头，大公司",
+        "diff": "giant 强调体量庞大；powerhouse 更强调实力强劲、极具驱动力和统治力。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Over the last three decades, the region has transformed into a global manufacturing powerhouse.",
+        "zh": "过去三十年里，该地区已转型为全球制造业巨头。",
+        "blankTarget": "powerhouse"
+      }
+    ]
+  },
+  {
+    "id": "u04-0415-ranking",
+    "term": "ranking",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈræŋkɪŋ/",
+    "ipaUs": "/ˈræŋkɪŋ/",
+    "meaning": "排名",
+    "textbookFocus": "名词，指按成绩、规模或实力排出的“排名、位次”，常用复数 rankings 表示榜单。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text A",
+        "bookPage": 237,
+        "orderInSection": 6,
+        "meaningBook": "排名",
+        "posBook": "n.",
+        "ipaBook": "/'ræŋkɪŋ/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "world university rankings",
+        "zh": "世界大学排名"
+      },
+      {
+        "en": "top the ranking",
+        "zh": "名列榜首"
+      }
+    ],
+    "memory": {
+      "roots": "rank（等级，排列）+ -ing（名词后缀）",
+      "tip": "动词 rank（给……排名）加 -ing 变成名词“排名、排行榜”。"
+    },
+    "wordForms": [
+      {
+        "form": "rank",
+        "pos": "v./n.",
+        "meaning": "排列，把……分等级；等级，地位"
+      },
+      {
+        "form": "rankings",
+        "pos": "n.",
+        "meaning": "排行榜，名次表（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "rating",
+        "pos": "n.",
+        "meaning": "评级；收视率",
+        "diff": "ranking 强调先后名次排序（第1、第2）；rating 强调打分或星级评定（如五星好评、信用评级）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The university rose five places in the latest international academic ranking.",
+        "zh": "这所大学在最新的国际学术排名中上升了五位。",
+        "blankTarget": "ranking"
+      }
+    ]
+  },
+  {
+    "id": "u04-0416-release",
+    "term": "release",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/rɪˈliːs/",
+    "ipaUs": "/rɪˈliːs/",
+    "meaning": "公布，发布",
+    "textbookFocus": "动词，本单元侧重“公布、发布（报告、数据、消息、新产品）”，另有“释放”之意。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text A",
+        "bookPage": 237,
+        "orderInSection": 7,
+        "meaningBook": "公布，发布",
+        "posBook": "v.",
+        "ipaBook": "/rɪ'liːs/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "release a report",
+        "zh": "发布报告"
+      },
+      {
+        "en": "release official figures",
+        "zh": "公布官方数据"
+      }
+    ],
+    "memory": {
+      "roots": "re-（向后，解开）+ lease（源自拉丁语 laxare，意为“放松、放开”）",
+      "tip": "从“放开、释放”引申到信息或产品面向公众“放出”，即“发布、公布”。"
+    },
+    "wordForms": [
+      {
+        "form": "release",
+        "pos": "n.",
+        "meaning": "发布；释放；新发行的作品"
+      },
+      {
+        "form": "released",
+        "pos": "v.",
+        "meaning": "发布；释放（过去式/过去分词）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "publish",
+        "pos": "v.",
+        "meaning": "出版，发表",
+        "diff": "publish 多指书籍、论文、文章的印刷出版；release 用途更广，常用于发布数据、报告、电影、软件版本等。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The central bank will release its quarterly economic forecast next Monday.",
+        "zh": "央行将于下周一发布其季度经济预测报告。",
+        "blankTarget": "release"
+      }
+    ]
+  },
+  {
+    "id": "u04-0417-steadily",
+    "term": "steadily",
+    "category": "word",
+    "pos": "adv.",
+    "ipaUk": "/ˈstedəli/",
+    "ipaUs": "/ˈstedəli/",
+    "meaning": "稳步地",
+    "textbookFocus": "副词，意为“稳步地、持续稳定地”，常修饰 grow、increase、rise、decline 等趋势动词。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text A",
+        "bookPage": 237,
+        "orderInSection": 8,
+        "meaningBook": "稳步地",
+        "posBook": "adv.",
+        "ipaBook": "/'stedɪlɪ/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "grow steadily",
+        "zh": "稳步增长"
+      },
+      {
+        "en": "rise steadily",
+        "zh": "稳步上升"
+      }
+    ],
+    "memory": {
+      "roots": "steady（稳定的）+ -ly（副词后缀，y 变 i 加 ly）",
+      "tip": "形容词 steady 去 y 改 ily 构成副词，写作图表题中描写平稳上升/下降的高频词。"
+    },
+    "wordForms": [
+      {
+        "form": "steady",
+        "pos": "adj.",
+        "meaning": "稳定的；稳步的；平稳的"
+      },
+      {
+        "form": "steadiness",
+        "pos": "n.",
+        "meaning": "稳定性；沉着"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "gradually",
+        "pos": "adv.",
+        "meaning": "逐渐地",
+        "diff": "gradually 侧重过程缓慢、循序渐进；steadily 强调步伐均匀、持续不断且无大起大落。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Enrollment in computer science courses has increased steadily over the past five years.",
+        "zh": "过去五年间，计算机科学课程的选修人数稳步增长。",
+        "blankTarget": "steadily"
+      }
+    ]
+  },
+  {
+    "id": "u04-0418-tie-up",
+    "term": "tie-up",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈtaɪ ʌp/",
+    "ipaUs": "/ˈtaɪ ʌp/",
+    "meaning": "联合，合作",
+    "textbookFocus": "名词，商业报道常用词，指公司或机构间的“联合、合作、联姻”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text A",
+        "bookPage": 237,
+        "orderInSection": 9,
+        "meaningBook": "联合，合作",
+        "posBook": "n.",
+        "ipaBook": "/'taɪˌʌp/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "business tie-up",
+        "zh": "商业合作/企业联手"
+      },
+      {
+        "en": "strategic tie-up",
+        "zh": "战略联合"
+      }
+    ],
+    "memory": {
+      "tip": "由短语动词 tie up（系在一起、捆绑）转化而来的合成名词，两家企业“绑在一起”即“联合、合作”。"
+    },
+    "wordForms": [
+      {
+        "form": "tie-ups",
+        "pos": "n.",
+        "meaning": "联合，合作（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "merger",
+        "pos": "n.",
+        "meaning": "合并，并购",
+        "diff": "merger 指两家公司正式合并为一家；tie-up 程度更灵活，可指股权合作、业务联盟等各类商业联手。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The two automakers announced a strategic tie-up to co-develop electric vehicle batteries.",
+        "zh": "两家汽车制造商宣布建立战略合作关系，共同研发电动汽车电池。",
+        "blankTarget": "tie-up"
+      }
+    ]
+  },
+  {
+    "id": "u04-0419-titan",
+    "term": "titan",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈtaɪtn/",
+    "ipaUs": "/ˈtaɪtn/",
+    "meaning": "巨人，巨子",
+    "textbookFocus": "名词，指某行业或领域极具影响力的“巨人、巨子、泰斗”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text A",
+        "bookPage": 237,
+        "orderInSection": 10,
+        "meaningBook": "巨人，巨子",
+        "posBook": "n.",
+        "ipaBook": "/'taɪtən/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "tech titan",
+        "zh": "科技巨头"
+      },
+      {
+        "en": "a titan of industry",
+        "zh": "行业巨子"
+      }
+    ],
+    "memory": {
+      "roots": "源自希腊神话中的提坦巨神（Titan）",
+      "tip": "联想“泰坦尼克号（Titanic）”与希腊神话中的提坦神族，大写指巨神，小写指各行业中的“巨子、大亨”。"
+    },
+    "wordForms": [
+      {
+        "form": "titanic",
+        "pos": "adj.",
+        "meaning": "巨大的；力大无比的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "tycoon",
+        "pos": "n.",
+        "meaning": "商业大亨",
+        "diff": "tycoon 专指商界富豪大亨；titan 可指商业巨头，也可指文学、科学等领域的泰斗级人物。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Even a seasoned banking titan can struggle to adapt to sudden regulatory changes.",
+        "zh": "即便是经验丰富的银行业巨头，也可能难以适应突如其来的监管变化。",
+        "blankTarget": "titan"
+      }
+    ]
+  },
+  {
+    "id": "u04-0420-aim-to",
+    "term": "aim to",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "计划，打算",
+    "textbookFocus": "动词短语，后接动词原形（aim to do sth.），表示“计划、打算、力求做到”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text A",
+        "bookPage": 237,
+        "orderInSection": 11,
+        "meaningBook": "计划，打算",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "aim to achieve",
+        "zh": "力求实现"
+      },
+      {
+        "en": "aim to expand",
+        "zh": "计划扩张"
+      }
+    ],
+    "memory": {
+      "tip": "aim 本意为“瞄准”，aim to do sth. 即“把目标对准某事”，比 want to 更正式，常用于工作计划与新闻报道。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "aim at",
+        "meaning": "针对；以……为目标",
+        "diff": "aim to 后接动词原形；aim at 后接名词或动名词（doing）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The new scholarship program aims to support low-income students pursuing graduate degrees.",
+        "zh": "这项新的奖学金项目计划资助攻读研究生学位的低收入学生。",
+        "blankTarget": "aims to"
+      }
+    ]
+  },
+  {
+    "id": "u04-0421-beat-out",
+    "term": "beat out",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "战胜",
+    "textbookFocus": "动词短语（美式常用），指在竞争、评比或竞标中“战胜、击败”对手。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text A",
+        "bookPage": 237,
+        "orderInSection": 12,
+        "meaningBook": "战胜",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "beat out rivals",
+        "zh": "击败竞争对手"
+      },
+      {
+        "en": "beat out other candidates",
+        "zh": "战胜其他候选人"
+      }
+    ],
+    "memory": {
+      "tip": "beat（打败）+ out（出局），把对手打得出局，即在激烈竞争中“胜出、战胜”。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "defeat",
+        "pos": "v.",
+        "meaning": "击败，战胜",
+        "diff": "defeat 较正式，常用于战争或比赛；beat out 偏美式新闻及商业语境，强调从众多对手中脱颖而出。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Their innovative proposal managed to beat out twelve competing bids for the infrastructure contract.",
+        "zh": "他们的创新方案成功击败了十二个竞争对手，拿下了这项基础设施合同。",
+        "blankTarget": "beat out"
+      }
+    ]
+  },
+  {
+    "id": "u04-0422-net-profit",
+    "term": "net profit",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "净利润",
+    "textbookFocus": "财会常用名词短语，指扣除所有成本、费用及税款后的“净利润”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text A",
+        "bookPage": 237,
+        "orderInSection": 13,
+        "meaningBook": "净利润",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "annual net profit",
+        "zh": "年度净利润"
+      },
+      {
+        "en": "post a net profit",
+        "zh": "录得净利润"
+      }
+    ],
+    "memory": {
+      "tip": "net 在财务中表示“净的（扣除一切开销后）”，对应 gross profit（毛利润），net profit 即“净利润”。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "gross profit",
+        "meaning": "毛利润",
+        "diff": "gross profit 仅扣除直接销售成本；net profit 进一步扣除了运营费用、利息和税费。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Despite rising supply chain expenses, the corporation reported a record net profit this fiscal year.",
+        "zh": "尽管供应链成本上升，该公司本财年仍录得了创纪录的净利润。",
+        "blankTarget": "net profit"
+      }
+    ]
+  },
+  {
+    "id": "u04-0423-accessible",
+    "term": "accessible",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/əkˈsesəbl/",
+    "ipaUs": "/əkˈsesəbl/",
+    "meaning": "可进入的，可接近的",
+    "textbookFocus": "形容词，意为“可进入的、可接近的、易获取的”，常与介词 to 搭配（be accessible to）。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text B",
+        "bookPage": 237,
+        "orderInSection": 14,
+        "meaningBook": "可进入的，可接近的",
+        "posBook": "adj.",
+        "ipaBook": "/ək'sesəbl/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "be accessible to the public",
+        "zh": "向公众开放/公众可获取"
+      },
+      {
+        "en": "easily accessible",
+        "zh": "容易到达的/容易获取的"
+      }
+    ],
+    "memory": {
+      "roots": "access（通道，进入，源自拉丁语 accedere）+ -ible（能……的）",
+      "tip": "注意后缀是 -ible 而不是 -able，搭配介词用 to，表示“对某人而言可进入/可用”。"
+    },
+    "wordForms": [
+      {
+        "form": "access",
+        "pos": "n./v.",
+        "meaning": "通道，使用权；访问，获取"
+      },
+      {
+        "form": "accessibility",
+        "pos": "n.",
+        "meaning": "可及性；易接近性；无障碍性"
+      },
+      {
+        "form": "inaccessible",
+        "pos": "adj.",
+        "meaning": "难以到达的；无法获取的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "available",
+        "pos": "adj.",
+        "meaning": "可获得的，有空的",
+        "diff": "available 侧重物品有现货或人有空；accessible 侧重渠道畅通、容易进入或理解（如无障碍设施、公开数据）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The university library digitized its rare archives to make them accessible to researchers worldwide.",
+        "zh": "大学图书馆将珍稀档案数字化，使世界各地的研究人员都能查阅。",
+        "blankTarget": "accessible"
+      }
+    ]
+  },
+  {
+    "id": "u04-0424-assailant",
+    "term": "assailant",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/əˈseɪlənt/",
+    "ipaUs": "/əˈseɪlənt/",
+    "meaning": "攻击者",
+    "textbookFocus": "名词，新闻及法律语境高频词，特指实施暴力袭击的“攻击者、袭击者”。",
+    "cefr": null,
+    "syllabusLevel": "extra",
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text B",
+        "bookPage": 237,
+        "orderInSection": 15,
+        "meaningBook": "攻击者",
+        "posBook": "n.",
+        "ipaBook": "/ə'seɪlənt/",
+        "cefr": null,
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "an unknown assailant",
+        "zh": "一名身份不明的袭击者"
+      },
+      {
+        "en": "fend off an assailant",
+        "zh": "击退攻击者"
+      }
+    ],
+    "memory": {
+      "roots": "assail（猛攻、袭击，源自拉丁语 assilire）+ -ant（表示“……的人”）",
+      "tip": "动词 assail（猛烈攻击）加表示人的后缀 -ant，构成“攻击者”。"
+    },
+    "wordForms": [
+      {
+        "form": "assail",
+        "pos": "v.",
+        "meaning": "猛烈攻击；困扰"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "attacker",
+        "pos": "n.",
+        "meaning": "攻击者",
+        "diff": "attacker 为日常通用词；assailant 更为正式，常见于警方通报和新闻报道中。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Campus security cameras helped police identify the assailant within hours of the incident.",
+        "zh": "校园监控摄像头帮助警方在事发后数小时内确认了袭击者的身份。",
+        "blankTarget": "assailant"
+      }
+    ]
+  },
+  {
+    "id": "u04-0425-awkward",
+    "term": "awkward",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈɔːkwəd/",
+    "ipaUs": "/ˈɔːkwərd/",
+    "meaning": "尴尬的；笨拙的",
+    "textbookFocus": "形容词，既可指场面或处境“尴尬的、棘手的”，也可指动作“笨拙的”。",
+    "cefr": "C2",
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4,
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text B",
+        "bookPage": 237,
+        "orderInSection": 16,
+        "meaningBook": "尴尬的",
+        "posBook": "adj.",
+        "ipaBook": "/'ɔːkwəd/",
+        "cefr": "C2",
+        "syllabusLevel": null
+      },
+      {
+        "glossary": "listening",
+        "unit": 6,
+        "section": "Lesson 1",
+        "bookPage": 230,
+        "orderInSection": 3,
+        "meaningBook": "笨拙的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈɔːkwəd/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "an awkward silence",
+        "zh": "一阵尴尬的沉默"
+      },
+      {
+        "en": "an awkward situation",
+        "zh": "尴尬的处境"
+      }
+    ],
+    "memory": {
+      "roots": "中古英语 awk（方向反的、笨拙的）+ -ward（朝……方向的）",
+      "tip": "词尾 -ward 表方向，朝不对劲的方向发展，就显得“笨拙”或“尴尬”。"
+    },
+    "wordForms": [
+      {
+        "form": "awkwardly",
+        "pos": "adv.",
+        "meaning": "尴尬地；笨拙地"
+      },
+      {
+        "form": "awkwardness",
+        "pos": "n.",
+        "meaning": "尴尬；笨拙"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "embarrassed",
+        "pos": "adj.",
+        "meaning": "感到尴尬的，窘迫的",
+        "diff": "embarrassed 只能形容人的主观感受；awkward 既可形容沉默、问题、局面令人尴尬，也可形容人动作不自然。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "There was an awkward pause after the panelist forgot the name of the keynote speaker.",
+        "zh": "讨论嘉宾忘了主旨演讲人的名字后，现场出现了一阵尴尬的停顿。",
+        "blankTarget": "awkward"
+      }
+    ]
+  },
+  {
+    "id": "u04-0426-beneficial",
+    "term": "beneficial",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˌbenɪˈfɪʃl/",
+    "ipaUs": "/ˌbenɪˈfɪʃl/",
+    "meaning": "有益的，有用的",
+    "textbookFocus": "形容词，意为“有益的、有利的”，核心搭配为 be beneficial to sb./sth.。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text B",
+        "bookPage": 237,
+        "orderInSection": 17,
+        "meaningBook": "有益的，有用的",
+        "posBook": "adj.",
+        "ipaBook": "/benɪ'fɪʃəl/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "be beneficial to health",
+        "zh": "有益于健康"
+      },
+      {
+        "en": "mutually beneficial",
+        "zh": "互利的，双赢的"
+      }
+    ],
+    "memory": {
+      "roots": "bene-（好，源自拉丁语 bene）+ fic（做，源自 facere）+ -ial（形容词后缀）",
+      "tip": "与 benefit（益处）同源，前缀 bene- 表示“好”（如 benevolent），做好事带来好处的即“有益的”。"
+    },
+    "wordForms": [
+      {
+        "form": "benefit",
+        "pos": "n./v.",
+        "meaning": "益处，好处；受益"
+      },
+      {
+        "form": "beneficially",
+        "pos": "adv.",
+        "meaning": "有益地；有利地"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "profitable",
+        "pos": "adj.",
+        "meaning": "有利可图的；有益的",
+        "diff": "profitable 多侧重经济利润或物质回报；beneficial 侧重对身心健康、成长或整体发展有积极作用。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Regular outdoor exercise has proved highly beneficial to students coping with exam stress.",
+        "zh": "事实证明，定期的户外锻炼对应对考试压力的学生非常有益。",
+        "blankTarget": "beneficial"
+      }
+    ]
+  },
+  {
+    "id": "u04-0427-campus",
+    "term": "campus",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈkæmpəs/",
+    "ipaUs": "/ˈkæmpəs/",
+    "meaning": "（大学）校园，校区",
+    "textbookFocus": "名词，指“（大学）校园、校区”；注意介词搭配常用 on campus（在校园里）。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text B",
+        "bookPage": 237,
+        "orderInSection": 18,
+        "meaningBook": "（大学）校园，校区",
+        "posBook": "n.",
+        "ipaBook": "/'kæmpəs/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "on campus",
+        "zh": "在校园内"
+      },
+      {
+        "en": "campus life",
+        "zh": "校园生活"
+      }
+    ],
+    "memory": {
+      "roots": "源自拉丁语 campus（开阔的平地、场地）",
+      "tip": "记搭配：在校内用 on campus，在校外用 off campus，不要误用成 in campus。"
+    },
+    "wordForms": [
+      {
+        "form": "campuses",
+        "pos": "n.",
+        "meaning": "校园，校区（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "schoolyard",
+        "pos": "n.",
+        "meaning": "中小学校园/操场",
+        "diff": "campus 多指大学校园或大型科技公司园区；schoolyard 多指中小学的教学楼外场地。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Freshmen are encouraged to live on campus so they can easily join student organizations.",
+        "zh": "学校鼓励大一新生住在校内，以便他们轻松参加各类学生社团。",
+        "blankTarget": "campus"
+      }
+    ]
+  },
+  {
+    "id": "u04-0428-employee",
+    "term": "employee",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ɪmˈplɔɪiː/",
+    "ipaUs": "/ɪmˈplɔɪiː/",
+    "meaning": "受雇者，雇员",
+    "textbookFocus": "名词，指“受雇者、雇员”，注意与 employer（雇主）严格区分。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text B",
+        "bookPage": 237,
+        "orderInSection": 19,
+        "meaningBook": "受雇者，雇员",
+        "posBook": "n.",
+        "ipaBook": "/ˌemplɔɪ'iː/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "full-time employee",
+        "zh": "全职雇员"
+      },
+      {
+        "en": "employee benefits",
+        "zh": "员工福利"
+      }
+    ],
+    "memory": {
+      "roots": "employ（雇用）+ -ee（表示动作承受者）",
+      "tip": "后缀 -er 表动作发出者（employer 雇主），后缀 -ee 表动作承受者（employee 被雇用的人，即雇员）。"
+    },
+    "wordForms": [
+      {
+        "form": "employ",
+        "pos": "v.",
+        "meaning": "雇用；使用"
+      },
+      {
+        "form": "employer",
+        "pos": "n.",
+        "meaning": "雇主，老板"
+      },
+      {
+        "form": "employment",
+        "pos": "n.",
+        "meaning": "就业；雇用"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "employer",
+        "pos": "n.",
+        "meaning": "雇主",
+        "diff": "一字之差意思相反：employer 是发薪水的雇主，employee 是领薪水的雇员。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Every new employee must attend a two-day orientation on workplace safety and data privacy.",
+        "zh": "每位新入职的员工都必须参加为期两天的职场安全与数据隐私入职培训。",
+        "blankTarget": "employee"
+      }
+    ]
+  },
+  {
+    "id": "u04-0429-forum",
+    "term": "forum",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈfɔːrəm/",
+    "ipaUs": "/ˈfɔːrəm/",
+    "meaning": "（因特网上的）论坛",
+    "textbookFocus": "名词，在互联网语境指“在线论坛”，也常指公开讨论问题的“论坛、座谈会”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text B",
+        "bookPage": 237,
+        "orderInSection": 20,
+        "meaningBook": "（因特网上的）论坛",
+        "posBook": "n.",
+        "ipaBook": "/'fɔːrəm/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "online forum",
+        "zh": "网络论坛"
+      },
+      {
+        "en": "discussion forum",
+        "zh": "讨论区/论坛"
+      }
+    ],
+    "memory": {
+      "roots": "源自拉丁语 forum（古罗马城市中心的公共广场、集会场所）",
+      "tip": "古罗马市民聚集在广场（forum）公开辩论，现代引申为“讨论会”和“网络论坛”。"
+    },
+    "wordForms": [
+      {
+        "form": "forums",
+        "pos": "n.",
+        "meaning": "论坛（复数，较常用）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "platform",
+        "pos": "n.",
+        "meaning": "平台",
+        "diff": "platform 泛指承载服务或内容的技术平台；forum 强调供人们发帖交流、辩论的讨论场所。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Students frequently use the course forum to exchange study notes and ask the teaching assistant questions.",
+        "zh": "学生们经常利用课程论坛交流学习笔记并向助教提问。",
+        "blankTarget": "forum"
+      }
+    ]
+  },
+  {
+    "id": "u04-0430-heartbreak",
+    "term": "heartbreak",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈhɑːtbreɪk/",
+    "ipaUs": "/ˈhɑːrtbreɪk/",
+    "meaning": "心碎，伤心",
+    "textbookFocus": "名词，指因失恋、失去亲友或重大挫折引起的“心碎、极度伤心”。",
+    "cefr": null,
+    "syllabusLevel": "extra",
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text B",
+        "bookPage": 237,
+        "orderInSection": 21,
+        "meaningBook": "心碎，伤心",
+        "posBook": "n.",
+        "ipaBook": "/'hɑːtbreɪk/",
+        "cefr": null,
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "suffer heartbreak",
+        "zh": "经历心碎"
+      },
+      {
+        "en": "recover from heartbreak",
+        "zh": "从伤心/失恋中恢复过来"
+      }
+    ],
+    "memory": {
+      "roots": "heart（心）+ break（破碎）",
+      "tip": "合成词非常直观：心（heart）碎（break）了，即“心碎、悲痛”。"
+    },
+    "wordForms": [
+      {
+        "form": "heartbreaking",
+        "pos": "adj.",
+        "meaning": "令人心碎的"
+      },
+      {
+        "form": "heartbroken",
+        "pos": "adj.",
+        "meaning": "心碎的，极度伤心的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "grief",
+        "pos": "n.",
+        "meaning": "悲痛，哀伤",
+        "diff": "grief 尤为正式，多指亲人离世后的深切哀痛；heartbreak 常用于情感破裂、梦想破灭或比赛惜败带来的心碎。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Sharing stories with close friends helped her cope with the heartbreak of ending a long relationship.",
+        "zh": "向挚友倾诉帮助她渡过了结束一段长久感情所带来的心碎时刻。",
+        "blankTarget": "heartbreak"
+      }
+    ]
+  },
+  {
+    "id": "u04-0431-maintain",
+    "term": "maintain",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/meɪnˈteɪn/",
+    "ipaUs": "/meɪnˈteɪn/",
+    "meaning": "保持",
+    "textbookFocus": "及物动词，本单元意为“保持、维持（关系、状态、标准）”，另有“维修；坚持认为”之意。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text B",
+        "bookPage": 237,
+        "orderInSection": 23,
+        "meaningBook": "保持",
+        "posBook": "v.",
+        "ipaBook": "/meɪn'teɪn/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "maintain a balance",
+        "zh": "保持平衡"
+      },
+      {
+        "en": "maintain close contact",
+        "zh": "保持密切联系"
+      }
+    ],
+    "memory": {
+      "roots": "main-（手，源自拉丁语 manus）+ tain（握住，源自 tenere）",
+      "tip": "字面意思是“用手握住不放”，即“维持、保持、保养”。注意名词拼写是 maintenance（不是 maintainance）。"
+    },
+    "wordForms": [
+      {
+        "form": "maintenance",
+        "pos": "n.",
+        "meaning": "维持，保持；维修，保养"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "preserve",
+        "pos": "v.",
+        "meaning": "保护，保存",
+        "diff": "preserve 侧重保护珍贵事物免遭破坏或腐坏（如文物、环境）；maintain 侧重使某状态或系统持续正常运转。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "It takes consistent effort to maintain a healthy balance between academic study and part-time work.",
+        "zh": "在学业和兼职工作之间保持健康的平衡需要持续的努力。",
+        "blankTarget": "maintain"
+      }
+    ]
+  },
+  {
+    "id": "u04-0432-mediate",
+    "term": "mediate",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ˈmiːdieɪt/",
+    "ipaUs": "/ˈmiːdieɪt/",
+    "meaning": "调解，调停",
+    "textbookFocus": "动词，指作为第三方居中“调解、调停（争端或冲突）”；注意纠正词表旧印音标，动词尾音读 /-eɪt/。",
+    "cefr": null,
+    "syllabusLevel": "higher",
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text B",
+        "bookPage": 237,
+        "orderInSection": 24,
+        "meaningBook": "调解，调停",
+        "posBook": "v.",
+        "ipaBook": "/'miːdɪɪt/",
+        "cefr": null,
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "mediate a dispute",
+        "zh": "调解争端"
+      },
+      {
+        "en": "mediate between two parties",
+        "zh": "在双方之间调停"
+      }
+    ],
+    "memory": {
+      "roots": "medi（中间，源自拉丁语 medius）+ -ate（动词后缀）",
+      "tip": "词根 medi- 表示“中间”（如 medium），站在冲突双方中间居中协调，就是“调解”。"
+    },
+    "wordForms": [
+      {
+        "form": "mediation",
+        "pos": "n.",
+        "meaning": "调解，斡旋"
+      },
+      {
+        "form": "mediator",
+        "pos": "n.",
+        "meaning": "调解人，斡旋者"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "meditate",
+        "pos": "v.",
+        "meaning": "冥想，沉思",
+        "diff": "形近易混：mediate（少一个 t）是“调解”；meditate（多一个 t）是“冥想、静思”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "An experienced counselor was invited to mediate between the two roommates over their living habits.",
+        "zh": "一位经验丰富的辅导员受邀调解两名室友在生活习惯上的矛盾。",
+        "blankTarget": "mediate"
+      }
+    ]
+  },
+  {
+    "id": "u04-0433-operation",
+    "term": "operation",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˌɒpəˈreɪʃn/",
+    "ipaUs": "/ˌɑːpəˈreɪʃn/",
+    "meaning": "运作；操作；运转",
+    "textbookFocus": "名词，本单元侧重“运作、操作、运转”，常用于商业或机构运营语境；另有“外科手术”之意。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text B",
+        "bookPage": 237,
+        "orderInSection": 25,
+        "meaningBook": "运作",
+        "posBook": "n.",
+        "ipaBook": "/ɒpə'reɪʃ/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      },
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 2",
+        "bookPage": 229,
+        "orderInSection": 42,
+        "meaningBook": "操作；运转",
+        "posBook": "n.",
+        "ipaBook": "/ɒpə'reɪʃ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "come into operation",
+        "zh": "开始运转/开始生效"
+      },
+      {
+        "en": "daily operations",
+        "zh": "日常运营"
+      }
+    ],
+    "memory": {
+      "roots": "oper（工作、运转，源自拉丁语 opus/operari）+ -ation（名词后缀）",
+      "tip": "由动词 operate 派生，注意拼写及完整读音 /ˌɒpəˈreɪʃn/，表示系统或机构的“运作、操作”。"
+    },
+    "wordForms": [
+      {
+        "form": "operate",
+        "pos": "v.",
+        "meaning": "操作；运转；经营"
+      },
+      {
+        "form": "operational",
+        "pos": "adj.",
+        "meaning": "运作的；可使用的"
+      },
+      {
+        "form": "operator",
+        "pos": "n.",
+        "meaning": "操作员；运营商"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "cooperation",
+        "pos": "n.",
+        "meaning": "合作，协作",
+        "diff": "cooperation 加了前缀 co-（共同），指双方协作；operation 指单一主体或系统的运行、操作。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The automated sorting center has been in full operation since early last month.",
+        "zh": "这座自动化分拣中心自上个月初起已全面投入运转。",
+        "blankTarget": "operation"
+      }
+    ]
+  },
+  {
+    "id": "u04-0434-presence",
+    "term": "presence",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈprezns/",
+    "ipaUs": "/ˈprezns/",
+    "meaning": "出现；存在",
+    "textbookFocus": "名词，意为“出现、在场、存在”，常用搭配 in the presence of（在……面前）或 online presence（网络存在感）。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text B",
+        "bookPage": 237,
+        "orderInSection": 26,
+        "meaningBook": "出现；存在",
+        "posBook": "n.",
+        "ipaBook": "/'prezns/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "in the presence of",
+        "zh": "在……在场时/当着……的面"
+      },
+      {
+        "en": "online presence",
+        "zh": "网络存在感/线上影响力"
+      }
+    ],
+    "memory": {
+      "roots": "pre-（在前）+ s（存在，源自拉丁语 esse）+ -ence（名词后缀）",
+      "tip": "形容词 present（出席的、在场的）变 -t 为 -ce 构成名词，反义词是 absence（缺席）。"
+    },
+    "wordForms": [
+      {
+        "form": "present",
+        "pos": "adj.",
+        "meaning": "出席的，在场的；当前的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "presents",
+        "pos": "n.",
+        "meaning": "礼物（复数）",
+        "diff": "发音几乎相同，但拼写和含义完全不同：presence 是“存在、在场”；presents 是 present（礼物）的复数。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Maintaining a strong social media presence has become essential for small local businesses.",
+        "zh": "保持强大的社交媒体存在感已成为当地小企业必不可少的一环。",
+        "blankTarget": "presence"
+      }
+    ]
+  },
+  {
+    "id": "u04-0435-profile",
+    "term": "profile",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈprəʊfaɪl/",
+    "ipaUs": "/ˈproʊfaɪl/",
+    "meaning": "人物简介",
+    "textbookFocus": "名词，指“人物简介、个人主页资料”，也可指“侧面轮廓、概况”；固定短语 keep a low profile（保持低调）。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text B",
+        "bookPage": 237,
+        "orderInSection": 27,
+        "meaningBook": "人物简介",
+        "posBook": "n.",
+        "ipaBook": "/'prəʊfaɪl/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "online profile",
+        "zh": "网络个人简介/个人主页"
+      },
+      {
+        "en": "keep a low profile",
+        "zh": "保持低调"
+      }
+    ],
+    "memory": {
+      "roots": "源自意大利语 profilo（轮廓线），由 pro-（向前）+ filum（线条）构成",
+      "tip": "从“用线条勾勒出的侧面轮廓”引申为勾勒人物或机构特点的“人物简介、个人资料”。"
+    },
+    "wordForms": [
+      {
+        "form": "profile",
+        "pos": "v.",
+        "meaning": "为……作简介；分析（人物特征）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "biography",
+        "pos": "n.",
+        "meaning": "传记",
+        "diff": "biography 是全面详尽的生平传记；profile 篇幅较短，侧重精炼的人物特写或社交平台上的个人简介。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Applicants should keep their professional online profile accurate and up to date before interviewing.",
+        "zh": "求职者在面试前应确保自己的职业线上个人简介准确且及时更新。",
+        "blankTarget": "profile"
+      }
+    ]
+  },
+  {
+    "id": "u04-0436-relieve",
+    "term": "relieve",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/rɪˈliːv/",
+    "ipaUs": "/rɪˈliːv/",
+    "meaning": "缓解，减轻；解除（疼痛或担忧）",
+    "textbookFocus": "及物动词，意为“缓解、减轻、解除（疼痛、压力、担忧）”，常构成 relieve sb. of sth. 结构。",
+    "cefr": "C2",
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text B",
+        "bookPage": 237,
+        "orderInSection": 28,
+        "meaningBook": "缓解，减轻；解除（疼痛或担忧）",
+        "posBook": "v.",
+        "ipaBook": "/rɪ'liːv/",
+        "cefr": "C2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "relieve stress",
+        "zh": "缓解压力"
+      },
+      {
+        "en": "relieve pain",
+        "zh": "减轻疼痛"
+      }
+    ],
+    "memory": {
+      "roots": "re-（再，重新）+ lieve（举起，源自拉丁语 levare）",
+      "tip": "把压在身上的重担“抬起来”，疼痛和压力就得到“缓解”。注意名词拼写为 relief（-f），动词为 relieve（-ve）。"
+    },
+    "wordForms": [
+      {
+        "form": "relief",
+        "pos": "n.",
+        "meaning": "宽慰；缓解，减轻"
+      },
+      {
+        "form": "relieved",
+        "pos": "adj.",
+        "meaning": "感到宽慰的，放心的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "release",
+        "pos": "v.",
+        "meaning": "释放；发布",
+        "diff": "relieve 侧重减轻痛苦、焦虑或负担（relieve pain/stress）；release 侧重把原本关押或积压的事物放出来（release prisoners/energy）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Taking a short walk between study sessions can effectively relieve eye strain and mental fatigue.",
+        "zh": "在学习间隙短暂散步可以有效缓解眼部疲劳和精神倦怠。",
+        "blankTarget": "relieve"
+      }
+    ]
+  },
+  {
+    "id": "u04-0437-statement",
+    "term": "statement",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈsteɪtmənt/",
+    "ipaUs": "/ˈsteɪtmənt/",
+    "meaning": "（文字）陈述，表述",
+    "textbookFocus": "名词，指正式的“（文字或口头）陈述、声明、表述”，也可指银行“对账单”。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text B",
+        "bookPage": 237,
+        "orderInSection": 29,
+        "meaningBook": "（文字）陈述，表述",
+        "posBook": "n.",
+        "ipaBook": "/'steɪtmənt/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "issue a statement",
+        "zh": "发表声明"
+      },
+      {
+        "en": "official statement",
+        "zh": "官方声明"
+      }
+    ],
+    "memory": {
+      "roots": "state（陈述，说明）+ -ment（名词后缀）",
+      "tip": "由动词 state（正式陈述）加 -ment 派生，常与 issue、make、release 等动词搭配。"
+    },
+    "wordForms": [
+      {
+        "form": "state",
+        "pos": "v.",
+        "meaning": "陈述，声明"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "announcement",
+        "pos": "n.",
+        "meaning": "公告，通告",
+        "diff": "announcement 侧重向公众宣布某件新消息或决定；statement 侧重正式阐述立场、观点或事实经过。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The university spokesperson issued a formal statement clarifying the updated scholarship criteria.",
+        "zh": "大学发言人发表了正式声明，澄清了更新后的奖学金评定标准。",
+        "blankTarget": "statement"
+      }
+    ]
+  },
+  {
+    "id": "u04-0438-utilize",
+    "term": "utilize",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ˈjuːtəlaɪz/",
+    "ipaUs": "/ˈjuːtəlaɪz/",
+    "meaning": "利用",
+    "textbookFocus": "及物动词，较 use 更正式，强调“有效利用、充分运用（资源、工具、信息）”；注意重音在第一音节。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text B",
+        "bookPage": 237,
+        "orderInSection": 30,
+        "meaningBook": "利用",
+        "posBook": "v.",
+        "ipaBook": "/juː'tɪlaɪz/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "utilize resources",
+        "zh": "利用资源"
+      },
+      {
+        "en": "fully utilize",
+        "zh": "充分利用"
+      }
+    ],
+    "memory": {
+      "roots": "util（有用的，源自拉丁语 utilis）+ -ize（动词后缀，使……）",
+      "tip": "词根 util- 意为“有用的”（同源词 utility 公用事业），英式也拼作 utilise，重音在首音节 /ˈjuː-/。"
+    },
+    "wordForms": [
+      {
+        "form": "utilization",
+        "pos": "n.",
+        "meaning": "利用，使用"
+      },
+      {
+        "form": "utility",
+        "pos": "n.",
+        "meaning": "实用性；公用事业"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "use",
+        "pos": "v.",
+        "meaning": "使用",
+        "diff": "use 是日常通用词；utilize 语体更正式，多指为特定目的有效地调动或开发某种资源、技术。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Modern libraries utilize digital search tools to help students locate academic articles rapidly.",
+        "zh": "现代图书馆利用数字检索工具帮助学生快速查找学术文章。",
+        "blankTarget": "utilize"
+      }
+    ]
+  },
+  {
+    "id": "u04-0439-wield",
+    "term": "wield",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/wiːld/",
+    "ipaUs": "/wiːld/",
+    "meaning": "运用（权力）；施加（影响）",
+    "textbookFocus": "及物动词，多用于抽象搭配，指“运用（权力）、施加（影响）”，本义为“挥舞（武器或工具）”。",
+    "cefr": "C2",
+    "syllabusLevel": "highest",
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text B",
+        "bookPage": 237,
+        "orderInSection": 31,
+        "meaningBook": "运用（权力）；施加（影响）",
+        "posBook": "v.",
+        "ipaBook": "/wiːld/",
+        "cefr": "C2",
+        "syllabusLevel": "highest"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "wield power",
+        "zh": "行使权力/掌握大权"
+      },
+      {
+        "en": "wield influence",
+        "zh": "施加影响力"
+      }
+    ],
+    "memory": {
+      "tip": "想象“挥舞（wield）权杖”的画面：本义是手握武器挥舞，引申为掌握并运用“权力或影响力”。"
+    },
+    "wordForms": [
+      {
+        "form": "wielded",
+        "pos": "v.",
+        "meaning": "运用；挥舞（过去式/过去分词）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "yield",
+        "pos": "v.",
+        "meaning": "产出；屈服",
+        "diff": "拼写仅首字母不同：wield 是“掌握、运用（权力）”，yield 是“产生、让步”，切勿混淆。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Major social networking platforms wield considerable influence over how young people consume news.",
+        "zh": "主流社交网络平台对年轻人获取新闻的方式施加着相当大的影响。",
+        "blankTarget": "wield"
+      }
+    ]
+  },
+  {
+    "id": "u04-0440-be-involved-with",
+    "term": "be involved with",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "与…有密切关系",
+    "textbookFocus": "固定短语，意为“与……有密切关系、卷入或深度参与某人/某事”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text B",
+        "bookPage": 237,
+        "orderInSection": 32,
+        "meaningBook": "与…有密切关系",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "be closely involved with",
+        "zh": "与……密切相关/深度参与"
+      },
+      {
+        "en": "be involved with a project",
+        "zh": "参与某项工程/项目"
+      }
+    ],
+    "memory": {
+      "tip": "比较介词：be involved in 侧重参与某项活动或事件；be involved with 更常指与某人、某群体或某事物建立密切关联。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "be involved in",
+        "meaning": "参与，卷入（活动、事件）",
+        "diff": "in 后多接活动、事故、讨论等；with 后常接人、组织或长期投入的事务，强调密切往来或关系。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The professor has been deeply involved with community literacy programs for over fifteen years.",
+        "zh": "这位教授十五年来一直与社区扫盲项目保持着密切合作。",
+        "blankTarget": "involved with"
+      }
+    ]
+  },
+  {
+    "id": "u04-0441-give-notice-to",
+    "term": "give notice to",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "通知",
+    "textbookFocus": "动词短语，意为“通知、告知（某人）”，在正式或职场语境中常指提前发出书面或正式通知。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text B",
+        "bookPage": 238,
+        "orderInSection": 33,
+        "meaningBook": "通知",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "give advance notice to",
+        "zh": "提前通知……"
+      },
+      {
+        "en": "give formal notice to",
+        "zh": "正式通知……"
+      }
+    ],
+    "memory": {
+      "tip": "notice 在此作不可数名词，意为“通知、预先告知”，give notice to sb. 即“向某人发出通知”。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "pay attention to",
+        "meaning": "注意，留意",
+        "diff": "take notice of 才是“注意到”；give notice to 意思是“通知、告知某人（某事）”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Tenants are required to give written notice to the landlord at least thirty days before moving out.",
+        "zh": "租客在搬离前必须至少提前三十天书面通知房东。",
+        "blankTarget": "give written notice to"
+      }
+    ]
+  },
+  {
+    "id": "u04-0442-in-case-of",
+    "term": "in case of",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "在…情况下；万一",
+    "textbookFocus": "介词短语，意为“在……情况下、万一发生……”，后面必须接名词或名词短语（不能直接接从句）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4,
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text B",
+        "bookPage": 238,
+        "orderInSection": 34,
+        "meaningBook": "在…情况下",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      },
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 1",
+        "bookPage": 232,
+        "orderInSection": 32,
+        "meaningBook": "万一",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "in case of emergency",
+        "zh": "万一发生紧急情况"
+      },
+      {
+        "en": "in case of fire",
+        "zh": "如遇火灾"
+      }
+    ],
+    "memory": {
+      "tip": "核心考点：in case 后接完整从句；in case of 是介词短语，后接名词（如 in case of rain）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "in the case of",
+        "meaning": "就……而言，至于",
+        "diff": "没有 the 的 in case of 表示“万一、如果发生”；加上 the 的 in the case of 表示“就……的情况来说”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "All laboratory exits are clearly marked so students know where to go in case of an emergency.",
+        "zh": "所有实验室出口均有清晰标识，以便学生万一遇到紧急情况时知道往哪里撤离。",
+        "blankTarget": "in case of"
+      }
+    ]
+  },
+  {
+    "id": "u04-0443-take-actions-to",
+    "term": "take actions to",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "采取行动",
+    "textbookFocus": "动词短语，意为“采取行动去做某事”，后接动词原形（标准英语中单数 take action to 也极为常见）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text B",
+        "bookPage": 238,
+        "orderInSection": 35,
+        "meaningBook": "采取行动",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "take immediate actions to",
+        "zh": "立即采取行动去……"
+      },
+      {
+        "en": "take decisive actions to",
+        "zh": "采取果断行动去……"
+      }
+    ],
+    "memory": {
+      "tip": "结构为 take action(s) to do sth.，其中 action 用单数表泛指“采取行动”，用复数 actions 则强调“采取多项具体举措”。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "take measures to",
+        "meaning": "采取措施去……",
+        "diff": "两者意思相近，take measures to 语气略偏官方政策举措；take action(s) to 更强调立刻付诸行动。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The administration promised to take actions to strengthen cybersecurity across the campus network.",
+        "zh": "校方承诺将采取行动，加强整个校园网的网络安全防护。",
+        "blankTarget": "take actions to"
+      }
+    ]
+  },
+  {
+    "id": "u04-0444-adjust",
+    "term": "adjust",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/əˈdʒʌst/",
+    "ipaUs": "/əˈdʒʌst/",
+    "meaning": "（尤指为了使某物更正确、有效或合适而）调整，调节",
+    "textbookFocus": "动词，本单元侧重及物用法“调整、调节（机器、设置、速度等）”，也可作不及物动词表示“适应”。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text C",
+        "bookPage": 238,
+        "orderInSection": 36,
+        "meaningBook": "（尤指为了使某物更正确、有效或合适而）调整，调节",
+        "posBook": "v.",
+        "ipaBook": "/ə'dʒʌst/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "adjust the settings",
+        "zh": "调节设置"
+      },
+      {
+        "en": "adjust the volume",
+        "zh": "调节音量"
+      }
+    ],
+    "memory": {
+      "roots": "ad-（朝向，使）+ just（恰当的、正确的，源自拉丁语 justus）",
+      "tip": "使某物变得“恰到好处（just）”，就是“调整、调节”。"
+    },
+    "wordForms": [
+      {
+        "form": "adjustment",
+        "pos": "n.",
+        "meaning": "调整，调节；适应"
+      },
+      {
+        "form": "adjustable",
+        "pos": "adj.",
+        "meaning": "可调节的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "adapt",
+        "pos": "v.",
+        "meaning": "适应；改编",
+        "diff": "adjust 侧重微调参数、位置或小幅改变以契合标准；adapt 侧重为适应全新环境而做出较全面的改变。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The technician had to adjust the sensor carefully before running the final calibration test.",
+        "zh": "技术人员在进行最终校准测试前，必须仔细调节传感器。",
+        "blankTarget": "adjust"
+      }
+    ]
+  },
+  {
+    "id": "u04-0445-attic",
+    "term": "attic",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈætɪk/",
+    "ipaUs": "/ˈætɪk/",
+    "meaning": "阁楼",
+    "textbookFocus": "名词，指房屋紧贴屋顶下方、常用来储物的“阁楼、顶楼”。",
+    "cefr": "B2",
+    "syllabusLevel": "highest",
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text C",
+        "bookPage": 238,
+        "orderInSection": 37,
+        "meaningBook": "阁楼",
+        "posBook": "n.",
+        "ipaBook": "/'ætɪk/",
+        "cefr": "B2",
+        "syllabusLevel": "highest"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "in the attic",
+        "zh": "在阁楼里"
+      },
+      {
+        "en": "dusty attic",
+        "zh": "积满灰尘的阁楼"
+      }
+    ],
+    "memory": {
+      "roots": "源自希腊语 Attikos（阿提卡式的），原指古希腊建筑立面上部的矮装饰层",
+      "tip": "与 basement（地下室）相对：一个在房子最底下，一个在屋顶最上面的“阁楼”。"
+    },
+    "wordForms": [
+      {
+        "form": "attics",
+        "pos": "n.",
+        "meaning": "阁楼（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "loft",
+        "pos": "n.",
+        "meaning": "阁楼；挑高式公寓",
+        "diff": "attic 多指屋顶下堆放杂物的封闭顶楼空间；loft 常指开阔的复式夹层或改造而成的时尚挑高居住空间。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "While cleaning out his grandfather's attic, he discovered a box of century-old printed books.",
+        "zh": "在清理祖父家的阁楼时，他发现了一箱有着百年历史的纸质书。",
+        "blankTarget": "attic"
+      }
+    ]
+  },
+  {
+    "id": "u04-0446-calculate",
+    "term": "calculate",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ˈkælkjuleɪt/",
+    "ipaUs": "/ˈkælkjuleɪt/",
+    "meaning": "算，计算",
+    "textbookFocus": "动词，指通过数学方法精确“计算、核算”，也可指“估算、预测”。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text C",
+        "bookPage": 238,
+        "orderInSection": 38,
+        "meaningBook": "算，计算",
+        "posBook": "v.",
+        "ipaBook": "/'kælkjʊleɪt/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "calculate the cost",
+        "zh": "计算成本"
+      },
+      {
+        "en": "calculate the average",
+        "zh": "计算平均值"
+      }
+    ],
+    "memory": {
+      "roots": "calcul（小石子，源自拉丁语 calculus）+ -ate（动词后缀）",
+      "tip": "古罗马人用小石子（calculus）计数，由此派生出 calculate（计算）和 calculator（计算器）。"
+    },
+    "wordForms": [
+      {
+        "form": "calculation",
+        "pos": "n.",
+        "meaning": "计算；估算"
+      },
+      {
+        "form": "calculator",
+        "pos": "n.",
+        "meaning": "计算器"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "estimate",
+        "pos": "v.",
+        "meaning": "估计，估算",
+        "diff": "calculate 强调用数据和公式进行精确运算；estimate 强调凭经验或有限信息做大致估算。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The software can calculate each student's grade point average in a fraction of a second.",
+        "zh": "这款软件能在不到一秒钟的时间内算出每位学生的平均绩点。",
+        "blankTarget": "calculate"
+      }
+    ]
+  },
+  {
+    "id": "u04-0447-code",
+    "term": "code",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/kəʊd/",
+    "ipaUs": "/koʊd/",
+    "meaning": "代码",
+    "textbookFocus": "名词，本单元指计算机或信号系统中的“代码、编码”，另有“密码；法规、准则”之意。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text C",
+        "bookPage": 238,
+        "orderInSection": 39,
+        "meaningBook": "代码",
+        "posBook": "n.",
+        "ipaBook": "/kəʊd/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "punch code",
+        "zh": "穿孔代码"
+      },
+      {
+        "en": "source code",
+        "zh": "源代码"
+      }
+    ],
+    "memory": {
+      "roots": "源自拉丁语 codex（木简法典、书卷）",
+      "tip": "由法典、规则体系引申出各类符号系统，包括“电报密码、邮政编码、程序代码”。"
+    },
+    "wordForms": [
+      {
+        "form": "code",
+        "pos": "v.",
+        "meaning": "编码；编写程序"
+      },
+      {
+        "form": "coding",
+        "pos": "n.",
+        "meaning": "编程，编码"
+      },
+      {
+        "form": "decode",
+        "pos": "v.",
+        "meaning": "解码，破译"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "password",
+        "pos": "n.",
+        "meaning": "密码，口令",
+        "diff": "password 特指登录账户所用的个人口令；code 含义更广，指代码、编码、暗号或行为规范。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Early computers required engineers to enter instructions using binary code on paper cards.",
+        "zh": "早期计算机要求工程师在纸卡片上用二进制代码输入指令。",
+        "blankTarget": "code"
+      }
+    ]
+  },
+  {
+    "id": "u04-0448-crinkly",
+    "term": "crinkly",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈkrɪŋkli/",
+    "ipaUs": "/ˈkrɪŋkli/",
+    "meaning": "起皱的，卷缩的",
+    "textbookFocus": "形容词，形容旧纸张、布料或头发等“起皱的、卷缩的、带细褶的”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text C",
+        "bookPage": 238,
+        "orderInSection": 40,
+        "meaningBook": "起皱的，卷缩的",
+        "posBook": "adj.",
+        "ipaBook": "/'krɪŋklɪ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "yellow and crinkly pages",
+        "zh": "泛黄起皱的书页"
+      },
+      {
+        "en": "crinkly paper",
+        "zh": "皱巴巴的纸"
+      }
+    ],
+    "memory": {
+      "roots": "crinkle（起皱、发出沙沙声）+ -y（形容词后缀）",
+      "tip": "由动词 crinkle（起细皱）去 e 加 y 构成，常用来描写古老纸质书籍发黄起皱的质感。"
+    },
+    "wordForms": [
+      {
+        "form": "crinkle",
+        "pos": "v./n.",
+        "meaning": "起皱，沙沙作响；褶皱"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "wrinkled",
+        "pos": "adj.",
+        "meaning": "有皱纹的；起皱的",
+        "diff": "wrinkled 多形容人的皮肤或未熨烫的衣物；crinkly 常形容纸张、干叶等干脆、细密起皱的质感。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The children turned the yellow, crinkly pages of the old encyclopedia with fascination.",
+        "zh": "孩子们着迷地翻看着那本旧百科全书泛黄起皱的书页。",
+        "blankTarget": "crinkly"
+      }
+    ]
+  },
+  {
+    "id": "u04-0449-dispute",
+    "term": "dispute",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/dɪˈspjuːt/",
+    "ipaUs": "/dɪˈspjuːt/",
+    "meaning": "争辩",
+    "textbookFocus": "动词，指对某种观点、事实或决定提出质疑并“争辩、反驳”，也可作名词表示“争端、纠纷”。",
+    "cefr": "C2",
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text C",
+        "bookPage": 238,
+        "orderInSection": 41,
+        "meaningBook": "争辩",
+        "posBook": "v.",
+        "ipaBook": "/dɪs'pjuːt/",
+        "cefr": "C2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "dispute a claim",
+        "zh": "对某种说法提出异议/反驳"
+      },
+      {
+        "en": "beyond dispute",
+        "zh": "无可争辩"
+      }
+    ],
+    "memory": {
+      "roots": "dis-（分开，不同）+ pute（思考、计算，源自拉丁语 putare）",
+      "tip": "双方想法（pute）各执一词、分道扬镳（dis-），于是产生“争辩、争议”。"
+    },
+    "wordForms": [
+      {
+        "form": "dispute",
+        "pos": "n.",
+        "meaning": "争论，纠纷"
+      },
+      {
+        "form": "disputable",
+        "pos": "adj.",
+        "meaning": "有争议的，可质疑的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "argue",
+        "pos": "v.",
+        "meaning": "争吵；论证",
+        "diff": "argue 可指情绪化的日常吵架或摆理论证；dispute 更正式，常指对事实真伪、权利归属或账目提出质疑和争辩。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Few historians would dispute that the invention of the printing press transformed human education.",
+        "zh": "很少有历史学家会反驳印刷术的发明改变了人类教育这一观点。",
+        "blankTarget": "dispute"
+      }
+    ]
+  },
+  {
+    "id": "u04-0450-fraction",
+    "term": "fraction",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈfrækʃn/",
+    "ipaUs": "/ˈfrækʃn/",
+    "meaning": "分数",
+    "textbookFocus": "名词，本单元指数学中的“分数”（如 1/2），也常用于 a fraction of 表示“极小一部分”。",
+    "cefr": "C2",
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text C",
+        "bookPage": 238,
+        "orderInSection": 42,
+        "meaningBook": "分数",
+        "posBook": "n.",
+        "ipaBook": "/'frækʃən/",
+        "cefr": "C2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "proper fraction",
+        "zh": "真分数"
+      },
+      {
+        "en": "a small fraction of",
+        "zh": "……的一小部分"
+      }
+    ],
+    "memory": {
+      "roots": "fract（打破、折断，源自拉丁语 frangere）+ -ion（名词后缀）",
+      "tip": "词根 fract- 表示“碎、折断”（如 fracture 骨折），把整数切碎分成几份就得到了“分数、小部分”。"
+    },
+    "wordForms": [
+      {
+        "form": "fractional",
+        "pos": "adj.",
+        "meaning": "分数的；微小的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "friction",
+        "pos": "n.",
+        "meaning": "摩擦；分歧",
+        "diff": "一字之差：fraction（a）是“分数、极小部分”；friction（i）是“摩擦力、冲突”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The math lesson focused on teaching fourth-grade students how to add and subtract fractions.",
+        "zh": "这节数学课的重点是教四年级学生如何进行分数加减法。",
+        "blankTarget": "fractions"
+      }
+    ]
+  },
+  {
+    "id": "u04-0451-gear",
+    "term": "gear",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ɡɪə(r)/",
+    "ipaUs": "/ɡɪr/",
+    "meaning": "调整，改造",
+    "textbookFocus": "动词，本单元意为“调整、改造、使适合”，最常用被动结构 be geared to/toward(s) 或 gear up。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text C",
+        "bookPage": 238,
+        "orderInSection": 43,
+        "meaningBook": "调整，改造",
+        "posBook": "v.",
+        "ipaBook": "/ɡɪə/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "be geared to",
+        "zh": "调整以适合……/面向……"
+      },
+      {
+        "en": "gear up for",
+        "zh": "为……做好准备"
+      }
+    ],
+    "memory": {
+      "tip": "名词 gear 指“齿轮、挡位”；作动词时，像给机器“换挡、调齿轮”一样，表示“调整（速度、难度等）以匹配需要”。"
+    },
+    "wordForms": [
+      {
+        "form": "gear",
+        "pos": "n.",
+        "meaning": "齿轮；挡位；装备"
+      },
+      {
+        "form": "geared",
+        "pos": "adj.",
+        "meaning": "适合于……的；配有齿轮的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "tailor",
+        "pos": "v.",
+        "meaning": "专门定制，量身打造",
+        "diff": "tailor 侧重按个人需求精细定制；gear 侧重从速度、水平或方向上把系统调整到适配状态。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The adaptive learning program was geared to match each student's individual reading pace.",
+        "zh": "这套自适应学习系统经过调整，能够匹配每位学生各自的阅读进度。",
+        "blankTarget": "geared"
+      }
+    ]
+  },
+  {
+    "id": "u04-0452-loftily",
+    "term": "loftily",
+    "category": "word",
+    "pos": "adv.",
+    "ipaUk": "/ˈlɒftɪli/",
+    "ipaUs": "/ˈlɔːftɪli/",
+    "meaning": "高傲地",
+    "textbookFocus": "副词，意为“高傲地、趾高气扬地、居高临下地”，多用于描写人物说话或举止的神态。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text C",
+        "bookPage": 238,
+        "orderInSection": 44,
+        "meaningBook": "高傲地",
+        "posBook": "adv.",
+        "ipaBook": "/'lɒftɪlɪ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "add loftily",
+        "zh": "高傲地补充道"
+      },
+      {
+        "en": "reply loftily",
+        "zh": "居高临下地回答"
+      }
+    ],
+    "memory": {
+      "roots": "lofty（高耸的；高傲的，源自古诺斯语 lopt 意为“天空、高处”）+ -ly（副词后缀）",
+      "tip": "由形容词 lofty（高耸的；崇高的；高傲的）变 y 为 i 加 ly，站得高高在上俯视别人，语气就显得“高傲地”。"
+    },
+    "wordForms": [
+      {
+        "form": "lofty",
+        "pos": "adj.",
+        "meaning": "高耸的；崇高的；高傲的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "arrogantly",
+        "pos": "adv.",
+        "meaning": "傲慢地，狂妄地",
+        "diff": "arrogantly 贬义更强，指目中无人、粗鲁自大；loftily 带有画面感，指摆出一副高人一等、故作清高的姿态。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "He dismissed his younger sister's question loftily, pretending to know everything about ancient schools.",
+        "zh": "他高傲地打发了妹妹的提问，装作对古代学校无所不知。",
+        "blankTarget": "loftily"
+      }
+    ]
+  },
+  {
+    "id": "u04-0453-mechanical",
+    "term": "mechanical",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/məˈkænɪkl/",
+    "ipaUs": "/məˈkænɪkl/",
+    "meaning": "机械的",
+    "textbookFocus": "形容词，意为“机械的、由机器驱动的”，也可引申指做事“机械呆板的、缺乏思考的”。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4,
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text C",
+        "bookPage": 238,
+        "orderInSection": 45,
+        "meaningBook": "机械的",
+        "posBook": "adj.",
+        "ipaBook": "/mɪ'kænɪkl/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      },
+      {
+        "glossary": "listening",
+        "unit": 9,
+        "section": "Lesson 1",
+        "bookPage": 232,
+        "orderInSection": 16,
+        "meaningBook": "机械的",
+        "posBook": "adj.",
+        "ipaBook": "/mɪˈkænɪkl/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "mechanical teacher",
+        "zh": "机器教师"
+      },
+      {
+        "en": "mechanical engineering",
+        "zh": "机械工程"
+      }
+    ],
+    "memory": {
+      "roots": "mechanic（机械的，源自希腊语 mekhane 意为“机器”）+ -al（形容词后缀）",
+      "tip": "区分同族词：machine（机器）、mechanic（机修工）、mechanical（机械的）。"
+    },
+    "wordForms": [
+      {
+        "form": "mechanic",
+        "pos": "n.",
+        "meaning": "机械师，机修工"
+      },
+      {
+        "form": "mechanism",
+        "pos": "n.",
+        "meaning": "机械装置；机制"
+      },
+      {
+        "form": "mechanically",
+        "pos": "adv.",
+        "meaning": "机械地；呆板地"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "automatic",
+        "pos": "adj.",
+        "meaning": "自动的",
+        "diff": "mechanical 强调依靠机械零件运转或像机器般死板；automatic 强调无需人工干预、自行运转。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The flight was delayed for two hours due to a minor mechanical failure in the landing gear.",
+        "zh": "由于起落架出现轻微机械故障，航班延误了两个小时。",
+        "blankTarget": "mechanical"
+      }
+    ]
+  },
+  {
+    "id": "u04-0454-neighborhood",
+    "term": "neighborhood",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈneɪbəhʊd/",
+    "ipaUs": "/ˈneɪbərhʊd/",
+    "meaning": "街坊，四邻",
+    "textbookFocus": "名词，美式拼写（英式 neighbourhood），指“街坊、四邻、社区、附近地区”。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text C",
+        "bookPage": 238,
+        "orderInSection": 46,
+        "meaningBook": "街坊，四邻",
+        "posBook": "n.",
+        "ipaBook": "/'neɪbəhʊd/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "in the neighborhood",
+        "zh": "在附近/在社区里"
+      },
+      {
+        "en": "residential neighborhood",
+        "zh": "居民区"
+      }
+    ],
+    "memory": {
+      "roots": "neighbor（邻居）+ -hood（名词后缀，表群体或区域）",
+      "tip": "由 neighbor 加后缀 -hood 构成，表示邻居聚居的“社区、街坊四邻”。"
+    },
+    "wordForms": [
+      {
+        "form": "neighbor",
+        "pos": "n.",
+        "meaning": "邻居"
+      },
+      {
+        "form": "neighboring",
+        "pos": "adj.",
+        "meaning": "邻近的，毗邻的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "community",
+        "pos": "n.",
+        "meaning": "社区；共同体",
+        "diff": "neighborhood 侧重地理位置上的街区与四邻；community 除地理社区外，还常指有共同兴趣、职业或背景的群体。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "All the children from the whole neighborhood used to walk to school together, laughing and shouting.",
+        "zh": "过去整个街坊的孩子们总是一起说说笑笑地走路去上学。",
+        "blankTarget": "neighborhood"
+      }
+    ]
+  },
+  {
+    "id": "u04-0455-nonchalantly",
+    "term": "nonchalantly",
+    "category": "word",
+    "pos": "adv.",
+    "ipaUk": "/ˈnɒnʃələntli/",
+    "ipaUs": "/ˌnɑːnʃəˈlɑːntli/",
+    "meaning": "漠不关心地，无动于衷地",
+    "textbookFocus": "副词，意为“漠不关心地、若无其事地、漫不经心地”，注意 ch 在此发 /ʃ/ 音（法语借词）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text C",
+        "bookPage": 238,
+        "orderInSection": 47,
+        "meaningBook": "漠不关心地，无动于衷地",
+        "posBook": "adv.",
+        "ipaBook": "/'nɒnʃələntlɪ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "shrug nonchalantly",
+        "zh": "漫不经心地耸耸肩"
+      },
+      {
+        "en": "reply nonchalantly",
+        "zh": "若无其事地回答"
+      }
+    ],
+    "memory": {
+      "roots": "源自法语 nonchalant（non- 不 + chaloir 关心、发热，来自拉丁语 calere 热）+ -ly",
+      "tip": "字面意思是“毫不发热、提不起热情”，即“漠不关心地、漫不经心地”；记住法语借词 ch 读 /ʃ/。"
+    },
+    "wordForms": [
+      {
+        "form": "nonchalant",
+        "pos": "adj.",
+        "meaning": "冷漠的；若无其事的，漫不经心的"
+      },
+      {
+        "form": "nonchalance",
+        "pos": "n.",
+        "meaning": "漠不关心；漫不经心"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "casually",
+        "pos": "adv.",
+        "meaning": "随意地，顺便地",
+        "diff": "casually 强调轻松不拘礼节；nonchalantly 更强调刻意或自然地流露出“无所谓、毫不挂心”的淡漠神态。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "He tucked the dusty book under his arm and walked away nonchalantly, whistling a tune.",
+        "zh": "他把落满灰尘的书夹在腋下，吹着口哨漫不经心地走开了。",
+        "blankTarget": "nonchalantly"
+      }
+    ]
+  },
+  {
+    "id": "u04-0456-pat",
+    "term": "pat",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/pæt/",
+    "ipaUs": "/pæt/",
+    "meaning": "轻拍，轻打",
+    "textbookFocus": "动词，意为“轻拍、轻打”，常表示安慰、赞许或喜爱；常用句型 pat sb. on the head/shoulder。",
+    "cefr": "C2",
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text C",
+        "bookPage": 238,
+        "orderInSection": 48,
+        "meaningBook": "轻拍，轻打",
+        "posBook": "v.",
+        "ipaBook": "/pæt/",
+        "cefr": "C2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "pat sb. on the head",
+        "zh": "轻拍某人的头"
+      },
+      {
+        "en": "pat sb. on the back",
+        "zh": "拍某人的背（表示祝贺或鼓励）"
+      }
+    ],
+    "memory": {
+      "tip": "记“拍打某人某部位”的固定结构：pat + 人 + on the + 身体部位；过去式需双写 t 为 patted。"
+    },
+    "wordForms": [
+      {
+        "form": "patted",
+        "pos": "v.",
+        "meaning": "轻拍（过去式/过去分词）"
+      },
+      {
+        "form": "pat",
+        "pos": "n.",
+        "meaning": "轻拍"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "tap",
+        "pos": "v.",
+        "meaning": "轻敲，轻叩",
+        "diff": "pat 用手掌平拍，常带亲切、安慰或表扬意味；tap 用指尖或物体轻敲，常为引起注意或发出敲击声。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The inspector smiled warmly and patted the nervous child on the head to reassure her.",
+        "zh": "检查员温和地笑了笑，轻拍了拍紧张孩子的头以示安抚。",
+        "blankTarget": "patted"
+      }
+    ]
+  },
+  {
+    "id": "u04-0457-punch",
+    "term": "punch",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/pʌntʃ/",
+    "ipaUs": "/pʌntʃ/",
+    "meaning": "打孔器",
+    "textbookFocus": "名词，本单元指在纸张或卡片上打孔的“打孔器”（如 punch code 穿孔代码），另有“拳打”之意。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text C",
+        "bookPage": 238,
+        "orderInSection": 49,
+        "meaningBook": "打孔器",
+        "posBook": "n.",
+        "ipaBook": "/pʌntʃ/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "hole punch",
+        "zh": "打孔机/打孔器"
+      },
+      {
+        "en": "punch card",
+        "zh": "穿孔卡片"
+      }
+    ],
+    "memory": {
+      "tip": "从“用力击打”引申为在纸或卡片上“打洞、穿孔”，进而指执行打孔动作的“打孔器”。"
+    },
+    "wordForms": [
+      {
+        "form": "punch",
+        "pos": "v.",
+        "meaning": "打孔；用拳猛击"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "pinch",
+        "pos": "v./n.",
+        "meaning": "捏，掐；一点儿",
+        "diff": "元音不同意思迥异：punch（u）是“打孔器、猛击”；pinch（i）是“捏、掐”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "She used a metal punch to make neat holes along the edge of her lecture handouts for the binder.",
+        "zh": "她用金属打孔器在课堂讲义边缘打出整齐的孔，以便装入活页夹。",
+        "blankTarget": "punch"
+      }
+    ]
+  },
+  {
+    "id": "u04-0458-satisfactory",
+    "term": "satisfactory",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˌsætɪsˈfæktəri/",
+    "ipaUs": "/ˌsætɪsˈfæktəri/",
+    "meaning": "令人满意的",
+    "textbookFocus": "形容词，意为“令人满意的、符合要求的、合格的”，语气较为克制，常用于学业、工作评估。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text C",
+        "bookPage": 238,
+        "orderInSection": 50,
+        "meaningBook": "令人满意的",
+        "posBook": "adj.",
+        "ipaBook": "/ˌsætɪs'fæktərɪ/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "satisfactory progress",
+        "zh": "令人满意的进展"
+      },
+      {
+        "en": "a satisfactory explanation",
+        "zh": "令人满意的解释"
+      }
+    ],
+    "memory": {
+      "roots": "satis（足够，源自拉丁语）+ fact（做，源自 facere）+ -ory（形容词后缀）",
+      "tip": "做得“足够（satis）”达到标准，就是“令人满意的、合格的”；常用来修饰事物而非人。"
+    },
+    "wordForms": [
+      {
+        "form": "satisfy",
+        "pos": "v.",
+        "meaning": "使满意；满足"
+      },
+      {
+        "form": "satisfaction",
+        "pos": "n.",
+        "meaning": "满意，满足"
+      },
+      {
+        "form": "unsatisfactory",
+        "pos": "adj.",
+        "meaning": "不令人满意的，不合格的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "satisfied",
+        "pos": "adj.",
+        "meaning": "感到满意的",
+        "diff": "satisfied 形容人的主观感受（be satisfied with）；satisfactory 形容结果、表现或答案本身达到了令人满意的标准。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The supervisor concluded that the student's overall pattern of academic progress was quite satisfactory.",
+        "zh": "导师得出结论，认为该学生的整体学业进步情况相当令人满意。",
+        "blankTarget": "satisfactory"
+      }
+    ]
+  },
+  {
+    "id": "u04-0459-schoolroom",
+    "term": "schoolroom",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈskuːlruːm/",
+    "ipaUs": "/ˈskuːlruːm/",
+    "meaning": "教室",
+    "textbookFocus": "名词，指“教室、学习室”，尤指旧式学校教室或家庭中专门用作上课的房间。",
+    "cefr": null,
+    "syllabusLevel": "extra",
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text C",
+        "bookPage": 238,
+        "orderInSection": 51,
+        "meaningBook": "教室",
+        "posBook": "n.",
+        "ipaBook": "/'skuːlruːm/",
+        "cefr": null,
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a quiet schoolroom",
+        "zh": "安静的教室/学习室"
+      },
+      {
+        "en": "home schoolroom",
+        "zh": "家庭学习室"
+      }
+    ],
+    "memory": {
+      "roots": "school（学校，上课）+ room（房间）",
+      "tip": "直白合成词：用来上课（school）的房间（room），在阿西莫夫科幻名篇《他们那时候多有趣啊》中指家里的机器教室。"
+    },
+    "wordForms": [
+      {
+        "form": "schoolrooms",
+        "pos": "n.",
+        "meaning": "教室（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "classroom",
+        "pos": "n.",
+        "meaning": "教室，课堂",
+        "diff": "classroom 是现代学校最常用的“教室”；schoolroom 略带传统或家庭教学色彩，也可指家里的专属学习间。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "In the story, Margie's schoolroom was right next to her bedroom, where a glowing screen awaited her every weekday.",
+        "zh": "在故事里，玛吉的教室就在她卧室隔壁，每个工作日都有一块发光的屏幕等着她。",
+        "blankTarget": "schoolroom"
+      }
+    ]
+  },
+  {
+    "id": "u04-0460-sector",
+    "term": "sector",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈsektə(r)/",
+    "ipaUs": "/ˈsektər/",
+    "meaning": "部分",
+    "textbookFocus": "名词，本单元指系统或课程中的“部分、模块”，也常用于经济领域的“部门、行业”（如 public sector）。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text C",
+        "bookPage": 238,
+        "orderInSection": 52,
+        "meaningBook": "部分",
+        "posBook": "n.",
+        "ipaBook": "/'sektə/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "geography sector",
+        "zh": "地理模块/地理部分"
+      },
+      {
+        "en": "private sector",
+        "zh": "私营部门"
+      }
+    ],
+    "memory": {
+      "roots": "sect（切割，源自拉丁语 secare）+ -or（名词后缀）",
+      "tip": "词根 sect- 表示“切分”（同源词 section、insect），切分出来的独立一块就是“部分、部门、扇区”。"
+    },
+    "wordForms": [
+      {
+        "form": "sectors",
+        "pos": "n.",
+        "meaning": "部分；部门；扇区（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "section",
+        "pos": "n.",
+        "meaning": "章节，部分，区域",
+        "diff": "section 泛指文章、建筑或群体的分段部分；sector 多用于经济行业、军事防区或计算机磁盘/系统模块。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The technician quickly repaired the geography sector of the machine, which had been running too fast.",
+        "zh": "技术人员很快修好了机器里原本运转过快的地理模块。",
+        "blankTarget": "sector"
+      }
+    ]
+  },
+  {
+    "id": "u04-0461-slot",
+    "term": "slot",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/slɒt/",
+    "ipaUs": "/slɑːt/",
+    "meaning": "（尤指）投币口；狭槽",
+    "textbookFocus": "名词，指机器上供投币、插卡或投递作业的“投币口、狭槽”，也可指日程表中的“时间段”。",
+    "cefr": "C2",
+    "syllabusLevel": "higher",
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text C",
+        "bookPage": 238,
+        "orderInSection": 53,
+        "meaningBook": "（尤指）投币口；狭槽",
+        "posBook": "n.",
+        "ipaBook": "/slɒt/",
+        "cefr": "C2",
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "coin slot",
+        "zh": "投币口"
+      },
+      {
+        "en": "time slot",
+        "zh": "时间段/档期"
+      }
+    ],
+    "memory": {
+      "tip": "记住形象含义：细长的“窄缝、插槽”，既能放硬币或卡片（card slot），也能在日程表里留出“时间空档（time slot）”。"
+    },
+    "wordForms": [
+      {
+        "form": "slot",
+        "pos": "v.",
+        "meaning": "把……放入狭槽；安排进时间段"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "slit",
+        "pos": "n.",
+        "meaning": "裂缝，细长切口",
+        "diff": "slit 多指布料、纸张或物体上切开或裂开的细缝；slot 特指机器、设备专门设计用来插卡、投币的槽口。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Students had to insert their completed test papers into the narrow metal slot on the console.",
+        "zh": "学生们必须把做完的试卷塞进控制台上那个窄窄的金属插槽里。",
+        "blankTarget": "slot"
+      }
+    ]
+  },
+  {
+    "id": "u04-0462-superior",
+    "term": "superior",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/suːˈpɪəriə(r)/",
+    "ipaUs": "/suːˈpɪriər/",
+    "meaning": "有优越感的，高傲的",
+    "textbookFocus": "形容词，本单元侧重贬义“有优越感的、高傲的”，亦常表“更优质的、上级的”；比较搭配用 to（be superior to）。",
+    "cefr": "C2",
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text C",
+        "bookPage": 238,
+        "orderInSection": 54,
+        "meaningBook": "有优越感的，高傲的",
+        "posBook": "adj.",
+        "ipaBook": "/sjuː'pɪərɪə/",
+        "cefr": "C2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "with superior eyes",
+        "zh": "用高傲的眼神"
+      },
+      {
+        "en": "be superior to",
+        "zh": "优于……/比……更胜一筹"
+      }
+    ],
+    "memory": {
+      "roots": "源自拉丁语 superior（更高的，super- 的比较级）",
+      "tip": "以 -ior 结尾的拉丁比较级形容词（superior / inferior / senior / junior）均不加 more，比较时一律用介词 to 而不用 than。"
+    },
+    "wordForms": [
+      {
+        "form": "superiority",
+        "pos": "n.",
+        "meaning": "优越性；优越感"
+      },
+      {
+        "form": "superior",
+        "pos": "n.",
+        "meaning": "上级，长官"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "inferior",
+        "pos": "adj.",
+        "meaning": "较差的，次等的",
+        "diff": "反义对比记忆：superior（高一等的、有优越感的）与 inferior（低一等的、自卑的）均搭配介词 to。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "He glanced at her with superior eyes, amused that she knew so little about the old system.",
+        "zh": "他用带着优越感的眼神瞥了她一眼，觉得她对旧制度知之甚少很好笑。",
+        "blankTarget": "superior"
+      }
+    ]
+  },
+  {
+    "id": "u04-0463-tuck",
+    "term": "tuck",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/tʌk/",
+    "ipaUs": "/tʌk/",
+    "meaning": "把…塞入",
+    "textbookFocus": "及物动词，意为“把……塞入、夹入、掖好”，常与 under、into、away 等介副词连用。",
+    "cefr": null,
+    "syllabusLevel": "higher",
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text C",
+        "bookPage": 238,
+        "orderInSection": 55,
+        "meaningBook": "把…塞入",
+        "posBook": "v.",
+        "ipaBook": "/tʌk/",
+        "cefr": null,
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "tuck sth. under one's arm",
+        "zh": "把某物夹在腋下"
+      },
+      {
+        "en": "tuck in a shirt",
+        "zh": "把衬衫下摆塞进裤腰"
+      }
+    ],
+    "memory": {
+      "tip": "画面记忆：把书夹在腋下（tuck under one's arm）或把被角掖好（tuck in），强调塞得整齐贴身。"
+    },
+    "wordForms": [
+      {
+        "form": "tucked",
+        "pos": "v.",
+        "meaning": "塞入，掖好（过去式/过去分词）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "stuff",
+        "pos": "v.",
+        "meaning": "硬塞，填满",
+        "diff": "stuff 强调杂乱、用力地塞满；tuck 强调巧妙、整齐地塞进去或掖稳。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Before rushing to the lecture hall, she tucked her notebook neatly into her leather backpack.",
+        "zh": "在赶往阶梯教室之前，她把笔记本整齐地塞进了皮质背包里。",
+        "blankTarget": "tucked"
+      }
+    ]
+  },
+  {
+    "id": "u04-0464-whistle",
+    "term": "whistle",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ˈwɪsl/",
+    "ipaUs": "/ˈwɪsl/",
+    "meaning": "吹哨子",
+    "textbookFocus": "动词，意为“吹口哨、吹哨子”，也可指风或蒸汽发出呼啸声；注意字母 t 不发音。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text C",
+        "bookPage": 238,
+        "orderInSection": 56,
+        "meaningBook": "吹哨子",
+        "posBook": "v.",
+        "ipaBook": "/'wɪsl/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "whistle a tune",
+        "zh": "用口哨吹一首曲子"
+      },
+      {
+        "en": "blow a whistle",
+        "zh": "吹哨子"
+      }
+    ],
+    "memory": {
+      "tip": "发音易错点：字母 t 静音，读作 /ˈwɪsl/，类似 castle、listen 的发音规律。"
+    },
+    "wordForms": [
+      {
+        "form": "whistle",
+        "pos": "n.",
+        "meaning": "哨子；口哨声"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "whisper",
+        "pos": "v./n.",
+        "meaning": "低语，耳语",
+        "diff": "均以 whis- 开头：whistle 是“吹口哨/哨子”；whisper 是“压低声音耳语”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "He began to whistle cheerfully as he strolled across the sunlit campus quad after his final exam.",
+        "zh": "期末考试结束后，他漫步穿过阳光洒满的校园方院，欢快地吹起了口哨。",
+        "blankTarget": "whistle"
+      }
+    ]
+  },
+  {
+    "id": "u04-0465-wire",
+    "term": "wire",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈwaɪə(r)/",
+    "ipaUs": "/ˈwaɪər/",
+    "meaning": "电线",
+    "textbookFocus": "名词，指“电线、金属丝、导线”，复数 wires 常指设备内部错综复杂的线路。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text C",
+        "bookPage": 238,
+        "orderInSection": 57,
+        "meaningBook": "电线",
+        "posBook": "n.",
+        "ipaBook": "/'waɪə/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "electric wire",
+        "zh": "电线"
+      },
+      {
+        "en": "a tangle of wires",
+        "zh": "一团缠绕的电线"
+      }
+    ],
+    "memory": {
+      "tip": "结合无线网络无线化词 wireless（wire + -less，无电线的）一起记，立刻记住 wire 是“电线、导线”。"
+    },
+    "wordForms": [
+      {
+        "form": "wireless",
+        "pos": "adj.",
+        "meaning": "无线的"
+      },
+      {
+        "form": "wiring",
+        "pos": "n.",
+        "meaning": "线路系统，布线"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "cable",
+        "pos": "n.",
+        "meaning": "电缆，粗缆绳",
+        "diff": "wire 通常较细，指单股电线或金属丝；cable 较粗，多指由多股导线加保护套组成的电缆或数据线。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The engineer opened the back panel to inspect the tangled wires inside the vintage synthesizer.",
+        "zh": "工程师打开背板，检查这台老式合成器内部缠绕在一起的电线。",
+        "blankTarget": "wires"
+      }
+    ]
+  },
+  {
+    "id": "u04-0466-adjust-to",
+    "term": "adjust to",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "调整，调节",
+    "textbookFocus": "动词短语，既可表示“（使……）调整以适应”，也常指人“适应（新环境、节奏）”；注意 to 是介词，后接名词或动名词。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text C",
+        "bookPage": 238,
+        "orderInSection": 58,
+        "meaningBook": "调整，调节",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "adjust to college life",
+        "zh": "适应大学生活"
+      },
+      {
+        "en": "adjust to a new pace",
+        "zh": "适应新的节奏"
+      }
+    ],
+    "memory": {
+      "tip": "重点防错：adjust to 中的 to 是介词而非不定式符号，后接动词时必须用 -ing 形式（adjust to living alone）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "adapt to",
+        "meaning": "适应",
+        "diff": "两者常可互换；adjust to 偏重微调习惯或机器参数以契合；adapt to 偏重在陌生环境中的整体转变与融入。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "International students often need a few weeks to adjust to the fast pace of seminar discussions.",
+        "zh": "国际学生通常需要几周时间来适应研讨课快节奏的讨论。",
+        "blankTarget": "adjust to"
+      }
+    ]
+  },
+  {
+    "id": "u04-0467-be-through-with",
+    "term": "be through with ...",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "完成，结束",
+    "textbookFocus": "固定短语，口语及叙事中常用，意为“完成、结束（某事）”，也可表示“与某人断绝关系”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text C",
+        "bookPage": 238,
+        "orderInSection": 59,
+        "meaningBook": "完成，结束",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "be through with a book",
+        "zh": "读完一本书"
+      },
+      {
+        "en": "be through with homework",
+        "zh": "做完作业"
+      }
+    ],
+    "memory": {
+      "tip": "through 有“从头到尾穿过”之意，从头到尾走完一件事（be through with sth.）就是“做完了、结束了”。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "go through",
+        "meaning": "经历；仔细查看",
+        "diff": "go through 强调正在“经历、翻阅”的过程；be through with 强调已经彻底“结束、用完”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Could you lend me that reference guide once you are through with it?",
+        "zh": "你用完那本参考指南后，能借给我看看吗？",
+        "blankTarget": "are through with"
+      }
+    ]
+  },
+  {
+    "id": "u04-0468-blank-out",
+    "term": "blank out",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "抹去",
+    "textbookFocus": "动词短语，意为“抹去、清除（记录、屏幕内容）”，也可指大脑突然“一片空白”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text C",
+        "bookPage": 238,
+        "orderInSection": 60,
+        "meaningBook": "抹去",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "blank out completely",
+        "zh": "完全抹去/完全变空白"
+      },
+      {
+        "en": "blank out personal details",
+        "zh": "涂黑/抹去个人信息"
+      }
+    ],
+    "memory": {
+      "tip": "blank（空白的）+ out（彻底地），把原有内容彻底清空成空白，即“抹去、删净”。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "black out",
+        "meaning": "晕倒；停电熄灯",
+        "diff": "一字之差：blank out 是“变空白、抹去信息”；black out 是“眼前一黑晕倒”或“城市大停电”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "A sudden power surge managed to blank out the entire history database on the learning terminal.",
+        "zh": "一次突如其来的电涌把学习终端上的整个历史数据库彻底抹去了。",
+        "blankTarget": "blank out"
+      }
+    ]
+  },
+  {
+    "id": "u04-0469-light-up",
+    "term": "light up",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "照亮，亮起来",
+    "textbookFocus": "动词短语，意为“照亮、亮起来”，也常用来形容人的脸庞或眼睛因喜悦而“焕发光彩”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text C",
+        "bookPage": 238,
+        "orderInSection": 61,
+        "meaningBook": "照亮，亮起来",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "light up the screen",
+        "zh": "点亮屏幕"
+      },
+      {
+        "en": "one's face lights up",
+        "zh": "某人容光焕发/喜形于色"
+      }
+    ],
+    "memory": {
+      "tip": "既可及物（light up the room 照亮房间），也可不及物（The screen lit up 屏幕亮了）；过去式为 lit up 或 lighted up。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "turn on",
+        "meaning": "打开（开关、电器）",
+        "diff": "turn on 强调拨动开关的动作；light up 强调灯光、屏幕发亮或把周围照亮的效果。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "At precisely nine o'clock, the classroom display screen would light up to begin the morning lesson.",
+        "zh": "一到九点整，教室里的显示屏就会亮起来，开始上午的课程。",
+        "blankTarget": "light up"
+      }
+    ]
+  },
+  {
+    "id": "u04-0470-take-apart",
+    "term": "take ... apart",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "拆开",
+    "textbookFocus": "动词短语，意为“把……拆开、拆卸”，宾语为代词时必须放在中间（如 take it apart）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 4,
+        "section": "Text C",
+        "bookPage": 238,
+        "orderInSection": 62,
+        "meaningBook": "拆开",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "take a machine apart",
+        "zh": "把机器拆开"
+      },
+      {
+        "en": "take it apart",
+        "zh": "把它拆开"
+      }
+    ],
+    "memory": {
+      "tip": "apart 表示“分开”，take sth. apart 即“把整体拆成一个个零件”，反义短语是 put ... together（组装）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "tear apart",
+        "meaning": "撕裂；使四分五裂",
+        "diff": "take apart 是有条理地拆解机器或剖析论点；tear apart 强调暴力撕毁或情感上令人痛彻心扉。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The curious engineering student decided to take the broken toaster apart to see how its heating element worked.",
+        "zh": "这位好奇的工科学生决定把坏掉的烤面包机拆开，看看它的加热元件是如何工作的。",
+        "blankTarget": "take the broken toaster apart"
+      }
+    ]
+  },
+  {
+    "id": "u04-0471-appliance",
+    "term": "appliance",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/əˈplaɪəns/",
+    "ipaUs": "/əˈplaɪəns/",
+    "meaning": "器具，用具",
+    "textbookFocus": "名词，多指家庭中使用的各类“家用电器、器具”（如冰箱、洗衣机、微波炉）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 1,
+        "meaningBook": "器具，用具",
+        "posBook": "n.",
+        "ipaBook": "/ə'plaɪəns/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "household appliance",
+        "zh": "家用电器"
+      },
+      {
+        "en": "kitchen appliances",
+        "zh": "厨房电器"
+      }
+    ],
+    "memory": {
+      "roots": "apply（应用，使用）+ -ance（名词后缀，y 变 i 加 ance）",
+      "tip": "把电力或技术“应用（apply）”到日常生活里的工具就是 appliance（家电、器具）。"
+    },
+    "wordForms": [
+      {
+        "form": "appliances",
+        "pos": "n.",
+        "meaning": "器具，家电（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "device",
+        "pos": "n.",
+        "meaning": "设备，装置",
+        "diff": "appliance 特指冰箱、烤箱等较大型的家用或厨房电器；device 泛指手机、传感器等各类电子或机械装置。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Energy-efficient household appliances can significantly lower a family's monthly electricity bill.",
+        "zh": "节能型家用电器能够显著降低家庭每月的电费支出。",
+        "blankTarget": "appliances"
+      }
+    ]
+  },
+  {
+    "id": "u04-0472-asleep",
+    "term": "asleep",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/əˈsliːp/",
+    "ipaUs": "/əˈsliːp/",
+    "meaning": "睡着的",
+    "textbookFocus": "表语形容词，意为“睡着的”，通常只作表语或补语（如 be asleep、fall asleep），一般不直接放在名词前作定语。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 2,
+        "meaningBook": "睡着的",
+        "posBook": "adj.",
+        "ipaBook": "/ə'sliːp/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "fast asleep",
+        "zh": "熟睡的"
+      },
+      {
+        "en": "half asleep",
+        "zh": "半睡半醒的"
+      }
+    ],
+    "memory": {
+      "roots": "a-（表状态，源自古英语 on）+ sleep（睡眠）",
+      "tip": "a- 开头的表语形容词（asleep、awake、alive、alone）通常不作前置定语；说“熟睡的孩子”用 a sleeping child，不说 an asleep child。"
+    },
+    "wordForms": [
+      {
+        "form": "sleep",
+        "pos": "v./n.",
+        "meaning": "睡觉；睡眠"
+      },
+      {
+        "form": "sleepy",
+        "pos": "adj.",
+        "meaning": "困倦的，瞌睡的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "sleepy",
+        "pos": "adj.",
+        "meaning": "困倦的，想睡的",
+        "diff": "sleepy 是还没睡着但很困；asleep 是已经进入睡眠状态。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Exhausted from studying all night, he was already fast asleep when his alarm went off at seven.",
+        "zh": "由于通宵学习精疲力竭，七点闹钟响时他早已熟睡不醒。",
+        "blankTarget": "asleep"
+      }
+    ]
+  },
+  {
+    "id": "u04-0473-battery",
+    "term": "battery",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈbætri/",
+    "ipaUs": "/ˈbætəri/",
+    "meaning": "电池",
+    "textbookFocus": "名词，指“电池、蓄电池”；日常高频搭配有 battery life（电池续航）、run out of battery（没电）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 3,
+        "meaningBook": "电池",
+        "posBook": "n.",
+        "ipaBook": "/'bætərɪ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "battery life",
+        "zh": "电池续航时间"
+      },
+      {
+        "en": "rechargeable battery",
+        "zh": "充电电池"
+      }
+    ],
+    "memory": {
+      "tip": "注意复数形式去 y 改 ies（batteries），常用表达 the battery is dead/flat 表示“电池没电了”。"
+    },
+    "wordForms": [
+      {
+        "form": "batteries",
+        "pos": "n.",
+        "meaning": "电池（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "charger",
+        "pos": "n.",
+        "meaning": "充电器",
+        "diff": "battery 是储电的“电池”本身；charger 是给电池供电的“充电器”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Remember to bring a spare battery if you plan to shoot video outdoors all afternoon.",
+        "zh": "如果你打算整个下午都在户外拍视频，记得带一块备用电池。",
+        "blankTarget": "battery"
+      }
+    ]
+  },
+  {
+    "id": "u04-0474-beverage",
+    "term": "beverage",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈbevərɪdʒ/",
+    "ipaUs": "/ˈbevərɪdʒ/",
+    "meaning": "饮料",
+    "textbookFocus": "名词，较正式的“饮料”总称（通常指除白开水之外的茶、咖啡、果汁、汽水、酒类等），常见于菜单与商业英语。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 4,
+        "meaningBook": "饮料",
+        "posBook": "n.",
+        "ipaBook": "/'bevərɪdʒ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "food and beverage",
+        "zh": "餐饮（食品与饮料）"
+      },
+      {
+        "en": "soft beverage",
+        "zh": "软饮料/不含酒精饮料"
+      }
+    ],
+    "memory": {
+      "roots": "源自古法语 bevrage，来自拉丁语 bibere（喝）",
+      "tip": "商业与酒店业固定简称 F&B 就是 Food and Beverage（餐饮部）。"
+    },
+    "wordForms": [
+      {
+        "form": "beverages",
+        "pos": "n.",
+        "meaning": "饮料（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "drink",
+        "pos": "n.",
+        "meaning": "饮品，饮料",
+        "diff": "drink 是日常口语词，也可特指酒精饮料；beverage 更正式书面，多见于商业、包装标签或餐饮行业。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The campus cafe offers a wide selection of hot and cold beverages alongside fresh pastries.",
+        "zh": "校园咖啡馆提供种类丰富的冷热饮品以及新鲜烘焙的糕点。",
+        "blankTarget": "beverages"
+      }
+    ]
+  },
+  {
+    "id": "u04-0475-brand",
+    "term": "brand",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/brænd/",
+    "ipaUs": "/brænd/",
+    "meaning": "商标；牌子",
+    "textbookFocus": "名词，指商业上的“品牌、商标、牌子”，也可构成 brand new（全新的）。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4,
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 5,
+        "meaningBook": "商标；牌子",
+        "posBook": "n.",
+        "ipaBook": "/brænd/",
+        "cefr": null,
+        "syllabusLevel": null
+      },
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text A",
+        "bookPage": 240,
+        "orderInSection": 3,
+        "meaningBook": "商标",
+        "posBook": "n.",
+        "ipaBook": "/brænd/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "well-known brand",
+        "zh": "知名品牌"
+      },
+      {
+        "en": "brand loyalty",
+        "zh": "品牌忠诚度"
+      }
+    ],
+    "memory": {
+      "tip": "原指古时在牲畜身上烙下的归属烙印，后演变为商品的“商标、品牌”。"
+    },
+    "wordForms": [
+      {
+        "form": "brand",
+        "pos": "v.",
+        "meaning": "给……打商标；给……贴标签"
+      },
+      {
+        "form": "branded",
+        "pos": "adj.",
+        "meaning": "名牌的；贴有商标的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "trademark",
+        "pos": "n.",
+        "meaning": "注册商标",
+        "diff": "trademark 侧重受法律保护的注册商标标识；brand 涵义更广，包含品牌形象、口碑与产品系列。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Before purchasing a new laptop, consumers often compare reliability ratings across several major brands.",
+        "zh": "在购买新笔记本电脑前，消费者通常会对比几个主流品牌的可靠性评分。",
+        "blankTarget": "brands"
+      }
+    ]
+  },
+  {
+    "id": "u04-0476-clue",
+    "term": "clue",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/kluː/",
+    "ipaUs": "/kluː/",
+    "meaning": "线索；暗示",
+    "textbookFocus": "名词，意为“线索、提示、端倪”；口语常用 have no clue（毫不知情、毫无头绪）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 6,
+        "meaningBook": "线索；暗示",
+        "posBook": "n.",
+        "ipaBook": "/kluː/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "have no clue",
+        "zh": "毫无头绪/一无所知"
+      },
+      {
+        "en": "provide a clue",
+        "zh": "提供线索"
+      }
+    ],
+    "memory": {
+      "roots": "源自中古英语 clew（线团），典出希腊神话阿里阿德涅用线团助忒修斯走出迷宫",
+      "tip": "源自神话中指引走出迷宫的“线团”，引申为解开谜题或找到答案的“线索”。"
+    },
+    "wordForms": [
+      {
+        "form": "clueless",
+        "pos": "adj.",
+        "meaning": "一无所知的，毫无头绪的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "hint",
+        "pos": "n.",
+        "meaning": "暗示，小提示",
+        "diff": "clue 多指需要推理分析的客观线索或证据；hint 多指人有意给出的一点含蓄提示或建议。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The blinking error light on the printer gave the repair technician an immediate clue to the paper jam.",
+        "zh": "打印机上闪烁的故障指示灯立刻给维修技师提供了卡纸的线索。",
+        "blankTarget": "clue"
+      }
+    ]
+  },
+  {
+    "id": "u04-0477-document",
+    "term": "document",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈdɒkjumənt/",
+    "ipaUs": "/ˈdɑːkjumənt/",
+    "meaning": "文件，公文",
+    "textbookFocus": "名词，指正式纸质或电子版的“文件、公文、文档”；作动词时读音重音不变，但尾音读 /-ment/，意为“记录、归档”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 7,
+        "meaningBook": "文件，公文",
+        "posBook": "n.",
+        "ipaBook": "/'dɒkjʊmənt/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "official document",
+        "zh": "官方文件"
+      },
+      {
+        "en": "print a document",
+        "zh": "打印文档"
+      }
+    ],
+    "memory": {
+      "roots": "doc（教导、证明，源自拉丁语 docere）+ -ment（名词后缀）",
+      "tip": "词根 doc- 表示“教、证明”（同源词 doctor 博士），用来作凭据的书面材料就是“文件、公文”。"
+    },
+    "wordForms": [
+      {
+        "form": "document",
+        "pos": "v.",
+        "meaning": "记录，用文件证明"
+      },
+      {
+        "form": "documentary",
+        "pos": "n.",
+        "meaning": "纪录片"
+      },
+      {
+        "form": "documentation",
+        "pos": "n.",
+        "meaning": "证明文件；技术文档"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "file",
+        "pos": "n.",
+        "meaning": "档案，电脑文件",
+        "diff": "file 既可指整套卷宗也可指计算机里的任意格式文件（视频、图片等）；document 侧重包含文字信息或法律效力的文档、公文。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Always save a backup copy of your thesis document before sending it to the shared printer.",
+        "zh": "在把论文文档发送到共享打印机之前，务必保存一份备份副本。",
+        "blankTarget": "document"
+      }
+    ]
+  },
+  {
+    "id": "u04-0478-fridge",
+    "term": "fridge",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/frɪdʒ/",
+    "ipaUs": "/frɪdʒ/",
+    "meaning": "电冰箱",
+    "textbookFocus": "名词，日常口语中极高频的“电冰箱”，是 refrigerator 的非正式简称。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 8,
+        "meaningBook": "电冰箱",
+        "posBook": "n.",
+        "ipaBook": "/frɪdʒ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "in the fridge",
+        "zh": "在冰箱里"
+      },
+      {
+        "en": "mini fridge",
+        "zh": "迷你小冰箱"
+      }
+    ],
+    "memory": {
+      "tip": "取自 refrigerator 中间的 frig- 音节并加上字母 d 构成口语简写 fridge，日常交流比 refrigerator 更自然。"
+    },
+    "wordForms": [
+      {
+        "form": "fridges",
+        "pos": "n.",
+        "meaning": "电冰箱（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "freezer",
+        "pos": "n.",
+        "meaning": "冷冻室，冰柜",
+        "diff": "fridge 泛指家用冷藏冰箱；freezer 特指零度以下冷冻食物的冷冻室或冷柜。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Could you check whether there is any fresh milk left in the dormitory fridge?",
+        "zh": "你能帮忙看看宿舍冰箱里还有没有剩新鲜牛奶吗？",
+        "blankTarget": "fridge"
+      }
+    ]
+  },
+  {
+    "id": "u04-0479-guarantee",
+    "term": "guarantee",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ˌɡærənˈtiː/",
+    "ipaUs": "/ˌɡærənˈtiː/",
+    "meaning": "担保；保证",
+    "textbookFocus": "动词，意为“担保、保证、承诺”，后可接名词、that 从句或不定式；作名词常指商品的“保修期、质保书”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 9,
+        "meaningBook": "担保；保证",
+        "posBook": "v.",
+        "ipaBook": "/ˌgærən'tiː/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "guarantee quality",
+        "zh": "保证质量"
+      },
+      {
+        "en": "under guarantee",
+        "zh": "在保修期内"
+      }
+    ],
+    "memory": {
+      "tip": "注意拼写是 gu-a-r-a-n-t-e-e（两个 a，末尾双 e），重音在最后一个音节 /-ˈtiː/。"
+    },
+    "wordForms": [
+      {
+        "form": "guarantee",
+        "pos": "n.",
+        "meaning": "保证；保修单，质保"
+      },
+      {
+        "form": "guaranteed",
+        "pos": "adj.",
+        "meaning": "有保障的，必然的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "warranty",
+        "pos": "n.",
+        "meaning": "（尤指美式）商品保修单",
+        "diff": "名词保修语境下，warranty 仅指商家书面保修承诺；guarantee 既可指保修，还可作动词表示“确信、担保”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The manufacturer guarantees that this portable printer will operate reliably for at least three years.",
+        "zh": "制造商保证这款便携式打印机至少能可靠运行三年。",
+        "blankTarget": "guarantees"
+      }
+    ]
+  },
+  {
+    "id": "u04-0480-impatiently",
+    "term": "impatiently",
+    "category": "word",
+    "pos": "adv.",
+    "ipaUk": "/ɪmˈpeɪʃntli/",
+    "ipaUs": "/ɪmˈpeɪʃntli/",
+    "meaning": "不耐烦地；急躁地",
+    "textbookFocus": "副词，意为“不耐烦地、急躁地、迫不及待地”，修饰等待、敲击或催促等动作。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 10,
+        "meaningBook": "不耐烦地；急躁地",
+        "posBook": "adv.",
+        "ipaBook": "/ɪm'peɪʃəntlɪ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "wait impatiently",
+        "zh": "不耐烦地等待"
+      },
+      {
+        "en": "tap one's fingers impatiently",
+        "zh": "急躁地用手指敲击"
+      }
+    ],
+    "memory": {
+      "roots": "im-（否定前缀）+ patient（耐心的）+ -ly（副词后缀）",
+      "tip": "以 p 开头的形容词常用 im- 构成否定（impatient / impossible / impolite），再加 -ly 变副词。"
+    },
+    "wordForms": [
+      {
+        "form": "impatient",
+        "pos": "adj.",
+        "meaning": "不耐烦的，急躁的"
+      },
+      {
+        "form": "impatience",
+        "pos": "n.",
+        "meaning": "不耐烦，急躁"
+      },
+      {
+        "form": "patiently",
+        "pos": "adv.",
+        "meaning": "耐心地"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "eagerly",
+        "pos": "adv.",
+        "meaning": "热切地，渴望地",
+        "diff": "eagerly 偏积极褒义，表达满怀期待；impatiently 多带焦躁、不满或等不及的急切感。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Customers waited impatiently in line while the cashier tried to restart the frozen card reader.",
+        "zh": "收银员试图重启死机的刷卡机时，顾客们在队伍里不耐烦地等待着。",
+        "blankTarget": "impatiently"
+      }
+    ]
+  },
+  {
+    "id": "u04-0481-inexpensive",
+    "term": "inexpensive",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˌɪnɪkˈspensɪv/",
+    "ipaUs": "/ˌɪnɪkˈspensɪv/",
+    "meaning": "不贵的；价廉的",
+    "textbookFocus": "形容词，意为“不贵的、价格公道的、实惠的”，比 cheap 更礼貌，不含“劣质廉价”的贬义。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 11,
+        "meaningBook": "不贵的；价廉的",
+        "posBook": "adj.",
+        "ipaBook": "/ˌɪnɪks'pensɪv/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "an inexpensive option",
+        "zh": "一个实惠的选择"
+      },
+      {
+        "en": "inexpensive yet durable",
+        "zh": "价格实惠又耐用"
+      }
+    ],
+    "memory": {
+      "roots": "in-（否定前缀）+ expensive（昂贵的）",
+      "tip": "expensive 加否定前缀 in-，表示“不昂贵的”，推荐产品性价比高时用 inexpensive 比用 cheap 更得体。"
+    },
+    "wordForms": [
+      {
+        "form": "expensive",
+        "pos": "adj.",
+        "meaning": "昂贵的"
+      },
+      {
+        "form": "inexpensively",
+        "pos": "adv.",
+        "meaning": "便宜地，低成本地"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "cheap",
+        "pos": "adj.",
+        "meaning": "便宜的；劣质的；小气的",
+        "diff": "cheap 既可指价格低，也常暗含“做工粗糙、廉价低档”；inexpensive 是中性偏褒义的“价格实惠、不贵”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The campus bookstore sells an inexpensive model of scientific calculator approved for engineering exams.",
+        "zh": "校园书店出售一款价格实惠且获准用于工科考试的科学计算器。",
+        "blankTarget": "inexpensive"
+      }
+    ]
+  },
+  {
+    "id": "u04-0482-junk",
+    "term": "junk",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/dʒʌŋk/",
+    "ipaUs": "/dʒʌŋk/",
+    "meaning": "废物；垃圾",
+    "textbookFocus": "不可数名词，口语常用，指毫无价值的“废物、破烂、垃圾”，常见组合 junk food（垃圾食品）、junk mail（垃圾邮件）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 12,
+        "meaningBook": "废物；垃圾",
+        "posBook": "n.",
+        "ipaBook": "/dʒʌŋk/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a piece of junk",
+        "zh": "一件废物/破烂货"
+      },
+      {
+        "en": "junk food",
+        "zh": "垃圾食品"
+      }
+    ],
+    "memory": {
+      "tip": "常用来吐槽买到不好用的劣质商品（This printer is a piece of junk!），注意它是不可数名词，不可加 s。"
+    },
+    "wordForms": [
+      {
+        "form": "junk",
+        "pos": "v.",
+        "meaning": "丢弃，把……当废物扔掉"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "garbage",
+        "pos": "n.",
+        "meaning": "生活垃圾",
+        "diff": "garbage/rubbish 指日常丢进垃圾桶的厨余或生活废料；junk 侧重虽未腐烂但破旧无用的杂物或劣质产品。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "After the cheap blender broke down twice in one week, she complained that it was a complete piece of junk.",
+        "zh": "这台廉价搅拌机一周内坏了两次后，她抱怨它简直就是个彻头彻尾的破烂货。",
+        "blankTarget": "junk"
+      }
+    ]
+  },
+  {
+    "id": "u04-0483-lemon",
+    "term": "lemon",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈlemən/",
+    "ipaUs": "/ˈlemən/",
+    "meaning": "次品",
+    "textbookFocus": "名词，本单元考查其美式口语熟词生义——“次品、残次货、经常出故障的商品”（尤指问题汽车或问题电器）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 13,
+        "meaningBook": "次品",
+        "posBook": "n.",
+        "ipaBook": "/'lemən/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "buy a lemon",
+        "zh": "买到一件次品"
+      },
+      {
+        "en": "lemon law",
+        "zh": "次品保障法（如美式汽车退换法）"
+      }
+    ],
+    "memory": {
+      "tip": "熟词生义记忆：柠檬咬一口酸得让人皱眉，买到一台动不动就坏的电器或汽车同样让人“倒胃口”，所以俚语里把次品叫 lemon。"
+    },
+    "wordForms": [
+      {
+        "form": "lemons",
+        "pos": "n.",
+        "meaning": "次品；柠檬（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "defect",
+        "pos": "n.",
+        "meaning": "缺陷，瑕疵",
+        "diff": "defect 是正式词，指产品上的某处“缺陷”；lemon 是口语比喻，指整件问题频出的“次品货”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "His new refrigerator stopped cooling on the third day, leaving him convinced he had bought a lemon.",
+        "zh": "他的新冰箱第三天就不制冷了，这让他确信自己买到了次品。",
+        "blankTarget": "lemon"
+      }
+    ]
+  },
+  {
+    "id": "u04-0484-microwave",
+    "term": "microwave",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈmaɪkrəweɪv/",
+    "ipaUs": "/ˈmaɪkrəweɪv/",
+    "meaning": "微波；微波炉",
+    "textbookFocus": "名词，既指物理上的“微波”，在日常生活中更常作 microwave oven 的简称，指“微波炉”；也可作动词表示“用微波炉加热”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 14,
+        "meaningBook": "微波；微波炉",
+        "posBook": "n.",
+        "ipaBook": "/'maɪkrəʊweɪv/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "microwave oven",
+        "zh": "微波炉"
+      },
+      {
+        "en": "microwave-safe",
+        "zh": "可用微波炉加热的"
+      }
+    ],
+    "memory": {
+      "roots": "micro-（微小的，源自希腊语 mikros）+ wave（波）",
+      "tip": "micro-（微）+ wave（波）= 微波 / 微波炉，类似 microscope（显微镜）、microphone（麦克风）。"
+    },
+    "wordForms": [
+      {
+        "form": "microwave",
+        "pos": "v.",
+        "meaning": "用微波炉加热/烹调"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "oven",
+        "pos": "n.",
+        "meaning": "烤箱，烤炉",
+        "diff": "microwave 靠电磁波快速加热食物；普通 oven 靠电热丝或燃气高温烘烤食物。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Busy students rely on the lounge microwave to heat up leftovers between afternoon lectures.",
+        "zh": "忙碌的学生们常靠休息室里的微波炉在下午两节课之间热剩饭。",
+        "blankTarget": "microwave"
+      }
+    ]
+  },
+  {
+    "id": "u04-0485-oven",
+    "term": "oven",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈʌvn/",
+    "ipaUs": "/ˈʌvn/",
+    "meaning": "烤箱；烤炉",
+    "textbookFocus": "名词，指用于烘焙、烤制食物的“烤箱、烤炉”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 15,
+        "meaningBook": "烤箱；烤炉",
+        "posBook": "n.",
+        "ipaBook": "/'ʌvən/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "preheat the oven",
+        "zh": "预热烤箱"
+      },
+      {
+        "en": "bake in the oven",
+        "zh": "在烤箱里烘烤"
+      }
+    ],
+    "memory": {
+      "tip": "注意发音是 /ˈʌvn/（首字母 o 发 /ʌ/，不要读成 /ˈəʊvn/），常与 microwave 组成 microwave oven。"
+    },
+    "wordForms": [
+      {
+        "form": "ovens",
+        "pos": "n.",
+        "meaning": "烤箱，烤炉（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "stove",
+        "pos": "n.",
+        "meaning": "炉灶，燃气灶",
+        "diff": "stove 是上面放锅炒菜煮汤的“灶台”；oven 是密闭箱体式的“烤箱”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Remember to preheat the oven to 180 degrees Celsius before putting the bread dough inside.",
+        "zh": "把面包面团放进去之前，记得先把烤箱预热到180摄氏度。",
+        "blankTarget": "oven"
+      }
+    ]
+  },
+  {
+    "id": "u04-0486-portable",
+    "term": "portable",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈpɔːtəbl/",
+    "ipaUs": "/ˈpɔːrtəbl/",
+    "meaning": "轻便的；便携式的",
+    "textbookFocus": "形容词，指设计轻巧、方便随身携带或移动的“轻便的、便携式的”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 16,
+        "meaningBook": "轻便的；便携式的",
+        "posBook": "adj.",
+        "ipaBook": "/'pɔːtəbl/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "portable device",
+        "zh": "便携设备"
+      },
+      {
+        "en": "portable charger",
+        "zh": "充电宝/便携式充电器"
+      }
+    ],
+    "memory": {
+      "roots": "port（搬运、携带，源自拉丁语 portare）+ -able（能够……的）",
+      "tip": "词根 port- 表“搬运、携带”（同源词 transport 运输、export 出口），能够随身携带的就是 portable（便携式的）。"
+    },
+    "wordForms": [
+      {
+        "form": "portability",
+        "pos": "n.",
+        "meaning": "便携性；可移植性"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "mobile",
+        "pos": "adj.",
+        "meaning": "移动的，流动的",
+        "diff": "portable 强调重量轻、尺寸小，便于手提携带；mobile 强调具备移动能力或在移动中使用（如移动电话、移动网络）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Field researchers prefer lightweight, portable instruments that can run on batteries for days.",
+        "zh": "野外研究人员更偏爱轻巧便携、靠电池就能连续工作数天的仪器。",
+        "blankTarget": "portable"
+      }
+    ]
+  },
+  {
+    "id": "u04-0487-printer",
+    "term": "printer",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈprɪntə(r)/",
+    "ipaUs": "/ˈprɪntər/",
+    "meaning": "打印机",
+    "textbookFocus": "名词，指连接电脑输出纸质文档的“打印机”，也可指“印刷商”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 17,
+        "meaningBook": "打印机",
+        "posBook": "n.",
+        "ipaBook": "/'prɪntə/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "laser printer",
+        "zh": "激光打印机"
+      },
+      {
+        "en": "wireless printer",
+        "zh": "无线打印机"
+      }
+    ],
+    "memory": {
+      "roots": "print（打印，印刷）+ -er（表示机器或人）",
+      "tip": "动词 print 加表示器具的后缀 -er，直接构成“打印机”。"
+    },
+    "wordForms": [
+      {
+        "form": "print",
+        "pos": "v./n.",
+        "meaning": "打印，印刷；印刷体"
+      },
+      {
+        "form": "printing",
+        "pos": "n.",
+        "meaning": "印刷术；打印"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "copier",
+        "pos": "n.",
+        "meaning": "复印机",
+        "diff": "printer 将电子文档打印成纸质稿；copier（photocopier）是将已有纸质文档复制成多份。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The library printer ran out of toner right before the deadline for submitting term papers.",
+        "zh": "就在提交学期论文的截止时间前，图书馆的打印机碳粉用完了。",
+        "blankTarget": "printer"
+      }
+    ]
+  },
+  {
+    "id": "u04-0488-refrigerator",
+    "term": "refrigerator",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/rɪˈfrɪdʒəreɪtə(r)/",
+    "ipaUs": "/rɪˈfrɪdʒəreɪtər/",
+    "meaning": "冰箱；冰柜",
+    "textbookFocus": "名词，指“电冰箱、冷藏柜”，是 fridge 的正式全称，常用于书面语、说明书及家电购买语境。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 18,
+        "meaningBook": "冰箱；冰柜",
+        "posBook": "n.",
+        "ipaBook": "/rɪ'frɪdʒəreɪtə/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "smart refrigerator",
+        "zh": "智能冰箱"
+      },
+      {
+        "en": "store in a refrigerator",
+        "zh": "存放在冰箱中"
+      }
+    ],
+    "memory": {
+      "roots": "re-（使再次）+ friger（变冷，源自拉丁语 frigus 意为“寒冷”）+ -ator（机器）",
+      "tip": "词根 friger- 表“寒冷”（同源词 frigid 寒冷的），制冷机器就是 refrigerator，日常口语简写为 fridge。"
+    },
+    "wordForms": [
+      {
+        "form": "refrigerate",
+        "pos": "v.",
+        "meaning": "冷藏，使冷却"
+      },
+      {
+        "form": "refrigeration",
+        "pos": "n.",
+        "meaning": "冷藏，制冷技术"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "fridge",
+        "pos": "n.",
+        "meaning": "冰箱（口语）",
+        "diff": "两者指同一物品，refrigerator 较正式且美式英语使用频率高，fridge 为日常口语缩略形式。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Certain liquid medications must be kept inside a refrigerator to preserve their effectiveness.",
+        "zh": "某些液体药物必须存放在冰箱中以保持其药效。",
+        "blankTarget": "refrigerator"
+      }
+    ]
+  },
+  {
+    "id": "u04-0489-timer",
+    "term": "timer",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈtaɪmə(r)/",
+    "ipaUs": "/ˈtaɪmər/",
+    "meaning": "计时器；定时器",
+    "textbookFocus": "名词，指控制时长或在设定时间发出提示/开关设备的“计时器、定时器”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 19,
+        "meaningBook": "计时器；定时器",
+        "posBook": "n.",
+        "ipaBook": "/'taɪmə/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "set a timer",
+        "zh": "设定计时器"
+      },
+      {
+        "en": "kitchen timer",
+        "zh": "厨房定时器"
+      }
+    ],
+    "memory": {
+      "roots": "time（计时）+ -er（表示仪器或装置）",
+      "tip": "由动词 time（给……计时）加 -er 构成，记住固定搭配 set the timer for 10 minutes（把定时器设为10分钟）。"
+    },
+    "wordForms": [
+      {
+        "form": "time",
+        "pos": "v./n.",
+        "meaning": "计时；时间"
+      },
+      {
+        "form": "timing",
+        "pos": "n.",
+        "meaning": "时机把握；定时"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "stopwatch",
+        "pos": "n.",
+        "meaning": "秒表",
+        "diff": "stopwatch 用于从零开始正向精确测量耗时（如百米赛跑）；timer 多用于倒计时或家电自动定时开关。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "She set a twenty-five-minute timer on her desk to stay focused while drafting her literature review.",
+        "zh": "她在书桌上设了一个25分钟的计时器，以便在起草文献综述时保持专注。",
+        "blankTarget": "timer"
+      }
+    ]
+  },
+  {
+    "id": "u04-0490-drive-sb-crazy",
+    "term": "drive sb. crazy",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "使某人发疯",
+    "textbookFocus": "口语高频动词短语，意为“把某人逼疯、使某人烦躁得受不了”，表示极度的恼怒或折磨。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 20,
+        "meaningBook": "使某人发疯",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "drive someone crazy",
+        "zh": "把某人逼疯/令某人抓狂"
+      },
+      {
+        "en": "be driving me crazy",
+        "zh": "快把我逼疯了"
+      }
+    ],
+    "memory": {
+      "tip": "drive 在此意为“迫使……进入某种状态”，类似表达还有 drive sb. mad / drive sb. nuts。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "go crazy",
+        "meaning": "发疯；极度兴奋",
+        "diff": "drive sb. crazy 是及物用法，强调某事/某人把别人惹得抓狂；go crazy 是不及物用法，指自己发狂或狂热。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The constant buzzing noise from the faulty air conditioner began to drive everyone in the study room crazy.",
+        "zh": "故障空调不断发出的嗡嗡声开始把自习室里的每个人都逼疯了。",
+        "blankTarget": "drive everyone in the study room crazy"
+      }
+    ]
+  },
+  {
+    "id": "u04-0491-fall-asleep",
+    "term": "fall asleep",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "入睡",
+    "textbookFocus": "动词短语，强调从清醒进入睡眠状态的瞬间动作——“入睡、睡着”；注意 fall 的过去式是 fell。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 21,
+        "meaningBook": "入睡",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "fall asleep quickly",
+        "zh": "很快入睡"
+      },
+      {
+        "en": "fall asleep in class",
+        "zh": "在课堂上睡着"
+      }
+    ],
+    "memory": {
+      "tip": "区分动作与状态：fall asleep 表短暂动作（不能直接和 for two hours 连用）；be asleep 表持续状态（可以接 for two hours）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "go to bed",
+        "meaning": "上床睡觉",
+        "diff": "go to bed 指上床准备睡的行为，不一定睡着了；fall asleep 指真正进入梦乡、睡着了。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Avoiding bright screens an hour before bedtime makes it much easier to fall asleep naturally.",
+        "zh": "睡前一小时避免看明亮的屏幕会让人更容易自然入睡。",
+        "blankTarget": "fall asleep"
+      }
+    ]
+  },
+  {
+    "id": "u04-0492-in-seconds",
+    "term": "in seconds",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "在很短的时间内",
+    "textbookFocus": "介词短语，意为“在几秒钟内、瞬间、在极短时间内”，常用于强调设备或操作速度极快。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 22,
+        "meaningBook": "在很短的时间内",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "heat up in seconds",
+        "zh": "几秒钟内加热好"
+      },
+      {
+        "en": "finish in seconds",
+        "zh": "几秒内完成"
+      }
+    ],
+    "memory": {
+      "tip": "介词 in + 时间段表示“在……时间内”，second 用复数 seconds 夸张形容速度快到“转眼间”。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "in a second",
+        "meaning": "马上，立刻（马上就来）",
+        "diff": "in a second 常用于将来时表示“马上、过一秒钟就”；in seconds 常形容某过程耗极短时间完成。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "With a high-speed fiber connection, students can download large research datasets in seconds.",
+        "zh": "借助高速光纤网络，学生们几秒钟内就能下载大型科研数据集。",
+        "blankTarget": "in seconds"
+      }
+    ]
+  },
+  {
+    "id": "u04-0493-you-bet",
+    "term": "You bet.",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "当然；的确",
+    "textbookFocus": "美式口语常用回应语，意为“当然！没问题！的确如此！”，用于强烈肯定或愉快地答应请求。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 1",
+        "bookPage": 228,
+        "orderInSection": 23,
+        "meaningBook": "当然；的确",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "You bet!",
+        "zh": "当然！/没问题！"
+      },
+      {
+        "en": "You bet I will.",
+        "zh": "我当然会。"
+      }
+    ],
+    "memory": {
+      "tip": "字面意思是“你可以打赌（确定无疑）”，口语中相当于 Sure! / Definitely!，也可在别人说 Thank you 时回答 You bet!（不客气）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "I bet",
+        "meaning": "我敢说，我料定",
+        "diff": "I bet 后常接从句表示个人推测（I bet it will rain）；You bet 是独立的口语答语，表示“当然、绝对没问题”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "\"Are you going to ask for a refund on that defective printer?\" \"You bet! It stopped working after ten minutes.\"",
+        "zh": "“你打算去退掉那台有毛病的打印机吗？”“当然！它才用了十分钟就坏了。”",
+        "blankTarget": "You bet"
+      }
+    ]
+  },
+  {
+    "id": "u04-0494-adult",
+    "term": "adult",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈædʌlt/",
+    "ipaUs": "/ˈædʌlt/",
+    "meaning": "成年人",
+    "textbookFocus": "名词，指“成年人”，也可作形容词表示“成年的、成熟的”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 2",
+        "bookPage": 229,
+        "orderInSection": 24,
+        "meaningBook": "成年人",
+        "posBook": "n.",
+        "ipaBook": "/'ædʌlt/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "young adult",
+        "zh": "青年人/刚成年的人"
+      },
+      {
+        "en": "adult education",
+        "zh": "成人教育"
+      }
+    ],
+    "memory": {
+      "roots": "源自拉丁语 adultus（已长大的，adolescere 的过去分词）",
+      "tip": "与 adolescent（青少年，正在长大的人）同源，adult 指已经“长大成人”的人。"
+    },
+    "wordForms": [
+      {
+        "form": "adulthood",
+        "pos": "n.",
+        "meaning": "成年期，成人阶段"
+      },
+      {
+        "form": "adult",
+        "pos": "adj.",
+        "meaning": "成年的，成人的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "grown-up",
+        "pos": "n.",
+        "meaning": "大人（口语）",
+        "diff": "grown-up 偏向儿童口吻或非正式日常口语；adult 适用于法律、医学、学术等各类正式及非正式场合。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Every responsible adult should learn basic household troubleshooting skills rather than panicking over minor repairs.",
+        "zh": "每个负责任的成年人都应该学会基本的家居故障排查技能，而不是一遇到小修小补就手足无措。",
+        "blankTarget": "adult"
+      }
+    ]
+  },
+  {
+    "id": "u04-0495-air-conditioning",
+    "term": "air-conditioning",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈeə kəndɪʃənɪŋ/",
+    "ipaUs": "/ˈer kəndɪʃənɪŋ/",
+    "meaning": "空调",
+    "textbookFocus": "不可数名词，指“空调系统、空气调节装置”（常缩写为 AC 或 A/C），区别于指单台机器的 air conditioner。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 2",
+        "bookPage": 229,
+        "orderInSection": 25,
+        "meaningBook": "空调",
+        "posBook": "n.",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "central air-conditioning",
+        "zh": "中央空调"
+      },
+      {
+        "en": "turn on the air-conditioning",
+        "zh": "打开空调"
+      }
+    ],
+    "memory": {
+      "roots": "air（空气）+ conditioning（调节、改善状态）",
+      "tip": "注意区分：air-conditioning 指空调系统或冷气（不可数）；air conditioner 指具体的空调机（可数）。"
+    },
+    "wordForms": [
+      {
+        "form": "air-conditioned",
+        "pos": "adj.",
+        "meaning": "装有空调的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "air conditioner",
+        "pos": "n.",
+        "meaning": "空调机（具体设备）",
+        "diff": "air-conditioning 侧重整套空气调节系统与制冷服务（不可数）；air conditioner 指可以按台计数的具体机器。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "During the humid summer months, the lecture halls rely heavily on central air-conditioning.",
+        "zh": "在潮湿炎热的夏季，阶梯教室非常依赖中央空调系统。",
+        "blankTarget": "air-conditioning"
+      }
+    ]
+  },
+  {
+    "id": "u04-0496-cell",
+    "term": "cell",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/sel/",
+    "ipaUs": "/sel/",
+    "meaning": "蜂房；细胞",
+    "textbookFocus": "名词，意为“细胞；蜂房小室；电池单元”，在美式口语中也常作 cell phone（移动电话/手机）的简称。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4,
+      5
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 2",
+        "bookPage": 229,
+        "orderInSection": 26,
+        "meaningBook": "蜂房；细胞",
+        "posBook": "n.",
+        "ipaBook": "/sel/",
+        "cefr": null,
+        "syllabusLevel": null
+      },
+      {
+        "glossary": "reading",
+        "unit": 5,
+        "section": "Text C",
+        "bookPage": 238,
+        "orderInSection": 43,
+        "meaningBook": "细胞",
+        "posBook": "n.",
+        "ipaBook": "/sel/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "cell phone",
+        "zh": "移动电话/手机"
+      },
+      {
+        "en": "living cell",
+        "zh": "活细胞"
+      }
+    ],
+    "memory": {
+      "roots": "源自拉丁语 cella（小房间、小格室）",
+      "tip": "核心画面是“独立的小格子”：生物体里是“细胞”，蜂巢里是“蜂房”，监狱里是“单人牢房”，移动通信网里是“蜂窝小区（cell phone）”。"
+    },
+    "wordForms": [
+      {
+        "form": "cellular",
+        "pos": "adj.",
+        "meaning": "细胞的；蜂窝移动通信的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "sell",
+        "pos": "v.",
+        "meaning": "卖，出售",
+        "diff": "完全同音异义词：cell（c 开头）是名词“细胞/蜂房/手机”；sell（s 开头）是动词“售卖”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Under the microscope, students observed how plant cells maintain their rigid structure.",
+        "zh": "在显微镜下，学生们观察了植物细胞如何保持其坚固的结构。",
+        "blankTarget": "cells"
+      }
+    ]
+  },
+  {
+    "id": "u04-0497-chip",
+    "term": "chip",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/tʃɪp/",
+    "ipaUs": "/tʃɪp/",
+    "meaning": "[计] 芯片",
+    "textbookFocus": "名词，本单元考查科技义项“芯片、集成电路片”（microchip / computer chip）；日常中也可指“薯片、碎屑”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 2",
+        "bookPage": 229,
+        "orderInSection": 27,
+        "meaningBook": "[计] 芯片",
+        "posBook": "n.",
+        "ipaBook": "/tʃɪp/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "computer chip",
+        "zh": "计算机芯片"
+      },
+      {
+        "en": "silicon chip",
+        "zh": "硅芯片"
+      }
+    ],
+    "memory": {
+      "tip": "chip 本义是切下来的“薄片、小片”，把微小半导体薄片做成集成电路，就成了现代科技的核心“芯片”。"
+    },
+    "wordForms": [
+      {
+        "form": "microchip",
+        "pos": "n.",
+        "meaning": "微芯片"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "clip",
+        "pos": "n./v.",
+        "meaning": "夹子，片段；剪",
+        "diff": "一字之差：chip（ch）指“芯片、薯片”；clip（cl）指“回形针、视频片段、修剪”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Nearly every modern household gadget now contains a tiny computer chip to automate its functions.",
+        "zh": "如今几乎每一件现代家用小电器都装有微型计算机芯片，以实现功能自动化。",
+        "blankTarget": "chip"
+      }
+    ]
+  },
+  {
+    "id": "u04-0498-clog",
+    "term": "clog",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/klɒɡ/",
+    "ipaUs": "/klɑːɡ/",
+    "meaning": "堵塞，阻塞",
+    "textbookFocus": "动词，指管道、通道、交通等被杂物“堵塞、阻塞”，常与 up 搭配使用（clog up）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 2",
+        "bookPage": 229,
+        "orderInSection": 28,
+        "meaningBook": "堵塞，阻塞",
+        "posBook": "v.",
+        "ipaBook": "/klɒg/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "clog the drain",
+        "zh": "堵塞下水道"
+      },
+      {
+        "en": "clog up the pipes",
+        "zh": "把水管堵住"
+      }
+    ],
+    "memory": {
+      "tip": "注意动词变形需双写 g：clogged / clogging；既可及物（Grease clogged the pipe），也可不及物（The toilet clogged）。"
+    },
+    "wordForms": [
+      {
+        "form": "clogged",
+        "pos": "adj.",
+        "meaning": "堵塞的，不通畅的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "block",
+        "pos": "v.",
+        "meaning": "阻挡，封锁",
+        "diff": "block 泛指用障碍物挡住去路、视线或信号；clog 特指油垢、毛发、杂物或车流慢慢淤积把管道或道路“堵死”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Pouring cooking oil down the kitchen sink will eventually clog the drainage pipes.",
+        "zh": "把食用油倒进厨房水槽最终会堵塞排水管道。",
+        "blankTarget": "clog"
+      }
+    ]
+  },
+  {
+    "id": "u04-0499-conditioner",
+    "term": "conditioner",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/kənˈdɪʃənə(r)/",
+    "ipaUs": "/kənˈdɪʃənər/",
+    "meaning": "调节器；调节剂",
+    "textbookFocus": "名词，意为“调节器、调节剂”，常见于 air conditioner（空调机）或 hair conditioner（护发素）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 2",
+        "bookPage": 229,
+        "orderInSection": 29,
+        "meaningBook": "调节器；调节剂",
+        "posBook": "n.",
+        "ipaBook": "/kən'dɪʃənə/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "air conditioner",
+        "zh": "空调机"
+      },
+      {
+        "en": "hair conditioner",
+        "zh": "护发素"
+      }
+    ],
+    "memory": {
+      "roots": "condition（调节、改善状态）+ -er（表示机器或制剂）",
+      "tip": "动词 condition 表示“使处于良好状态”，加 -er 表示改善空气的“调节器（air conditioner）”或改善发质的“护发素”。"
+    },
+    "wordForms": [
+      {
+        "form": "condition",
+        "pos": "n./v.",
+        "meaning": "条件，状况；调节，保养"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "controller",
+        "pos": "n.",
+        "meaning": "控制器，遥控器",
+        "diff": "controller 指发号施令控制开关或方向的手柄/装置；conditioner 指调节环境温湿度或材质状态的设备/制剂。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The maintenance team had to replace the broken air conditioner in the computer lab before exams started.",
+        "zh": "维修团队不得不在考试开始前更换计算机实验室里坏掉的空调机。",
+        "blankTarget": "conditioner"
+      }
+    ]
+  },
+  {
+    "id": "u04-0500-confused",
+    "term": "confused",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/kənˈfjuːzd/",
+    "ipaUs": "/kənˈfjuːzd/",
+    "meaning": "迷惑的，困惑的",
+    "textbookFocus": "形容词，意为“困惑的、糊涂的、搞混的”，常修饰人，常用搭配 be confused about/by sth.。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 2",
+        "bookPage": 229,
+        "orderInSection": 30,
+        "meaningBook": "迷惑的，困惑的",
+        "posBook": "adj.",
+        "ipaBook": "/kən'fjuːzd/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "be confused about",
+        "zh": "对……感到困惑"
+      },
+      {
+        "en": "look confused",
+        "zh": "看上去很迷惑"
+      }
+    ],
+    "memory": {
+      "roots": "con-（一起）+ fus（倾倒、混合，源自拉丁语 fundere）+ -ed",
+      "tip": "把不同的东西全部倒在一起混成一团，脑子就“糊涂、困惑（confused）”了；修饰令人费解的事物则用 confusing。"
+    },
+    "wordForms": [
+      {
+        "form": "confuse",
+        "pos": "v.",
+        "meaning": "使困惑；混淆"
+      },
+      {
+        "form": "confusing",
+        "pos": "adj.",
+        "meaning": "令人困惑的，难以理解的"
+      },
+      {
+        "form": "confusion",
+        "pos": "n.",
+        "meaning": "困惑；混乱"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "confusing",
+        "pos": "adj.",
+        "meaning": "令人迷惑的",
+        "diff": "confused 表示人主观“感到困惑”；confusing 表示说明书、规则或问题本身“令人费解”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Many elderly users feel confused when faced with smart appliances packed with dozens of unlabeled buttons.",
+        "zh": "面对布满几十个无标签按钮的智能家电时，许多老年用户会感到困惑。",
+        "blankTarget": "confused"
+      }
+    ]
+  },
+  {
+    "id": "u04-0501-cucumber",
+    "term": "cucumber",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈkjuːkʌmbə(r)/",
+    "ipaUs": "/ˈkjuːkʌmbər/",
+    "meaning": "黄瓜",
+    "textbookFocus": "名词，意为“黄瓜”；另有地道习语 as cool as a cucumber（非常镇定自若、泰然处之）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 2",
+        "bookPage": 229,
+        "orderInSection": 31,
+        "meaningBook": "黄瓜",
+        "posBook": "n.",
+        "ipaBook": "/'kjuːkʌmbə/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "fresh cucumber",
+        "zh": "新鲜黄瓜"
+      },
+      {
+        "en": "as cool as a cucumber",
+        "zh": "十分镇定/泰然自若"
+      }
+    ],
+    "memory": {
+      "tip": "发音注意首音节读 /kjuː-/（类似 cute），顺带记一个高分写作习语：as cool as a cucumber（冷静沉着）。"
+    },
+    "wordForms": [
+      {
+        "form": "cucumbers",
+        "pos": "n.",
+        "meaning": "黄瓜（复数）"
+      }
+    ],
+    "confusables": [],
+    "examples": [
+      {
+        "en": "Even when the software crashed during his presentation, he remained as cool as a cucumber and continued smoothly.",
+        "zh": "即便演讲中途软件崩溃了，他依然像黄瓜般冷静自若，顺畅地讲了下去。",
+        "blankTarget": "cucumber"
+      }
+    ]
+  },
+  {
+    "id": "u04-0502-emergency",
+    "term": "emergency",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ɪˈmɜːdʒənsi/",
+    "ipaUs": "/ɪˈmɜːrdʒənsi/",
+    "meaning": "紧急情况",
+    "textbookFocus": "名词，指需要立即处理的“紧急情况、突发事件”，常作定语修饰出口、电话、服务等（emergency exit）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 2",
+        "bookPage": 229,
+        "orderInSection": 32,
+        "meaningBook": "紧急情况",
+        "posBook": "n.",
+        "ipaBook": "/ɪ'mɜːdʒnsɪ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "in an emergency",
+        "zh": "在紧急情况下"
+      },
+      {
+        "en": "emergency exit",
+        "zh": "紧急出口"
+      }
+    ],
+    "memory": {
+      "roots": "emerge（突然浮现、出现）+ -ency（名词后缀）",
+      "tip": "由 emerge（突然冒出来）派生，意料之外突然冒出来的危急状况，就是“紧急情况（emergency）”。"
+    },
+    "wordForms": [
+      {
+        "form": "emergencies",
+        "pos": "n.",
+        "meaning": "紧急情况（复数）"
+      },
+      {
+        "form": "emerge",
+        "pos": "v.",
+        "meaning": "出现，浮现"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "urgency",
+        "pos": "n.",
+        "meaning": "紧迫性，急切",
+        "diff": "emergency 指具体的突发危急事件（如火灾、急诊）；urgency 强调事情刻不容缓的“紧迫感或急迫程度”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Keep the campus maintenance hotline saved on your phone in case a plumbing emergency occurs at night.",
+        "zh": "把校园维修热线存在手机里，以防夜间发生水管突发紧急情况。",
+        "blankTarget": "emergency"
+      }
+    ]
+  },
+  {
+    "id": "u04-0503-exchange",
+    "term": "exchange",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ɪksˈtʃeɪndʒ/",
+    "ipaUs": "/ɪksˈtʃeɪndʒ/",
+    "meaning": "交换，互换；货币兑换",
+    "textbookFocus": "名词，意为“交换、互换、交流；货币兑换”，常用搭配 in exchange for（作为对……的交换）、exchange student（交换生）。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4,
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 2",
+        "bookPage": 229,
+        "orderInSection": 33,
+        "meaningBook": "交换，互换",
+        "posBook": "n.",
+        "ipaBook": "/ɪks'tʃeɪndʒ/",
+        "cefr": null,
+        "syllabusLevel": null
+      },
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text A",
+        "bookPage": 243,
+        "orderInSection": 4,
+        "meaningBook": "货币兑换",
+        "posBook": "n.",
+        "ipaBook": "ɪksˈtʃeɪdʒ/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "in exchange for",
+        "zh": "作为对……的交换"
+      },
+      {
+        "en": "foreign exchange",
+        "zh": "外汇"
+      }
+    ],
+    "memory": {
+      "roots": "ex-（向外，彼此）+ change（改变、交换）",
+      "tip": "彼此（ex-）拿东西互换（change），既可作名词也可作动词（exchange A for B 用 A 换 B）。"
+    },
+    "wordForms": [
+      {
+        "form": "exchange",
+        "pos": "v.",
+        "meaning": "交换，兑换，交流"
+      },
+      {
+        "form": "exchangeable",
+        "pos": "adj.",
+        "meaning": "可交换的，可兑换的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "switch",
+        "pos": "n./v.",
+        "meaning": "切换，调换；开关",
+        "diff": "switch 侧重在两个选项、频道或位置间切换；exchange 侧重双方等价互换物品、货币、信息或人员。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Cultural exchange programs broaden students' perspectives by letting them study at partner universities abroad.",
+        "zh": "文化交流项目让学生得以在海外合作大学就读，从而拓宽了他们的视野。",
+        "blankTarget": "exchange"
+      }
+    ]
+  },
+  {
+    "id": "u04-0504-facilitate",
+    "term": "facilitate",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/fəˈsɪlɪteɪt/",
+    "ipaUs": "/fəˈsɪlɪteɪt/",
+    "meaning": "使容易；使便利",
+    "textbookFocus": "及物动词，学术与正式写作高频词，意为“使容易、使便利、促进（过程或交流）”，宾语通常是抽象过程而非人。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 2",
+        "bookPage": 229,
+        "orderInSection": 34,
+        "meaningBook": "使容易；使便利",
+        "posBook": "v.",
+        "ipaBook": "/fə'sɪlɪteɪt/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "facilitate communication",
+        "zh": "促进沟通/使交流更便利"
+      },
+      {
+        "en": "facilitate learning",
+        "zh": "促进学习"
+      }
+    ],
+    "memory": {
+      "roots": "facil（容易的，源自拉丁语 facilis）+ -ate（动词后缀，使……）",
+      "tip": "与 facility（设施，提供便利的地方）同源，让某件事变得更轻松顺畅，就是 facilitate（促进、使便利）。"
+    },
+    "wordForms": [
+      {
+        "form": "facility",
+        "pos": "n.",
+        "meaning": "设施，设备；便利条件"
+      },
+      {
+        "form": "facilitator",
+        "pos": "n.",
+        "meaning": "促进者；引导者"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "promote",
+        "pos": "v.",
+        "meaning": "推动，宣传，晋升",
+        "diff": "promote 侧重积极推广、提倡或提拔；facilitate 侧重扫清障碍、提供工具或条件，使过程变得更顺畅容易。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Digital collaboration tools are designed to facilitate remote teamwork across different time zones.",
+        "zh": "数字协作工具旨在为跨时区的远程团队合作提供便利。",
+        "blankTarget": "facilitate"
+      }
+    ]
+  },
+  {
+    "id": "u04-0505-flush",
+    "term": "flush",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/flʌʃ/",
+    "ipaUs": "/flʌʃ/",
+    "meaning": "冲洗，冲刷",
+    "textbookFocus": "动词，本单元指“冲洗（马桶）、用水冲刷”，另有“（脸）涨红”之意。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 2",
+        "bookPage": 229,
+        "orderInSection": 35,
+        "meaningBook": "冲洗，冲刷",
+        "posBook": "v.",
+        "ipaBook": "/flʌʃ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "flush the toilet",
+        "zh": "冲马桶"
+      },
+      {
+        "en": "flush away",
+        "zh": "冲走"
+      }
+    ],
+    "memory": {
+      "tip": "联想到“哗地一下涌出”：水涌出来冲走污物是“冲马桶（flush the toilet）”，血液涌上脸颊就是“脸红”。"
+    },
+    "wordForms": [
+      {
+        "form": "flush",
+        "pos": "n.",
+        "meaning": "冲洗；脸红"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "flash",
+        "pos": "v./n.",
+        "meaning": "闪光，闪现",
+        "diff": "拼写仅一个元音字母之差：flush（u）是“冲洗、脸红”；flash（a）是“闪光、一闪而过”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The bathroom sensor failed to flush the toilet automatically, so he had to press the manual override button.",
+        "zh": "卫生间的感应器没能自动冲马桶，于是他不得不按下手动冲水按钮。",
+        "blankTarget": "flush"
+      }
+    ]
+  },
+  {
+    "id": "u04-0506-gadget",
+    "term": "gadget",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈɡædʒɪt/",
+    "ipaUs": "/ˈɡædʒɪt/",
+    "meaning": "小配件；小机械",
+    "textbookFocus": "名词，指设计精巧、功能新奇的“小装置、小电器、小玩意儿”，在现代语境常指各类电子数码小配件。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 2",
+        "bookPage": 229,
+        "orderInSection": 36,
+        "meaningBook": "小配件；小机械",
+        "posBook": "n.",
+        "ipaBook": "/'gædʒɪt/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "electronic gadget",
+        "zh": "电子小玩意儿/数码小装置"
+      },
+      {
+        "en": "kitchen gadget",
+        "zh": "厨房小工具"
+      }
+    ],
+    "memory": {
+      "tip": "发音 /ˈɡædʒɪt/，专门用来形容体积小巧、巧妙实用的各类电子或厨房“小玩意儿、小装置”。"
+    },
+    "wordForms": [
+      {
+        "form": "gadgets",
+        "pos": "n.",
+        "meaning": "小配件，小玩意儿（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "appliance",
+        "pos": "n.",
+        "meaning": "家用电器",
+        "diff": "appliance 多指冰箱、洗衣机等大型常规家电；gadget 指小巧新颖的数码产品或厨房小工具。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Although he loves buying the latest high-tech gadgets, he rarely reads their instruction manuals.",
+        "zh": "尽管他热衷于购买最新的高科技电子小玩意儿，却很少看它们的说明书。",
+        "blankTarget": "gadgets"
+      }
+    ]
+  },
+  {
+    "id": "u04-0507-hesitate",
+    "term": "hesitate",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ˈhezɪteɪt/",
+    "ipaUs": "/ˈhezɪteɪt/",
+    "meaning": "犹豫，踌躇",
+    "textbookFocus": "不及物动词，意为“犹豫、踌躇”，核心搭配 hesitate to do sth.；否定祈使句 Don't hesitate to...（请不要犹豫……）在书信与职场中极常用。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 2",
+        "bookPage": 229,
+        "orderInSection": 37,
+        "meaningBook": "犹豫，踌躇",
+        "posBook": "v.",
+        "ipaBook": "/'hezɪteɪt/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "hesitate to ask",
+        "zh": "犹豫要不要问"
+      },
+      {
+        "en": "without hesitation",
+        "zh": "毫不犹豫地"
+      }
+    ],
+    "memory": {
+      "roots": "源自拉丁语 haesitare（卡住、迟疑不前，来自 haerere 意为“黏住”）",
+      "tip": "脚步像被黏住一样停在原地迈不出去，即“犹豫、踌躇”；记住高频礼貌句式 Please don't hesitate to contact me。"
+    },
+    "wordForms": [
+      {
+        "form": "hesitation",
+        "pos": "n.",
+        "meaning": "犹豫，迟疑"
+      },
+      {
+        "form": "hesitant",
+        "pos": "adj.",
+        "meaning": "犹豫的，踌躇的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "pause",
+        "pos": "v.",
+        "meaning": "暂停，停顿",
+        "diff": "pause 是中性词，指说话或行动中途短暂歇一下；hesitate 强调因不确定、顾虑或紧张而迟疑不决。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Do not hesitate to reach out to the technical support desk if your campus account gets locked.",
+        "zh": "如果你的校园账号被锁定，请毫不犹豫地联系技术支持服务台。",
+        "blankTarget": "hesitate"
+      }
+    ]
+  },
+  {
+    "id": "u04-0508-laptop",
+    "term": "laptop",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈlæptɒp/",
+    "ipaUs": "/ˈlæptɑːp/",
+    "meaning": "笔记本电脑",
+    "textbookFocus": "名词，指“笔记本电脑、手提电脑”，对应 desktop（台式电脑）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 2",
+        "bookPage": 229,
+        "orderInSection": 38,
+        "meaningBook": "笔记本电脑",
+        "posBook": "n.",
+        "ipaBook": "/'læptɒp/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "laptop computer",
+        "zh": "笔记本电脑"
+      },
+      {
+        "en": "carry a laptop",
+        "zh": "携带笔记本电脑"
+      }
+    ],
+    "memory": {
+      "roots": "lap（坐着时的大腿面）+ top（上面）",
+      "tip": "与 desktop（放桌面上的台式机）对比记：能直接放在大腿（lap）上面（top）用的电脑，就是笔记本电脑。"
+    },
+    "wordForms": [
+      {
+        "form": "laptops",
+        "pos": "n.",
+        "meaning": "笔记本电脑（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "desktop",
+        "pos": "n.",
+        "meaning": "台式电脑；电脑桌面",
+        "diff": "desktop 指固定放在桌上的台式机；laptop 指可折叠随身携带的笔记本电脑。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Most university students bring a lightweight laptop to lectures for taking notes and accessing slides.",
+        "zh": "大多数大学生都会带一台轻便的笔记本电脑去上课，方便记笔记和查看课件。",
+        "blankTarget": "laptop"
+      }
+    ]
+  },
+  {
+    "id": "u04-0509-meaningless",
+    "term": "meaningless",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈmiːnɪŋləs/",
+    "ipaUs": "/ˈmiːnɪŋləs/",
+    "meaning": "无意义的",
+    "textbookFocus": "形容词，意为“无意义的、毫无价值的、不知所云的”，反义词为 meaningful。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 2",
+        "bookPage": 229,
+        "orderInSection": 39,
+        "meaningBook": "无意义的",
+        "posBook": "adj.",
+        "ipaBook": "/'miːnɪŋlɪs/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "meaningless chatter",
+        "zh": "毫无意义的闲聊"
+      },
+      {
+        "en": "seem meaningless",
+        "zh": "显得毫无意义"
+      }
+    ],
+    "memory": {
+      "roots": "meaning（意义）+ -less（形容词后缀，无……的）",
+      "tip": "反义后缀对比：meaning + -ful = meaningful（有意义的）；meaning + -less = meaningless（无意义的）。"
+    },
+    "wordForms": [
+      {
+        "form": "meaningful",
+        "pos": "adj.",
+        "meaning": "有意义的，意味深长的"
+      },
+      {
+        "form": "meaning",
+        "pos": "n.",
+        "meaning": "意思，意义"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "pointless",
+        "pos": "adj.",
+        "meaning": "毫无意义的，徒劳的",
+        "diff": "pointless 侧重做某件事达不到目的、白费力气；meaningless 侧重话语、符号或生活本身缺乏实质含义或价值。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Without clear context, raw statistical numbers on a chart can appear completely meaningless to readers.",
+        "zh": "如果没有清晰的背景说明，图表上的原始统计数字在读者看来可能毫无意义。",
+        "blankTarget": "meaningless"
+      }
+    ]
+  },
+  {
+    "id": "u04-0510-memo",
+    "term": "memo",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈmeməʊ/",
+    "ipaUs": "/ˈmemoʊ/",
+    "meaning": "备忘录",
+    "textbookFocus": "名词，职场办公高频词，是 memorandum 的常用简称，指公司或机构内部传达通知的“备忘录、便笺”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 2",
+        "bookPage": 229,
+        "orderInSection": 40,
+        "meaningBook": "备忘录",
+        "posBook": "n.",
+        "ipaBook": "/'meməʊ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "send a memo",
+        "zh": "发一份备忘录"
+      },
+      {
+        "en": "internal memo",
+        "zh": "内部备忘录"
+      }
+    ],
+    "memory": {
+      "roots": "memorandum（备忘录，源自拉丁语 memorare 意为“记住”）的缩略形式",
+      "tip": "与 memory（记忆）同源，用来提醒同事“记住”某项安排的简短内部书面通知就是 memo。"
+    },
+    "wordForms": [
+      {
+        "form": "memorandum",
+        "pos": "n.",
+        "meaning": "备忘录（正式全称）"
+      },
+      {
+        "form": "memos",
+        "pos": "n.",
+        "meaning": "备忘录（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "note",
+        "pos": "n.",
+        "meaning": "笔记，便条",
+        "diff": "note 偏私人随手记录或日常便条；memo 多指办公室、公司或政府机构内部的正式工作简报和通知。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The department chair circulated a brief memo reminding faculty members of Friday's curriculum meeting.",
+        "zh": "系主任传阅了一份简短的备忘录，提醒各位教师周五召开课程研讨会。",
+        "blankTarget": "memo"
+      }
+    ]
+  },
+  {
+    "id": "u04-0511-modernization",
+    "term": "modernization",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˌmɒdənaɪˈzeɪʃn/",
+    "ipaUs": "/ˌmɑːdərnəˈzeɪʃn/",
+    "meaning": "现代化",
+    "textbookFocus": "不可数名词，指社会、工业、设备或制度的“现代化”，英式也可拼作 modernisation。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 2",
+        "bookPage": 229,
+        "orderInSection": 41,
+        "meaningBook": "现代化",
+        "posBook": "n.",
+        "ipaBook": "/ˌmɒdənaɪ'zeɪʃən/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "rapid modernization",
+        "zh": "快速现代化"
+      },
+      {
+        "en": "modernization of agriculture",
+        "zh": "农业现代化"
+      }
+    ],
+    "memory": {
+      "roots": "modern（现代的）+ -ize（使……化）+ -ation（名词后缀）",
+      "tip": "派生链清晰记忆：modern（现代的）→ modernize（使现代化）→ modernization（现代化）。"
+    },
+    "wordForms": [
+      {
+        "form": "modern",
+        "pos": "adj.",
+        "meaning": "现代的，近代的"
+      },
+      {
+        "form": "modernize",
+        "pos": "v.",
+        "meaning": "使现代化，更新换代"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "innovation",
+        "pos": "n.",
+        "meaning": "创新，革新",
+        "diff": "innovation 强调提出前所未有的新想法或新技术；modernization 强调把老旧设施或体系升级改造成符合现代标准的形态。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The modernization of public transit has dramatically shortened commuting times across the metropolitan area.",
+        "zh": "公共交通系统的现代化大大缩短了整个大都市区的通勤时间。",
+        "blankTarget": "modernization"
+      }
+    ]
+  },
+  {
+    "id": "u04-0512-outlet",
+    "term": "outlet",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈaʊtlet/",
+    "ipaUs": "/ˈaʊtlet/",
+    "meaning": "电源插座",
+    "textbookFocus": "名词，本单元考查美式高频义项“电源插座”（electrical/power outlet）；另有“专卖店、奥特莱斯；发泄途径”之意。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 2",
+        "bookPage": 229,
+        "orderInSection": 43,
+        "meaningBook": "电源插座",
+        "posBook": "n.",
+        "ipaBook": "/'aʊtlɪt/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "power outlet",
+        "zh": "电源插座"
+      },
+      {
+        "en": "wall outlet",
+        "zh": "墙面插座"
+      }
+    ],
+    "memory": {
+      "roots": "out（向外）+ let（允许放出）",
+      "tip": "让电流、水流、商品或情绪“放出来（let out）”的出口：放电流的是“电源插座”，销库存的是“折扣店（奥特莱斯）”，释压力的是“宣泄渠道”。"
+    },
+    "wordForms": [
+      {
+        "form": "outlets",
+        "pos": "n.",
+        "meaning": "插座；零售店；出口（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "socket",
+        "pos": "n.",
+        "meaning": "（尤指英式）插座，插孔",
+        "diff": "美式英语习惯说 power outlet，英式英语习惯说 wall socket，两者在日常指电源插座时同义。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Nearly every seat in the renovated library is now equipped with its own power outlet and USB port.",
+        "zh": "翻新后的图书馆几乎每个座位现在都配有独立的电源插座和 USB 接口。",
+        "blankTarget": "outlet"
+      }
+    ]
+  },
+  {
+    "id": "u04-0513-pda-personal-digital-assistant",
+    "term": "PDA (Personal Digital Assistant)",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˌpiː diː ˈeɪ/",
+    "ipaUs": "/ˌpiː diː ˈeɪ/",
+    "meaning": "个人数字助理",
+    "textbookFocus": "科技缩略名词，全称 Personal Digital Assistant（个人数字助理、掌上电脑），是智能手机普及前用来管理日程和备忘的便携设备。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 2",
+        "bookPage": 229,
+        "orderInSection": 44,
+        "meaningBook": "个人数字助理",
+        "posBook": "n.",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "handheld PDA",
+        "zh": "手持个人数字助理"
+      },
+      {
+        "en": "check one's PDA",
+        "zh": "查看掌上电脑日程"
+      }
+    ],
+    "memory": {
+      "tip": "取首字母缩写：P(Personal 个人) + D(Digital 数字) + A(Assistant 助理)，按字母表顺序读作 /ˌpiː diː ˈeɪ/。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "smartphone",
+        "pos": "n.",
+        "meaning": "智能手机",
+        "diff": "PDA 是智能手机的前身，主要偏重日程、通讯录与备忘录管理；后来其功能被 smartphone 全面整合取代。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Before smartphones became universal, busy executives relied on a PDA to store contacts and daily schedules.",
+        "zh": "在智能手机普及之前，忙碌的企业高管依靠个人数字助理（掌上电脑）来保存联系人和日常安排。",
+        "blankTarget": "PDA"
+      }
+    ]
+  },
+  {
+    "id": "u04-0514-pill",
+    "term": "pill",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/pɪl/",
+    "ipaUs": "/pɪl/",
+    "meaning": "药片，药丸",
+    "textbookFocus": "名词，指口服的“药片、药丸”，常见搭配 take a pill（服药）、sleeping pill（安眠药）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 2",
+        "bookPage": 229,
+        "orderInSection": 45,
+        "meaningBook": "药片，药丸",
+        "posBook": "n.",
+        "ipaBook": "/pɪl/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "take a pill",
+        "zh": "吃药片/服药"
+      },
+      {
+        "en": "sleeping pill",
+        "zh": "安眠药"
+      }
+    ],
+    "memory": {
+      "roots": "源自拉丁语 pilula（小球，pila 球体的指小词）",
+      "tip": "记住服药用动词 take（take a pill），不用 eat。"
+    },
+    "wordForms": [
+      {
+        "form": "pills",
+        "pos": "n.",
+        "meaning": "药片，药丸（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "tablet",
+        "pos": "n.",
+        "meaning": "药片；平板电脑",
+        "diff": "pill 在日常口语中泛指圆片或胶囊等各类口服药丸；tablet 在药学说明书中特指压制成形的扁平片剂。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The doctor advised him to take one vitamin pill with breakfast every morning.",
+        "zh": "医生建议他每天早上吃早餐时服用一片维生素片。",
+        "blankTarget": "pill"
+      }
+    ]
+  },
+  {
+    "id": "u04-0515-plug",
+    "term": "plug",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/plʌɡ/",
+    "ipaUs": "/plʌɡ/",
+    "meaning": "插入（电源）",
+    "textbookFocus": "动词，本单元指“把插头插入（电源）”，最常用短语动词 plug in（插上电源），反义为 unplug（拔掉插头）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 2",
+        "bookPage": 229,
+        "orderInSection": 46,
+        "meaningBook": "插入（电源）",
+        "posBook": "v.",
+        "ipaBook": "/plʌg/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "plug in",
+        "zh": "插上电源/接通电源"
+      },
+      {
+        "en": "plug into an outlet",
+        "zh": "插入电源插座"
+      }
+    ],
+    "memory": {
+      "tip": "动词变形需双写 g（plugged / plugging）；作名词指“插头”或浴缸的“塞子”。"
+    },
+    "wordForms": [
+      {
+        "form": "plug",
+        "pos": "n.",
+        "meaning": "插头；塞子"
+      },
+      {
+        "form": "unplug",
+        "pos": "v.",
+        "meaning": "拔掉……的电源插头"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "insert",
+        "pos": "v.",
+        "meaning": "插入，嵌入",
+        "diff": "insert 泛指把卡片、钥匙、文字等插入某处；plug (in) 特指把电源插头接入插座通电，或用塞子堵住洞口。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "She laughed when she realized the printer was not broken—she had simply forgotten to plug it into the wall outlet.",
+        "zh": "当她意识到打印机根本没坏、只是自己忘了把插头插进墙上插座时，忍不住笑了起来。",
+        "blankTarget": "plug"
+      }
+    ]
+  },
+  {
+    "id": "u04-0516-plumber",
+    "term": "plumber",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈplʌmə(r)/",
+    "ipaUs": "/ˈplʌmər/",
+    "meaning": "水管工",
+    "textbookFocus": "名词，指安装和维修自来水管、排水管及卫浴设备的“水管工”；特别注意字母 b 不发音！",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 2",
+        "bookPage": 229,
+        "orderInSection": 47,
+        "meaningBook": "水管工",
+        "posBook": "n.",
+        "ipaBook": "/'plʌmə/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "call a plumber",
+        "zh": "叫水管工"
+      },
+      {
+        "en": "licensed plumber",
+        "zh": "持证水管工"
+      }
+    ],
+    "memory": {
+      "roots": "源自拉丁语 plumbum（铅，化学元素符号 Pb 即来源于此），因古罗马水管多用铅制成",
+      "tip": "词源很有趣：古罗马水管用铅（plumbum）造，修水管的人叫 plumber；拼写有 b 但不发音，读作 /ˈplʌmə(r)/（类似 climb、thumb）。"
+    },
+    "wordForms": [
+      {
+        "form": "plumbing",
+        "pos": "n.",
+        "meaning": "管道系统；水暖管道工程"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "electrician",
+        "pos": "n.",
+        "meaning": "电工",
+        "diff": "plumber 专修水路与马桶管道；electrician 专修电路与电气设备。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "When the kitchen pipe started leaking steadily beneath the sink, we had to call an emergency plumber.",
+        "zh": "厨房水槽下方的水管开始不停漏水时，我们不得不叫了紧急维修水管工。",
+        "blankTarget": "plumber"
+      }
+    ]
+  },
+  {
+    "id": "u04-0517-profession",
+    "term": "profession",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/prəˈfeʃn/",
+    "ipaUs": "/prəˈfeʃn/",
+    "meaning": "职业；专业",
+    "textbookFocus": "名词，特指需要较高学历、长期专门培训或执业资格的“职业、专业”（如医生、律师、教师、工程师）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 2",
+        "bookPage": 229,
+        "orderInSection": 48,
+        "meaningBook": "职业；专业",
+        "posBook": "n.",
+        "ipaBook": "/prə'feʃən/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "the medical profession",
+        "zh": "医疗行业/医学界"
+      },
+      {
+        "en": "by profession",
+        "zh": "就职业而言"
+      }
+    ],
+    "memory": {
+      "roots": "pro-（公开地）+ fess（宣称、表白，源自拉丁语 fateri）+ -ion",
+      "tip": "与 professor（教授）同源，原指公开宣誓投身某项专门学问或行当，现代特指高门槛的“专业性职业”。"
+    },
+    "wordForms": [
+      {
+        "form": "professional",
+        "pos": "adj./n.",
+        "meaning": "专业的，职业的；专业人士"
+      },
+      {
+        "form": "professionally",
+        "pos": "adv.",
+        "meaning": "专业地，在职业上"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "occupation",
+        "pos": "n.",
+        "meaning": "职业，工作",
+        "diff": "occupation 泛指各类谋生职业（常见于表格填写）；profession 特指律师、医生、建筑师等需要专门学术训练的专业职业。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Continuous learning is vital in the engineering profession as new technologies rapidly reshape industry standards.",
+        "zh": "随着新技术迅速重塑行业标准，持续学习在工程专业领域至关重要。",
+        "blankTarget": "profession"
+      }
+    ]
+  },
+  {
+    "id": "u04-0518-regular",
+    "term": "regular",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈreɡjələ(r)/",
+    "ipaUs": "/ˈreɡjələr/",
+    "meaning": "通常的；正常的",
+    "textbookFocus": "形容词，意为“通常的、正常的、常规的；有规律的”，反义词为 irregular。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 2",
+        "bookPage": 229,
+        "orderInSection": 49,
+        "meaningBook": "通常的；正常的",
+        "posBook": "adj.",
+        "ipaBook": "/'regjʊlə/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "regular routine",
+        "zh": "日常惯例/常规作息"
+      },
+      {
+        "en": "on a regular basis",
+        "zh": "定期地/经常地"
+      }
+    ],
+    "memory": {
+      "roots": "regul（规则、尺子，源自拉丁语 regula）+ -ar（形容词后缀）",
+      "tip": "与 rule（规则）和 regulate（规范、调节）同源，符合规则、按部就班的就是 regular（常规的、有规律的）。"
+    },
+    "wordForms": [
+      {
+        "form": "regularly",
+        "pos": "adv.",
+        "meaning": "定期地；有规律地"
+      },
+      {
+        "form": "irregular",
+        "pos": "adj.",
+        "meaning": "不规则的；不定期的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "ordinary",
+        "pos": "adj.",
+        "meaning": "普通的，平凡的",
+        "diff": "ordinary 侧重平淡无奇、不特别；regular 侧重按常规标准、有固定周期或正常运转。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Instead of buying an expensive smart toaster, he preferred a regular model with just a single dial.",
+        "zh": "与其买一台昂贵的智能烤面包机，他更喜欢只有一个旋钮的常规款。",
+        "blankTarget": "regular"
+      }
+    ]
+  },
+  {
+    "id": "u04-0519-relaxing",
+    "term": "relaxing",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/rɪˈlæksɪŋ/",
+    "ipaUs": "/rɪˈlæksɪŋ/",
+    "meaning": "使人放松的",
+    "textbookFocus": "形容词，意为“使人放松的、令人惬意的”，多用来修饰环境、假期、音乐、活动等事物。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 2",
+        "bookPage": 229,
+        "orderInSection": 50,
+        "meaningBook": "使人放松的",
+        "posBook": "adj.",
+        "ipaBook": "/rɪ'læksɪŋ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a relaxing weekend",
+        "zh": "一个令人放松的周末"
+      },
+      {
+        "en": "relaxing music",
+        "zh": "令人放松的音乐"
+      }
+    ],
+    "memory": {
+      "roots": "relax（放松）+ -ing（形容词后缀，表“令人……的”）",
+      "tip": "区分 -ing 与 -ed：a relaxing bath（令人放松的澡），I feel relaxed（我感到放松）。"
+    },
+    "wordForms": [
+      {
+        "form": "relax",
+        "pos": "v.",
+        "meaning": "放松，休息"
+      },
+      {
+        "form": "relaxed",
+        "pos": "adj.",
+        "meaning": "感到放松的，自在的"
+      },
+      {
+        "form": "relaxation",
+        "pos": "n.",
+        "meaning": "放松，消遣"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "relaxed",
+        "pos": "adj.",
+        "meaning": "感到轻松的，不紧张的",
+        "diff": "relaxing 形容事物“让人放松”；relaxed 形容人主观“感到轻松”或氛围随和。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Listening to acoustic guitar while walking by the lake is one of the most relaxing ways to unwind after finals.",
+        "zh": "期末考后在湖边散步并听原声吉他曲，是最令人放松的解压方式之一。",
+        "blankTarget": "relaxing"
+      }
+    ]
+  },
+  {
+    "id": "u04-0520-repairman",
+    "term": "repairman",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/rɪˈpeəmæn/",
+    "ipaUs": "/rɪˈpermæn/",
+    "meaning": "修理工",
+    "textbookFocus": "名词，指上门或驻点维修家电、设备的“修理工、维修员”（复数为 repairmen）；现代职场中也常用性别中立词 repair technician。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 2",
+        "bookPage": 229,
+        "orderInSection": 51,
+        "meaningBook": "修理工",
+        "posBook": "n.",
+        "ipaBook": "/rɪ'peəmæn/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "appliance repairman",
+        "zh": "家电修理工"
+      },
+      {
+        "en": "call the repairman",
+        "zh": "叫修理工"
+      }
+    ],
+    "memory": {
+      "roots": "repair（修理）+ man（工人，人员）",
+      "tip": "合成词直观好记，注意复数是把 man 改成 men（repairmen），不要写成 repairmans。"
+    },
+    "wordForms": [
+      {
+        "form": "repairmen",
+        "pos": "n.",
+        "meaning": "修理工（复数）"
+      },
+      {
+        "form": "repair",
+        "pos": "v./n.",
+        "meaning": "修理，修复"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "mechanic",
+        "pos": "n.",
+        "meaning": "机修工，汽车修理师",
+        "diff": "mechanic 多指修理汽车、发动机或重型机械的专业技师；repairman 多指上门修家电、电话或房屋设施的修理工。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "We waited all afternoon for the repairman to arrive and inspect our malfunctioning washing machine.",
+        "zh": "我们等了整整一下午，等修理工上门检查这台出故障的洗衣机。",
+        "blankTarget": "repairman"
+      }
+    ]
+  },
+  {
+    "id": "u04-0521-scribbler",
+    "term": "scribbler",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈskrɪblə(r)/",
+    "ipaUs": "/ˈskrɪblər/",
+    "meaning": "乱写的人；书写潦草的人",
+    "textbookFocus": "名词，指“乱写乱画的人、书写潦草的人”，有时也戏称粗制滥造的“拙劣写手”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 2",
+        "bookPage": 229,
+        "orderInSection": 52,
+        "meaningBook": "乱写的人；书写潦草的人",
+        "posBook": "n.",
+        "ipaBook": "/'skrɪblə/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a hurried scribbler",
+        "zh": "匆忙潦草涂写的人"
+      },
+      {
+        "en": "messy scribbler",
+        "zh": "字迹潦草的乱写者"
+      }
+    ],
+    "memory": {
+      "roots": "scribble（潦草地写、涂鸦，源自拉丁语 scribere 意为“写”）+ -er（表示人）",
+      "tip": "词根 scrib- 表“写”（同源词 describe、subscribe），动词 scribble（胡乱涂写）加 -er 即“乱写的人”。"
+    },
+    "wordForms": [
+      {
+        "form": "scribble",
+        "pos": "v./n.",
+        "meaning": "潦草地写，涂鸦；潦草的字迹"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "writer",
+        "pos": "n.",
+        "meaning": "作家，作者",
+        "diff": "writer 是中性或褒义的“作家、写作者”；scribbler 带贬义或幽默自嘲意味，指字迹潦草乱写的人。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Handwriting recognition apps often struggle when a hurried scribbler jots down lecture notes too quickly.",
+        "zh": "当书写潦草的人飞快地记课堂笔记时，手写识别软件往往会识别困难。",
+        "blankTarget": "scribbler"
+      }
+    ]
+  },
+  {
+    "id": "u04-0522-test-free",
+    "term": "test-free",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˌtest ˈfriː/",
+    "ipaUs": "/ˌtest ˈfriː/",
+    "meaning": "免考试的",
+    "textbookFocus": "复合形容词，意为“免考试的、无需测验的”；掌握构词法“名词 + -free”表示“无……的、免……的”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 2",
+        "bookPage": 229,
+        "orderInSection": 53,
+        "meaningBook": "免考试的",
+        "posBook": "adj.",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "test-free admission",
+        "zh": "免试入学"
+      },
+      {
+        "en": "a test-free course",
+        "zh": "一门免考试的课程"
+      }
+    ],
+    "memory": {
+      "roots": "test（考试）+ -free（免于……的，无……的）",
+      "tip": "类比构词一串记：sugar-free（无糖的）、duty-free（免税的）、stress-free（无压力的）、test-free（免考试的）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "free test",
+        "meaning": "免费测试",
+        "diff": "语序决定含义：free test 是“免费的考试”；test-free 是带连字符的形容词，意为“免于考试的”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Some liberal arts seminars adopt a test-free format, grading students solely on essays and class discussions.",
+        "zh": "一些人文研讨课采用免考试形式，仅凭论文和课堂讨论给学生评分。",
+        "blankTarget": "test-free"
+      }
+    ]
+  },
+  {
+    "id": "u04-0523-toilet",
+    "term": "toilet",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈtɔɪlət/",
+    "ipaUs": "/ˈtɔɪlət/",
+    "meaning": "抽水马桶；卫生间",
+    "textbookFocus": "名词，指“抽水马桶”（英式及全球通用也指“洗手间、卫生间”）；在美式口语中问路找洗手间更礼貌的说法是 restroom。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 2",
+        "bookPage": 229,
+        "orderInSection": 54,
+        "meaningBook": "抽水马桶；卫生间",
+        "posBook": "n.",
+        "ipaBook": "/'tɔɪlɪt/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "flush the toilet",
+        "zh": "冲马桶"
+      },
+      {
+        "en": "public toilet",
+        "zh": "公共卫生间"
+      }
+    ],
+    "memory": {
+      "tip": "注意英美差异：英国说 Where is the toilet? 很自然；在美国说 toilet 通常特指“马桶”，问洗手间建议用 restroom 或 bathroom。"
+    },
+    "wordForms": [
+      {
+        "form": "toilets",
+        "pos": "n.",
+        "meaning": "马桶；卫生间（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "restroom",
+        "pos": "n.",
+        "meaning": "（美式）公共洗手间",
+        "diff": "toilet 既可指抽水马桶也可指英式卫生间；restroom 专指商场、校园等公共场所的洗手间，语气更委婉。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The plumber checked the valve inside the tank to find out why the toilet kept running continuously.",
+        "zh": "水管工检查了水箱里的阀门，想弄清楚为什么抽水马桶一直流水不停。",
+        "blankTarget": "toilet"
+      }
+    ]
+  },
+  {
+    "id": "u04-0524-be-willing-to",
+    "term": "be willing to",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "情愿干…",
+    "textbookFocus": "高频固定短语，意为“愿意、情愿做某事”，后接动词原形（be willing to do sth.），反义为 be unwilling to。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 2",
+        "bookPage": 229,
+        "orderInSection": 55,
+        "meaningBook": "情愿干…",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "be willing to help",
+        "zh": "乐意帮忙"
+      },
+      {
+        "en": "be willing to pay",
+        "zh": "愿意支付"
+      }
+    ],
+    "memory": {
+      "tip": "willing 是形容词“乐意的、自愿的”，比 want to 更强调主观配合度和诚意，常见于申请信和议论文。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "be eager to",
+        "meaning": "渴望做……",
+        "diff": "be willing to 表示“不勉强、乐意接受或配合”；be eager to 语气更强烈，表示“迫切渴望、跃跃欲试”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Many consumers are willing to pay a little extra for appliances that are simple to operate and easy to repair.",
+        "zh": "许多消费者愿意多花一点钱，购买操作简单且易于维修的家电。",
+        "blankTarget": "are willing to"
+      }
+    ]
+  },
+  {
+    "id": "u04-0525-come-up-to",
+    "term": "come up (to)",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "走近，靠近",
+    "textbookFocus": "动词短语，本单元侧重空间动作“走近、靠近（某人/某地）”，另有“达到（某标准或水平）”之意。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 2",
+        "bookPage": 229,
+        "orderInSection": 56,
+        "meaningBook": "走近，靠近",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "come up to someone",
+        "zh": "走到某人跟前"
+      },
+      {
+        "en": "come up to expectations",
+        "zh": "达到预期"
+      }
+    ],
+    "memory": {
+      "tip": "画面记忆：某人迎面走过来停在你跟前就是 come up to you；注意不要与 come up with（想出主意）弄混。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "come up with",
+        "meaning": "想出，提出（主意、方案）",
+        "diff": "介词不同意思全变：come up to 是“走近某人”或“达到标准”；come up with 是“提出想法或解决方案”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "A friendly store clerk came up to me and asked whether I needed help choosing a replacement cable.",
+        "zh": "一位友善的店员走到我跟前，问我是否需要帮忙挑选一根替换数据线。",
+        "blankTarget": "came up to"
+      }
+    ]
+  },
+  {
+    "id": "u04-0526-devote-to",
+    "term": "devote ... to",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "专心于…；致力于…",
+    "textbookFocus": "动词短语，意为“把（时间、精力、一生等）专心致志地投入/奉献于……”，常用 devote oneself/time/energy to (doing) sth.。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 2",
+        "bookPage": 229,
+        "orderInSection": 57,
+        "meaningBook": "专心于…；致力于…",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "devote oneself to",
+        "zh": "致力于……/献身于……"
+      },
+      {
+        "en": "devote time to studying",
+        "zh": "把时间投入到学习中"
+      }
+    ],
+    "memory": {
+      "tip": "超级必考点：devote ... to 中的 to 是介词！后接动词必须用动名词（-ing），如 devote one's life to teaching。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "contribute to",
+        "meaning": "有助于；为……做贡献",
+        "diff": "contribute to 强调客观上促成某结果或捐献力量；devote ... to 强调主观上倾注大量时间、心血或整个人生。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "She decided to devote the entire summer vacation to researching sustainable urban architecture.",
+        "zh": "她决定将整个暑假都投入到可持续城市建筑的研究中。",
+        "blankTarget": "devote the entire summer vacation to"
+      }
+    ]
+  },
+  {
+    "id": "u04-0527-right-away",
+    "term": "right away",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "立刻",
+    "textbookFocus": "副词短语（尤见于美式英语），意为“立刻、马上、毫不迟延”，常放在句末修饰动词。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 2",
+        "bookPage": 229,
+        "orderInSection": 58,
+        "meaningBook": "立刻",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "start right away",
+        "zh": "立刻开始"
+      },
+      {
+        "en": "call back right away",
+        "zh": "马上回电话"
+      }
+    ],
+    "memory": {
+      "tip": "口语与书面均很常用，相当于 immediately / at once，比 immediately 更轻松自然。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "right now",
+        "meaning": "就在此刻，目前",
+        "diff": "right now 既可指“现在正在发生”（I'm busy right now），也可指“马上”；right away 专门表示“立即行动、刻不容缓”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "If you smell gas near the stove, open the windows and contact the utility company right away.",
+        "zh": "如果你在炉灶附近闻到煤气味，应立刻打开窗户并联系燃气公司。",
+        "blankTarget": "right away"
+      }
+    ]
+  },
+  {
+    "id": "u04-0528-shut-off",
+    "term": "shut off",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "关掉；切断",
+    "textbookFocus": "动词短语，意为“关掉、切断（水、电、煤气、引擎或机器运转）”，宾语为代词时放在中间（shut it off）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 4,
+    "units": [
+      4
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 4,
+        "section": "Lesson 2",
+        "bookPage": 229,
+        "orderInSection": 59,
+        "meaningBook": "关掉；切断",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "shut off the water",
+        "zh": "关掉水源/停水"
+      },
+      {
+        "en": "shut off the power",
+        "zh": "切断电源"
+      }
+    ],
+    "memory": {
+      "tip": "shut（关闭）+ off（断开），尤指切断水、电、气总阀或让引擎彻底熄火；过去式与过去分词同形仍为 shut。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "turn off",
+        "meaning": "关掉（灯、电器、水龙头）",
+        "diff": "turn off 最日常，多指按开关关灯或关电视；shut off 语气更强，常指切断主水阀、电源总闸或发动机供油。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Before attempting to fix a leaking pipe, always locate the main valve and shut off the water supply.",
+        "zh": "在尝试修理漏水管道之前，务必先找到总阀门并切断供水。",
+        "blankTarget": "shut off"
+      }
+    ]
+  }
+]

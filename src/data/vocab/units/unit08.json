@@ -1,0 +1,6662 @@
+[
+  {
+    "id": "u08-0923-assume",
+    "term": "assume",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/əˈsjuːm/",
+    "ipaUs": "/əˈsuːm/",
+    "meaning": "假定，假设",
+    "textbookFocus": "本单元核心义为“假定，假设”，常接 that 从句或复合宾语（assume sb./sth. to be...）；注意其在其他语境中还可表“承担（责任）”。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text A",
+        "bookPage": 241,
+        "orderInSection": 1,
+        "meaningBook": "假定，假设",
+        "posBook": "v.",
+        "ipaBook": "/əˈsjuːm/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "assume that ...",
+        "zh": "假定……；认为……"
+      },
+      {
+        "en": "it is reasonable to assume",
+        "zh": "有理由假定"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 ad-（向）+ sumere（拿取）→ 引申为“先拿来当作前提”即假定",
+      "tip": "与 consume（消耗）、resume（重新开始）同含词根 -sume（拿取），结合“先拿来当真”记“假定”。"
+    },
+    "wordForms": [
+      {
+        "form": "assumption",
+        "pos": "n.",
+        "meaning": "假定，设想"
+      },
+      {
+        "form": "assumed",
+        "pos": "adj.",
+        "meaning": "假定的；假装的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "presume",
+        "pos": "v.",
+        "meaning": "推定，推测",
+        "diff": "assume 常指缺乏充分证据时的主观假定；presume 侧重基于一定线索或常理作出的合理推定。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Many travelers assume that booking flights months in advance always guarantees the lowest fare.",
+        "zh": "许多旅行者假定提前几个月订机票总能保证拿到最低票价。",
+        "blankTarget": "assume"
+      }
+    ]
+  },
+  {
+    "id": "u08-0924-belongings",
+    "term": "belongings",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/bɪˈlɒŋɪŋz/",
+    "ipaUs": "/bɪˈlɔːŋɪŋz/",
+    "meaning": "所有物",
+    "textbookFocus": "常用复数形式，指随身携带的财物、所有物，尤其常见于旅行、住宿及行李安检语境。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text A",
+        "bookPage": 241,
+        "orderInSection": 3,
+        "meaningBook": "所有物",
+        "posBook": "n.",
+        "ipaBook": "/bɪˈlɒŋɪŋz/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "personal belongings",
+        "zh": "个人财物，随身物品"
+      },
+      {
+        "en": "pack one's belongings",
+        "zh": "收拾个人物品"
+      }
+    ],
+    "memory": {
+      "roots": "belong（属于）+ -ing（名词后缀）+ -s（复数）→ 属于某人的东西",
+      "tip": "记住表示“所有物”时必须用复数 belongings，作主语时谓语动词用复数。"
+    },
+    "wordForms": [
+      {
+        "form": "belong",
+        "pos": "v.",
+        "meaning": "属于；归属"
+      },
+      {
+        "form": "belonging",
+        "pos": "n.",
+        "meaning": "归属感（常作 a sense of belonging）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "property",
+        "pos": "n.",
+        "meaning": "财产，房产",
+        "diff": "belongings 多指可随身携带的私人物品；property 范围更广，常涵盖房产、土地等不动产及法律意义上的财产权。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Passengers are reminded not to leave their personal belongings unattended in the departure lounge.",
+        "zh": "旅客们被提醒不要将个人随身物品无人看管地留在候机厅内。",
+        "blankTarget": "belongings"
+      }
+    ]
+  },
+  {
+    "id": "u08-0925-boarder",
+    "term": "boarder",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈbɔːdə(r)/",
+    "ipaUs": "/ˈbɔːrdər/",
+    "meaning": "（学校的）寄宿生",
+    "textbookFocus": "本单元指“（学校的）寄宿生”，也可指寄宿并包膳食的房客；注意拼写为 oa，切勿与 border 混淆。",
+    "cefr": null,
+    "syllabusLevel": "extra",
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text A",
+        "bookPage": 241,
+        "orderInSection": 4,
+        "meaningBook": "（学校的）寄宿生",
+        "posBook": "n.",
+        "ipaBook": "/ˈbɔːdə/",
+        "cefr": null,
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a full-time boarder",
+        "zh": "全寄宿生"
+      },
+      {
+        "en": "take in boarders",
+        "zh": "招收寄宿者"
+      }
+    ],
+    "memory": {
+      "roots": "board（膳宿，原指餐桌木板）+ -er（人）→ 在校或他人家中搭伙食宿的人",
+      "tip": "联想 boarding school（寄宿学校），多一个字母 a（boarder）指人，少一个 a（border）指边界。"
+    },
+    "wordForms": [
+      {
+        "form": "board",
+        "pos": "v.",
+        "meaning": "寄宿；登机/登船"
+      },
+      {
+        "form": "boarding",
+        "pos": "n.",
+        "meaning": "寄宿；登机"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "border",
+        "pos": "n.",
+        "meaning": "边界，国界",
+        "diff": "两词同音不同形：boarder 指寄宿生或寄宿房客，border 指国境线或边缘。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "As a weekly boarder at the academy, she returned home to her family every Friday afternoon.",
+        "zh": "作为学院的周寄宿生，她每周五下午都会回家与家人团聚。",
+        "blankTarget": "boarder"
+      }
+    ]
+  },
+  {
+    "id": "u08-0926-boundary",
+    "term": "boundary",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈbaʊndri/",
+    "ipaUs": "/ˈbaʊndri/",
+    "meaning": "分界线",
+    "textbookFocus": "指地理、行政区域或抽象概念的“分界线、界限”，可具体指自然或人造边界，也可比喻文化或学科界限。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text A",
+        "bookPage": 241,
+        "orderInSection": 5,
+        "meaningBook": "分界线",
+        "posBook": "n.",
+        "ipaBook": "/ˈbaʊndərɪ/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "national boundary",
+        "zh": "国界"
+      },
+      {
+        "en": "cross the boundary",
+        "zh": "越过界限"
+      }
+    ],
+    "memory": {
+      "roots": "bound（边界，源自古法语 bodne）+ -ary（名词后缀）→ 分界线",
+      "tip": "由 bound（界限）派生而来，注意拼写中间有 a（bound-ary）。"
+    },
+    "wordForms": [
+      {
+        "form": "bound",
+        "pos": "n.",
+        "meaning": "界限，范围（常用复数）"
+      },
+      {
+        "form": "boundless",
+        "pos": "adj.",
+        "meaning": "无限的，无边无际的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "border",
+        "pos": "n.",
+        "meaning": "边境，国界",
+        "diff": "border 侧重国家或地区交界处的边境地带；boundary 侧重明确划定的分界线，且更常用于抽象界限。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The winding river forms a natural boundary between the two neighboring provinces.",
+        "zh": "这条蜿蜒的河流构成了两个相邻省份之间的天然分界线。",
+        "blankTarget": "boundary"
+      }
+    ]
+  },
+  {
+    "id": "u08-0927-contact",
+    "term": "contact",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈkɒntækt/",
+    "ipaUs": "/ˈkɑːntækt/",
+    "meaning": "联系，联络",
+    "textbookFocus": "本单元作名词表“联系，联络”，常与 keep/stay in、make、lose 等动词搭配；作动词时直接接宾语，不加 with。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text A",
+        "bookPage": 241,
+        "orderInSection": 6,
+        "meaningBook": "联系，联络",
+        "posBook": "n.",
+        "ipaBook": "/ˈkɒntækt/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "keep in contact with",
+        "zh": "与……保持联系"
+      },
+      {
+        "en": "make contact with",
+        "zh": "与……取得联系"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 con-（共同）+ tactus（触碰，来自 tangere）→ 互相接触、联络",
+      "tip": "词根 -tact- 表示“触摸”（如 intact 完好无损的），共同触及即“联系”。"
+    },
+    "wordForms": [
+      {
+        "form": "contact",
+        "pos": "v.",
+        "meaning": "联系，联络（及物动词）"
+      },
+      {
+        "form": "contactless",
+        "pos": "adj.",
+        "meaning": "非接触式的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "contract",
+        "pos": "n.",
+        "meaning": "合同，契约",
+        "diff": "仅差一个字母 r：contact 表“联系、接触”，contract 表“合同”或“收缩”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Reliable internet access allows exchange students to maintain regular contact with their families abroad.",
+        "zh": "可靠的网络接入使交换生能够与海外家人保持定期联系。",
+        "blankTarget": "contact"
+      }
+    ]
+  },
+  {
+    "id": "u08-0928-hostel",
+    "term": "hostel",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈhɒstl/",
+    "ipaUs": "/ˈhɑːstl/",
+    "meaning": "（免费或廉价的）旅社",
+    "textbookFocus": "指面向学生、背包客或特定群体的廉价旅社或青年旅舍，通常提供多人间与公共厨房。",
+    "cefr": "B1",
+    "syllabusLevel": "extra",
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text A",
+        "bookPage": 241,
+        "orderInSection": 7,
+        "meaningBook": "（免费或廉价的）旅社",
+        "posBook": "n.",
+        "ipaBook": "/ˈhɒstəl/",
+        "cefr": "B1",
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "youth hostel",
+        "zh": "青年旅舍"
+      },
+      {
+        "en": "stay at a hostel",
+        "zh": "住在旅社里"
+      }
+    ],
+    "memory": {
+      "roots": "古法语 hostel（源自拉丁语 hospitale，接待客人的地方），与 hotel、hospital 同源",
+      "tip": "比 hotel 多一个 s，可以联想 student（学生）住的廉价旅社即 hostel。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "hostile",
+        "pos": "adj.",
+        "meaning": "敌对的，充满敌意的",
+        "diff": "拼写相近但词源与词义截然不同：hostel 指廉价旅社，hostile 指怀有敌意的。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "To keep travel expenses low, the backpackers booked bunk beds at a centrally located youth hostel.",
+        "zh": "为了降低旅行开销，背包客们在市中心的一家青年旅舍预订了上下铺床位。",
+        "blankTarget": "hostel"
+      }
+    ]
+  },
+  {
+    "id": "u08-0929-pillowcase",
+    "term": "pillowcase",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈpɪləʊkeɪs/",
+    "ipaUs": "/ˈpɪloʊkeɪs/",
+    "meaning": "枕头套",
+    "textbookFocus": "复合名词，指“枕头套”，常出现在住宿、旅社或日常起居用品语境中。",
+    "cefr": null,
+    "syllabusLevel": "extra",
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text A",
+        "bookPage": 241,
+        "orderInSection": 8,
+        "meaningBook": "枕头套",
+        "posBook": "n.",
+        "ipaBook": "/ˈpɪləʊkeɪs/",
+        "cefr": null,
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a clean pillowcase",
+        "zh": "干净的枕头套"
+      },
+      {
+        "en": "change the pillowcase",
+        "zh": "更换枕头套"
+      }
+    ],
+    "memory": {
+      "roots": "pillow（枕头）+ case（套，罩）→ 枕头套",
+      "tip": "直观合成词，case 在此表“保护罩/套”，类似 suitcase（手提箱）、bookcase（书柜）。"
+    },
+    "wordForms": [
+      {
+        "form": "pillow",
+        "pos": "n.",
+        "meaning": "枕头"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "bedsheet",
+        "pos": "n.",
+        "meaning": "床单",
+        "diff": "pillowcase 专指套在枕头上的布套，bedsheet 指铺在床垫上的床单。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Some budget hostels ask guests to bring their own sleeping bags or rent a fresh sheet and pillowcase at reception.",
+        "zh": "一些经济型旅社要求住客自带睡袋，或者在前台租用干净的床单和枕头套。",
+        "blankTarget": "pillowcase"
+      }
+    ]
+  },
+  {
+    "id": "u08-0930-transit",
+    "term": "transit",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈtrænzɪt/",
+    "ipaUs": "/ˈtrænzɪt/",
+    "meaning": "输送",
+    "textbookFocus": "本单元表“输送、运输，中转”，常用于物流运输、公共交通（public transit）及机场过境语境。",
+    "cefr": null,
+    "syllabusLevel": "higher",
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text A",
+        "bookPage": 241,
+        "orderInSection": 9,
+        "meaningBook": "输送",
+        "posBook": "n.",
+        "ipaBook": "/ˈtrænsɪt/",
+        "cefr": null,
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "public transit",
+        "zh": "公共交通"
+      },
+      {
+        "en": "damaged in transit",
+        "zh": "在运输途中损坏"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 trans-（跨越）+ ire（走，过去分词 itus）→ 穿过、运送过去",
+      "tip": "结合 exit（出口，ex- + it）和 transition（过渡）记忆词根 -it-（走）。"
+    },
+    "wordForms": [
+      {
+        "form": "transition",
+        "pos": "n.",
+        "meaning": "过渡，转变"
+      },
+      {
+        "form": "transitory",
+        "pos": "adj.",
+        "meaning": "短暂的，暂时的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "transport",
+        "pos": "n.",
+        "meaning": "交通运输，运输工具",
+        "diff": "transport 泛指人或货物的运输方式与系统；transit 强调“经由、中转、运送过程”或城市公交系统。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Efficient urban rail transit significantly reduces traffic congestion during peak commuting hours.",
+        "zh": "高效的城市轨道交通能大幅缓解高峰通勤时段的交通拥堵。",
+        "blankTarget": "transit"
+      }
+    ]
+  },
+  {
+    "id": "u08-0931-vehicle",
+    "term": "vehicle",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈviːəkl/",
+    "ipaUs": "/ˈviːəkl/",
+    "meaning": "（陆地）交通工具",
+    "textbookFocus": "本单元指“（陆地）交通工具，车辆”，正式用语；注意字母 h 不发音，且可引申为“传播媒介”。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text A",
+        "bookPage": 241,
+        "orderInSection": 10,
+        "meaningBook": "（陆地）交通工具",
+        "posBook": "n.",
+        "ipaBook": "/ˈviːɪkl/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "motor vehicle",
+        "zh": "机动车辆"
+      },
+      {
+        "en": "electric vehicle",
+        "zh": "电动汽车"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 vehiculum（运输工具），来自 vehere（运载）",
+      "tip": "特别注意发音中 h 静音，重音在第一音节，读作 /ˈviːəkl/。"
+    },
+    "wordForms": [
+      {
+        "form": "vehicular",
+        "pos": "adj.",
+        "meaning": "车辆的，交通工具的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "vessel",
+        "pos": "n.",
+        "meaning": "船只，舰艇；容器",
+        "diff": "vehicle 通常指陆地行驶的车辆（或航天器），而 vessel 指大型水上船只。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Private vehicles are banned from entering the historic old town to protect its narrow cobblestone streets.",
+        "zh": "为保护狭窄的鹅卵石街道，私家车禁止驶入历史老城区。",
+        "blankTarget": "vehicles"
+      }
+    ]
+  },
+  {
+    "id": "u08-0932-via",
+    "term": "via",
+    "category": "word",
+    "pos": "prep.",
+    "ipaUk": "/ˈvaɪə/",
+    "ipaUs": "/ˈvaɪə/",
+    "meaning": "通过",
+    "textbookFocus": "介词，表“通过，经由”，既可指路线经过某地，也可指借助某种媒介、渠道或方式。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text A",
+        "bookPage": 241,
+        "orderInSection": 11,
+        "meaningBook": "通过",
+        "posBook": "prep.",
+        "ipaBook": "/ˈvaɪə,ˈviːə/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "fly to Paris via London",
+        "zh": "经由伦敦飞往巴黎"
+      },
+      {
+        "en": "communicate via email",
+        "zh": "通过电子邮件联系"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 via（道路，夺格形式意为“取道、经由”）",
+      "tip": "联想 viaduct（高架桥）和 obvious（明显的，ob- + via 挡在路上的），均含词根 via（路）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "through",
+        "pos": "prep.",
+        "meaning": "穿过，通过",
+        "diff": "via 更简洁正式，常用于行程经停站或电子通信渠道；through 侧重空间上的“穿透”或过程中的经历。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Applicants can submit their travel grant forms directly via the university's online portal.",
+        "zh": "申请者可以直接通过学校的在线门户提交旅行资助申请表。",
+        "blankTarget": "via"
+      }
+    ]
+  },
+  {
+    "id": "u08-0933-at-home",
+    "term": "at home",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "不拘束的",
+    "textbookFocus": "本单元核心义为“不拘束的，自在的”，常与 feel、make oneself 等搭配，构成 feel at home / make oneself at home。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text A",
+        "bookPage": 241,
+        "orderInSection": 12,
+        "meaningBook": "不拘束的",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "feel completely at home",
+        "zh": "感到非常自在、不拘束"
+      },
+      {
+        "en": "make yourself at home",
+        "zh": "别拘束，就像在自己家一样"
+      }
+    ],
+    "memory": {
+      "tip": "“像在家里一样”自然就是“放松、不拘束”，注意与 be at home with（精通、熟悉）区分语境。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "at ease",
+        "meaning": "自在，不拘束，放心",
+        "diff": "at home 强调环境或氛围让人有归属感般的自在；at ease 侧重内心放松、没有紧张或顾虑。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The warm hospitality of the host family immediately made the exchange student feel at home.",
+        "zh": "寄宿家庭的热情款待立刻让这位交换生感到自在不拘束。",
+        "blankTarget": "at home"
+      }
+    ]
+  },
+  {
+    "id": "u08-0934-be-familiar-with",
+    "term": "be familiar with",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "对…熟悉",
+    "textbookFocus": "固定搭配，表“对……熟悉”，主语通常是人，宾语是人或事物；切勿与 be familiar to 颠倒主宾语。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text A",
+        "bookPage": 241,
+        "orderInSection": 13,
+        "meaningBook": "对…熟悉",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "be familiar with local customs",
+        "zh": "熟悉当地风俗"
+      },
+      {
+        "en": "become familiar with the route",
+        "zh": "逐渐熟悉路线"
+      }
+    ],
+    "memory": {
+      "tip": "口诀区分：人 be familiar with 物（人熟悉物）；物 be familiar to 人（物对人而言很熟悉）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "be familiar to",
+        "meaning": "为……所熟悉",
+        "diff": "主宾关系相反：sb. be familiar with sth.（某人熟悉某物）vs. sth. be familiar to sb.（某物为某人所熟悉）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Tour guides must be familiar with both the historical background and the safety regulations of the site.",
+        "zh": "导游必须既熟悉景点的历史背景，又熟悉其安全规定。",
+        "blankTarget": "be familiar with"
+      }
+    ]
+  },
+  {
+    "id": "u08-0935-in-transit",
+    "term": "in transit",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "在途中",
+    "textbookFocus": "介词短语，表“在途中，在运输/转运中”，常用于包裹寄送、货物物流或旅客转机场景。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text A",
+        "bookPage": 241,
+        "orderInSection": 14,
+        "meaningBook": "在途中",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "lost in transit",
+        "zh": "在运输途中遗失"
+      },
+      {
+        "en": "passengers in transit",
+        "zh": "过境/中转旅客"
+      }
+    ],
+    "memory": {
+      "tip": "由 in + transit（输送/过境）构成，中间不加冠词，类似 in progress（进行中）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "on the way",
+        "meaning": "在路上；即将到来",
+        "diff": "on the way 较口语且泛指人在去某地的路上；in transit 更偏物流运输或国际旅行中转的正式表达。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Because the fragile instruments could be damaged in transit, the museum insured them for their full value.",
+        "zh": "由于这些易碎仪器可能在运输途中受损，博物馆为它们投了全额保险。",
+        "blankTarget": "in transit"
+      }
+    ]
+  },
+  {
+    "id": "u08-0936-keep-contact-with",
+    "term": "keep contact with",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "与…保持联络",
+    "textbookFocus": "动词短语，表“与……保持联络”，写作中也常见 keep in contact with 或 stay in touch with。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text A",
+        "bookPage": 241,
+        "orderInSection": 15,
+        "meaningBook": "与…保持联络",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "keep contact with friends",
+        "zh": "与朋友保持联络"
+      },
+      {
+        "en": "keep close contact with",
+        "zh": "与……保持密切联络"
+      }
+    ],
+    "memory": {
+      "tip": "直译“保持与……的联络”，注意与动词 contact（直接接宾语，不加 with）区分句法。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "keep in touch with",
+        "meaning": "与……保持联系",
+        "diff": "两者意思基本一致，keep in touch with 更偏日常亲近口语，keep (in) contact with 在正式及商务语境中更常见。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Even after returning from her gap year abroad, she managed to keep contact with the friends she met on the road.",
+        "zh": "即使海外间隔年归来后，她依然设法与旅途中结识的朋友们保持联络。",
+        "blankTarget": "keep contact with"
+      }
+    ]
+  },
+  {
+    "id": "u08-0937-awesome",
+    "term": "awesome",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈɔːsəm/",
+    "ipaUs": "/ˈɔːsəm/",
+    "meaning": "非常好的",
+    "textbookFocus": "本单元取日常赞美义“非常好的，极棒的”；在正式书面语中也可保留原义“令人敬畏的，惊人的”。",
+    "cefr": "A2",
+    "syllabusLevel": "higher",
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text B",
+        "bookPage": 242,
+        "orderInSection": 16,
+        "meaningBook": "非常好的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈɔːsəm/",
+        "cefr": "A2",
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "an awesome view",
+        "zh": "绝美的景色"
+      },
+      {
+        "en": "an awesome experience",
+        "zh": "极棒的体验"
+      }
+    ],
+    "memory": {
+      "roots": "awe（敬畏）+ -some（充满……的）→ 令人敬畏的 → 口语引申为“太棒了”",
+      "tip": "与 awful（极坏的）同源于 awe，但两者现代情感色彩截然相反：awesome 褒义，awful 贬义。"
+    },
+    "wordForms": [
+      {
+        "form": "awe",
+        "pos": "n.",
+        "meaning": "敬畏，惊叹"
+      },
+      {
+        "form": "awesomeness",
+        "pos": "n.",
+        "meaning": "极佳，令人惊叹"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "awful",
+        "pos": "adj.",
+        "meaning": "糟糕的，极坏的",
+        "diff": "同出 awe，但 awesome 现代多表“极好的、令人赞叹的”，awful 则表“极糟糕的、可怕的”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Watching the sunrise from the canyon rim was an awesome sight that none of us will ever forget.",
+        "zh": "在峡谷边缘观看日出是一幅极美的景象，我们谁也不会忘记。",
+        "blankTarget": "awesome"
+      }
+    ]
+  },
+  {
+    "id": "u08-0938-glide",
+    "term": "glide",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ɡlaɪd/",
+    "ipaUs": "/ɡlaɪd/",
+    "meaning": "滑行",
+    "textbookFocus": "表平稳、顺畅且几乎无声地“滑行，滑翔”，可用于滑翔伞、鸟类、冰上滑行或船只水面滑行。",
+    "cefr": null,
+    "syllabusLevel": "higher",
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text B",
+        "bookPage": 242,
+        "orderInSection": 17,
+        "meaningBook": "滑行",
+        "posBook": "v.",
+        "ipaBook": "/glaɪd/",
+        "cefr": null,
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "glide through the air",
+        "zh": "在空中滑翔"
+      },
+      {
+        "en": "glide across the ice",
+        "zh": "在冰面上滑行"
+      }
+    ],
+    "memory": {
+      "tip": "由字母组合 gl- 联想光滑、轻盈（如 glass、gloss），加上 slide（滑动）的尾音 -ide，记住平稳“滑行”。"
+    },
+    "wordForms": [
+      {
+        "form": "glider",
+        "pos": "n.",
+        "meaning": "滑翔机"
+      },
+      {
+        "form": "gliding",
+        "pos": "n.",
+        "meaning": "滑翔运动"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "slide",
+        "pos": "v.",
+        "meaning": "滑动，滑落",
+        "diff": "slide 强调沿表面摩擦滑动（常带重力下滑感）；glide 强调优雅、轻盈、平稳无阻力地滑行或空中滑翔。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Caught by a gentle thermal current, the hang-glider began to glide effortlessly above the coastal cliffs.",
+        "zh": "借着一股轻柔的上升暖气流，悬挂式滑翔机开始在海岸悬崖上空毫不费力地滑翔。",
+        "blankTarget": "glide"
+      }
+    ]
+  },
+  {
+    "id": "u08-0939-massage",
+    "term": "massage",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈmæsɑːʒ/",
+    "ipaUs": "/məˈsɑːʒ/",
+    "meaning": "推拿，按摩",
+    "textbookFocus": "指“推拿，按摩”，可作名词也可作动词；注意与 message（消息）仅差一个字母且重音和发音都不同。",
+    "cefr": null,
+    "syllabusLevel": "highest",
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text B",
+        "bookPage": 242,
+        "orderInSection": 18,
+        "meaningBook": "推拿，按摩",
+        "posBook": "n.",
+        "ipaBook": "/məˈsɑːʒ/",
+        "cefr": null,
+        "syllabusLevel": "highest"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "have a full-body massage",
+        "zh": "做一次全身按摩"
+      },
+      {
+        "en": "massage therapist",
+        "zh": "按摩师"
+      }
+    ],
+    "memory": {
+      "tip": "法语借词，保留尾音 /ɑːʒ/；拼写中有两个 a（m-a-ss-a-ge），可联想按摩让人舒坦地喊“啊（a）”。"
+    },
+    "wordForms": [
+      {
+        "form": "massage",
+        "pos": "v.",
+        "meaning": "给……按摩；揉捏"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "message",
+        "pos": "n.",
+        "meaning": "信息，消息",
+        "diff": "拼写仅第二个字母不同：massage（按摩）读 /məˈsɑːʒ/ 或 /ˈmæsɑːʒ/，message（消息）读 /ˈmesɪdʒ/。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "After a long day of mountain hiking, a relaxing shoulder massage helped relieve her muscle tension.",
+        "zh": "经过一整天的山地徒步后，一次舒缓的肩部按摩帮她缓解了肌肉紧张。",
+        "blankTarget": "massage"
+      }
+    ]
+  },
+  {
+    "id": "u08-0940-radical",
+    "term": "radical",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈrædɪkl/",
+    "ipaUs": "/ˈrædɪkl/",
+    "meaning": "彻底的，完全的",
+    "textbookFocus": "本单元核心义为“彻底的，完全的，根本的”（如 radical change），在政治或社会语境中也可指“激进的”。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text B",
+        "bookPage": 242,
+        "orderInSection": 19,
+        "meaningBook": "彻底的，完全的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈrædɪkəl/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "radical change",
+        "zh": "彻底的变革"
+      },
+      {
+        "en": "take radical measures",
+        "zh": "采取根本性/激进措施"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 radix / radic-（根）+ -al（形容词后缀）→ 从根部出发的 → 彻底的、根本的",
+      "tip": "与 radish（萝卜，吃根的蔬菜）和 eradicate（根除）同源，抓住“根”就能理解“根本的、彻底的”。"
+    },
+    "wordForms": [
+      {
+        "form": "radically",
+        "pos": "adv.",
+        "meaning": "彻底地，根本地"
+      },
+      {
+        "form": "radical",
+        "pos": "n.",
+        "meaning": "激进分子"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "drastic",
+        "pos": "adj.",
+        "meaning": "猛烈的，极端的",
+        "diff": "radical 侧重“触及根本的、彻底改变原有模式的”；drastic 侧重行动手段严厉、剧烈且立竿见影。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Switching from a packed tour schedule to slow travel represented a radical departure from his usual holiday style.",
+        "zh": "从紧凑的跟团行程转向慢旅行，对他惯常的度假方式而言是一次彻底的转变。",
+        "blankTarget": "radical"
+      }
+    ]
+  },
+  {
+    "id": "u08-0941-skydiving",
+    "term": "skydiving",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈskaɪdaɪvɪŋ/",
+    "ipaUs": "/ˈskaɪdaɪvɪŋ/",
+    "meaning": "跳伞运动",
+    "textbookFocus": "不可数名词，指高空“跳伞运动”，常与 go skydiving 等极限旅游休闲活动搭配出现。",
+    "cefr": null,
+    "syllabusLevel": "extra",
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text B",
+        "bookPage": 242,
+        "orderInSection": 20,
+        "meaningBook": "跳伞运动",
+        "posBook": "n.",
+        "ipaBook": "/ˈskaɪdaɪvɪŋ/",
+        "cefr": null,
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "go skydiving",
+        "zh": "去玩跳伞运动"
+      },
+      {
+        "en": "tandem skydiving",
+        "zh": "双人绑带跳伞"
+      }
+    ],
+    "memory": {
+      "roots": "sky（天空）+ diving（俯冲，跳水）→ 从高空俯冲跃下 → 跳伞运动",
+      "tip": "直觉合成词：“天空（sky）+ 跳水（diving）”，生动描绘开伞前的自由落体动作。"
+    },
+    "wordForms": [
+      {
+        "form": "skydive",
+        "pos": "v.",
+        "meaning": "进行跳伞运动"
+      },
+      {
+        "form": "skydiver",
+        "pos": "n.",
+        "meaning": "跳伞运动员"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "paragliding",
+        "pos": "n.",
+        "meaning": "滑翔伞运动",
+        "diff": "skydiving 是从飞机上跳下经历自由落体后开伞；paragliding 通常从山坡起跑借气流滑翔。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Thrill-seeking tourists often travel to New Zealand for bungee jumping and tandem skydiving.",
+        "zh": "追求刺激的游客常前往新西兰体验蹦极和双人跳伞运动。",
+        "blankTarget": "skydiving"
+      }
+    ]
+  },
+  {
+    "id": "u08-0942-spa",
+    "term": "spa",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/spɑː/",
+    "ipaUs": "/spɑː/",
+    "meaning": "矿泉疗养地",
+    "textbookFocus": "指“矿泉疗养地，温泉度假村”，现代也泛指提供水疗、按摩和休闲护理的水疗中心。",
+    "cefr": null,
+    "syllabusLevel": "extra",
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text B",
+        "bookPage": 242,
+        "orderInSection": 21,
+        "meaningBook": "矿泉疗养地",
+        "posBook": "n.",
+        "ipaBook": "/spɑː/",
+        "cefr": null,
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a luxury spa resort",
+        "zh": "豪华温泉疗养度假村"
+      },
+      {
+        "en": "spa treatment",
+        "zh": "水疗护理"
+      }
+    ],
+    "memory": {
+      "roots": "源自比利时著名矿泉城镇 Spa（斯帕）的地名",
+      "tip": "英语直接借用了比利时温泉名城 Spa 的名称，短小易记，常与 massage、resort 同场出现。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "resort",
+        "pos": "n.",
+        "meaning": "度假胜地",
+        "diff": "resort 泛指各类海滨、滑雪或休闲度假区；spa 特指以矿泉水疗、养生放松为特色的疗养地或水疗馆。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Visitors come from across Europe to soak in the mineral-rich thermal pools at this historic mountain spa.",
+        "zh": "游客们从欧洲各地慕名而来，在这座历史悠久的山地矿泉疗养地浸泡富含矿物质的温泉池。",
+        "blankTarget": "spa"
+      }
+    ]
+  },
+  {
+    "id": "u08-0943-stationary",
+    "term": "stationary",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈsteɪʃənri/",
+    "ipaUs": "/ˈsteɪʃəneri/",
+    "meaning": "静止的，不动的",
+    "textbookFocus": "形容词，指“静止的，不动的”（如 stationary bike 健身单车、stationary traffic 停滞车流）；极易与 stationery 混淆。",
+    "cefr": null,
+    "syllabusLevel": "higher",
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text B",
+        "bookPage": 242,
+        "orderInSection": 22,
+        "meaningBook": "静止的，不动的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈsteɪʃənərɪ/",
+        "cefr": null,
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a stationary bike",
+        "zh": "固定健身单车"
+      },
+      {
+        "en": "remain stationary",
+        "zh": "保持静止不动"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 stationarius（固定的，驻守的），来自 statio（站立、位置）",
+      "tip": "拼写巧记：a 在 parked（停泊的）和 stationary（静止的）里；e 在 pen/paper 和 stationery（文具）里。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "stationery",
+        "pos": "n.",
+        "meaning": "文具，信纸",
+        "diff": "两词同音：stationary（-ary）是形容词“静止的”，stationery（-ery）是不可数名词“文具”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "When bad weather prevents outdoor cycling, she trains for forty minutes on a stationary bike at the gym.",
+        "zh": "当恶劣天气妨碍户外骑行时，她就在健身房的固定单车上训练四十分钟。",
+        "blankTarget": "stationary"
+      }
+    ]
+  },
+  {
+    "id": "u08-0944-work-out",
+    "term": "work out",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "锻炼身体",
+    "textbookFocus": "本单元核心义为“锻炼身体，健身”（不及物）；注意其多义性，在其他语境中还可表“解决、算出、进展顺利”。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text B",
+        "bookPage": 242,
+        "orderInSection": 23,
+        "meaningBook": "锻炼身体",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "work out at the gym",
+        "zh": "在健身房锻炼"
+      },
+      {
+        "en": "work out regularly",
+        "zh": "定期锻炼身体"
+      }
+    ],
+    "memory": {
+      "tip": "作动词短语表“健身”时分开写（work out），合写为名词 workout 表示“一次健身训练”。"
+    },
+    "wordForms": [
+      {
+        "form": "workout",
+        "pos": "n.",
+        "meaning": "体育锻炼，健身训练"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "exercise",
+        "pos": "v.",
+        "meaning": "锻炼，运动",
+        "diff": "exercise 泛指各类身体或脑力锻炼；work out 较口语化，特指有计划、偏高强度的健身房或体能训练。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Even while traveling on business, he makes time every morning to work out in the hotel fitness center.",
+        "zh": "即使在出差期间，他每天早上也会抽出时间在酒店健身中心锻炼身体。",
+        "blankTarget": "work out"
+      }
+    ]
+  },
+  {
+    "id": "u08-0945-abridge",
+    "term": "abridge",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/əˈbrɪdʒ/",
+    "ipaUs": "/əˈbrɪdʒ/",
+    "meaning": "缩短",
+    "textbookFocus": "正式动词，表“缩短，删节（书籍、演讲、行程或权利等）”，出自本单元古典散文语境。",
+    "cefr": null,
+    "syllabusLevel": "extra",
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 24,
+        "meaningBook": "缩短",
+        "posBook": "v.",
+        "ipaBook": "/əˈbrɪdʒ/",
+        "cefr": null,
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "an abridged edition",
+        "zh": "节略本，简编本"
+      },
+      {
+        "en": "abridge a classic novel",
+        "zh": "删节一部经典小说"
+      }
+    ],
+    "memory": {
+      "roots": "古法语 abregier ← 拉丁语 abbreviare（ad- + brevis 短）→ 使变短",
+      "tip": "虽拼写含 bridge，其实源自拉丁语 brevis（短，如 brief），也可借助“架桥（bridge）拉近距离→缩短”辅助记忆。"
+    },
+    "wordForms": [
+      {
+        "form": "abridgment",
+        "pos": "n.",
+        "meaning": "删节，节略本（英式亦作 abridgement）"
+      },
+      {
+        "form": "abridged",
+        "pos": "adj.",
+        "meaning": "删节的，简略的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "condense",
+        "pos": "v.",
+        "meaning": "浓缩，精简",
+        "diff": "abridge 侧重通过删减部分内容使篇幅缩短（如节译本）；condense 侧重提炼改写，保留核心信息而提高密度。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The publisher decided to abridge the three-volume travelogue into a single concise paperback for modern readers.",
+        "zh": "出版商决定将这部三卷本游记删节为一本简明平装书，以方便现代读者阅读。",
+        "blankTarget": "abridge"
+      }
+    ]
+  },
+  {
+    "id": "u08-0946-acquaintance",
+    "term": "acquaintance",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/əˈkweɪntəns/",
+    "ipaUs": "/əˈkweɪntəns/",
+    "meaning": "相识的人",
+    "textbookFocus": "本单元作可数名词指“相识的人，熟人”（交情浅于挚友）；作不可数名词时可表“认识，了解”（如 make sb.'s acquaintance）。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 25,
+        "meaningBook": "相识的人",
+        "posBook": "n.",
+        "ipaBook": "/əˈkweɪntəns/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a casual acquaintance",
+        "zh": "泛泛之交"
+      },
+      {
+        "en": "make someone's acquaintance",
+        "zh": "结识某人"
+      }
+    ],
+    "memory": {
+      "roots": "古法语 acointier（使知晓，源自拉丁语 ad- + cognitus 已知）+ -ance（名词后缀）",
+      "tip": "拆分为 ac- + quaint + -ance，注意拼写中间是 quai，不要漏写字母 i。"
+    },
+    "wordForms": [
+      {
+        "form": "acquaint",
+        "pos": "v.",
+        "meaning": "使熟悉，使了解（常用 acquaint sb. with sth.）"
+      },
+      {
+        "form": "acquainted",
+        "pos": "adj.",
+        "meaning": "熟悉的，认识的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "companion",
+        "pos": "n.",
+        "meaning": "同伴，旅伴",
+        "diff": "acquaintance 指认识但交情不算深的人；companion 指一起出行、共度时光的同伴。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "During his stay in Venice, the young scholar sought introductions to eminent locals rather than settling for casual acquaintances.",
+        "zh": "在威尼斯逗留期间，这位年轻学者设法引荐结交当地名流，而不是仅满足于泛泛之交。",
+        "blankTarget": "acquaintances"
+      }
+    ]
+  },
+  {
+    "id": "u08-0947-arsenal",
+    "term": "arsenal",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈɑːsənl/",
+    "ipaUs": "/ˈɑːrsənl/",
+    "meaning": "军火库",
+    "textbookFocus": "本单元指“军火库，兵工厂”，常见于历史考察或军事语境；现代也可比喻“（方法、手段等的）储藏、库”。",
+    "cefr": null,
+    "syllabusLevel": "highest",
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 27,
+        "meaningBook": "军火库",
+        "posBook": "n.",
+        "ipaBook": "/ˈɑːsɪnl/",
+        "cefr": null,
+        "syllabusLevel": "highest"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a naval arsenal",
+        "zh": "海军兵工厂/军火库"
+      },
+      {
+        "en": "an arsenal of weapons",
+        "zh": "大批武器储备"
+      }
+    ],
+    "memory": {
+      "roots": "经意大利语 arzanà 源自阿拉伯语 dār aṣ-ṣināʿa（工场、造船厂）",
+      "tip": "欧洲历史名城威尼斯著名的兵工厂即 Arsenale，也可借英超阿森纳队名 Arsenal（原由兵工厂工人组建）记住“军火库”。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "armory",
+        "pos": "n.",
+        "meaning": "军械库，武器库",
+        "diff": "armory（英式 armoury）主要指存放轻武器和盔甲的库房；arsenal 既可指大规模军火库，也可指制造武器的兵工厂。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Renaissance travelers were often advised to inspect a city's fortifications, harbors, and military arsenal.",
+        "zh": "文艺复兴时期的旅行者常被建议去考察一座城市的防御工事、港口和军火库。",
+        "blankTarget": "arsenal"
+      }
+    ]
+  },
+  {
+    "id": "u08-0948-cabinet",
+    "term": "cabinet",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈkæbɪnət/",
+    "ipaUs": "/ˈkæbɪnət/",
+    "meaning": "储藏柜",
+    "textbookFocus": "本单元核心义为“储藏柜，陈列柜”（历史语境中常指收藏珍奇藏品的 cabinets of curiosities）；政治语境中还可指“内阁”。",
+    "cefr": "A2",
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 28,
+        "meaningBook": "储藏柜",
+        "posBook": "n.",
+        "ipaBook": "/ˈkæbɪnɪt/",
+        "cefr": "A2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "display cabinet",
+        "zh": "展示柜，陈列柜"
+      },
+      {
+        "en": "filing cabinet",
+        "zh": "文件柜"
+      }
+    ],
+    "memory": {
+      "roots": "cabin（小屋）+ -et（指小后缀）→ 小隔间 → 储藏柜；引申为密室议政的“内阁”",
+      "tip": "记住由“小屋（cabin）+ 小（-et）”演变而来：小柜子叫 cabinet，核心小圈子商议国政就叫“内阁”。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "cupboard",
+        "pos": "n.",
+        "meaning": "碗柜，橱柜",
+        "diff": "cupboard 多指厨房或家中存放日用品的普通橱柜；cabinet 更常指带抽屉或玻璃门的精致陈列柜、文件柜或专业储藏柜。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The museum's glass cabinet holds rare coins, antique maps, and botanical specimens collected in the seventeenth century.",
+        "zh": "博物馆的玻璃陈列柜中存放着十七世纪收集的珍稀硬币、古地图和植物标本。",
+        "blankTarget": "cabinet"
+      }
+    ]
+  },
+  {
+    "id": "u08-0949-correspondence",
+    "term": "correspondence",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˌkɒrəˈspɒndəns/",
+    "ipaUs": "/ˌkɔːrəˈspɑːndəns/",
+    "meaning": "（尤指两个人之间的）通信，通信联系",
+    "textbookFocus": "本单元核心义为“通信，通信联系”（尤指书信往来，常不可数）；学术语境中还可表“一致，对应关系”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 29,
+        "meaningBook": "（尤指两个人之间的）通信，通信联系",
+        "posBook": "n.",
+        "ipaBook": "/ˌkɒrɪsˈpɒndəns/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "keep up a correspondence with",
+        "zh": "与……保持书信往来"
+      },
+      {
+        "en": "personal correspondence",
+        "zh": "私人信件，私人通信"
+      }
+    ],
+    "memory": {
+      "roots": "cor-（共同）+ respond（回应）+ -ence（名词后缀）→ 彼此来回回应 → 通信",
+      "tip": "拆解为 cor + respond + ence：“相互回复”就是“通信”，也引申出“相互呼应/一致”。"
+    },
+    "wordForms": [
+      {
+        "form": "correspond",
+        "pos": "v.",
+        "meaning": "通信；相一致，相当于"
+      },
+      {
+        "form": "correspondent",
+        "pos": "n.",
+        "meaning": "通讯员，记者；通信者"
+      },
+      {
+        "form": "corresponding",
+        "pos": "adj.",
+        "meaning": "相应的，对应的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "communication",
+        "pos": "n.",
+        "meaning": "交流，沟通，通讯",
+        "diff": "communication 泛指口头、书面或电子等一切形式的交流；correspondence 专指书信、电邮等书面往来。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Even after returning to England, he maintained a lifelong correspondence with the scholars he had met in Florence.",
+        "zh": "即使回到英格兰后，他仍与在佛罗伦萨结识的学者们保持着终生的书信往来。",
+        "blankTarget": "correspondence"
+      }
+    ]
+  },
+  {
+    "id": "u08-0950-countryman",
+    "term": "countryman",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈkʌntrimən/",
+    "ipaUs": "/ˈkʌntrimən/",
+    "meaning": "同胞",
+    "textbookFocus": "本单元核心义为“同胞，同国人”（复数 countrymen，女性对应词为 countrywoman）；也可指“乡下人，农夫”。",
+    "cefr": null,
+    "syllabusLevel": "extra",
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 30,
+        "meaningBook": "同胞",
+        "posBook": "n.",
+        "ipaBook": "/ˈkʌntrɪmən/",
+        "cefr": null,
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "fellow countrymen",
+        "zh": "同胞们"
+      },
+      {
+        "en": "meet a countryman abroad",
+        "zh": "在国外遇到同胞"
+      }
+    ],
+    "memory": {
+      "roots": "country（国家；乡村）+ man（人）→ 同一个国家的人（同胞）",
+      "tip": "在海外旅行语境中多译“同胞”，记住复数把 man 改为 men（countrymen）。"
+    },
+    "wordForms": [
+      {
+        "form": "countrywoman",
+        "pos": "n.",
+        "meaning": "女同胞；农妇"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "compatriot",
+        "pos": "n.",
+        "meaning": "同胞，同国人",
+        "diff": "compatriot 语气更书面正式，不含“乡下人”之义；countryman 则兼有“同胞”和“农村人”两义。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Living exclusively among one's own countrymen abroad can prevent a traveler from truly absorbing the local language.",
+        "zh": "在国外只与本国同胞聚居，会妨碍旅行者真正习得当地语言。",
+        "blankTarget": "countrymen"
+      }
+    ]
+  },
+  {
+    "id": "u08-0951-diligent",
+    "term": "diligent",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈdɪlɪdʒənt/",
+    "ipaUs": "/ˈdɪlɪdʒənt/",
+    "meaning": "细致的，潜心的",
+    "textbookFocus": "本单元强调“细致的，潜心的，勤勉认真的”，常用来形容研究、观察或学习态度的一丝不苟。",
+    "cefr": null,
+    "syllabusLevel": "higher",
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 31,
+        "meaningBook": "细致的，潜心的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈdɪlɪdʒənt/",
+        "cefr": null,
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "diligent inquiry",
+        "zh": "细致的探究"
+      },
+      {
+        "en": "a diligent student",
+        "zh": "勤勉认真的学生"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 diligere（珍视、精心挑选，来自 dis- + legere 选择）→ 投入心血做好 → 勤勉细致的",
+      "tip": "注意拼写是单个 l（d-i-l-i-g-e-n-t），不要双写 l。"
+    },
+    "wordForms": [
+      {
+        "form": "diligence",
+        "pos": "n.",
+        "meaning": "勤奋，细致用功"
+      },
+      {
+        "form": "diligently",
+        "pos": "adv.",
+        "meaning": "勤勉地，细致地"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "industrious",
+        "pos": "adj.",
+        "meaning": "勤劳的，刻苦工作的",
+        "diff": "industrious 强调持续不断地辛苦劳作；diligent 除“勤奋”外，还突出“细致、专心、不马虎”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Through diligent observation and careful note-taking, the young diplomat mastered the political landscape of the region.",
+        "zh": "凭借细致的观察和认真的笔记记录，这位年轻外交官摸清了该地区的政治格局。",
+        "blankTarget": "diligent"
+      }
+    ]
+  },
+  {
+    "id": "u08-0952-discipline",
+    "term": "discipline",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈdɪsəplɪn/",
+    "ipaUs": "/ˈdɪsəplɪn/",
+    "meaning": "（大学的）学科，科目",
+    "textbookFocus": "本单元核心义为“（大学的）学科，科目”，是大学英语高频熟词僻义；日常还常表“纪律，自制力，训练”。",
+    "cefr": "C2",
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 32,
+        "meaningBook": "（大学的）学科，科目",
+        "posBook": "n.",
+        "ipaBook": "/ˈdɪsɪplɪn/",
+        "cefr": "C2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "academic discipline",
+        "zh": "学术学科"
+      },
+      {
+        "en": "across different disciplines",
+        "zh": "跨不同学科"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 disciplina（教导、学问，源自 discipulus 门徒、学生）→ 学的科目 / 规范训练",
+      "tip": "与 disciple（门徒）同源：学生学习的具体领域就是“学科”，遵守的规矩就是“纪律”。"
+    },
+    "wordForms": [
+      {
+        "form": "disciplinary",
+        "pos": "adj.",
+        "meaning": "学科的；纪律的"
+      },
+      {
+        "form": "interdisciplinary",
+        "pos": "adj.",
+        "meaning": "跨学科的"
+      },
+      {
+        "form": "disciplined",
+        "pos": "adj.",
+        "meaning": "遵守纪律的，自律的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "subject",
+        "pos": "n.",
+        "meaning": "科目，课程",
+        "diff": "subject 常用于中小学课程或泛指具体科目；discipline 更正式，多指大学及科研领域成体系的“学科”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Modern environmental studies draw on insights from multiple academic disciplines, including ecology, economics, and law.",
+        "zh": "现代环境研究借鉴了生态学、经济学和法学等多个学术学科的见解。",
+        "blankTarget": "disciplines"
+      }
+    ]
+  },
+  {
+    "id": "u08-0953-disputation",
+    "term": "disputation",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˌdɪspjuˈteɪʃn/",
+    "ipaUs": "/ˌdɪspjuˈteɪʃn/",
+    "meaning": "争论",
+    "textbookFocus": "正式名词，指“争论，辩论”，在欧洲中世纪及文艺复兴大学传统中特指公开的学术或神学辩论。",
+    "cefr": null,
+    "syllabusLevel": "extra",
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 33,
+        "meaningBook": "争论",
+        "posBook": "n.",
+        "ipaBook": "/ˌdɪspju(ː)ˈteɪʃən/",
+        "cefr": null,
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "academic disputation",
+        "zh": "学术辩论"
+      },
+      {
+        "en": "engage in disputation",
+        "zh": "参与辩论/争论"
+      }
+    ],
+    "memory": {
+      "roots": "dis-（分开）+ putare（思考、计算）+ -ation（名词后缀）→ 各持己见展开争辩",
+      "tip": "由动词 dispute（争论）加 -ation 派生而来，注意去掉词尾 e 后变为 disput-ation。"
+    },
+    "wordForms": [
+      {
+        "form": "dispute",
+        "pos": "v. / n.",
+        "meaning": "争论，质疑；纠纷"
+      },
+      {
+        "form": "disputable",
+        "pos": "adj.",
+        "meaning": "有争议的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "dispute",
+        "pos": "n.",
+        "meaning": "争端，纠纷",
+        "diff": "dispute 常用指具体的利益、领土或劳资纠纷；disputation 语气古雅正式，侧重思想、学术或宗教层面的正式辩论。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Visiting scholars often gathered at European universities to witness formal disputation on philosophy and theology.",
+        "zh": "来访学者常聚集在欧洲大学里，观摩关于哲学和神学的正式学术辩论。",
+        "blankTarget": "disputation"
+      }
+    ]
+  },
+  {
+    "id": "u08-0954-ecclesiastic",
+    "term": "ecclesiastic",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ɪˌkliːziˈæstɪk/",
+    "ipaUs": "/ɪˌkliːziˈæstɪk/",
+    "meaning": "（基督教）教士",
+    "textbookFocus": "本单元作名词指“（基督教）教士，神职人员”；也可作形容词表“教会的，神职的”（亦常用 ecclesiastical）。",
+    "cefr": null,
+    "syllabusLevel": "extra",
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 34,
+        "meaningBook": "（基督教）教士",
+        "posBook": "n.",
+        "ipaBook": "/ɪˌkliːzɪˈæstɪk/",
+        "cefr": null,
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a high-ranking ecclesiastic",
+        "zh": "高级教士"
+      },
+      {
+        "en": "ecclesiastic authority",
+        "zh": "教会权威"
+      }
+    ],
+    "memory": {
+      "roots": "希腊语 ekklēsia（集会，基督教会，来自 ek- 出 + kalein 召集）+ -astic → 教会之人",
+      "tip": "分音节记拼写：ec-cle-si-as-tic，记住双重 c 与单个 s，源自“教会（ecclesia）”。"
+    },
+    "wordForms": [
+      {
+        "form": "ecclesiastical",
+        "pos": "adj.",
+        "meaning": "教会的，基督教神职的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "clergyman",
+        "pos": "n.",
+        "meaning": "牧师，神职人员",
+        "diff": "clergyman 更常见于现代日常英语指牧师；ecclesiastic 语气书面庄重，常见于历史文献指各级教会神职人员。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "In Renaissance Italy, a learned ecclesiastic might serve not only as a church official but also as a patron of the arts.",
+        "zh": "在文艺复兴时期的意大利，一位博学的教士不仅可能担任教会要职，还可能是艺术赞助人。",
+        "blankTarget": "ecclesiastic"
+      }
+    ]
+  },
+  {
+    "id": "u08-0955-eminent",
+    "term": "eminent",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈemɪnənt/",
+    "ipaUs": "/ˈemɪnənt/",
+    "meaning": "显赫的",
+    "textbookFocus": "形容词，表“显赫的，杰出的，著名的”，多用于形容学者、专家、作家或在某一领域声望卓著的人物。",
+    "cefr": "C2",
+    "syllabusLevel": "highest",
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 35,
+        "meaningBook": "显赫的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈemɪnənt/",
+        "cefr": "C2",
+        "syllabusLevel": "highest"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "an eminent scholar",
+        "zh": "杰出学者"
+      },
+      {
+        "en": "eminent in one's field",
+        "zh": "在某领域声名显赫"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 e-（出）+ minere（突出，耸立）+ -ent → 脱颖而出 → 杰出的、显赫的",
+      "tip": "与 prominent（突出的）、imminent（迫近的）对比记忆：e- 向外“突出”即声望“显赫”。"
+    },
+    "wordForms": [
+      {
+        "form": "eminence",
+        "pos": "n.",
+        "meaning": "显赫，卓越声望"
+      },
+      {
+        "form": "eminently",
+        "pos": "adv.",
+        "meaning": "非常，极其，显著地"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "imminent",
+        "pos": "adj.",
+        "meaning": "即将发生的，迫在眉睫的",
+        "diff": "仅首字母不同：eminent 形容人“杰出显赫”，imminent 形容事件（常为危险或变化）“迫在眉睫”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The conference invited several eminent historians to deliver keynote speeches on cross-cultural exchange.",
+        "zh": "大会邀请了数位声名显赫的历史学家就跨文化交流发表主旨演讲。",
+        "blankTarget": "eminent"
+      }
+    ]
+  },
+  {
+    "id": "u08-0956-fame",
+    "term": "fame",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/feɪm/",
+    "ipaUs": "/feɪm/",
+    "meaning": "名声，名气",
+    "textbookFocus": "不可数名词，表“名声，名气，声誉”，常与 rise to、achieve、claim to 等搭配使用。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 36,
+        "meaningBook": "名声，名气",
+        "posBook": "n.",
+        "ipaBook": "/feɪm/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "rise to fame",
+        "zh": "一举成名"
+      },
+      {
+        "en": "international fame",
+        "zh": "国际声誉"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 fama（传闻、声望），源自 fari（说）",
+      "tip": "与 famous（著名的）、infamous（臭名昭著的）同源，核心概念就是“被众人传颂的名声”。"
+    },
+    "wordForms": [
+      {
+        "form": "famous",
+        "pos": "adj.",
+        "meaning": "著名的"
+      },
+      {
+        "form": "famed",
+        "pos": "adj.",
+        "meaning": "闻名的，驰名的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "reputation",
+        "pos": "n.",
+        "meaning": "名声，口碑，声誉",
+        "diff": "fame 侧重“知名度高、广为人知”；reputation 侧重公众对人或机构品格与质量的评价（可好可坏）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The quiet coastal town achieved lasting fame after a celebrated novelist set his masterpiece there.",
+        "zh": "一位著名小说家将自己的杰作背景设在这座宁静的海滨小镇后，小镇便赢得了持久的声誉。",
+        "blankTarget": "fame"
+      }
+    ]
+  },
+  {
+    "id": "u08-0957-fortification",
+    "term": "fortification",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˌfɔːtɪfɪˈkeɪʃn/",
+    "ipaUs": "/ˌfɔːrtɪfɪˈkeɪʃn/",
+    "meaning": "防御工事",
+    "textbookFocus": "指城墙、堡垒、碉堡等“防御工事”（常用复数 fortifications），也可指加强防御或强化营养的行为。",
+    "cefr": null,
+    "syllabusLevel": "extra",
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 37,
+        "meaningBook": "防御工事",
+        "posBook": "n.",
+        "ipaBook": "/ˌfɔːtɪfɪˈkeɪʃən/",
+        "cefr": null,
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "ancient fortifications",
+        "zh": "古代防御工事"
+      },
+      {
+        "en": "coastal fortifications",
+        "zh": "海岸防御工事"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 fortis（坚固的、强壮的）+ -fy（使……）+ -ication（名词后缀）→ 使坚固的设施",
+      "tip": "由 fort（堡垒）→ fortify（筑防、加固）→ fortification（防御工事），层层派生。"
+    },
+    "wordForms": [
+      {
+        "form": "fortify",
+        "pos": "v.",
+        "meaning": "筑防御工事；增强，加固"
+      },
+      {
+        "form": "fort",
+        "pos": "n.",
+        "meaning": "堡垒，要塞"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "fortress",
+        "pos": "n.",
+        "meaning": "要塞，城堡",
+        "diff": "fortress 指整座大型坚固城堡或要塞；fortification 泛指城墙、壕沟、炮台等各类防御设施。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Massive stone fortifications still encircle the medieval harbor, reminding visitors of its strategic importance.",
+        "zh": "厚重的石砌防御工事至今仍环绕着这座中世纪港口，提醒着游客它昔日的战略重要性。",
+        "blankTarget": "fortifications"
+      }
+    ]
+  },
+  {
+    "id": "u08-0958-grave",
+    "term": "grave",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ɡreɪv/",
+    "ipaUs": "/ɡreɪv/",
+    "meaning": "严肃的",
+    "textbookFocus": "本单元作形容词表“严肃的，庄重的；严重的”（熟词僻义），切勿只记住其作名词“坟墓”的含义。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 38,
+        "meaningBook": "严肃的",
+        "posBook": "adj.",
+        "ipaBook": "/greɪv/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a grave expression",
+        "zh": "严肃的神情"
+      },
+      {
+        "en": "grave concern",
+        "zh": "严重关切"
+      }
+    ],
+    "memory": {
+      "roots": "作形容词源自拉丁语 gravis（沉重的、庄重的，与 gravity 重力同源）；作名词“坟墓”则源自古英语 græf（挖掘）",
+      "tip": "结合 gravity（重力；严肃性）记忆形容词 grave：分量“沉重”的即“严肃的、严重的”。"
+    },
+    "wordForms": [
+      {
+        "form": "gravely",
+        "pos": "adv.",
+        "meaning": "严肃地；严重地"
+      },
+      {
+        "form": "gravity",
+        "pos": "n.",
+        "meaning": "严肃性，严重性；重力"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "solemn",
+        "pos": "adj.",
+        "meaning": "庄严的，隆重的",
+        "diff": "solemn 侧重仪式或誓言的庄严肃穆；grave 侧重神情凝重或事态严重、令人担忧。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The senior advisor listened with a grave expression before offering calm and measured counsel.",
+        "zh": "这位资深顾问神情严肃地听完后，给出了冷静而有分寸的建议。",
+        "blankTarget": "grave"
+      }
+    ]
+  },
+  {
+    "id": "u08-0959-inquiry",
+    "term": "inquiry",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ɪnˈkwaɪəri/",
+    "ipaUs": "/ɪnˈkwaɪəri/",
+    "meaning": "询问",
+    "textbookFocus": "指“询问，打听；调查，探究”，英式拼写也常见 enquiry；本单元偏重主动求知与询问。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 39,
+        "meaningBook": "询问",
+        "posBook": "n.",
+        "ipaBook": "/ɪnˈkwaɪərɪ/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "make inquiries about",
+        "zh": "打听/询问有关……的情况"
+      },
+      {
+        "en": "scientific inquiry",
+        "zh": "科学探究"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 in-（向内）+ quaerere（寻求、询问）→ 深入探问",
+      "tip": "由动词 inquire（询问）变化而来，注意词尾去 e 加 y；与 require、acquire 同含词根 -quir-（寻求）。"
+    },
+    "wordForms": [
+      {
+        "form": "inquire",
+        "pos": "v.",
+        "meaning": "询问，打听，调查"
+      },
+      {
+        "form": "inquiring",
+        "pos": "adj.",
+        "meaning": "好问的，爱探究的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "investigation",
+        "pos": "n.",
+        "meaning": "调查，侦查",
+        "diff": "inquiry 可指日常礼貌询问，也可指学术或官方听证质询；investigation 侧重系统收集证据的深入侦查。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Before departing for a remote region, travelers should make careful inquiry into local transport and weather conditions.",
+        "zh": "前往偏远地区出发前，旅行者应仔细询问当地的交通和天气状况。",
+        "blankTarget": "inquiry"
+      }
+    ]
+  },
+  {
+    "id": "u08-0960-lodging",
+    "term": "lodging",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈlɒdʒɪŋ/",
+    "ipaUs": "/ˈlɑːdʒɪŋ/",
+    "meaning": "寄宿之地",
+    "textbookFocus": "指临时租住的“寄宿之地，住所”（常用复数 lodgings，也常以 board and lodging 表“食宿”）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 41,
+        "meaningBook": "寄宿之地",
+        "posBook": "n.",
+        "ipaBook": "/ˈlɒdʒɪŋ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "board and lodging",
+        "zh": "膳食和住宿"
+      },
+      {
+        "en": "find affordable lodging",
+        "zh": "寻找价格实惠的住所"
+      }
+    ],
+    "memory": {
+      "roots": "lodge（暂住，小屋）+ -ing（名词后缀）→ 暂住之处",
+      "tip": "记住 lodge 作名词可指“山间小屋/门房”，作动词表“借宿”，lodging 即“寄宿之地”。"
+    },
+    "wordForms": [
+      {
+        "form": "lodge",
+        "pos": "v. / n.",
+        "meaning": "暂住，寄宿；小屋"
+      },
+      {
+        "form": "lodger",
+        "pos": "n.",
+        "meaning": "寄宿房客"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "accommodation",
+        "pos": "n.",
+        "meaning": "住宿，住处",
+        "diff": "accommodation 是现代最通用的“住宿”统称；lodging 略偏传统，常指短期借宿或租住他人家中的房间。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Changing one's lodging from one district to another helps a traveler experience the varied character of a great city.",
+        "zh": "在不同街区之间更换寄宿之地，有助于旅行者体验一座大城市的多元风貌。",
+        "blankTarget": "lodging"
+      }
+    ]
+  },
+  {
+    "id": "u08-0961-mistress",
+    "term": "mistress",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈmɪstrəs/",
+    "ipaUs": "/ˈmɪstrəs/",
+    "meaning": "情妇",
+    "textbookFocus": "本单元释义为“情妇”；在古典及历史语境中，它也常指“女主人，女教师”或“精通某领域者”（对应 master）。",
+    "cefr": null,
+    "syllabusLevel": "higher",
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 42,
+        "meaningBook": "情妇",
+        "posBook": "n.",
+        "ipaBook": "/ˈmɪstrɪs/",
+        "cefr": null,
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "take a mistress",
+        "zh": "养情妇"
+      },
+      {
+        "en": "mistress of the house",
+        "zh": "女主人"
+      }
+    ],
+    "memory": {
+      "roots": "古法语 maistresse（master 的阴性对应词）",
+      "tip": "与 master（主人）成阴阳性对应，记住其现代常见义“情妇”及古义“女主人”。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "master",
+        "pos": "n.",
+        "meaning": "主人，大师",
+        "diff": "两者原本是男女对应词，但现代英语中 master 多表“大师/硕士”，而 mistress 常专指“情妇”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "In seventeenth-century Europe, political gossip at royal courts frequently revolved around the influence of a monarch's mistress.",
+        "zh": "在十七世纪的欧洲，宫廷里的政治流言常常围绕君主情妇的影响力展开。",
+        "blankTarget": "mistress"
+      }
+    ]
+  },
+  {
+    "id": "u08-0962-monastery",
+    "term": "monastery",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈmɒnəstri/",
+    "ipaUs": "/ˈmɑːnəsteri/",
+    "meaning": "修道院，寺院",
+    "textbookFocus": "指修士或僧侣聚居清修的“修道院，寺院”，常出现在欧洲历史与人文旅游文本中。",
+    "cefr": null,
+    "syllabusLevel": "higher",
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 43,
+        "meaningBook": "修道院，寺院",
+        "posBook": "n.",
+        "ipaBook": "/ˈmɒnəstrɪ/",
+        "cefr": null,
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a medieval monastery",
+        "zh": "中世纪修道院"
+      },
+      {
+        "en": "enter a monastery",
+        "zh": "进入修道院修行"
+      }
+    ],
+    "memory": {
+      "roots": "希腊语 monastērion（独居修行之所），源自 monos（单一、独自）",
+      "tip": "与 monk（修道士，同源 monos）关联记忆：monk 居住的地方就是 monastery。"
+    },
+    "wordForms": [
+      {
+        "form": "monastic",
+        "pos": "adj.",
+        "meaning": "修道院的，禁欲清修的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "convent",
+        "pos": "n.",
+        "meaning": "女修道院",
+        "diff": "monastery 通常指男修士（或僧侣）居住的修道院/寺院；convent 专指女修道士（修女）居住的修道院。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Perched high on the rocky cliff, the centuries-old monastery houses a priceless collection of illuminated manuscripts.",
+        "zh": "这座矗立在岩石峭壁高处的百年修道院珍藏着一批无价的泥金装饰手抄本。",
+        "blankTarget": "monastery"
+      }
+    ]
+  },
+  {
+    "id": "u08-0963-neglect",
+    "term": "neglect",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/nɪˈɡlekt/",
+    "ipaUs": "/nɪˈɡlekt/",
+    "meaning": "忽视，疏忽",
+    "textbookFocus": "动词，表“忽视，疏忽，未能照料”，常接名词或不定式（neglect to do sth. 忘记/疏忽做某事）；也可作名词。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 44,
+        "meaningBook": "忽视，疏忽",
+        "posBook": "v.",
+        "ipaBook": "/nɪˈglekt/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "neglect one's duties",
+        "zh": "玩忽职守"
+      },
+      {
+        "en": "neglect to mention",
+        "zh": "疏忽而未提及"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 neg-（不）+ legere（挑选、收集）→ 不予理会 → 忽视、疏忽",
+      "tip": "与 negative（否定）和 collect（收集）同源：不收进眼里就是 neglect（忽视）。"
+    },
+    "wordForms": [
+      {
+        "form": "neglect",
+        "pos": "n.",
+        "meaning": "忽视，疏忽，冷落"
+      },
+      {
+        "form": "negligent",
+        "pos": "adj.",
+        "meaning": "疏忽大意的，玩忽职守的"
+      },
+      {
+        "form": "negligible",
+        "pos": "adj.",
+        "meaning": "微不足道的，可忽略的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "ignore",
+        "pos": "v.",
+        "meaning": "故意不理睬，无视",
+        "diff": "ignore 强调明明知道却故意置之不理；neglect 侧重因粗心、忙碌或失职而疏忽照料或遗忘。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Travelers who rush from one landmark to another often neglect to appreciate the everyday life of the local community.",
+        "zh": "从一个地标匆忙赶往下一个地标的游客，往往会忽视去体会当地社区的日常生活。",
+        "blankTarget": "neglect"
+      }
+    ]
+  },
+  {
+    "id": "u08-0964-observation",
+    "term": "observation",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˌɒbzəˈveɪʃn/",
+    "ipaUs": "/ˌɑːbzərˈveɪʃn/",
+    "meaning": "观察",
+    "textbookFocus": "本单元核心义为“观察，观察力”，也可指经过观察后得出的“评论，见解”（可数）。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 45,
+        "meaningBook": "观察",
+        "posBook": "n.",
+        "ipaBook": "/ˌɒbzɜˈveɪʃən/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "keen observation",
+        "zh": "敏锐的观察"
+      },
+      {
+        "en": "under close observation",
+        "zh": "在严密观察之下"
+      }
+    ],
+    "memory": {
+      "roots": "ob-（朝向）+ servare（看守、留心）+ -ation → 留心察看 → 观察",
+      "tip": "由动词 observe（观察；遵守）加 -ation 构成，注意字母 s 浊化读 /z/。"
+    },
+    "wordForms": [
+      {
+        "form": "observe",
+        "pos": "v.",
+        "meaning": "观察；遵守；评论"
+      },
+      {
+        "form": "observant",
+        "pos": "adj.",
+        "meaning": "善于观察的，敏锐的"
+      },
+      {
+        "form": "observatory",
+        "pos": "n.",
+        "meaning": "天文台，观象台"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "observance",
+        "pos": "n.",
+        "meaning": "遵守，奉行（习俗/仪式）",
+        "diff": "两词均来自 observe，但 observation 对应“观察/评论”，observance 对应“遵守（法律、节日或宗教礼仪）”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Keeping a daily travel journal sharpens one's powers of observation and preserves fleeting impressions.",
+        "zh": "坚持写旅行日记能磨炼一个人的观察力，并留住转瞬即逝的印象。",
+        "blankTarget": "observation"
+      }
+    ]
+  },
+  {
+    "id": "u08-0965-omit",
+    "term": "omit",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/əˈmɪt/",
+    "ipaUs": "/oʊˈmɪt/",
+    "meaning": "疏忽，遗漏",
+    "textbookFocus": "动词，表“疏忽，遗漏；省略，删去”，过去式和过去分词需双写 t（omitted），可接 doing 或 to do。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 46,
+        "meaningBook": "疏忽，遗漏",
+        "posBook": "v.",
+        "ipaBook": "/əʊˈmɪt/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "omit important details",
+        "zh": "遗漏重要细节"
+      },
+      {
+        "en": "omit to mention",
+        "zh": "疏忽未提及"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 ob-（离开、放过）+ mittere（送、放）→ 放过不送进去 → 遗漏、省略",
+      "tip": "与 admit（允许进入）、submit（提交）、permit（允许）同含词根 -mit（送），且变形时均双写 t。"
+    },
+    "wordForms": [
+      {
+        "form": "omission",
+        "pos": "n.",
+        "meaning": "遗漏，省略，疏忽"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "skip",
+        "pos": "v.",
+        "meaning": "跳过，略过",
+        "diff": "skip 较口语，多指有意跳过某步骤或章节；omit 较正式，既可指有意省略，也可指无意遗漏。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "To keep the guidebook concise, the editors had to omit several minor villages from the regional map.",
+        "zh": "为了使旅游指南保持简明，编辑们不得不从区域地图上省略了几个较小的村庄。",
+        "blankTarget": "omit"
+      }
+    ]
+  },
+  {
+    "id": "u08-0966-prick",
+    "term": "prick",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/prɪk/",
+    "ipaUs": "/prɪk/",
+    "meaning": "刺，戳，扎",
+    "textbookFocus": "本单元作动词表“刺，戳，扎”；在古典散文中亦常比喻“（以小刺）刺激、促使，或刺痛良心”，如 prick in（穿插、点缀）。",
+    "cefr": null,
+    "syllabusLevel": "highest",
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 47,
+        "meaningBook": "刺，戳，扎",
+        "posBook": "v.",
+        "ipaBook": "/prɪk/",
+        "cefr": null,
+        "syllabusLevel": "highest"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "prick one's finger",
+        "zh": "扎破手指"
+      },
+      {
+        "en": "prick someone's conscience",
+        "zh": "刺痛某人的良心"
+      }
+    ],
+    "memory": {
+      "tip": "短小拟声感词，对比 pick（采摘），多一个 r（prick）就像尖刺戳一下，记住“刺、扎”。"
+    },
+    "wordForms": [
+      {
+        "form": "prickly",
+        "pos": "adj.",
+        "meaning": "多刺的；易怒的，棘手的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "pierce",
+        "pos": "v.",
+        "meaning": "刺穿，穿透",
+        "diff": "prick 通常指用针、刺等尖锐小物轻刺表面；pierce 强调较深地刺穿、穿透物体。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "She accidentally managed to prick her thumb on a thorn while photographing wild roses along the garden wall.",
+        "zh": "她在花园围墙边拍摄野玫瑰时，不小心被花刺扎到了大拇指。",
+        "blankTarget": "prick"
+      }
+    ]
+  },
+  {
+    "id": "u08-0967-procure",
+    "term": "procure",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/prəˈkjʊə(r)/",
+    "ipaUs": "/prəˈkjʊr/",
+    "meaning": "（努力）取得，获得",
+    "textbookFocus": "正式动词，表“（经由努力或渠道）取得，获得，采购”，常见于正式公文、古典散文与商务采购语境。",
+    "cefr": null,
+    "syllabusLevel": "extra",
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 48,
+        "meaningBook": "（努力）取得，获得",
+        "posBook": "v.",
+        "ipaBook": "/prəˈkjʊə/",
+        "cefr": null,
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "procure letters of recommendation",
+        "zh": "设法取得推荐信"
+      },
+      {
+        "en": "procure supplies",
+        "zh": "采购补给物资"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 pro-（向前、代为）+ curare（照料、经办）→ 设法办妥而取得",
+      "tip": "含词根 -cur-（关心、处理，如 secure、accurate），费心去办成即“设法获得”。"
+    },
+    "wordForms": [
+      {
+        "form": "procurement",
+        "pos": "n.",
+        "meaning": "采购，取得"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "obtain",
+        "pos": "v.",
+        "meaning": "获得，得到",
+        "diff": "obtain 为通用正式用词；procure 语气更郑重，特别强调经过一番周折、渠道或专门采购才弄到手。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Before setting out for foreign courts, the young traveler managed to procure letters of introduction from respected scholars.",
+        "zh": "在启程前往外国宫廷之前，这位年轻旅行者设法从受人敬重的学者那里取得了介绍信。",
+        "blankTarget": "procure"
+      }
+    ]
+  },
+  {
+    "id": "u08-0968-profit",
+    "term": "profit",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈprɒfɪt/",
+    "ipaUs": "/ˈprɑːfɪt/",
+    "meaning": "好处，益处",
+    "textbookFocus": "本单元核心义为“好处，益处，收获”（不一定指金钱利润），也可作动词表“有益于，从……中获益”（profit from）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 49,
+        "meaningBook": "好处，益处",
+        "posBook": "n.",
+        "ipaBook": "/ˈprɒfɪt/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "to one's profit",
+        "zh": "对某人有益"
+      },
+      {
+        "en": "profit from experience",
+        "zh": "从经验中获益"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 profectus（进步、收益），来自 pro-（向前）+ facere（做）",
+      "tip": "在人文与教育语境中，不要机械译作“商业利润”，而应灵活译为“益处、收获”。"
+    },
+    "wordForms": [
+      {
+        "form": "profit",
+        "pos": "v.",
+        "meaning": "获益，对……有益"
+      },
+      {
+        "form": "profitable",
+        "pos": "adj.",
+        "meaning": "有益的；有利可图的"
+      },
+      {
+        "form": "nonprofit",
+        "pos": "adj.",
+        "meaning": "非营利的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "benefit",
+        "pos": "n.",
+        "meaning": "益处，好处，福利",
+        "diff": "现代英语中表非金钱的“益处”更常用 benefit；profit 如今多指商业利润，但在经典散文中也常表精神与学识上的收获。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Reading widely before visiting a foreign country adds greatly to the intellectual profit of the journey.",
+        "zh": "在造访异国之前广泛阅读，会极大地增添旅途的思想收获。",
+        "blankTarget": "profit"
+      }
+    ]
+  },
+  {
+    "id": "u08-0969-profitable",
+    "term": "profitable",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈprɒfɪtəbl/",
+    "ipaUs": "/ˈprɑːfɪtəbl/",
+    "meaning": "有益的",
+    "textbookFocus": "本单元核心义为“有益的，有收获的”（如 a profitable conversation/journey），在商业语境中也表“有利可图的”。",
+    "cefr": null,
+    "syllabusLevel": "higher",
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 50,
+        "meaningBook": "有益的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈprɒfɪtəbl/",
+        "cefr": null,
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a profitable discussion",
+        "zh": "一场有益的讨论"
+      },
+      {
+        "en": "a profitable experience",
+        "zh": "一次颇有收获的经历"
+      }
+    ],
+    "memory": {
+      "roots": "profit（益处，利润）+ -able（能……的）→ 能带来益处的",
+      "tip": "结合本单元 profit 的“益处”义一起记，在阅读中遇到形容对话、阅读或旅行时译作“有益的”。"
+    },
+    "wordForms": [
+      {
+        "form": "profitably",
+        "pos": "adv.",
+        "meaning": "有益地；有利可图地"
+      },
+      {
+        "form": "profitability",
+        "pos": "n.",
+        "meaning": "盈利能力；有益性"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "lucrative",
+        "pos": "adj.",
+        "meaning": "赚钱的，利润丰厚的",
+        "diff": "lucrative 专指金钱回报丰厚；profitable 既可指商业赚钱，也可指在知识、经验上“有益的”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Her semester abroad proved deeply profitable, broadening both her academic perspective and her cultural empathy.",
+        "zh": "她在海外交流的这一学期证明大有裨益，既拓宽了她的学术视野，也加深了她的文化同理心。",
+        "blankTarget": "profitable"
+      }
+    ]
+  },
+  {
+    "id": "u08-0970-rarity",
+    "term": "rarity",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈreərəti/",
+    "ipaUs": "/ˈrerəti/",
+    "meaning": "罕见的东西（或人）",
+    "textbookFocus": "本单元作可数名词指“罕见的东西（或人），珍品”；作不可数名词时表“稀少，罕见”。",
+    "cefr": "C1",
+    "syllabusLevel": "extra",
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 51,
+        "meaningBook": "罕见的东西（或人）",
+        "posBook": "n.",
+        "ipaBook": "/ˈreərɪtɪ/",
+        "cefr": "C1",
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a collector's rarity",
+        "zh": "收藏家眼中的珍品"
+      },
+      {
+        "en": "be something of a rarity",
+        "zh": "颇为罕见"
+      }
+    ],
+    "memory": {
+      "roots": "rare（稀有的）+ -ity（名词后缀）→ 稀有之物",
+      "tip": "由 rare 去 e 加 -ity 构成，注意英音 /ˈreərəti/ 与美音 /ˈrerəti/ 的元音区别。"
+    },
+    "wordForms": [
+      {
+        "form": "rare",
+        "pos": "adj.",
+        "meaning": "稀有的，罕见的"
+      },
+      {
+        "form": "rarely",
+        "pos": "adv.",
+        "meaning": "很少，难得"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "scarcity",
+        "pos": "n.",
+        "meaning": "缺乏，稀缺",
+        "diff": "scarcity 强调生活必需品或资源“供不应求、短缺”；rarity 强调因稀少而显得独特或珍贵的人或物。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "An unspoiled coastal village free from mass tourism has become a genuine rarity along the Mediterranean.",
+        "zh": "在地中海沿岸，一座未受大众旅游侵扰的原始海滨村庄如今已成了真正的稀罕之地。",
+        "blankTarget": "rarity"
+      }
+    ]
+  },
+  {
+    "id": "u08-0971-recommendation",
+    "term": "recommendation",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˌrekəmenˈdeɪʃn/",
+    "ipaUs": "/ˌrekəmenˈdeɪʃn/",
+    "meaning": "推荐，介绍",
+    "textbookFocus": "指“推荐，介绍；推荐信；建议”，在留学、求职、旅游攻略与历史文献中皆极为高频。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 52,
+        "meaningBook": "推荐，介绍",
+        "posBook": "n.",
+        "ipaBook": "/ˌrekəmenˈdeɪʃən/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "letter of recommendation",
+        "zh": "推荐信，介绍信"
+      },
+      {
+        "en": "on someone's recommendation",
+        "zh": "经某人推荐"
+      }
+    ],
+    "memory": {
+      "roots": "re-（加强）+ commend（称赞、托付）+ -ation → 郑重举荐",
+      "tip": "注意拼写是“单 c 双 m”（re-co-mm-end-ation），这是拼写易错点。"
+    },
+    "wordForms": [
+      {
+        "form": "recommend",
+        "pos": "v.",
+        "meaning": "推荐，建议"
+      },
+      {
+        "form": "recommended",
+        "pos": "adj.",
+        "meaning": "被推荐的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "suggestion",
+        "pos": "n.",
+        "meaning": "建议，提议",
+        "diff": "suggestion 语气较温和，只是提出想法供参考；recommendation 带有“背书、举荐”意味，更具权威性或倾向性。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Following her professor's recommendation, she spent a week studying archival manuscripts at the Bodleian Library.",
+        "zh": "遵照教授的推荐，她在博德利图书馆花了一周时间研读档案手稿。",
+        "blankTarget": "recommendation"
+      }
+    ]
+  },
+  {
+    "id": "u08-0972-reside",
+    "term": "reside",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/rɪˈzaɪd/",
+    "ipaUs": "/rɪˈzaɪd/",
+    "meaning": "居住",
+    "textbookFocus": "正式不及物动词，表“居住，定居”（常接介词 in/at）；抽象用法中 reside in 还可表“（性质、权力等）存在于”。",
+    "cefr": null,
+    "syllabusLevel": "higher",
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 53,
+        "meaningBook": "居住",
+        "posBook": "v.",
+        "ipaBook": "/rɪˈzaɪd/",
+        "cefr": null,
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "reside in a foreign city",
+        "zh": "居住在外国城市"
+      },
+      {
+        "en": "reside permanently",
+        "zh": "永久居住"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 re-（向后、安顿）+ sedere（坐）→ 坐下来安顿 → 居住",
+      "tip": "与 president（总统，坐在前面的人）同含词根 -sid-（坐），注意 s 读浊音 /z/。"
+    },
+    "wordForms": [
+      {
+        "form": "resident",
+        "pos": "n. / adj.",
+        "meaning": "居民；居住的"
+      },
+      {
+        "form": "residence",
+        "pos": "n.",
+        "meaning": "住所，官邸，居住"
+      },
+      {
+        "form": "residential",
+        "pos": "adj.",
+        "meaning": "住宅的，居住区的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "inhabit",
+        "pos": "v.",
+        "meaning": "栖息于，居住于",
+        "diff": "reside 是不及物动词（reside in...），专指人正式居住某地；inhabit 是及物动词，既可用于人也可用于动植物栖息。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Diplomats often reside in the host capital for several years to build lasting institutional relationships.",
+        "zh": "外交官通常会在驻在国首都居住数年，以建立持久的机构关系。",
+        "blankTarget": "reside"
+      }
+    ]
+  },
+  {
+    "id": "u08-0973-resort",
+    "term": "resort",
+    "category": "word",
+    "pos": "v. / n.",
+    "ipaUk": "/rɪˈzɔːt/",
+    "ipaUs": "/rɪˈzɔːrt/",
+    "meaning": "常去之地，胜地",
+    "textbookFocus": "本单元兼含名词“常去之地，度假胜地”和动词“常去；求助于，诉诸（resort to）”，其中 resort to doing sth. 为高频考点。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 54,
+        "meaningBook": "常去",
+        "posBook": "v.",
+        "ipaBook": "/rɪˈzɔːt/",
+        "cefr": null,
+        "syllabusLevel": null
+      },
+      {
+        "glossary": "listening",
+        "unit": 8,
+        "section": "Lesson 1",
+        "bookPage": 231,
+        "orderInSection": 5,
+        "meaningBook": "常去之地，胜地",
+        "posBook": "n.",
+        "ipaBook": "/rɪˈzɔːt/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a seaside resort",
+        "zh": "海滨度假胜地"
+      },
+      {
+        "en": "resort to force",
+        "zh": "诉诸武力"
+      }
+    ],
+    "memory": {
+      "roots": "古法语 resortir（退回、求助于），来自 re-（回）+ sortir（出来）→ 退而求助之处 / 常去之地",
+      "tip": "词尾 -sort 与 sort（种类）同形不同源，记住两层核心义：名词“胜地/最后一招（last resort）”，动词 resort to“诉诸”。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "retreat",
+        "pos": "n.",
+        "meaning": "静修处，隐居处",
+        "diff": "resort 多指配套完善、游客常去的度假胜地；retreat 强调远离喧嚣、安静休养的幽静去处。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The Alpine valley grew from a quiet farming settlement into a world-famous winter ski resort.",
+        "zh": "这座阿尔卑斯山谷从一个宁静的农耕村落发展成了举世闻名的冬季滑雪胜地。",
+        "blankTarget": "resort"
+      }
+    ]
+  },
+  {
+    "id": "u08-0974-robe",
+    "term": "robe",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/rəʊb/",
+    "ipaUs": "/roʊb/",
+    "meaning": "长袍",
+    "textbookFocus": "指宽松的“长袍，礼服长袍”（如毕业学位服、法官袍、僧袍），日常也指浴袍（bathrobe）。",
+    "cefr": null,
+    "syllabusLevel": "highest",
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 55,
+        "meaningBook": "长袍",
+        "posBook": "n.",
+        "ipaBook": "/rəʊb/",
+        "cefr": null,
+        "syllabusLevel": "highest"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "academic robes",
+        "zh": "学位服，学术长袍"
+      },
+      {
+        "en": "a silk robe",
+        "zh": "丝绸长袍"
+      }
+    ],
+    "memory": {
+      "tip": "注意与 rob（抢劫）区分：加了词尾 e（robe）读长音 /əʊ/ 或 /oʊ/，指礼仪或居家的长袍。"
+    },
+    "wordForms": [
+      {
+        "form": "bathrobe",
+        "pos": "n.",
+        "meaning": "浴袍"
+      },
+      {
+        "form": "wardrobe",
+        "pos": "n.",
+        "meaning": "衣橱，全部服装"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "gown",
+        "pos": "n.",
+        "meaning": "长礼服；学位服，长袍",
+        "diff": "gown 常指女士正式晚礼服或学位袍、手术服；robe 泛指宽大宽松的仪式长袍、宗教袍或居家浴袍。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "During the traditional commencement ceremony, every graduating student wore a black velvet-trimmed robe.",
+        "zh": "在传统的毕业典礼上，每位毕业生都身着一件饰有黑色天鹅绒边的长袍。",
+        "blankTarget": "robe"
+      }
+    ]
+  },
+  {
+    "id": "u08-0975-sequester",
+    "term": "sequester",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/sɪˈkwestə(r)/",
+    "ipaUs": "/sɪˈkwestər/",
+    "meaning": "使隔离",
+    "textbookFocus": "正式动词，本单元表“使隔离，使隔绝，使隐退”（常用被动 be sequestered from...）；在法律或环保语境中也指“扣押”或“封存（碳）”。",
+    "cefr": null,
+    "syllabusLevel": "extra",
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 56,
+        "meaningBook": "使隔离",
+        "posBook": "v.",
+        "ipaBook": "/sɪˈkwestə/",
+        "cefr": null,
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "sequester oneself from",
+        "zh": "使自己与……隔绝"
+      },
+      {
+        "en": "be sequestered in a hotel",
+        "zh": "被隔离在酒店内"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 sequestrare（交由第三方保管、使分离），源自 sequester（中立托管人）",
+      "tip": "联想新闻常见表达“隔离陪审团（sequester a jury）”或“碳封存（sequester carbon）”，核心意象就是“隔离开来”。"
+    },
+    "wordForms": [
+      {
+        "form": "sequestered",
+        "pos": "adj.",
+        "meaning": "隐蔽的，偏僻隔绝的"
+      },
+      {
+        "form": "sequestration",
+        "pos": "n.",
+        "meaning": "隔离；扣押；封存"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "isolate",
+        "pos": "v.",
+        "meaning": "使孤立，隔离",
+        "diff": "isolate 是日常和科技通用词；sequester 语气正式书面，常指有意识地隔绝外界接触、司法隔离陪审团或幽居隐退。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Rather than letting travelers sequester themselves with fellow nationals, the essay urges them to mingle with local residents.",
+        "zh": "文章没有主张让旅行者将自己与本国同胞隔离在一起，而是劝勉他们融入当地居民之中。",
+        "blankTarget": "sequester"
+      }
+    ]
+  },
+  {
+    "id": "u08-0976-treasury",
+    "term": "treasury",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈtreʒəri/",
+    "ipaUs": "/ˈtreʒəri/",
+    "meaning": "宝库，珍藏室",
+    "textbookFocus": "本单元核心义为“宝库，珍藏室”（也可比喻知识或艺术宝库）；首字母大写 the Treasury 指英国或美国的“财政部”。",
+    "cefr": null,
+    "syllabusLevel": "highest",
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 57,
+        "meaningBook": "宝库，珍藏室",
+        "posBook": "n.",
+        "ipaBook": "/ˈtreʒərɪ/",
+        "cefr": null,
+        "syllabusLevel": "highest"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a treasury of art",
+        "zh": "艺术宝库"
+      },
+      {
+        "en": "the national treasury",
+        "zh": "国库"
+      }
+    ],
+    "memory": {
+      "roots": "treasure（宝藏，源自希腊语 thēsauros）+ -y（表示场所）→ 存放珍宝的房间/库房",
+      "tip": "由 treasure 去 e 加 y 构成，记住“存宝藏的地方”就是“宝库、国库”。"
+    },
+    "wordForms": [
+      {
+        "form": "treasure",
+        "pos": "n. / v.",
+        "meaning": "财宝，珍品；珍视"
+      },
+      {
+        "form": "treasurer",
+        "pos": "n.",
+        "meaning": "司库，财务主管"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "vault",
+        "pos": "n.",
+        "meaning": "金库，地下拱顶库房",
+        "diff": "vault 侧重坚固防盗的银行金库或地下室实体结构；treasury 侧重皇家/国家珍藏室、国库或比喻意义的“文化宝库”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "With its vast collection of ancient scrolls and paintings, the palace museum serves as a living treasury of cultural heritage.",
+        "zh": "凭借浩瀚的古卷与画作收藏，这座宫殿博物馆堪称一座活生生的文化遗产宝库。",
+        "blankTarget": "treasury"
+      }
+    ]
+  },
+  {
+    "id": "u08-0977-triumph",
+    "term": "triumph",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈtraɪʌmf/",
+    "ipaUs": "/ˈtraɪʌmf/",
+    "meaning": "胜利",
+    "textbookFocus": "指重大“胜利，凯旋，辉煌成就”（古典语境中还指凯旋庆典）；也可作动词表“战胜，获得胜利”（triumph over）。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 58,
+        "meaningBook": "胜利",
+        "posBook": "n.",
+        "ipaBook": "/ˈtraɪəmf/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "in triumph",
+        "zh": "凯旋地，得意洋洋地"
+      },
+      {
+        "en": "a triumph of human spirit",
+        "zh": "人类精神的伟大胜利"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 triumphus（古罗马统帅凯旋入城的盛大游行）",
+      "tip": "字母组合 ph 发 /f/ 音，重音在第一音节 /ˈtraɪʌmf/，由古罗马凯旋仪式引申为“辉煌胜利”。"
+    },
+    "wordForms": [
+      {
+        "form": "triumph",
+        "pos": "v.",
+        "meaning": "获胜，战胜（常接 over）"
+      },
+      {
+        "form": "triumphant",
+        "pos": "adj.",
+        "meaning": "胜利的，洋洋得意的"
+      },
+      {
+        "form": "triumphantly",
+        "pos": "adv.",
+        "meaning": "得意地，凯旋地"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "victory",
+        "pos": "n.",
+        "meaning": "胜利",
+        "diff": "victory 泛指比赛、选举或战争中的取胜；triumph 感情色彩更强烈，强调克服重重困难后的辉煌大胜与喜悦。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Reaching the summit after days of harsh snowstorms felt like a remarkable personal triumph for every member of the expedition.",
+        "zh": "在经历数日猛烈暴风雪后成功登顶，对探险队的每一位成员而言都是一场非凡的个人胜利。",
+        "blankTarget": "triumph"
+      }
+    ]
+  },
+  {
+    "id": "u08-0978-warehouse",
+    "term": "warehouse",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈweəhaʊs/",
+    "ipaUs": "/ˈwerhaʊs/",
+    "meaning": "仓库",
+    "textbookFocus": "指存放商品和物资的大型“仓库，货栈”，常见于港口贸易、物流及历史城市考察文本。",
+    "cefr": "C2",
+    "syllabusLevel": "higher",
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 59,
+        "meaningBook": "仓库",
+        "posBook": "n.",
+        "ipaBook": "/ˈweəhaʊs/",
+        "cefr": "C2",
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a storage warehouse",
+        "zh": "储藏仓库"
+      },
+      {
+        "en": "dockside warehouses",
+        "zh": "码头货栈"
+      }
+    ],
+    "memory": {
+      "roots": "ware（商品，货物，如 hardware、software）+ house（房屋）→ 存放货物的房子 → 仓库",
+      "tip": "记住前半部分 ware 是“货物、器具”（不是 wear 穿戴），“货物之屋”即仓库。"
+    },
+    "wordForms": [
+      {
+        "form": "warehousing",
+        "pos": "n.",
+        "meaning": "仓储，入库储存"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "storeroom",
+        "pos": "n.",
+        "meaning": "储藏室",
+        "diff": "storeroom 指建筑内部较小的储藏房间；warehouse 指独立、宽敞、用于大批商业货物存储的大型仓库。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Several nineteenth-century brick warehouses along the harbor have been converted into contemporary art galleries.",
+        "zh": "港口沿线几座十九世纪的砖砌仓库已被改造成了当代艺术画廊。",
+        "blankTarget": "warehouses"
+      }
+    ]
+  },
+  {
+    "id": "u08-0979-whatsoever",
+    "term": "whatsoever",
+    "category": "word",
+    "pos": "adv.",
+    "ipaUk": "/ˌwɒtsəʊˈevə(r)/",
+    "ipaUs": "/ˌwʌtsoʊˈevər/",
+    "meaning": "无论怎样，丝毫",
+    "textbookFocus": "强调副词（亦可作限定词），表“无论怎样，丝毫，一点儿（也没有）”，多置于否定名词短语之后起加强语气作用。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 60,
+        "meaningBook": "无论怎样，丝毫",
+        "posBook": "adv.",
+        "ipaBook": "/wɒtsəʊˈevə/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "no doubt whatsoever",
+        "zh": "毫无任何疑问"
+      },
+      {
+        "en": "no reason whatsoever",
+        "zh": "完全没有任何理由"
+      }
+    ],
+    "memory": {
+      "roots": "what + so + ever 合并构成的强调形式",
+      "tip": "最常见用法是放在否定句末尾加强语气：no + 名词 + whatsoever，意为“一丝一毫……都没有”。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "whatever",
+        "pos": "adv.",
+        "meaning": "任何，丝毫（用于否定句后）",
+        "diff": "在否定名词后表强调时两者可互换（no chance whatever/whatsoever），但 whatsoever 语气更正式庄重。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "She showed no hesitation whatsoever when offered the chance to study architecture in Rome for a year.",
+        "zh": "当获得赴罗马学习建筑一年的机会时，她丝毫没有犹豫。",
+        "blankTarget": "whatsoever"
+      }
+    ]
+  },
+  {
+    "id": "u08-0980-wherein",
+    "term": "wherein",
+    "category": "word",
+    "pos": "adv.",
+    "ipaUk": "/weərˈɪn/",
+    "ipaUs": "/werˈɪn/",
+    "meaning": "在那里",
+    "textbookFocus": "正式或古雅关系/疑问副词，相当于 in which，表“在其中，在那里，在哪一方面”，常见于古典散文与法律文书。",
+    "cefr": null,
+    "syllabusLevel": "highest",
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 61,
+        "meaningBook": "在那里",
+        "posBook": "adv.",
+        "ipaBook": "/weərˈɪn/",
+        "cefr": null,
+        "syllabusLevel": "highest"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a diary wherein he recorded ...",
+        "zh": "他在其中记录了……的一本日记"
+      },
+      {
+        "en": "a system wherein everyone participates",
+        "zh": "人人参与其中的一套制度"
+      }
+    ],
+    "memory": {
+      "roots": "where（何处）+ in（在……里）→ 在其中，在那里（= in which）",
+      "tip": "遇到 where-/there- 加介词的正式词（wherein = in which, whereby = by which, thereof = of that），直接拆开倒着理解即可。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "whereby",
+        "pos": "adv.",
+        "meaning": "借此，凭此（= by which）",
+        "diff": "wherein 相当于 in which（在其中）；whereby 相当于 by which（通过这种方式/手段）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Every traveler should carry a small notebook wherein observations of local customs and architecture may be recorded.",
+        "zh": "每位旅行者都应随身携带一个小本子，在其中记录对当地风俗和建筑的观察。",
+        "blankTarget": "wherein"
+      }
+    ]
+  },
+  {
+    "id": "u08-0981-worthy",
+    "term": "worthy",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈwɜːði/",
+    "ipaUs": "/ˈwɜːrði/",
+    "meaning": "值得的",
+    "textbookFocus": "形容词，表“值得的，配得上的”，核心句型为 be worthy of + 名词/doing 或 be worthy to do / to be done，切勿直接接动名词。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 62,
+        "meaningBook": "值得的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈwɜːðɪ/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "be worthy of attention",
+        "zh": "值得关注"
+      },
+      {
+        "en": "be worthy to be remembered",
+        "zh": "值得被铭记"
+      }
+    ],
+    "memory": {
+      "roots": "worth（价值）+ -y（形容词后缀）→ 有价值的、值得的",
+      "tip": "句型对比必背：worth doing（直接接动名词）vs. worthy of being done / worthy to be done。"
+    },
+    "wordForms": [
+      {
+        "form": "worth",
+        "pos": "adj. / n.",
+        "meaning": "值……的；价值"
+      },
+      {
+        "form": "unworthy",
+        "pos": "adj.",
+        "meaning": "不值得的，配不上的"
+      },
+      {
+        "form": "worthwhile",
+        "pos": "adj.",
+        "meaning": "值得花时间/精力的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "worth",
+        "pos": "adj.",
+        "meaning": "值得的，价值……的",
+        "diff": "worth 后直接接名词或动名词（worth visiting），不能作前置定语；worthy 可作前置定语（a worthy cause），作表语常接 of 或不定式。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The city's historic libraries and botanical gardens are certainly worthy of a full day's exploration.",
+        "zh": "这座城市的历史图书馆和植物园绝对值得花上一整天去探访。",
+        "blankTarget": "worthy"
+      }
+    ]
+  },
+  {
+    "id": "u08-0982-agree-with",
+    "term": "agree with",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "与…相符",
+    "textbookFocus": "本单元核心义为“与……相符，一致”（如数据、账目、记载相吻合）；日常还常表“同意某人/某观点”或“（气候、食物）适合某人”。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 63,
+        "meaningBook": "与…相符",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "agree with the historical record",
+        "zh": "与历史记载相符"
+      },
+      {
+        "en": "agree with the facts",
+        "zh": "与事实一致"
+      }
+    ],
+    "memory": {
+      "tip": "除最熟悉的“同意某人”外，重点记住它在学术与叙事中表“与……相一致/相吻合”。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "agree to",
+        "meaning": "同意（提议、条件、计划）",
+        "diff": "agree with 可表“同意某人/观点”或“与……相符”；agree to 后常接计划、条件或安排，表“接受、答应”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The archaeological findings at the site closely agree with the descriptions left by early travelers.",
+        "zh": "该遗址的考古发现与早期旅行者留下的记述高度相符。",
+        "blankTarget": "agree with"
+      }
+    ]
+  },
+  {
+    "id": "u08-0983-and-the-like",
+    "term": "and the like",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "诸如此类",
+    "textbookFocus": "固定表达，意为“诸如此类，等等”，常置于列举同类事物的末尾，相当于 and so on，但更突出“同类相似之物”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 64,
+        "meaningBook": "诸如此类",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "museums, galleries, and the like",
+        "zh": "博物馆、画廊及诸如此类场所"
+      },
+      {
+        "en": "maps, guidebooks, and the like",
+        "zh": "地图、旅行指南之类"
+      }
+    ],
+    "memory": {
+      "tip": "the like 意为“同类事物”，整组短语放在列举结尾，自然译作“诸如此类、等等”。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "and so forth",
+        "meaning": "等等，诸如此类",
+        "diff": "and so forth 偏重“依此类推地继续下去”；and the like 更强调前面所举项目的“同类事物”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Visitors to the old quarter often browse small shops selling handwoven textiles, pottery, spices, and the like.",
+        "zh": "造访老城区的游客常会逛逛售卖手工纺织品、陶器、香料及诸如此类商品的小店。",
+        "blankTarget": "and the like"
+      }
+    ]
+  },
+  {
+    "id": "u08-0984-bring-in-use",
+    "term": "bring ... in use",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "对…加以利用",
+    "textbookFocus": "古典/书面短语（现代更常作 bring ... into use），表“对……加以利用，使……投入使用”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 65,
+        "meaningBook": "对…加以利用",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "bring new skills in use",
+        "zh": "将新技能加以运用"
+      },
+      {
+        "en": "bring knowledge into use",
+        "zh": "把知识付诸应用"
+      }
+    ],
+    "memory": {
+      "tip": "源自文艺复兴散文用法（现代英语多用 bring ... into use），字面即“把某物带入使用之中”。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "put ... to use",
+        "meaning": "使用，利用",
+        "diff": "bring ... in/into use 侧重“开始启用、引入实践”；put ... to use 侧重“把已有资源或知识有效派上用场”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "After learning useful customs abroad, thoughtful travelers know how to bring them in use in daily life at home.",
+        "zh": "在国外学到有益的风俗后，善于思考的旅行者懂得如何在国内的日常生活中对其加以利用。",
+        "blankTarget": "bring them in use"
+      }
+    ]
+  },
+  {
+    "id": "u08-0985-give-audience-to",
+    "term": "give audience to",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "接见",
+    "textbookFocus": "正式礼宾用语，表“接见，召见；倾听……的陈述”，其中 audience 取古雅义“正式接见、觐见”，非“观众”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 66,
+        "meaningBook": "接见",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "give audience to an ambassador",
+        "zh": "接见大使"
+      },
+      {
+        "en": "grant an audience to",
+        "zh": "准予接见……"
+      }
+    ],
+    "memory": {
+      "tip": "audience 源于拉丁语 audire（听），君主或要员“给予倾听的机会”即是正式“接见”。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "pay a visit to",
+        "meaning": "拜访，参观",
+        "diff": "pay a visit to 是普通平级的拜访；give audience to 指君主、教皇或高位者正式接见下级或使节。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "During the diplomatic tour, the monarch agreed to give audience to visiting envoys from three neighboring kingdoms.",
+        "zh": "在此次外交出访期间，君主同意接见来自三个邻国的来访使节。",
+        "blankTarget": "give audience to"
+      }
+    ]
+  },
+  {
+    "id": "u08-0986-to-conclude",
+    "term": "to conclude",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "总而言之",
+    "textbookFocus": "常用语篇衔接短语，置于句首表“总而言之，最后，综上所述”，适合用于大学英语演讲和议论文结尾段。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 68,
+        "meaningBook": "总而言之",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "to conclude, ...",
+        "zh": "总而言之，……"
+      },
+      {
+        "en": "to conclude my remarks",
+        "zh": "在结束我的发言之际"
+      }
+    ],
+    "memory": {
+      "tip": "不定式作独立成分，简洁有力，写作中常与 in conclusion、to sum up 交替使用以避免重复。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "in summary",
+        "meaning": "总之，概括地说",
+        "diff": "in summary 侧重简要复述前文要点；to conclude 既可收束全文，也常引出最终的判断或号召。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "To conclude, travel becomes truly educational only when curiosity is paired with careful preparation and reflection.",
+        "zh": "总而言之，只有当好奇心与充分的准备及反思相结合时，旅行才能真正起到教育作用。",
+        "blankTarget": "To conclude"
+      }
+    ]
+  },
+  {
+    "id": "u08-0987-with-care",
+    "term": "with care",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "小心地",
+    "textbookFocus": "介词短语作方式状语，表“小心地，仔细地，谨慎地”，相当于 carefully，常见于提示标志（Handle with care）和正式写作。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 69,
+        "meaningBook": "小心地",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "handle with care",
+        "zh": "小心轻放"
+      },
+      {
+        "en": "choose one's companions with care",
+        "zh": "慎重选择同伴"
+      }
+    ],
+    "memory": {
+      "tip": "英语中常用“with + 抽象名词”替代副词以增强节奏感，with care 即等于 carefully。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "with caution",
+        "meaning": "谨慎地，提防地",
+        "diff": "with care 侧重细致、爱护、不马虎；with caution 侧重意识到潜在风险或危险时的高度戒备与审慎。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Fragile cultural artifacts must be packed with care before being transported to an overseas exhibition.",
+        "zh": "脆弱的文化文物在运往海外展览之前必须小心包装。",
+        "blankTarget": "with care"
+      }
+    ]
+  },
+  {
+    "id": "u08-0988-with-discretion",
+    "term": "with discretion",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "谨慎地",
+    "textbookFocus": "介词短语，表“谨慎地，审慎得体地，有分寸地”，强调在言行或判断上懂得拿捏尺度、保守秘密。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 8,
+        "section": "Text C",
+        "bookPage": 242,
+        "orderInSection": 70,
+        "meaningBook": "谨慎地",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "act with discretion",
+        "zh": "谨慎行事"
+      },
+      {
+        "en": "handle sensitive matters with discretion",
+        "zh": "审慎妥善地处理敏感事务"
+      }
+    ],
+    "memory": {
+      "roots": "discretion 源自拉丁语 discernere（辨别、区分）→ 懂得分辨轻重利害 → 谨慎、裁量权",
+      "tip": "记住 discretion 与 discreet（谨慎的）同源，with discretion 比 with care 更强调社交与处事中的“分寸感”。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "at one's discretion",
+        "meaning": "由某人自行酌情决定",
+        "diff": "with discretion 表“谨慎得体地”；at one's discretion 表“由某人全权酌情处置”，介词不同含义完全不同。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "When discussing local politics in a foreign country, experienced travelers know how to speak with discretion.",
+        "zh": "在异国谈论当地政治时，经验丰富的旅行者懂得如何谨慎得体地发言。",
+        "blankTarget": "with discretion"
+      }
+    ]
+  },
+  {
+    "id": "u08-0989-bumpy",
+    "term": "bumpy",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈbʌmpi/",
+    "ipaUs": "/ˈbʌmpi/",
+    "meaning": "气流变换不定的；颠簸的",
+    "textbookFocus": "形容词，表“颠簸的，崎岖不平的；气流变换不定的（形容飞行）”，常用于描述航程、山路或曲折的经历。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 8,
+        "section": "Lesson 1",
+        "bookPage": 231,
+        "orderInSection": 1,
+        "meaningBook": "气流变换不定的；颠簸的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈbʌmpɪ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a bumpy flight",
+        "zh": "颠簸的航班"
+      },
+      {
+        "en": "a bumpy mountain road",
+        "zh": "颠簸的山路"
+      }
+    ],
+    "memory": {
+      "roots": "bump（颠簸，凸块，碰撞）+ -y（形容词后缀）→ 多凸块、一颠一簸的",
+      "tip": "结合公路减速带 speed bump 记忆：路上全是 bump 就是 bumpy（颠簸的）。"
+    },
+    "wordForms": [
+      {
+        "form": "bump",
+        "pos": "n. / v.",
+        "meaning": "凸块，碰撞；颠簸前行"
+      },
+      {
+        "form": "bumpiness",
+        "pos": "n.",
+        "meaning": "颠簸，崎岖不平"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "rough",
+        "pos": "adj.",
+        "meaning": "粗糙的；波涛汹涌的；艰难的",
+        "diff": "bumpy 形象地强调上下起伏、一震一震的颠簸感（路况或飞行气流）；rough 适用面更广，还可形容海面风浪、表面粗糙或粗略估算。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The pilot asked everyone to fasten their seat belts as the plane entered a bumpy stretch of turbulence over the mountains.",
+        "zh": "当飞机在山脉上空进入一段气流不稳的颠簸区域时，机长请所有乘客系好安全带。",
+        "blankTarget": "bumpy"
+      }
+    ]
+  },
+  {
+    "id": "u08-0990-cancel",
+    "term": "cancel",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ˈkænsl/",
+    "ipaUs": "/ˈkænsl/",
+    "meaning": "取消",
+    "textbookFocus": "动词，表“取消，撤销（航班、预订、会议等）”；注意过去式美式常作 canceled，英式常作 cancelled。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 8,
+        "section": "Lesson 1",
+        "bookPage": 231,
+        "orderInSection": 2,
+        "meaningBook": "取消",
+        "posBook": "v.",
+        "ipaBook": "/ˈkænsəl/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "cancel a flight",
+        "zh": "取消航班"
+      },
+      {
+        "en": "cancel a hotel reservation",
+        "zh": "取消酒店预订"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 cancellare（画格子线划掉），源自 cancelli（栅栏、交叉格）",
+      "tip": "想象在日程表上画交叉斜线“划掉”某项安排，就是 cancel（取消）。"
+    },
+    "wordForms": [
+      {
+        "form": "cancellation",
+        "pos": "n.",
+        "meaning": "取消，撤销（美式亦作 cancelation）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "postpone",
+        "pos": "v.",
+        "meaning": "推迟，延期",
+        "diff": "cancel 是彻底取消、不再进行；postpone 只是延后到更晚的时间再举行。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Severe coastal fog forced the airline to cancel three morning departures and rebook affected passengers.",
+        "zh": "严重的沿海大雾迫使航空公司取消了三个早班航班，并为受影响旅客改签。",
+        "blankTarget": "cancel"
+      }
+    ]
+  },
+  {
+    "id": "u08-0991-incredible",
+    "term": "incredible",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ɪnˈkredəbl/",
+    "ipaUs": "/ɪnˈkredəbl/",
+    "meaning": "难以置信的",
+    "textbookFocus": "形容词，表“难以置信的，不可思议的”，口语与旅游写作中也常用来赞叹“极好的，惊人的”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 8,
+        "section": "Lesson 1",
+        "bookPage": 231,
+        "orderInSection": 3,
+        "meaningBook": "难以置信的",
+        "posBook": "adj.",
+        "ipaBook": "/ɪnˈkredəbl/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "an incredible view",
+        "zh": "令人难以置信的美景"
+      },
+      {
+        "en": "at an incredible speed",
+        "zh": "以惊人的速度"
+      }
+    ],
+    "memory": {
+      "roots": "in-（不）+ cred（相信，来自拉丁语 credere）+ -ible（能……的）→ 难以相信的",
+      "tip": "与 credit（信用）、credible（可信的）同含词根 cred（信任），加否定前缀 in- 即“难以置信的”。"
+    },
+    "wordForms": [
+      {
+        "form": "incredibly",
+        "pos": "adv.",
+        "meaning": "难以置信地；极其，非常"
+      },
+      {
+        "form": "credible",
+        "pos": "adj.",
+        "meaning": "可信的，可靠的"
+      },
+      {
+        "form": "credibility",
+        "pos": "n.",
+        "meaning": "可信度，公信力"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "incredulous",
+        "pos": "adj.",
+        "meaning": "表示怀疑的，不相信的",
+        "diff": "incredible 形容事物“令人难以置信”；incredulous 形容人的神态或反应“满腹狐疑、不肯相信”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Standing beneath the towering red cliffs of the canyon, the hikers marveled at the incredible scale of nature.",
+        "zh": "站在峡谷高耸的红色峭壁之下，徒步者们惊叹于大自然令人难以置信的宏伟尺度。",
+        "blankTarget": "incredible"
+      }
+    ]
+  },
+  {
+    "id": "u08-0992-rainy",
+    "term": "rainy",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈreɪni/",
+    "ipaUs": "/ˈreɪni/",
+    "meaning": "下雨的；多雨的",
+    "textbookFocus": "形容词，表“下雨的，多雨的”，常见固定表达包括 rainy season（雨季）和 save for a rainy day（未雨绸缪）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 8,
+        "section": "Lesson 1",
+        "bookPage": 231,
+        "orderInSection": 4,
+        "meaningBook": "下雨的；多雨的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈreɪnɪ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "the rainy season",
+        "zh": "雨季"
+      },
+      {
+        "en": "save money for a rainy day",
+        "zh": "存钱以备不时之需"
+      }
+    ],
+    "memory": {
+      "roots": "rain（雨）+ -y（形容词后缀，表“多……的”）→ 多雨的",
+      "tip": "记住习语 a rainy day 常比喻“手头拮据或困难的日子”，save for a rainy day 即“未雨绸缪”。"
+    },
+    "wordForms": [
+      {
+        "form": "rain",
+        "pos": "n. / v.",
+        "meaning": "雨；下雨"
+      },
+      {
+        "form": "rainfall",
+        "pos": "n.",
+        "meaning": "降雨量"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "wet",
+        "pos": "adj.",
+        "meaning": "潮湿的；下雨的",
+        "diff": "rainy 专指“下着雨的、多雨的天气/季节”；wet 含义更广，除指阴雨天气外，还常指物体表面“湿的”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Because the coastal city experiences a long rainy season, travelers are advised to pack waterproof jackets.",
+        "zh": "由于这座海滨城市雨季较长，建议旅行者随身携带防水外套。",
+        "blankTarget": "rainy"
+      }
+    ]
+  },
+  {
+    "id": "u08-0993-scary",
+    "term": "scary",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈskeəri/",
+    "ipaUs": "/ˈskeri/",
+    "meaning": "引起惊慌的，骇人的；害怕的",
+    "textbookFocus": "日常高频形容词，主要表“引起惊慌的，骇人的，吓人的”（修饰事物或经历），在部分口语中也可表“胆小的，害怕的”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 8,
+        "section": "Lesson 1",
+        "bookPage": 231,
+        "orderInSection": 6,
+        "meaningBook": "引起惊慌的，骇人的；害怕的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈskeərɪ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a scary experience",
+        "zh": "一次吓人的经历"
+      },
+      {
+        "en": "a scary movie",
+        "zh": "恐怖片"
+      }
+    ],
+    "memory": {
+      "roots": "scare（惊吓）+ -y（形容词后缀）→ 吓人的",
+      "tip": "对比区分：scary 多形容“事物吓人”，scared 形容“人感到害怕”（I was scared by the scary turbulence）。"
+    },
+    "wordForms": [
+      {
+        "form": "scare",
+        "pos": "v. / n.",
+        "meaning": "惊吓；恐慌"
+      },
+      {
+        "form": "scared",
+        "pos": "adj.",
+        "meaning": "感到害怕的，恐惧的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "scared",
+        "pos": "adj.",
+        "meaning": "害怕的，受惊的",
+        "diff": "scary 侧重引发恐惧的属性（令人害怕的）；scared 侧重主体的心理感受（感到害怕的）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Landing on a short mountain runway during heavy crosswinds was a genuinely scary moment for first-time flyers.",
+        "zh": "在强侧风中降落于短小的山地跑道上，对首次乘机的旅客而言真是一个骇人的时刻。",
+        "blankTarget": "scary"
+      }
+    ]
+  },
+  {
+    "id": "u08-0994-wallet",
+    "term": "wallet",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈwɒlɪt/",
+    "ipaUs": "/ˈwɑːlɪt/",
+    "meaning": "（男用）皮夹子，钱包",
+    "textbookFocus": "指折叠式“钱包，皮夹子”（传统上多指男用皮夹，现代亦泛指装现金、银行卡的便携钱包或电子钱包 digital wallet）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 8,
+        "section": "Lesson 1",
+        "bookPage": 231,
+        "orderInSection": 7,
+        "meaningBook": "（男用）皮夹子，钱包",
+        "posBook": "n.",
+        "ipaBook": "/ˈwɒlɪt/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a leather wallet",
+        "zh": "真皮钱包"
+      },
+      {
+        "en": "digital wallet",
+        "zh": "电子钱包"
+      }
+    ],
+    "memory": {
+      "tip": "注意与 wall（墙）拼写关联记忆：wallet 是随身保护现金和证件的小“钱包”，旅行中常提醒防盗。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "purse",
+        "pos": "n.",
+        "meaning": "女式手提包（美）；零钱包（英）",
+        "diff": "wallet 多指可放入口袋的折叠皮夹；purse 在美式英语中常指女式手提包，在英式英语中多指女式零钱包。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "In crowded tourist markets, it is wise to carry your wallet and passport in a zipped front pocket.",
+        "zh": "在拥挤的旅游集市里，把钱包和护照放在带拉链的前口袋里是明智之举。",
+        "blankTarget": "wallet"
+      }
+    ]
+  },
+  {
+    "id": "u08-0995-architectural",
+    "term": "architectural",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˌɑːkɪˈtektʃərəl/",
+    "ipaUs": "/ˌɑːrkɪˈtektʃərəl/",
+    "meaning": "建筑的",
+    "textbookFocus": "形容词，表“建筑的，建筑学的，建筑风格上的”，旅游与人文阅读中高频搭配 architectural style/heritage/masterpiece。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 8,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 8,
+        "meaningBook": "建筑的",
+        "posBook": "adj.",
+        "ipaBook": "/ˌɑːkɪˈtektʃərəl/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "architectural style",
+        "zh": "建筑风格"
+      },
+      {
+        "en": "architectural heritage",
+        "zh": "建筑遗产"
+      }
+    ],
+    "memory": {
+      "roots": "architecture（建筑学，源自希腊语 arkhi- 主 + tektōn 建造者）+ -al（形容词后缀）",
+      "tip": "由 architecture 去 e 加 -al 构成，注意重音落在倒数第三个音节 -tec- 上。"
+    },
+    "wordForms": [
+      {
+        "form": "architecture",
+        "pos": "n.",
+        "meaning": "建筑学；建筑风格"
+      },
+      {
+        "form": "architect",
+        "pos": "n.",
+        "meaning": "建筑师；缔造者"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "structural",
+        "pos": "adj.",
+        "meaning": "结构的，构造上的",
+        "diff": "architectural 侧重建筑设计、美学风格与历史价值；structural 侧重承重构造、工程力学或组织框架。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Prague is renowned for its remarkable architectural diversity, blending Gothic spires with Baroque facades.",
+        "zh": "布拉格以其非凡的建筑多样性而闻名，将哥特式尖顶与巴洛克式立面融为一体。",
+        "blankTarget": "architectural"
+      }
+    ]
+  },
+  {
+    "id": "u08-0996-canyon",
+    "term": "canyon",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈkænjən/",
+    "ipaUs": "/ˈkænjən/",
+    "meaning": "峡谷",
+    "textbookFocus": "指河流长期侵蚀形成的陡峭深谷即“峡谷”，最著名地标为美国科罗拉多大峡谷（the Grand Canyon）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 8,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 9,
+        "meaningBook": "峡谷",
+        "posBook": "n.",
+        "ipaBook": "/ˈkænjən/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "the Grand Canyon",
+        "zh": "（美国）大峡谷"
+      },
+      {
+        "en": "a deep canyon",
+        "zh": "深邃的峡谷"
+      }
+    ],
+    "memory": {
+      "roots": "西班牙语 cañón（大管子、深峡谷），源自拉丁语 canna（芦苇、管）",
+      "tip": "发音 /ˈkænjən/，借自西班牙语地理名词，联想 the Grand Canyon（大峡谷）一秒记住。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "valley",
+        "pos": "n.",
+        "meaning": "山谷，河谷",
+        "diff": "valley 泛指两山之间较宽阔平缓的山谷；canyon 特指两岸绝壁陡峭、狭窄深邃的峡谷。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Over millions of years, the river carved a dramatic canyon through layers of ancient sandstone.",
+        "zh": "数百万年来，这条河流在古老的砂岩层中切出了一道壮观的峡谷。",
+        "blankTarget": "canyon"
+      }
+    ]
+  },
+  {
+    "id": "u08-0997-coconut",
+    "term": "coconut",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈkəʊkənʌt/",
+    "ipaUs": "/ˈkoʊkənʌt/",
+    "meaning": "椰子",
+    "textbookFocus": "指热带果实“椰子”，常在海岛旅游语境中与 palm（棕榈树）、beach 等词共同出现。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 8,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 11,
+        "meaningBook": "椰子",
+        "posBook": "n.",
+        "ipaBook": "/ˈkəʊkənʌt/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "coconut palm",
+        "zh": "椰子树"
+      },
+      {
+        "en": "fresh coconut water",
+        "zh": "新鲜椰子水"
+      }
+    ],
+    "memory": {
+      "roots": "葡萄牙语/西班牙语 coco（原指鬼脸，因椰壳底部三个孔似人脸）+ 英语 nut（坚果）",
+      "tip": "注意拼写是 coco + nut（不是 cocoa 可可豆），coco 与 cocoa 词源不同、含义也不同。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "cocoa",
+        "pos": "n.",
+        "meaning": "可可粉，热可可",
+        "diff": "coconut 是椰子，cocoa 是用来制作巧克力的可可粉，两词拼写与来源均不同。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "After snorkeling along the coral reef, we cooled down in the shade with chilled fresh coconut water.",
+        "zh": "在珊瑚礁边浮潜之后，我们在树荫下喝着冰镇的新鲜椰子水解暑。",
+        "blankTarget": "coconut"
+      }
+    ]
+  },
+  {
+    "id": "u08-0998-connotation",
+    "term": "connotation",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˌkɒnəˈteɪʃn/",
+    "ipaUs": "/ˌkɑːnəˈteɪʃn/",
+    "meaning": "内涵，含义",
+    "textbookFocus": "指词语、文化意象或符号在字面意思之外所引发的“内涵，隐含意义，情感色彩”，是阅读与跨文化交际核心词。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 8,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 12,
+        "meaningBook": "内涵，含义",
+        "posBook": "n.",
+        "ipaBook": "/ˌkɒnəʊˈteɪʃən/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "cultural connotation",
+        "zh": "文化内涵"
+      },
+      {
+        "en": "positive/negative connotation",
+        "zh": "褒义/贬义色彩"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 con-（共同、附带）+ notare（标记）+ -ion → 附带标出的额外意味 → 内涵",
+      "tip": "与 denotation（字面义、外延）成对记忆：de- 直指字面，con- 附带联想“内涵”。"
+    },
+    "wordForms": [
+      {
+        "form": "connote",
+        "pos": "v.",
+        "meaning": "隐含，意味着，具有……的内涵"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "denotation",
+        "pos": "n.",
+        "meaning": "字面意义，外延",
+        "diff": "denotation 指词典里客观、直接的字面定义；connotation 指词语在特定文化语境下附带的情感与联想意义。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Even seemingly simple colors can carry very different cultural connotations across Eastern and Western traditions.",
+        "zh": "即便是看似简单的颜色，在东西方传统中也往往承载着截然不同的文化内涵。",
+        "blankTarget": "connotations"
+      }
+    ]
+  },
+  {
+    "id": "u08-0999-dolphin",
+    "term": "dolphin",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈdɒlfɪn/",
+    "ipaUs": "/ˈdɑːlfɪn/",
+    "meaning": "海豚",
+    "textbookFocus": "指海洋哺乳动物“海豚”，常见于生态旅游、海洋公园与热带岛屿观光语境。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 8,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 14,
+        "meaningBook": "海豚",
+        "posBook": "n.",
+        "ipaBook": "/ˈdɒlfɪn/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "dolphin watching",
+        "zh": "观赏海豚"
+      },
+      {
+        "en": "a pod of dolphins",
+        "zh": "一群海豚"
+      }
+    ],
+    "memory": {
+      "roots": "经古法语和拉丁语 delphinus 源自希腊语 delphis（海豚）",
+      "tip": "字母组合 ph 发 /f/ 音，海豚群的专属量词为 a pod of dolphins。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "whale",
+        "pos": "n.",
+        "meaning": "鲸鱼",
+        "diff": "两者皆为海洋哺乳动物，dolphin 体型较小且吻部常呈喙状，whale 泛指体型庞大的鲸类。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Early in the morning, a playful pod of dolphins swam alongside our ferry as it crossed the calm bay.",
+        "zh": "清晨时分，当渡轮驶过平静的海湾时，一群嬉戏的海豚沿着船身一路伴游。",
+        "blankTarget": "dolphins"
+      }
+    ]
+  },
+  {
+    "id": "u08-1000-ensemble",
+    "term": "ensemble",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ɒnˈsɒmbl/",
+    "ipaUs": "/ɑːnˈsɑːmbl/",
+    "meaning": "剧团；演唱（奏）组",
+    "textbookFocus": "法语借词，本单元指“剧团；演唱（奏）组，合奏团”；此外也可指“整体，成套服装”或电影中的“群戏演员阵容”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 8,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 15,
+        "meaningBook": "剧团；演唱（奏）组",
+        "posBook": "n.",
+        "ipaBook": "/ɑːnˈsɑːmbl/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a chamber ensemble",
+        "zh": "室内乐合奏团"
+      },
+      {
+        "en": "an ensemble cast",
+        "zh": "群星/群戏演员阵容"
+      }
+    ],
+    "memory": {
+      "roots": "法语 ensemble（一起、整体），源自拉丁语 in- + simul（同时、一起）",
+      "tip": "保留法语鼻元音化读音 /ɒnˈsɒmbl/（美 /ɑːnˈsɑːmbl/），核心概念就是“合在一起演出的整体”。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "orchestra",
+        "pos": "n.",
+        "meaning": "管弦乐队",
+        "diff": "orchestra 指编制庞大、以弦乐和管乐为主的交响/管弦乐团；ensemble 规模灵活，常指中小型合奏组、重唱组或剧团。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "During the summer arts festival, a traditional folk ensemble performed nightly in the open-air courtyard.",
+        "zh": "在夏季艺术节期间，一支传统民乐演奏团每晚都在露天庭院里演出。",
+        "blankTarget": "ensemble"
+      }
+    ]
+  },
+  {
+    "id": "u08-1001-fauna",
+    "term": "fauna",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈfɔːnə/",
+    "ipaUs": "/ˈfɔːnə/",
+    "meaning": "动物群",
+    "textbookFocus": "生态与地理正式术语，指某一特定地区或地质时期的全部“动物群”，常与 flora（植物群）成对出现（flora and fauna）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 8,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 16,
+        "meaningBook": "动物群",
+        "posBook": "n.",
+        "ipaBook": "/ˈfɔːnə/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "flora and fauna",
+        "zh": "动植物群"
+      },
+      {
+        "en": "marine fauna",
+        "zh": "海洋动物群"
+      }
+    ],
+    "memory": {
+      "roots": "源自罗马神话中掌管自然与田野的女神 Fauna（林神 Faunus 的女性对应神）",
+      "tip": "与 flora 巧记区分：flora 像 flower（花）→ 植物群；fauna 像 fawn（小鹿）→ 动物群。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "flora",
+        "pos": "n.",
+        "meaning": "植物群",
+        "diff": "flora 指某地区的植物总称，fauna 指某地区的动物总称，两者常并列作 flora and fauna。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Because the island remained isolated for millennia, its native fauna includes several species found nowhere else on Earth.",
+        "zh": "由于这座岛屿数千年来与世隔绝，其本土动物群包含多个地球上别处绝无仅有的物种。",
+        "blankTarget": "fauna"
+      }
+    ]
+  },
+  {
+    "id": "u08-1002-horrible",
+    "term": "horrible",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈhɒrəbl/",
+    "ipaUs": "/ˈhɔːrəbl/",
+    "meaning": "可怕的",
+    "textbookFocus": "形容词，本单元表“可怕的，恐怖的”，在日常口语中也高频用来抱怨“极糟糕的，讨厌的”（如 horrible weather）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 8,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 18,
+        "meaningBook": "可怕的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈhɒrəbl/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "horrible weather",
+        "zh": "糟糕透顶的天气"
+      },
+      {
+        "en": "a horrible nightmare",
+        "zh": "一场可怕的噩梦"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 horrere（毛骨悚然、战栗）+ -ible → 令人毛骨悚然的",
+      "tip": "与 horror（恐惧）、horrify（使惊恐）同源，注意拼写中间是双 r 加 -ible。"
+    },
+    "wordForms": [
+      {
+        "form": "horribly",
+        "pos": "adv.",
+        "meaning": "可怕地；极其糟糕地"
+      },
+      {
+        "form": "horror",
+        "pos": "n.",
+        "meaning": "恐惧，震惊"
+      },
+      {
+        "form": "horrify",
+        "pos": "v.",
+        "meaning": "使惊骇，使毛骨悚然"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "terrible",
+        "pos": "adj.",
+        "meaning": "糟糕的，严重的，可怕的",
+        "diff": "两者在口语表“很糟糕”时常可互换；horrible 原本更强调令人毛骨悚然或厌恶，terrible 更强调程度严重或令人畏惧。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Caught in a sudden tropical storm without shelter, the campers endured a horrible night of howling wind and heavy rain.",
+        "zh": "在毫无遮蔽的情况下突遭热带风暴袭击，露营者们熬过了一个狂风呼啸、大雨倾盆的可怕夜晚。",
+        "blankTarget": "horrible"
+      }
+    ]
+  },
+  {
+    "id": "u08-1003-immense",
+    "term": "immense",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ɪˈmens/",
+    "ipaUs": "/ɪˈmens/",
+    "meaning": "广大的，巨大的",
+    "textbookFocus": "正式形容词，表“广大的，巨大的，极大的”，既可形容空间体量（immense desert），也可形容抽象程度（immense value/pleasure）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 8,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 19,
+        "meaningBook": "广大的，巨大的",
+        "posBook": "adj.",
+        "ipaBook": "/ɪˈmens/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "immense popularity",
+        "zh": "极高的人气"
+      },
+      {
+        "en": "an immense canyon",
+        "zh": "无比宏大的峡谷"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 im-（不）+ mensus（测量，来自 metiri）→ 无法丈量的 → 巨大的",
+      "tip": "词根 -mens- 与 measure（测量）同源，“不可丈量”正是“极其广大、巨大”。"
+    },
+    "wordForms": [
+      {
+        "form": "immensely",
+        "pos": "adv.",
+        "meaning": "极大地，非常"
+      },
+      {
+        "form": "immensity",
+        "pos": "n.",
+        "meaning": "巨大，广阔无垠"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "enormous",
+        "pos": "adj.",
+        "meaning": "庞大的，巨大的",
+        "diff": "enormous 偏重体量、数量或规模超出常规；immense 语气略显宏大书面，常用于广袤景观或强烈情感与价值。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Looking out across the immense desert plateau under a starlit sky gave her a profound sense of stillness.",
+        "zh": "在星光璀璨的夜空下眺望这片广袤无垠的沙漠高原，她感受到一种深沉的宁静。",
+        "blankTarget": "immense"
+      }
+    ]
+  },
+  {
+    "id": "u08-1004-masterpiece",
+    "term": "masterpiece",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈmɑːstəpiːs/",
+    "ipaUs": "/ˈmæstərpiːs/",
+    "meaning": "杰作",
+    "textbookFocus": "指艺术、文学、建筑等领域的“杰作，代表作”，人文景点介绍中的超高频褒义名词。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 8,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 20,
+        "meaningBook": "杰作",
+        "posBook": "n.",
+        "ipaBook": "/ˈmɑːstəpiːs/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "an architectural masterpiece",
+        "zh": "建筑杰作"
+      },
+      {
+        "en": "a literary masterpiece",
+        "zh": "文学巨著"
+      }
+    ],
+    "memory": {
+      "roots": "master（大师，工匠师傅）+ piece（作品）→ 原指欧洲行会学徒为晋升师傅所提交的“出师代表作”",
+      "tip": "理解其历史由来——学徒凭此作品晋升 master（大师），便能精准体会“最高水准代表作”的含义。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "classic",
+        "pos": "n.",
+        "meaning": "经典作品，名著",
+        "diff": "masterpiece 侧重创作者技艺达到巅峰的“杰作”；classic 侧重经受时间考验、具有持久示范价值的“经典”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Completed in the sixteenth century, the cathedral dome is universally admired as an architectural masterpiece.",
+        "zh": "这座竣工于十六世纪的大教堂穹顶被公认为一件建筑杰作。",
+        "blankTarget": "masterpiece"
+      }
+    ]
+  },
+  {
+    "id": "u08-1005-outbreak",
+    "term": "outbreak",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈaʊtbreɪk/",
+    "ipaUs": "/ˈaʊtbreɪk/",
+    "meaning": "爆发；突然蔓延；（尤指疾病、危险或不快之事的）发作",
+    "textbookFocus": "名词，特指疾病、战争、冲突、骚乱等不良事件的“爆发，突然蔓延，发作”；对应动词短语为 break out。",
+    "cefr": null,
+    "syllabusLevel": "higher",
+    "primaryUnit": 8,
+    "units": [
+      8,
+      9
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 8,
+        "section": "Lesson 2",
+        "bookPage": 232,
+        "orderInSection": 21,
+        "meaningBook": "爆发；突然蔓延",
+        "posBook": "n.",
+        "ipaBook": "/ˈaʊtbreɪk/",
+        "cefr": null,
+        "syllabusLevel": null
+      },
+      {
+        "glossary": "reading",
+        "unit": 9,
+        "section": "Text B",
+        "bookPage": 243,
+        "orderInSection": 25,
+        "meaningBook": "（尤指疾病、危险或不快之事的）发作",
+        "posBook": "n.",
+        "ipaBook": "/ˈaʊtbreɪk/",
+        "cefr": null,
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "the outbreak of war",
+        "zh": "战争的爆发"
+      },
+      {
+        "en": "an outbreak of disease",
+        "zh": "疾病的爆发"
+      }
+    ],
+    "memory": {
+      "roots": "由动词短语 break out（爆发）将副词前置转化而来的复合名词",
+      "tip": "名词重音在前（ˈoutbreak），记住它几乎总是搭配战争、疫情、暴力等负面事件。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "outburst",
+        "pos": "n.",
+        "meaning": "（情绪、笑声、怒火的）突然迸发",
+        "diff": "outbreak 用于战争、传染病、火灾等社会或公共事件的爆发；outburst 用于愤怒、哭笑等个人情绪的突然爆发。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "International flights to the region were temporarily suspended following the sudden outbreak of a contagious fever.",
+        "zh": "在一种传染性热病突然爆发后，飞往该地区的国际航班被暂时停飞。",
+        "blankTarget": "outbreak"
+      }
+    ]
+  },
+  {
+    "id": "u08-1006-outdoor",
+    "term": "outdoor",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈaʊtdɔː(r)/",
+    "ipaUs": "/ˈaʊtdɔːr/",
+    "meaning": "户外的",
+    "textbookFocus": "形容词（无 s），表“户外的，露天的”，只能置于名词前作定语；注意与副词 outdoors 区分词性。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 8,
+        "section": "Lesson 2",
+        "bookPage": 232,
+        "orderInSection": 22,
+        "meaningBook": "户外的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈaʊtdɔː/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "outdoor activities",
+        "zh": "户外活动"
+      },
+      {
+        "en": "outdoor gear",
+        "zh": "户外装备"
+      }
+    ],
+    "memory": {
+      "roots": "out（在外面）+ door（门）→ 门外的、户外的",
+      "tip": "词性口诀：无 s 是形容词（outdoor sports 户外运动），带 s 是副词（eat outdoors 在户外吃饭）。"
+    },
+    "wordForms": [
+      {
+        "form": "outdoors",
+        "pos": "adv. / n.",
+        "meaning": "在户外；野外"
+      },
+      {
+        "form": "indoor",
+        "pos": "adj.",
+        "meaning": "室内的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "outdoors",
+        "pos": "adv.",
+        "meaning": "在户外，在露天",
+        "diff": "outdoor 是形容词，修饰名词（outdoor market）；outdoors 是副词，修饰动词（sleep outdoors）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "With its mild Mediterranean climate, the coastal town attracts enthusiasts of hiking, kayaking, and other outdoor sports.",
+        "zh": "凭借温和的地中海气候，这座海滨小镇吸引了徒步、皮划艇等户外运动的爱好者。",
+        "blankTarget": "outdoor"
+      }
+    ]
+  },
+  {
+    "id": "u08-1007-palm",
+    "term": "palm",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/pɑːm/",
+    "ipaUs": "/pɑːm/",
+    "meaning": "棕榈树",
+    "textbookFocus": "本单元核心义为“棕榈树”（如 palm tree）；另一常见义为“手掌”；注意拼写中字母 l 不发音。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 8,
+        "section": "Lesson 2",
+        "bookPage": 232,
+        "orderInSection": 23,
+        "meaningBook": "棕榈树",
+        "posBook": "n.",
+        "ipaBook": "/pɑːm/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "palm trees",
+        "zh": "棕榈树"
+      },
+      {
+        "en": "in the palm of one's hand",
+        "zh": "在某人掌心（完全掌控）"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 palma（手掌；棕榈树，因棕榈扇状叶片形似张开的手掌）",
+      "tip": "“手掌”与“棕榈树”本是同一词源——棕榈叶像张开的手掌；同时记住 l 静音，与 calm、balm 读音规律相同。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "pine",
+        "pos": "n.",
+        "meaning": "松树",
+        "diff": "palm 指热带/亚热带的棕榈树，常见于海滩绿洲；pine 指温带/寒带的针叶松树。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Rows of tall palm trees swayed gently in the ocean breeze along the white sandy beach.",
+        "zh": "一排排高大的棕榈树沿着白色沙滩在海风中轻轻摇曳。",
+        "blankTarget": "palm"
+      }
+    ]
+  },
+  {
+    "id": "u08-1008-postcard",
+    "term": "postcard",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈpəʊstkɑːd/",
+    "ipaUs": "/ˈpoʊstkɑːrd/",
+    "meaning": "明信片",
+    "textbookFocus": "复合名词，指“明信片”，在旅行记述中也常用作定语形容风景美得像明信片（postcard-perfect）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 8,
+        "section": "Lesson 2",
+        "bookPage": 232,
+        "orderInSection": 24,
+        "meaningBook": "明信片",
+        "posBook": "n.",
+        "ipaBook": "/ˈpəʊstkɑːd/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "send a postcard",
+        "zh": "寄一张明信片"
+      },
+      {
+        "en": "a picture postcard",
+        "zh": "风景明信片"
+      }
+    ],
+    "memory": {
+      "roots": "post（邮政，邮寄）+ card（卡片）→ 无需信封即可直接邮寄的卡片",
+      "tip": "简单合成词，记住在英语中通常合写为一个词 postcard。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "souvenir",
+        "pos": "n.",
+        "meaning": "纪念品",
+        "diff": "postcard 专指带图案、可写简短问候寄出的明信片；souvenir 泛指旅行中购买或留存的各类纪念品。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "From every country she visited, she mailed a handwritten postcard back to her grandmother.",
+        "zh": "每到访一个国家，她都会给祖母寄回一张手写的明信片。",
+        "blankTarget": "postcard"
+      }
+    ]
+  },
+  {
+    "id": "u08-1009-reign",
+    "term": "reign",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/reɪn/",
+    "ipaUs": "/reɪn/",
+    "meaning": "统治",
+    "textbookFocus": "本单元作名词指君主的“统治，在位时期”（如 during the reign of...）；作动词表“统治；盛行，支配”；注意 g 不发音。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 8,
+        "section": "Lesson 2",
+        "bookPage": 232,
+        "orderInSection": 25,
+        "meaningBook": "统治",
+        "posBook": "n.",
+        "ipaBook": "/reɪn/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "during the reign of",
+        "zh": "在……统治期间"
+      },
+      {
+        "en": "reign supreme",
+        "zh": "占绝对主导地位，称霸"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 regnum（王权、统治），源自 rex / reg-（国王）",
+      "tip": "注意拼写中静音字母 g 来自词根 reg-（国王，如 regal 王室的）；同音词区分：rain（雨）、rein（缰绳）、reign（统治）。"
+    },
+    "wordForms": [
+      {
+        "form": "reign",
+        "pos": "v.",
+        "meaning": "统治；盛行，占主导地位"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "rein",
+        "pos": "n.",
+        "meaning": "缰绳；控制",
+        "diff": "两词完全同音 /reɪn/：reign 带 g，来自“国王”指统治；rein 指马缰绳（如 take the reins 掌权）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Many of the imperial gardens and stone bridges still standing today were constructed during the reign of Emperor Qianlong.",
+        "zh": "如今依然矗立的许多皇家园林与石桥都修建于乾隆皇帝统治时期。",
+        "blankTarget": "reign"
+      }
+    ]
+  },
+  {
+    "id": "u08-1010-remote",
+    "term": "remote",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/rɪˈməʊt/",
+    "ipaUs": "/rɪˈmoʊt/",
+    "meaning": "遥远的",
+    "textbookFocus": "本单元核心义为空间或时间上的“遥远的，偏僻的”；引申义还可指“（可能性）微乎其微的”或“远程的（remote work）”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 8,
+        "section": "Lesson 2",
+        "bookPage": 232,
+        "orderInSection": 26,
+        "meaningBook": "遥远的",
+        "posBook": "adj.",
+        "ipaBook": "/rɪˈməʊt/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a remote mountain village",
+        "zh": "偏远的山村"
+      },
+      {
+        "en": "a remote possibility",
+        "zh": "微乎其微的可能性"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 re-（向后、离开）+ motus（移动，来自 movere）→ 移开到远处 → 遥远的",
+      "tip": "与 remove（移走）、motion（运动）同含词根 -mot-（移动），移到远处自然“遥远、偏僻”。"
+    },
+    "wordForms": [
+      {
+        "form": "remotely",
+        "pos": "adv.",
+        "meaning": "远程地；稍微，轻微地（多用于否定句）"
+      },
+      {
+        "form": "remoteness",
+        "pos": "n.",
+        "meaning": "偏远，遥远"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "distant",
+        "pos": "adj.",
+        "meaning": "遥远的；疏远的",
+        "diff": "distant 侧重物理距离或情感距离远；remote 除距离远外，更强调“人迹罕至、交通不便、远离中心”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Reaching the remote highland monastery required a six-hour drive along unpaved winding trails.",
+        "zh": "要抵达那座偏远的高原修道院，必须沿着未铺砌的蜿蜒小路开车六个小时。",
+        "blankTarget": "remote"
+      }
+    ]
+  },
+  {
+    "id": "u08-1011-rent",
+    "term": "rent",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/rent/",
+    "ipaUs": "/rent/",
+    "meaning": "租，借",
+    "textbookFocus": "本单元作动词表“租，借（尤指付费租用房屋、汽车或设备，亦可指将……出租给他人）”；也可作名词表“租金”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 8,
+        "section": "Lesson 2",
+        "bookPage": 232,
+        "orderInSection": 27,
+        "meaningBook": "租，借",
+        "posBook": "v.",
+        "ipaBook": "/rent/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "rent a car",
+        "zh": "租一辆车"
+      },
+      {
+        "en": "rent out an apartment",
+        "zh": "出租一套公寓"
+      }
+    ],
+    "memory": {
+      "roots": "古法语 rente（租金收入），源自拉丁语 reddita（偿还、交付之物）",
+      "tip": "注意方向：rent sth. from sb. 是“向某人租入”，rent (out) sth. to sb. 是“把某物出租给某人”。"
+    },
+    "wordForms": [
+      {
+        "form": "rental",
+        "pos": "n. / adj.",
+        "meaning": "租赁；租金；供出租的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "hire",
+        "pos": "v.",
+        "meaning": "雇佣；短期租用（英）",
+        "diff": "在美式英语中租车、租房统一用 rent，hire 专指雇人；在英式英语中短期租车、租船等也常用 hire。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "To explore the countryside at their own pace, the group decided to rent a compact car at the airport.",
+        "zh": "为了按照自己的节奏游览乡村，这群人决定在机场租一辆紧凑型轿车。",
+        "blankTarget": "rent"
+      }
+    ]
+  },
+  {
+    "id": "u08-1012-sacrificial",
+    "term": "sacrificial",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˌsækrɪˈfɪʃl/",
+    "ipaUs": "/ˌsækrɪˈfɪʃl/",
+    "meaning": "祭祀的",
+    "textbookFocus": "形容词，本单元核心义为“祭祀的，献祭用的”（如 sacrificial altar 祭坛、sacrificial vessel 礼器）；也可比喻“牺牲自我的”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 8,
+        "section": "Lesson 2",
+        "bookPage": 232,
+        "orderInSection": 28,
+        "meaningBook": "祭祀的",
+        "posBook": "adj.",
+        "ipaBook": "/sækrɪˈfɪʃəl/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a sacrificial altar",
+        "zh": "祭坛"
+      },
+      {
+        "en": "sacrificial offerings",
+        "zh": "祭品"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 sacer（神圣的）+ facere（做）+ -ial → 献给神灵使之神圣的 → 祭祀的",
+      "tip": "由 sacrifice（牺牲，祭祀）变 ce 为 t/c + -ial（sacrific-ial）派生，注意与 sacred（神圣的）同源。"
+    },
+    "wordForms": [
+      {
+        "form": "sacrifice",
+        "pos": "n. / v.",
+        "meaning": "牺牲；祭品；献祭"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "ritual",
+        "pos": "adj.",
+        "meaning": "仪式的，礼节性的",
+        "diff": "ritual 泛指宗教或传统礼仪活动；sacrificial 特指与向神灵或祖先“献祭、祭祀”相关的器具或行为。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Archaeologists uncovered bronze sacrificial vessels that shed light on royal ceremonies held three thousand years ago.",
+        "zh": "考古学家发掘出了青铜祭祀礼器，揭示了三千年前王室祭典的面貌。",
+        "blankTarget": "sacrificial"
+      }
+    ]
+  },
+  {
+    "id": "u08-1013-sample",
+    "term": "sample",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ˈsɑːmpl/",
+    "ipaUs": "/ˈsæmpl/",
+    "meaning": "品尝",
+    "textbookFocus": "本单元作动词表“品尝，体验，试尝（当地美食或特色文化）”（熟词僻义）；日常作名词表“样本，样品”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 8,
+        "section": "Lesson 2",
+        "bookPage": 232,
+        "orderInSection": 29,
+        "meaningBook": "品尝",
+        "posBook": "v.",
+        "ipaBook": "/ˈsæmpl/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "sample local cuisine",
+        "zh": "品尝当地美食"
+      },
+      {
+        "en": "sample street food",
+        "zh": "品尝街头小吃"
+      }
+    ],
+    "memory": {
+      "roots": "由 example（范例）经古法语 essample 省去首音节演变而来",
+      "tip": "从名词“样品”活用为动词“取样试尝”，旅游写作中用 sample local dishes 比 eat/taste 更地道生动。"
+    },
+    "wordForms": [
+      {
+        "form": "sample",
+        "pos": "n.",
+        "meaning": "样品，样本"
+      },
+      {
+        "form": "sampling",
+        "pos": "n.",
+        "meaning": "抽样；品尝体验"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "taste",
+        "pos": "v.",
+        "meaning": "品尝；尝起来",
+        "diff": "taste 泛指用味觉尝出味道；sample 强调“各尝一点、体验特色风味”，常带探索意味。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Wandering through the lively night market gave visitors a chance to sample regional delicacies from across the island.",
+        "zh": "漫步在热闹的夜市中，游客们有机会品尝到来自全岛各地的地方美食。",
+        "blankTarget": "sample"
+      }
+    ]
+  },
+  {
+    "id": "u08-1014-scuba",
+    "term": "scuba",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈskuːbə/",
+    "ipaUs": "/ˈskuːbə/",
+    "meaning": "配套的水下呼吸器",
+    "textbookFocus": "指“配套的水下呼吸器，水肺”，最常作定语构成 scuba diving（水肺潜水）或 scuba gear（水肺装备）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 8,
+        "section": "Lesson 2",
+        "bookPage": 232,
+        "orderInSection": 30,
+        "meaningBook": "配套的水下呼吸器",
+        "posBook": "n.",
+        "ipaBook": "/ˈskuːbə/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "scuba diving",
+        "zh": "水肺潜水"
+      },
+      {
+        "en": "scuba gear",
+        "zh": "水肺潜水装备"
+      }
+    ],
+    "memory": {
+      "roots": "首字母缩略词：Self-Contained Underwater Breathing Apparatus（自携式水下呼吸器）",
+      "tip": "记住它本身就是五个英文单词的首字母缩写（S-C-U-B-A），现已完全词化为小写普通名词。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "snorkel",
+        "pos": "n.",
+        "meaning": "浮潜通气管",
+        "diff": "scuba 靠背负压缩氧气瓶潜入深水（水肺潜水）；snorkel 仅靠一根伸出水面的通气管在浅表水域浮潜。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Before attempting open-water scuba diving around the reef, beginners must complete basic safety training in a pool.",
+        "zh": "在尝试围绕珊瑚礁进行开放水域水肺潜水之前，初学者必须在泳池中完成基础安全训练。",
+        "blankTarget": "scuba"
+      }
+    ]
+  },
+  {
+    "id": "u08-1015-shark",
+    "term": "shark",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ʃɑːk/",
+    "ipaUs": "/ʃɑːrk/",
+    "meaning": "鲨鱼",
+    "textbookFocus": "指海洋掠食鱼类“鲨鱼”；口语中也可比喻“放高利贷者，骗子，精明老手”（如 loan shark 高利贷者）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 8,
+        "section": "Lesson 2",
+        "bookPage": 232,
+        "orderInSection": 31,
+        "meaningBook": "鲨鱼",
+        "posBook": "n.",
+        "ipaBook": "/ʃɑːk/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "great white shark",
+        "zh": "大白鲨"
+      },
+      {
+        "en": "shark conservation",
+        "zh": "鲨鱼保护"
+      }
+    ],
+    "memory": {
+      "tip": "结合 sharp（锋利的）联想：鲨鱼（shark）长着锋利（sharp）的牙齿，仅末尾字母不同。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "sharp",
+        "pos": "adj.",
+        "meaning": "锋利的，敏锐的",
+        "diff": "仅尾字母不同：shark 是名词“鲨鱼”，sharp 是形容词“锋利的、急剧的”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Marine biologists tagged several reef sharks to track their seasonal migration patterns across the lagoon.",
+        "zh": "海洋生物学家给几条礁鲨装上了追踪标记，以监测它们在潟湖中的季节性迁徙规律。",
+        "blankTarget": "sharks"
+      }
+    ]
+  },
+  {
+    "id": "u08-1016-snorkel",
+    "term": "snorkel",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈsnɔːkl/",
+    "ipaUs": "/ˈsnɔːrkl/",
+    "meaning": "（潜水艇或潜游者的）通气管",
+    "textbookFocus": "本单元作名词指“（潜水艇或潜游者的）通气管”，也常用作动词表“浮潜”（go snorkeling）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 8,
+        "section": "Lesson 2",
+        "bookPage": 232,
+        "orderInSection": 32,
+        "meaningBook": "（潜水艇或潜游者的）通气管",
+        "posBook": "n.",
+        "ipaBook": "/ˈsnɔːkl/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a mask and snorkel",
+        "zh": "潜水面镜和通气管"
+      },
+      {
+        "en": "go snorkeling",
+        "zh": "去浮潜"
+      }
+    ],
+    "memory": {
+      "roots": "借自德语 Schnorchel（原指二战潜艇伸出水面的通气管）",
+      "tip": "想象把头埋在水里看珊瑚时，嘴里咬着那根伸出水面的 J 形呼吸管就是 snorkel。"
+    },
+    "wordForms": [
+      {
+        "form": "snorkel",
+        "pos": "v.",
+        "meaning": "使用通气管浮潜"
+      },
+      {
+        "form": "snorkeling",
+        "pos": "n.",
+        "meaning": "浮潜运动（英式常作 snorkelling）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "scuba",
+        "pos": "n.",
+        "meaning": "水肺，自携式水下呼吸器",
+        "diff": "snorkel 仅借助呼吸管在水面浮潜，无需背负氧气瓶；scuba 是全套深潜呼吸装备。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Equipped only with fins, a mask, and a snorkel, she spent the afternoon floating above colorful tropical fish.",
+        "zh": "只配备了脚蹼、面镜和通气管，她整个下午都漂浮在五彩斑斓的热带鱼上方游览。",
+        "blankTarget": "snorkel"
+      }
+    ]
+  },
+  {
+    "id": "u08-1017-souvenir",
+    "term": "souvenir",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˌsuːvəˈnɪə(r)/",
+    "ipaUs": "/ˌsuːvəˈnɪr/",
+    "meaning": "纪念品",
+    "textbookFocus": "法语借词，指旅行或重要活动后购买、留作纪念的“纪念品”，注意拼写与重音（英美主流均常重读尾音节或首音节）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 8,
+        "section": "Lesson 2",
+        "bookPage": 232,
+        "orderInSection": 33,
+        "meaningBook": "纪念品",
+        "posBook": "n.",
+        "ipaBook": "/ˈsuːvənɪə/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "buy souvenirs",
+        "zh": "买纪念品"
+      },
+      {
+        "en": "a souvenir shop",
+        "zh": "纪念品商店"
+      }
+    ],
+    "memory": {
+      "roots": "法语 souvenir（记忆，源自拉丁语 subvenire 涌上心头）→ 唤起回忆之物 → 纪念品",
+      "tip": "分音节记拼写：sou-ve-nir，记住中间是 e 结尾是 ir，意思就是“带回家唤起旅途回忆的小物件”。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "memorial",
+        "pos": "n.",
+        "meaning": "纪念碑，纪念馆",
+        "diff": "souvenir 指个人旅行带回的小纪念品；memorial 指为缅怀历史事件或逝者而修建的庄重纪念碑或纪念馆。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Instead of buying mass-produced keychains, he prefers bringing home a local ceramic mug as a lasting souvenir.",
+        "zh": "比起购买批量生产的钥匙扣，他更喜欢带回一只当地手作陶瓷杯作为长久的纪念品。",
+        "blankTarget": "souvenir"
+      }
+    ]
+  },
+  {
+    "id": "u08-1018-strategy",
+    "term": "strategy",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈstrætədʒi/",
+    "ipaUs": "/ˈstrætədʒi/",
+    "meaning": "策略",
+    "textbookFocus": "指为实现长远目标制定的“策略，战略，规划”，大学英语写作与学术阅读中的核心高频名词。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 8,
+        "section": "Lesson 2",
+        "bookPage": 232,
+        "orderInSection": 34,
+        "meaningBook": "策略",
+        "posBook": "n.",
+        "ipaBook": "/ˈstrætɪdʒɪ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "develop a strategy",
+        "zh": "制定策略"
+      },
+      {
+        "en": "marketing strategy",
+        "zh": "营销策略"
+      }
+    ],
+    "memory": {
+      "roots": "希腊语 stratēgia（统帅之术），源自 stratos（军队）+ agein（率领）",
+      "tip": "与 strategic（战略性的）连记，注意重音转移：ˈstrategy（首音节）→ straˈtegic（第二音节）。"
+    },
+    "wordForms": [
+      {
+        "form": "strategic",
+        "pos": "adj.",
+        "meaning": "战略性的，关键的"
+      },
+      {
+        "form": "strategically",
+        "pos": "adv.",
+        "meaning": "战略性地，巧妙地"
+      },
+      {
+        "form": "strategist",
+        "pos": "n.",
+        "meaning": "战略家，策略师"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "tactic",
+        "pos": "n.",
+        "meaning": "战术，具体手法",
+        "diff": "strategy 侧重全局性、长期性的总体战略规划；tactic 侧重局部、短期内采取的具体应对手段。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "To manage peak-season overcrowding, the national park adopted a timed-entry reservation strategy.",
+        "zh": "为了应对旺季客流过度拥挤，这座国家公园采取了分时段预约入园的策略。",
+        "blankTarget": "strategy"
+      }
+    ]
+  },
+  {
+    "id": "u08-1019-all-the-way",
+    "term": "all the way",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "一路上；自始至终；完全，全部",
+    "textbookFocus": "高频副词短语，表“一路上，全程；自始至终；完全，彻底”，常搭配 from ... to ... 或动词 support/walk/travel。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8,
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 8,
+        "section": "Lesson 2",
+        "bookPage": 232,
+        "orderInSection": 36,
+        "meaningBook": "一路上；自始至终",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      },
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text B",
+        "bookPage": 244,
+        "orderInSection": 22,
+        "meaningBook": "完全，全部",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "all the way from ... to ...",
+        "zh": "一路从……到……"
+      },
+      {
+        "en": "support someone all the way",
+        "zh": "自始至终全力支持某人"
+      }
+    ],
+    "memory": {
+      "tip": "字面即“走完全程”，空间上表“一路上”，时间或程度上引申为“自始至终、彻头彻尾”。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "along the way",
+        "meaning": "沿途，在过程中",
+        "diff": "all the way 强调“从头到尾全程如此”；along the way 强调“在途中的某些节点/顺道发生”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The scenic coastal train runs all the way from the southern harbor to the northern mountain resort.",
+        "zh": "这趟观光海滨列车从南部港口一路直达北部山地度假胜地。",
+        "blankTarget": "all the way"
+      }
+    ]
+  },
+  {
+    "id": "u08-1020-except-for",
+    "term": "except for",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "除了",
+    "textbookFocus": "介词短语，表“除了……之外”，通常用于在整体肯定或否定之后排除某项不同类别或局部细节（句首只能用 except for 而非单独 except）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 8,
+        "section": "Lesson 2",
+        "bookPage": 232,
+        "orderInSection": 37,
+        "meaningBook": "除了",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "except for a brief shower",
+        "zh": "除了一场短暂的阵雨之外"
+      },
+      {
+        "en": "quiet except for the wind",
+        "zh": "除了风声一片寂静"
+      }
+    ],
+    "memory": {
+      "tip": "对比记住：同类排除常用 except（everyone except Tom），整体评价后的瑕疵或异类例外用 except for。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "besides",
+        "pos": "prep.",
+        "meaning": "除……之外（还包含在内）",
+        "diff": "except for 表示“减去、排除在外”；besides 表示“加上、除此之外还包括”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Except for a minor flight delay on the return leg, our two-week trip across southern Europe went smoothly.",
+        "zh": "除了返程航段的一次轻微延误之外，我们为期两周的南欧之旅一路顺畅。",
+        "blankTarget": "Except for"
+      }
+    ]
+  },
+  {
+    "id": "u08-1021-go-on-a-hike",
+    "term": "go on a hike",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "（口）徒步旅行",
+    "textbookFocus": "日常口语及旅游高频短语，表“去徒步旅行，远足”，相当于 go hiking，但更强调“一次具体的徒步行程”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 8,
+        "section": "Lesson 2",
+        "bookPage": 232,
+        "orderInSection": 38,
+        "meaningBook": "（口）徒步旅行",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "go on a day hike",
+        "zh": "进行一日徒步旅行"
+      },
+      {
+        "en": "go on a hike in the mountains",
+        "zh": "去山里徒步"
+      }
+    ],
+    "memory": {
+      "tip": "属于“go on a + 行程名词”结构，类似 go on a trip / go on a tour / go on a picnic。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "go for a walk",
+        "meaning": "去散步",
+        "diff": "go for a walk 指轻松短暂的日常散步；go on a hike 指在山林、郊野或步道进行时间较长、有一定体能消耗的徒步远足。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Since the autumn morning was crisp and clear, the friends decided to go on a hike along the ridge trail.",
+        "zh": "见秋日清晨凉爽晴朗，朋友们决定沿着山脊步道去徒步旅行。",
+        "blankTarget": "go on a hike"
+      }
+    ]
+  },
+  {
+    "id": "u08-1022-have-a-great-good-time",
+    "term": "have a great/good time",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "尽情愉快地玩；玩得愉快",
+    "textbookFocus": "高频日常短语，表“尽情愉快地玩，玩得开心”，后面常接动名词 doing sth.（如 have a great time exploring the city）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 8,
+    "units": [
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 8,
+        "section": "Lesson 2",
+        "bookPage": 232,
+        "orderInSection": 39,
+        "meaningBook": "尽情愉快地玩；玩得愉快",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "have a great time traveling",
+        "zh": "旅行玩得非常愉快"
+      },
+      {
+        "en": "have a good time with friends",
+        "zh": "与朋友共度愉快时光"
+      }
+    ],
+    "memory": {
+      "tip": "注意固定句型 have a great/good time (in) doing sth.，常用于信件、明信片与口语交际祝福。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "enjoy oneself",
+        "meaning": "玩得开心，过得愉快",
+        "diff": "两者含义基本相同；have a great/good time 可通过更换形容词（wonderful/fantastic）灵活增强语气，且可方便接 doing sth.。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Despite the unpredictable coastal weather, the exchange students managed to have a great time exploring the island's fishing villages.",
+        "zh": "尽管海滨天气变幻莫测，交换生们在探访岛上的渔村时依然玩得十分尽兴。",
+        "blankTarget": "have a great time"
+      }
+    ]
+  }
+]

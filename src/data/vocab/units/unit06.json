@@ -1,0 +1,6475 @@
+[
+  {
+    "id": "u06-0706-couch",
+    "term": "couch",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/kaʊtʃ/",
+    "ipaUs": "/kaʊtʃ/",
+    "meaning": "沙发",
+    "textbookFocus": "本单元高频生活词，指客厅的“沙发”（美式英语尤常用），也引申出本单元短语 couch potato（终日窝在沙发上的懒散之人）。",
+    "cefr": "A2",
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text A",
+        "bookPage": 239,
+        "orderInSection": 1,
+        "meaningBook": "沙发",
+        "posBook": "n.",
+        "ipaBook": "/kaʊtʃ/",
+        "cefr": "A2",
+        "syllabusLevel": null
+      },
+      {
+        "glossary": "listening",
+        "unit": 6,
+        "section": "Lesson 1",
+        "bookPage": 230,
+        "orderInSection": 7,
+        "meaningBook": "沙发",
+        "posBook": "n.",
+        "ipaBook": "/kaʊtʃ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "lie on the couch",
+        "zh": "躺在沙发上"
+      },
+      {
+        "en": "sleep on the couch",
+        "zh": "睡在沙发上"
+      }
+    ],
+    "memory": {
+      "tip": "拼写注意 ou 发 /aʊ/，词尾 ch 发 /tʃ/；联想美剧里常见说法 couch potato（沙发土豆）即可牢记。"
+    },
+    "wordForms": [
+      {
+        "form": "couches",
+        "pos": "n.",
+        "meaning": "沙发（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "coach",
+        "pos": "n.",
+        "meaning": "教练；长途客车",
+        "diff": "仅差一个字母：couch (/kaʊtʃ/) 是沙发，coach (/kəʊtʃ/) 是教练，本单元两词均出现，极易拼混。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "After a ten-hour shift at the lab, he collapsed onto the couch and fell asleep immediately.",
+        "zh": "在实验室连续工作十小时后，他一头倒在沙发上立刻睡着了。",
+        "blankTarget": "couch"
+      }
+    ]
+  },
+  {
+    "id": "u06-0707-generally",
+    "term": "generally",
+    "category": "word",
+    "pos": "adv.",
+    "ipaUk": "/ˈdʒenrəli/",
+    "ipaUs": "/ˈdʒenrəli/",
+    "meaning": "大体上地",
+    "textbookFocus": "考查副词“大体上地、普遍地”，常置于句首（Generally speaking）或实义动词前修饰整体趋势。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text A",
+        "bookPage": 239,
+        "orderInSection": 2,
+        "meaningBook": "大体上地",
+        "posBook": "adv.",
+        "ipaBook": "/'dʒenərəlɪ/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "generally speaking",
+        "zh": "总的来说，一般而言"
+      },
+      {
+        "en": "generally accepted",
+        "zh": "普遍认可的"
+      }
+    ],
+    "memory": {
+      "roots": "gener- (种类、群体) + -al (形容词后缀) + -ly (副词后缀)",
+      "tip": "由 general（普遍的）加 -ly 构成，表示“从整体上看、大体上”。"
+    },
+    "wordForms": [
+      {
+        "form": "general",
+        "pos": "adj.",
+        "meaning": "普遍的；大体的"
+      },
+      {
+        "form": "generalize",
+        "pos": "v.",
+        "meaning": "概括，归纳"
+      },
+      {
+        "form": "generalization",
+        "pos": "n.",
+        "meaning": "概括，一概而论"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "usually",
+        "pos": "adv.",
+        "meaning": "通常，惯常",
+        "diff": "usually 侧重个人习惯发生的频率，generally 侧重覆盖大多数情况的普遍规律。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Moderate aerobic exercise is generally considered beneficial for cardiovascular health.",
+        "zh": "适度的有氧运动大体上被认为有益于心血管健康。",
+        "blankTarget": "generally"
+      }
+    ]
+  },
+  {
+    "id": "u06-0708-terrific",
+    "term": "terrific",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/təˈrɪfɪk/",
+    "ipaUs": "/təˈrɪfɪk/",
+    "meaning": "极好的；极妙的；了不起的",
+    "textbookFocus": "注意感情色彩反转：本词在现代口语中表示“极好的、极妙的”，切勿因形似 terrible 而误解为“可怕的”。",
+    "cefr": "B1",
+    "syllabusLevel": "higher",
+    "primaryUnit": 6,
+    "units": [
+      6,
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text A",
+        "bookPage": 239,
+        "orderInSection": 3,
+        "meaningBook": "极好的",
+        "posBook": "adj.",
+        "ipaBook": "/tə'rɪfɪk/",
+        "cefr": "B1",
+        "syllabusLevel": "higher"
+      },
+      {
+        "glossary": "listening",
+        "unit": 8,
+        "section": "Lesson 2",
+        "bookPage": 232,
+        "orderInSection": 35,
+        "meaningBook": "极妙的；了不起的",
+        "posBook": "adj.",
+        "ipaBook": "/təˈrɪfɪk/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a terrific idea",
+        "zh": "一个绝妙的主意"
+      },
+      {
+        "en": "do a terrific job",
+        "zh": "干得非常出色"
+      }
+    ],
+    "memory": {
+      "tip": "词形接近 terror/terrible，原意确指“令人震惊的”，后来语义褒化为“棒极了的”，可用“terrible 糟糕，terrific 极好”对比记忆。"
+    },
+    "wordForms": [
+      {
+        "form": "terrifically",
+        "pos": "adv.",
+        "meaning": "极其；非常棒地"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "terrible",
+        "pos": "adj.",
+        "meaning": "可怕的；糟糕的",
+        "diff": "两词同源但现代语义相反：terrible 贬义（糟糕的），terrific 褒义（极好的）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The campus fitness center offers a terrific range of group classes for beginners.",
+        "zh": "校园健身中心为初学者提供了一系列极棒的团体课程。",
+        "blankTarget": "terrific"
+      }
+    ]
+  },
+  {
+    "id": "u06-0709-soft-drink",
+    "term": "soft drink",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "不含酒精的饮料",
+    "textbookFocus": "饮食健康话题常用短语，指“不含酒精的饮料（软饮料）”，常特指碳酸汽水等含糖饮品，与含酒精的 hard drink / alcoholic drink 相对。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text A",
+        "bookPage": 239,
+        "orderInSection": 4,
+        "meaningBook": "不含酒精的饮料",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "sugary soft drinks",
+        "zh": "含糖软饮料"
+      },
+      {
+        "en": "cut back on soft drinks",
+        "zh": "减少软饮料的摄入"
+      }
+    ],
+    "memory": {
+      "tip": "英语里用 hard 表示烈酒（hard liquor），因此不含酒精的温和饮品就叫 soft drink。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "beverage",
+        "pos": "n.",
+        "meaning": "饮料（正式用语）",
+        "diff": "beverage 泛指水以外的一切饮品（含酒或不含酒），soft drink 明确指不含酒精的饮料。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Nutritionists advise students to replace sweetened soft drinks with plain water or unsweetened tea.",
+        "zh": "营养学家建议学生用白开水或无糖茶来替代含糖软饮料。",
+        "blankTarget": "soft drinks"
+      }
+    ]
+  },
+  {
+    "id": "u06-0710-accompany",
+    "term": "accompany",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/əˈkʌmpəni/",
+    "ipaUs": "/əˈkʌmpəni/",
+    "meaning": "陪同，陪伴",
+    "textbookFocus": "及物动词“陪同，陪伴”，直接接宾语（accompany sb.），不要误加介词 with；被动结构 be accompanied by 也常表示“伴随着”。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text B",
+        "bookPage": 239,
+        "orderInSection": 5,
+        "meaningBook": "陪同，陪伴",
+        "posBook": "v.",
+        "ipaBook": "/ə'kʌmpənɪ/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "accompany sb. to a place",
+        "zh": "陪某人去某地"
+      },
+      {
+        "en": "be accompanied by",
+        "zh": "由…陪同；伴随着…"
+      }
+    ],
+    "memory": {
+      "roots": "ac- (加强语气) + company (同伴，来自拉丁语 com- 共 + panis 面包)",
+      "tip": "前缀 ac- 加名词 company（陪伴/同伴）构成动词，意为“作伴、陪同”。"
+    },
+    "wordForms": [
+      {
+        "form": "accompaniment",
+        "pos": "n.",
+        "meaning": "伴奏；伴随物"
+      },
+      {
+        "form": "company",
+        "pos": "n.",
+        "meaning": "陪伴；公司"
+      },
+      {
+        "form": "companion",
+        "pos": "n.",
+        "meaning": "同伴，伙伴"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "escort",
+        "pos": "v.",
+        "meaning": "护送，陪同",
+        "diff": "escort 强调出于安全保护或礼仪的护送，accompany 是最通用的陪伴、随行。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Having a workout partner to accompany you to the gym makes it much easier to stick to a routine.",
+        "zh": "有一位健身伙伴陪你一起去健身房，会让你更容易坚持日常锻炼。",
+        "blankTarget": "accompany"
+      }
+    ]
+  },
+  {
+    "id": "u06-0711-approach",
+    "term": "approach",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/əˈprəʊtʃ/",
+    "ipaUs": "/əˈproʊtʃ/",
+    "meaning": "（思考问题的）方式，方法",
+    "textbookFocus": "本单元考查名词义“（思考或处理问题的）方式，方法”，核心搭配为 approach to + 名词/动名词（注意介词用 to 而非 of）。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text B",
+        "bookPage": 239,
+        "orderInSection": 6,
+        "meaningBook": "（思考问题的）方式，方法",
+        "posBook": "n.",
+        "ipaBook": "/ə'prəʊtʃ/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a practical approach to",
+        "zh": "解决…的实用方法"
+      },
+      {
+        "en": "adopt a new approach",
+        "zh": "采用一种新方法"
+      }
+    ],
+    "memory": {
+      "roots": "ap- (向) + proach (接近，源自拉丁语 propius 更近)",
+      "tip": "动词本义为“接近”，名词引申为“接近并解决问题的路径/方法”。"
+    },
+    "wordForms": [
+      {
+        "form": "approach",
+        "pos": "v.",
+        "meaning": "接近；着手处理"
+      },
+      {
+        "form": "approachable",
+        "pos": "adj.",
+        "meaning": "平易近人的；可接近的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "method",
+        "pos": "n.",
+        "meaning": "方法，办法",
+        "diff": "method 侧重系统具体的操作步骤（method of doing），approach 侧重看待和处理问题的整体思路（approach to doing）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Rather than following extreme diets, doctors recommend a balanced approach to long-term weight management.",
+        "zh": "医生们建议采用均衡的方法进行长期体重管理，而不是盲从极端节食。",
+        "blankTarget": "approach"
+      }
+    ]
+  },
+  {
+    "id": "u06-0712-aspect",
+    "term": "aspect",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈæspekt/",
+    "ipaUs": "/ˈæspekt/",
+    "meaning": "方面",
+    "textbookFocus": "核心抽象名词“方面”，常用于议论文与健康科普文中（如 every aspect of life / health）。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text B",
+        "bookPage": 239,
+        "orderInSection": 7,
+        "meaningBook": "方面",
+        "posBook": "n.",
+        "ipaBook": "/'æspekt/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "every aspect of life",
+        "zh": "生活的方方面面"
+      },
+      {
+        "en": "a key aspect of",
+        "zh": "…的一个关键方面"
+      }
+    ],
+    "memory": {
+      "roots": "a- (ad-, 向) + spect (看，拉丁语 specere)",
+      "tip": "从某个方向“看”过去呈现出的侧面，就是事物的“方面”。同根词有 respect、inspect。"
+    },
+    "wordForms": [
+      {
+        "form": "aspects",
+        "pos": "n.",
+        "meaning": "方面（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "respect",
+        "pos": "n.",
+        "meaning": "尊敬；方面（多用于 in this respect）",
+        "diff": "aspect 指事物本身具有的某一维度，可数；respect 表“方面”时多用于固定介词短语 in many respects。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Chronic sleep deprivation negatively affects nearly every aspect of a student's academic performance.",
+        "zh": "长期睡眠不足会对学生学业表现的几乎每一个方面产生负面影响。",
+        "blankTarget": "aspect"
+      }
+    ]
+  },
+  {
+    "id": "u06-0713-capacity",
+    "term": "capacity",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/kəˈpæsəti/",
+    "ipaUs": "/kəˈpæsəti/",
+    "meaning": "（尤指某人或某组织的）办事能力",
+    "textbookFocus": "本单元侧重“办事能力、潜能”（也常指肺活量 lung capacity 等生理机能容量），常接 for sth. 或 to do sth.。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text B",
+        "bookPage": 239,
+        "orderInSection": 8,
+        "meaningBook": "（尤指某人或某组织的）办事能力",
+        "posBook": "n.",
+        "ipaBook": "/kə'pæsɪtɪ/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "lung capacity",
+        "zh": "肺活量"
+      },
+      {
+        "en": "the capacity to adapt",
+        "zh": "适应能力"
+      }
+    ],
+    "memory": {
+      "roots": "cap- (抓取、容纳，拉丁语 capere) + -acity (性质后缀)",
+      "tip": "词根 cap- 表示“容纳”，既指容器能装多少（容量），也指人或机体能承受与发挥的“能力”。"
+    },
+    "wordForms": [
+      {
+        "form": "capable",
+        "pos": "adj.",
+        "meaning": "有能力的，胜任的"
+      },
+      {
+        "form": "capability",
+        "pos": "n.",
+        "meaning": "能力，才能"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "ability",
+        "pos": "n.",
+        "meaning": "能力，本领",
+        "diff": "ability 侧重通过学习掌握的技能，capacity 侧重天生或系统可承载的最大潜能与容量。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Consistent endurance training gradually increases your body's capacity to deliver oxygen to working muscles.",
+        "zh": "持续的耐力训练会逐步提高身体向运动中的肌肉输送氧气的能力。",
+        "blankTarget": "capacity"
+      }
+    ]
+  },
+  {
+    "id": "u06-0714-cholesterol",
+    "term": "cholesterol",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/kəˈlestərɒl/",
+    "ipaUs": "/kəˈlestərɔːl/",
+    "meaning": "胆固醇",
+    "textbookFocus": "健康科普高频专有名词“胆固醇”，不可数；注意开头 ch 发 /k/ 音，重音在第二音节。",
+    "cefr": "C1",
+    "syllabusLevel": "higher",
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text B",
+        "bookPage": 239,
+        "orderInSection": 9,
+        "meaningBook": "胆固醇",
+        "posBook": "n.",
+        "ipaBook": "/kə'lestərəʊl/",
+        "cefr": "C1",
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "lower cholesterol levels",
+        "zh": "降低胆固醇水平"
+      },
+      {
+        "en": "high cholesterol",
+        "zh": "高胆固醇"
+      }
+    ],
+    "memory": {
+      "roots": "chole- (胆汁，希腊语 kholē) + stereos (固体的) + -ol (醇类后缀)",
+      "tip": "最初是在胆结石中发现的固体醇类物质，故名“胆固醇”；记住开头 ch 读 /k/，结尾 -ol 表示醇。"
+    },
+    "wordForms": [],
+    "confusables": [],
+    "examples": [
+      {
+        "en": "Eating more soluble fiber from oats and beans can help reduce unhealthy cholesterol in the bloodstream.",
+        "zh": "从燕麦和豆类中多摄入可溶性膳食纤维，有助于降低血液中不健康的胆固醇。",
+        "blankTarget": "cholesterol"
+      }
+    ]
+  },
+  {
+    "id": "u06-0715-decrease",
+    "term": "decrease",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/dɪˈkriːs/",
+    "ipaUs": "/dɪˈkriːs/",
+    "meaning": "（使）减少，（使）下降",
+    "textbookFocus": "本单元作动词“（使）减少，（使）下降”，重音在第二音节 /dɪˈkriːs/；作名词时重音移至第一音节 /ˈdiːkriːs/。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text B",
+        "bookPage": 239,
+        "orderInSection": 11,
+        "meaningBook": "（使）减少，（使）下降",
+        "posBook": "v.",
+        "ipaBook": "/diː'kriːs/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "decrease the risk of",
+        "zh": "降低…的风险"
+      },
+      {
+        "en": "decrease significantly",
+        "zh": "显著减少"
+      }
+    ],
+    "memory": {
+      "roots": "de- (向下、减少) + crease (增长，源自拉丁语 crescere)",
+      "tip": "与 increase（增加）互为反义词：in- 向上增，de- 向下减。"
+    },
+    "wordForms": [
+      {
+        "form": "decrease",
+        "pos": "n.",
+        "meaning": "减少，降低"
+      },
+      {
+        "form": "decreasing",
+        "pos": "adj.",
+        "meaning": "逐渐减少的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "decline",
+        "pos": "v.",
+        "meaning": "下降；婉拒",
+        "diff": "decrease 可及物也可不及物（使减少/减少），decline 表“下降”时通常仅作不及物动词，且有“婉言谢绝”之义。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Walking briskly for thirty minutes a day can noticeably decrease the risk of heart disease.",
+        "zh": "每天快走三十分钟能显著降低患心脏病的风险。",
+        "blankTarget": "decrease"
+      }
+    ]
+  },
+  {
+    "id": "u06-0716-emphasis",
+    "term": "emphasis",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈemfəsɪs/",
+    "ipaUs": "/ˈemfəsɪs/",
+    "meaning": "强调",
+    "textbookFocus": "名词“强调，重视”，核心固定搭配为 place/put emphasis on sth.，注意复数形式为不规则变化 emphases。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text B",
+        "bookPage": 240,
+        "orderInSection": 12,
+        "meaningBook": "强调",
+        "posBook": "n.",
+        "ipaBook": "/ˈemfəsɪs/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "put emphasis on",
+        "zh": "强调，重视…"
+      },
+      {
+        "en": "shift the emphasis from...to...",
+        "zh": "把重点从…转移到…"
+      }
+    ],
+    "memory": {
+      "roots": "em- (使进入) + phas- (显现，希腊语 phainein)",
+      "tip": "让某事在话语中“凸显出来”就是“强调”；注意词中 ph 发 /f/ 音。"
+    },
+    "wordForms": [
+      {
+        "form": "emphasize",
+        "pos": "v.",
+        "meaning": "强调，着重"
+      },
+      {
+        "form": "emphatic",
+        "pos": "adj.",
+        "meaning": "坚决的，强调的"
+      },
+      {
+        "form": "emphases",
+        "pos": "n.",
+        "meaning": "强调（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "stress",
+        "pos": "n.",
+        "meaning": "压力；强调",
+        "diff": "两者都可表“强调”（put stress/emphasis on），但 stress 在本单元主要考查“心理压力、紧张”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Modern physical education places greater emphasis on lifelong fitness habits than on competitive sports alone.",
+        "zh": "现代体育教育相比单纯的竞技运动，更加强调终身的健身习惯。",
+        "blankTarget": "emphasis"
+      }
+    ]
+  },
+  {
+    "id": "u06-0717-flexibility",
+    "term": "flexibility",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˌfleksəˈbɪləti/",
+    "ipaUs": "/ˌfleksəˈbɪləti/",
+    "meaning": "柔韧性，灵活性",
+    "textbookFocus": "健身与生活双高频词：在运动语境中指身体关节和肌肉的“柔韧性”，在工作安排中指“灵活性”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text B",
+        "bookPage": 240,
+        "orderInSection": 13,
+        "meaningBook": "柔韧性，灵活性",
+        "posBook": "n.",
+        "ipaBook": "/ˌfleksəˈbɪlɪtɪ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "improve flexibility",
+        "zh": "提高柔韧性"
+      },
+      {
+        "en": "scheduling flexibility",
+        "zh": "时间安排的灵活性"
+      }
+    ],
+    "memory": {
+      "roots": "flex- (弯曲，拉丁语 flectere) + -ibil- (可…的) + -ity (名词后缀)",
+      "tip": "词根 flex 意为“弯曲”，身体能轻松弯折伸展即“柔韧性”。"
+    },
+    "wordForms": [
+      {
+        "form": "flexible",
+        "pos": "adj.",
+        "meaning": "柔韧的；灵活的"
+      },
+      {
+        "form": "inflexible",
+        "pos": "adj.",
+        "meaning": "僵硬的；死板的"
+      },
+      {
+        "form": "flex",
+        "pos": "v.",
+        "meaning": "弯曲；活动（肌肉、关节）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "agility",
+        "pos": "n.",
+        "meaning": "敏捷，机敏",
+        "diff": "flexibility 指身体伸展幅度或方案可变通性，agility 强调快速变向与灵敏反应。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Practicing yoga twice a week significantly improves spinal flexibility and relieves lower-back stiffness.",
+        "zh": "每周练习两次瑜伽能显著改善脊柱柔韧性并缓解下背部僵硬。",
+        "blankTarget": "flexibility"
+      }
+    ]
+  },
+  {
+    "id": "u06-0718-graceful",
+    "term": "graceful",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈɡreɪsfl/",
+    "ipaUs": "/ˈɡreɪsfl/",
+    "meaning": "优雅的",
+    "textbookFocus": "形容动作、姿态或线条“优雅的、优美的”，常用于形容太极、舞蹈或运动中的流畅体态。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6,
+      8
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text B",
+        "bookPage": 240,
+        "orderInSection": 14,
+        "meaningBook": "优雅的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈgreɪsful/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      },
+      {
+        "glossary": "listening",
+        "unit": 8,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 17,
+        "meaningBook": "优雅的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈɡreɪsful/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "graceful movements",
+        "zh": "优雅的动作"
+      },
+      {
+        "en": "a graceful posture",
+        "zh": "优美的体态"
+      }
+    ],
+    "memory": {
+      "roots": "grace (优雅，风度) + -ful (充满…的)",
+      "tip": "由名词 grace（优雅）加形容词后缀 -ful 构成，直观好记。"
+    },
+    "wordForms": [
+      {
+        "form": "grace",
+        "pos": "n.",
+        "meaning": "优雅，风度"
+      },
+      {
+        "form": "gracefully",
+        "pos": "adv.",
+        "meaning": "优雅地；得体地"
+      },
+      {
+        "form": "gracefulness",
+        "pos": "n.",
+        "meaning": "优雅，优美"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "gracious",
+        "pos": "adj.",
+        "meaning": "和蔼亲切的，有礼貌的",
+        "diff": "graceful 形容外形或动作优美，gracious 形容待人接物和蔼大度。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Tai chi is admired worldwide for its slow, graceful movements that calm both body and mind.",
+        "zh": "太极拳以其舒缓而优雅的动作闻名世界，能够让身心都平静下来。",
+        "blankTarget": "graceful"
+      }
+    ]
+  },
+  {
+    "id": "u06-0719-immune",
+    "term": "immune",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ɪˈmjuːn/",
+    "ipaUs": "/ɪˈmjuːn/",
+    "meaning": "免疫的",
+    "textbookFocus": "医学与健康核心词“免疫的”，常构成固定搭配 be immune to（对…免疫；不受…影响）及本单元短语 immune system。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text B",
+        "bookPage": 240,
+        "orderInSection": 15,
+        "meaningBook": "免疫的",
+        "posBook": "adj.",
+        "ipaBook": "/ɪˈmjuːn/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "be immune to",
+        "zh": "对…有免疫力；不受…影响"
+      },
+      {
+        "en": "immune response",
+        "zh": "免疫反应"
+      }
+    ],
+    "memory": {
+      "roots": "im- (in-, 不) + mun- (义务、负担，拉丁语 munis)",
+      "tip": "拉丁语原意为“免除赋税或公共义务的”，医学上引申为“免受疾病侵害的”，即“免疫的”。"
+    },
+    "wordForms": [
+      {
+        "form": "immunity",
+        "pos": "n.",
+        "meaning": "免疫力；豁免权"
+      },
+      {
+        "form": "immunize",
+        "pos": "v.",
+        "meaning": "使免疫，接种疫苗"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "resistant",
+        "pos": "adj.",
+        "meaning": "有抵抗力的，耐受的",
+        "diff": "immune 指完全免受某种病原体感染或影响，resistant 强调具备抵御、抗拒的能力（如耐药菌）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "No one is completely immune to burnout if they ignore rest and recovery for months.",
+        "zh": "如果连续几个月忽视休息和恢复，没有人能完全免于精疲力竭。",
+        "blankTarget": "immune"
+      }
+    ]
+  },
+  {
+    "id": "u06-0720-indoors",
+    "term": "indoors",
+    "category": "word",
+    "pos": "adv.",
+    "ipaUk": "/ˌɪnˈdɔːz/",
+    "ipaUs": "/ˌɪnˈdɔːrz/",
+    "meaning": "在室内",
+    "textbookFocus": "副词“在室内”，本身含介词意义，前面不可再加 in；作定语修饰名词时须去掉 s 用形容词 indoor。",
+    "cefr": "A2",
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text B",
+        "bookPage": 240,
+        "orderInSection": 17,
+        "meaningBook": "在室内",
+        "posBook": "adv.",
+        "ipaBook": "/ˈɪndɔːz/",
+        "cefr": "A2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "stay indoors",
+        "zh": "待在室内"
+      },
+      {
+        "en": "exercise indoors",
+        "zh": "在室内锻炼"
+      }
+    ],
+    "memory": {
+      "roots": "in (在…里) + door (门) + -s (副词后缀)",
+      "tip": "带 s 的 indoors/outdoors 是副词（放动词后），不带 s 的 indoor/outdoor 是形容词（放名词前，如 indoor pool）。"
+    },
+    "wordForms": [
+      {
+        "form": "indoor",
+        "pos": "adj.",
+        "meaning": "室内的"
+      },
+      {
+        "form": "outdoors",
+        "pos": "adv.",
+        "meaning": "在户外（反义词）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "indoor",
+        "pos": "adj.",
+        "meaning": "室内的",
+        "diff": "词性不同：indoor 作定语修饰名词（indoor sports），indoors 作状语修饰动词（play indoors）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "When winter air pollution worsens, runners often move their training indoors onto a treadmill.",
+        "zh": "冬季空气污染加重时，跑步者通常会把训练转移到室内，在跑步机上进行。",
+        "blankTarget": "indoors"
+      }
+    ]
+  },
+  {
+    "id": "u06-0721-joint",
+    "term": "joint",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/dʒɔɪnt/",
+    "ipaUs": "/dʒɔɪnt/",
+    "meaning": "关节",
+    "textbookFocus": "本单元考查解剖学名词义“关节”（如 knee joint 膝关节）；另需了解其常见形容词义“联合的、共同的”（joint effort）。",
+    "cefr": "C2",
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text B",
+        "bookPage": 240,
+        "orderInSection": 18,
+        "meaningBook": "关节",
+        "posBook": "n.",
+        "ipaBook": "/dʒɔɪnt/",
+        "cefr": "C2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "joint pain",
+        "zh": "关节疼痛"
+      },
+      {
+        "en": "protect one's joints",
+        "zh": "保护关节"
+      }
+    ],
+    "memory": {
+      "tip": "由动词 join（连接）演变而来，身体里把两块骨头连接在一起的部位就是“关节”。"
+    },
+    "wordForms": [
+      {
+        "form": "joint",
+        "pos": "adj.",
+        "meaning": "联合的，共同的"
+      },
+      {
+        "form": "jointly",
+        "pos": "adv.",
+        "meaning": "共同地，联合地"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "muscle",
+        "pos": "n.",
+        "meaning": "肌肉",
+        "diff": "joint 指骨骼间的连接处（关节），muscle 指牵动骨骼运动的肌肉组织，运动医学文中常并列出现。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Swimming is widely recommended for older adults because the water supports body weight and puts little strain on the joints.",
+        "zh": "游泳被广泛推荐给老年人，因为水的浮力能支撑体重，对关节几乎没有压力。",
+        "blankTarget": "joints"
+      }
+    ]
+  },
+  {
+    "id": "u06-0722-maintenance",
+    "term": "maintenance",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈmeɪntənəns/",
+    "ipaUs": "/ˈmeɪntənəns/",
+    "meaning": "维持",
+    "textbookFocus": "核心易错拼写词：动词 maintain 变名词时中间的 ai 变为 e，拼作 maintenance，意为“维持；保养，维护”。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text B",
+        "bookPage": 240,
+        "orderInSection": 19,
+        "meaningBook": "维持",
+        "posBook": "n.",
+        "ipaBook": "/ˈmeɪntɪnəns/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "weight maintenance",
+        "zh": "体重维持"
+      },
+      {
+        "en": "routine maintenance",
+        "zh": "日常维护"
+      }
+    ],
+    "memory": {
+      "roots": "main- (手，拉丁语 manus) + ten- (握住、保持，拉丁语 tenere) + -ance",
+      "tip": "特别注意拼写是 main-ten-ance（不是 maintainance），可借词根 ten（握住）记住中间是 ten。"
+    },
+    "wordForms": [
+      {
+        "form": "maintain",
+        "pos": "v.",
+        "meaning": "维持，保持；维修"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "preservation",
+        "pos": "n.",
+        "meaning": "保存，保护",
+        "diff": "maintenance 强调持续投入精力以保持良好状态或正常运转，preservation 侧重防止损坏、腐败或消亡。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Building muscle requires progressive resistance, while long-term maintenance depends on consistency and adequate protein.",
+        "zh": "增肌需要渐进式抗阻训练，而长期维持则依赖于持之以恒和充足的蛋白质摄入。",
+        "blankTarget": "maintenance"
+      }
+    ]
+  },
+  {
+    "id": "u06-0723-martial",
+    "term": "martial",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈmɑːʃl/",
+    "ipaUs": "/ˈmɑːrʃl/",
+    "meaning": "战争的",
+    "textbookFocus": "意为“战争的、军事的、尚武的”，最常出现在本单元短语 martial arts（武术）及 martial law（戒严令）中。",
+    "cefr": null,
+    "syllabusLevel": "highest",
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text B",
+        "bookPage": 240,
+        "orderInSection": 20,
+        "meaningBook": "战争的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈmɑːʃəl/",
+        "cefr": null,
+        "syllabusLevel": "highest"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "martial arts",
+        "zh": "武术"
+      },
+      {
+        "en": "martial law",
+        "zh": "戒严令"
+      }
+    ],
+    "memory": {
+      "roots": "源自拉丁语 Martialis（罗马战神 Mars 玛尔斯的）+ -al",
+      "tip": "战神 Mars（火星）相关的形容词就是 martial（战争的、尚武的），注意与 marital（婚姻的）拼写极似。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "marital",
+        "pos": "adj.",
+        "meaning": "婚姻的，夫妻的",
+        "diff": "字母顺序只差 i 和 t 的位置：martial 是“战争的/武术的”，marital 是“婚姻的”（marital status 婚姻状况）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Traditional martial disciplines emphasize self-control and inner focus rather than aggression.",
+        "zh": "传统的尚武修习强调自控力与内在专注，而非攻击性。",
+        "blankTarget": "martial"
+      }
+    ]
+  },
+  {
+    "id": "u06-0724-minimal",
+    "term": "minimal",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈmɪnɪməl/",
+    "ipaUs": "/ˈmɪnɪməl/",
+    "meaning": "极少的",
+    "textbookFocus": "形容词“极少的、最低限度的”，常修饰代价、风险、器材或影响（如 minimal equipment / minimal risk）。",
+    "cefr": "C1",
+    "syllabusLevel": "higher",
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text B",
+        "bookPage": 240,
+        "orderInSection": 21,
+        "meaningBook": "极少的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈmɪnɪməl/",
+        "cefr": "C1",
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "minimal effort",
+        "zh": "极小的努力"
+      },
+      {
+        "en": "with minimal equipment",
+        "zh": "只需极少器材"
+      }
+    ],
+    "memory": {
+      "roots": "minim- (最小的，拉丁语 minimus) + -al (形容词后缀)",
+      "tip": "词根 mini- 表示“微小”，minimal 即“少到最低限度的”。"
+    },
+    "wordForms": [
+      {
+        "form": "minimum",
+        "pos": "n./adj.",
+        "meaning": "最小值；最低的"
+      },
+      {
+        "form": "minimize",
+        "pos": "v.",
+        "meaning": "使减到最小"
+      },
+      {
+        "form": "minimally",
+        "pos": "adv.",
+        "meaning": "极少地，最低限度地"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "minimum",
+        "pos": "adj.",
+        "meaning": "最低限度的（数值标准）",
+        "diff": "minimum 常指法定或明确规定的下限（minimum wage），minimal 侧重主观描述“非常少、微乎其微”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Bodyweight exercises allow busy students to stay active at home with minimal equipment.",
+        "zh": "自重训练让忙碌的学生只需极少器材就能在家保持活跃。",
+        "blankTarget": "minimal"
+      }
+    ]
+  },
+  {
+    "id": "u06-0725-overall",
+    "term": "overall",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˌəʊvərˈɔːl/",
+    "ipaUs": "/ˌoʊvərˈɔːl/",
+    "meaning": "全面的",
+    "textbookFocus": "本单元考查形容词义“全面的、总体的”（只作前置定语，如 overall health），也可作副词“总体上”。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text B",
+        "bookPage": 240,
+        "orderInSection": 23,
+        "meaningBook": "全面的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈəʊvərɔːl/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "overall health",
+        "zh": "整体健康状况"
+      },
+      {
+        "en": "overall performance",
+        "zh": "总体表现"
+      }
+    ],
+    "memory": {
+      "roots": "over (覆盖) + all (全部)",
+      "tip": "覆盖全部（over + all），即“总体的、全面的”。"
+    },
+    "wordForms": [
+      {
+        "form": "overall",
+        "pos": "adv.",
+        "meaning": "总体上，总的来说"
+      },
+      {
+        "form": "overalls",
+        "pos": "n.",
+        "meaning": "工装裤，背带裤"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "comprehensive",
+        "pos": "adj.",
+        "meaning": "综合的，详尽全面的",
+        "diff": "overall 侧重从全局汇总看“总体上的”，comprehensive 强调内容详尽、包罗万象。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Regular sleep, balanced meals, and daily movement work together to improve your overall well-being.",
+        "zh": "规律的睡眠、均衡的饮食和日常运动相辅相成，共同提升你的整体健康水平。",
+        "blankTarget": "overall"
+      }
+    ]
+  },
+  {
+    "id": "u06-0726-positive",
+    "term": "positive",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈpɒzətɪv/",
+    "ipaUs": "/ˈpɑːzətɪv/",
+    "meaning": "积极的",
+    "textbookFocus": "本单元主考“积极的、正面的”（与 negative 相对）；阅读中另需熟悉“确信的”和医学检验“阳性的”。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text B",
+        "bookPage": 240,
+        "orderInSection": 24,
+        "meaningBook": "积极的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈpɒzətɪv/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a positive attitude",
+        "zh": "积极的态度"
+      },
+      {
+        "en": "have a positive impact on",
+        "zh": "对…产生积极影响"
+      }
+    ],
+    "memory": {
+      "roots": "posit- (放置、确立，拉丁语 ponere) + -ive",
+      "tip": "拉丁语原意为“明确确立的”，引申出“肯定的、积极的”，反义词是 negative。"
+    },
+    "wordForms": [
+      {
+        "form": "positively",
+        "pos": "adv.",
+        "meaning": "积极地；肯定地"
+      },
+      {
+        "form": "positivity",
+        "pos": "n.",
+        "meaning": "积极性，乐观心态"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "optimistic",
+        "pos": "adj.",
+        "meaning": "乐观的",
+        "diff": "optimistic 专指对未来抱有希望的心态，positive 语义更广，还可形容影响、反馈、结果等“正面的”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Maintaining a positive attitude toward your body makes it easier to build sustainable fitness habits.",
+        "zh": "对自己的身体保持积极的态度，会让人更容易养成可持续的健身习惯。",
+        "blankTarget": "positive"
+      }
+    ]
+  },
+  {
+    "id": "u06-0727-posture",
+    "term": "posture",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈpɒstʃə(r)/",
+    "ipaUs": "/ˈpɑːstʃər/",
+    "meaning": "姿势，仪态",
+    "textbookFocus": "健康与形体高频词“姿势，仪态”，常指坐姿、站姿或跑步姿势，多作不可数名词（也可用 a good posture）。",
+    "cefr": "C1",
+    "syllabusLevel": "higher",
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text B",
+        "bookPage": 240,
+        "orderInSection": 25,
+        "meaningBook": "姿势，仪态",
+        "posBook": "n.",
+        "ipaBook": "/ˈpɒstʃə/",
+        "cefr": "C1",
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "good/poor posture",
+        "zh": "良好的/不良的体态姿势"
+      },
+      {
+        "en": "correct one's posture",
+        "zh": "矫正姿势"
+      }
+    ],
+    "memory": {
+      "roots": "pos- (放置，拉丁语 ponere) + -ture (名词后缀)",
+      "tip": "与 position（位置）同源，身体所摆放出的姿态即为 posture（姿势、仪态）。"
+    },
+    "wordForms": [
+      {
+        "form": "postural",
+        "pos": "adj.",
+        "meaning": "姿势的，体态的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "gesture",
+        "pos": "n.",
+        "meaning": "手势，姿态",
+        "diff": "posture 指全身的站姿、坐姿等静态体态，gesture 指用手或头部做出的表意动作。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Sitting hunched over a laptop for hours can lead to poor posture and chronic neck tension.",
+        "zh": "连续数小时弯腰驼背地对着笔记本电脑，会导致不良体态和慢性颈部紧张。",
+        "blankTarget": "posture"
+      }
+    ]
+  },
+  {
+    "id": "u06-0728-routine",
+    "term": "routine",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ruːˈtiːn/",
+    "ipaUs": "/ruːˈtiːn/",
+    "meaning": "惯例，常规；例行公事；常规，日常事务",
+    "textbookFocus": "高频实用名词“惯例，常规；日常事务”，本单元常指固定锻炼计划（workout/exercise routine）或作息习惯。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text B",
+        "bookPage": 240,
+        "orderInSection": 27,
+        "meaningBook": "惯例，常规",
+        "posBook": "n.",
+        "ipaBook": "/ruːˈtiːn/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      },
+      {
+        "glossary": "listening",
+        "unit": 6,
+        "section": "Lesson 1",
+        "bookPage": 230,
+        "orderInSection": 17,
+        "meaningBook": "例行公事；常规，日常事务",
+        "posBook": "n.",
+        "ipaBook": "/ruːˈtiːn/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "daily routine",
+        "zh": "日常生活常规"
+      },
+      {
+        "en": "an exercise routine",
+        "zh": "日常锻炼计划"
+      }
+    ],
+    "memory": {
+      "tip": "源自法语 route（路线），每天沿着固定“路线”重复做的事就是 routine（常规、日常惯例）。"
+    },
+    "wordForms": [
+      {
+        "form": "routine",
+        "pos": "adj.",
+        "meaning": "常规的，例行的"
+      },
+      {
+        "form": "routinely",
+        "pos": "adv.",
+        "meaning": "常规地，例行公事地"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "habit",
+        "pos": "n.",
+        "meaning": "习惯",
+        "diff": "habit 偏重个人无意识养成的行为习惯（好或坏），routine 指有规律、按步骤进行的日常安排或流程。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Adding ten minutes of morning stretching to your daily routine can noticeably reduce muscle stiffness.",
+        "zh": "在日常作息中加入十分钟晨间拉伸，可以明显减轻肌肉僵硬。",
+        "blankTarget": "routine"
+      }
+    ]
+  },
+  {
+    "id": "u06-0729-schedule",
+    "term": "schedule",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈʃedjuːl/",
+    "ipaUs": "/ˈskedʒuːl/",
+    "meaning": "日程安排表",
+    "textbookFocus": "名词“日程安排表”，注意英美读音差异显著（英式 /ˈʃedjuːl/，美式 /ˈskedʒuːl/）；常考介词搭配 on/ahead of/behind schedule。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text B",
+        "bookPage": 240,
+        "orderInSection": 28,
+        "meaningBook": "日程安排表",
+        "posBook": "n.",
+        "ipaBook": "/ˈskedʒul/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a tight/busy schedule",
+        "zh": "紧凑/繁忙的日程"
+      },
+      {
+        "en": "on schedule",
+        "zh": "按计划，准时"
+      }
+    ],
+    "memory": {
+      "tip": "记准英美发音差异（sh- vs sk-），并连带掌握高频短语 on schedule（按时）和 fit sth. into one's schedule（把某事排进日程）。"
+    },
+    "wordForms": [
+      {
+        "form": "schedule",
+        "pos": "v.",
+        "meaning": "安排，预定"
+      },
+      {
+        "form": "scheduled",
+        "pos": "adj.",
+        "meaning": "预定的，按时刻表的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "timetable",
+        "pos": "n.",
+        "meaning": "时间表，课程表",
+        "diff": "timetable 多指学校课表或公交车时刻表，schedule 语义更广，涵盖个人日程、项目进度表等。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Even with a demanding exam schedule, she manages to set aside half an hour each evening for jogging.",
+        "zh": "即使考试日程非常紧张，她仍设法每天晚上留出半小时去慢跑。",
+        "blankTarget": "schedule"
+      }
+    ]
+  },
+  {
+    "id": "u06-0730-stress",
+    "term": "stress",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/stres/",
+    "ipaUs": "/stres/",
+    "meaning": "紧张，压力",
+    "textbookFocus": "本单元核心义为不可数名词“紧张，心理压力”（如 under stress / relieve stress）；作动词时意为“强调”。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text B",
+        "bookPage": 240,
+        "orderInSection": 29,
+        "meaningBook": "紧张，压力",
+        "posBook": "n.",
+        "ipaBook": "/stres/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "relieve/reduce stress",
+        "zh": "缓解压力"
+      },
+      {
+        "en": "under stress",
+        "zh": "处于压力之下"
+      }
+    ],
+    "memory": {
+      "tip": "词源与 strict（紧绷的）相关，精神弦绷得太紧就是“压力”；记住动词义“强调”常考写作替换 emphasize。"
+    },
+    "wordForms": [
+      {
+        "form": "stress",
+        "pos": "v.",
+        "meaning": "强调；使焦虑"
+      },
+      {
+        "form": "stressful",
+        "pos": "adj.",
+        "meaning": "充满压力的（修饰事物）"
+      },
+      {
+        "form": "stressed",
+        "pos": "adj.",
+        "meaning": "感到有压力的（修饰人）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "pressure",
+        "pos": "n.",
+        "meaning": "压力，压迫感",
+        "diff": "pressure 多指外界施加的要求或物理压强，stress 更强调由此在人内心引起的焦虑与身心紧绷感。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Deep breathing exercises and regular physical activity are proven ways to cope with academic stress.",
+        "zh": "深呼吸练习和规律的体育活动都是经证实能应对学业压力的方法。",
+        "blankTarget": "stress"
+      }
+    ]
+  },
+  {
+    "id": "u06-0731-stretch",
+    "term": "stretch",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/stretʃ/",
+    "ipaUs": "/stretʃ/",
+    "meaning": "拉伸",
+    "textbookFocus": "运动健身高频动词“拉伸，舒展”，既可作及物动词（stretch your legs），也可作不及物动词（stretch before running）。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text B",
+        "bookPage": 240,
+        "orderInSection": 30,
+        "meaningBook": "拉伸",
+        "posBook": "v.",
+        "ipaBook": "/stretʃ/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "stretch one's muscles",
+        "zh": "拉伸肌肉"
+      },
+      {
+        "en": "stretch out",
+        "zh": "伸展开；舒展身体"
+      }
+    ],
+    "memory": {
+      "tip": "词形中的 str- 像用力拉直的线条，可与 stress（拉紧、压力）串联记忆，运动前后都要 stretch。"
+    },
+    "wordForms": [
+      {
+        "form": "stretch",
+        "pos": "n.",
+        "meaning": "伸展；一段（时间或路程）"
+      },
+      {
+        "form": "stretchy",
+        "pos": "adj.",
+        "meaning": "有弹性的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "extend",
+        "pos": "v.",
+        "meaning": "延长，扩展",
+        "diff": "stretch 侧重有弹性地拉长或舒展四肢，extend 侧重延伸长度、期限或范围。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Remember to warm up briefly and gently stretch your hamstrings after a long run to prevent soreness.",
+        "zh": "长跑后记得稍作缓和并轻柔拉伸大腿后侧肌群，以防酸痛。",
+        "blankTarget": "stretch"
+      }
+    ]
+  },
+  {
+    "id": "u06-0732-subtle",
+    "term": "subtle",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈsʌtl/",
+    "ipaUs": "/ˈsʌtl/",
+    "meaning": "不易察觉的，不明显的",
+    "textbookFocus": "高频易读错词：字母 b 不发音！读作 /ˈsʌtl/，意为“不易察觉的，微妙的，不明显的”。",
+    "cefr": "C2",
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text B",
+        "bookPage": 240,
+        "orderInSection": 31,
+        "meaningBook": "不易察觉的，不明显的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈsʌtl/",
+        "cefr": "C2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a subtle difference",
+        "zh": "微妙的差别"
+      },
+      {
+        "en": "subtle changes",
+        "zh": "不易察觉的变化"
+      }
+    ],
+    "memory": {
+      "tip": "牢记中间的 b 是哑音字母（与 debt、doubt 中的静音 b 类似），指细微到几乎察觉不到的变化或差别。"
+    },
+    "wordForms": [
+      {
+        "form": "subtly",
+        "pos": "adv.",
+        "meaning": "微妙地，不易察觉地"
+      },
+      {
+        "form": "subtlety",
+        "pos": "n.",
+        "meaning": "微妙，精妙之处"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "slight",
+        "pos": "adj.",
+        "meaning": "轻微的，少量的",
+        "diff": "slight 强调程度或数量小，subtle 强调细致、隐蔽、需要仔细体会才能察觉。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "An experienced coach can spot subtle flaws in a runner's stride that might eventually cause injury.",
+        "zh": "经验丰富的教练能察觉跑者步态中不易发现的细微缺陷，这些缺陷最终可能导致受伤。",
+        "blankTarget": "subtle"
+      }
+    ]
+  },
+  {
+    "id": "u06-0733-variation",
+    "term": "variation",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˌveəriˈeɪʃn/",
+    "ipaUs": "/ˌveriˈeɪʃn/",
+    "meaning": "变化",
+    "textbookFocus": "名词“变化，差异，变体”，是本单元动词 vary 的派生名词，常与介词 in 搭配（variation in sth.）。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text B",
+        "bookPage": 240,
+        "orderInSection": 32,
+        "meaningBook": "变化",
+        "posBook": "n.",
+        "ipaBook": "/ˌveərɪˈeɪʃən/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "natural variation",
+        "zh": "自然差异"
+      },
+      {
+        "en": "a variation on a theme",
+        "zh": "同一主题的变体"
+      }
+    ],
+    "memory": {
+      "roots": "vari- (变化，拉丁语 varius) + -ation (名词后缀)",
+      "tip": "与本单元动词 vary（不同、变化）及常见词 various（各种各样的）同族记忆。"
+    },
+    "wordForms": [
+      {
+        "form": "vary",
+        "pos": "v.",
+        "meaning": "不同，变化"
+      },
+      {
+        "form": "various",
+        "pos": "adj.",
+        "meaning": "各种各样的"
+      },
+      {
+        "form": "variable",
+        "pos": "adj./n.",
+        "meaning": "易变的；变量"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "variety",
+        "pos": "n.",
+        "meaning": "多样性，种类",
+        "diff": "variety 侧重种类丰富多彩（a variety of），variation 侧重围绕基准出现的波动、差异或变体。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "There is considerable variation in how quickly different individuals build endurance on the same training plan.",
+        "zh": "不同个体在相同训练计划下提升耐力的速度存在相当大的差异。",
+        "blankTarget": "variation"
+      }
+    ]
+  },
+  {
+    "id": "u06-0734-blood-pressure",
+    "term": "blood pressure",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "血压",
+    "textbookFocus": "医学与健康必会名词短语“血压”，不可数；常见搭配为 high/low blood pressure、monitor/lower blood pressure。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text B",
+        "bookPage": 240,
+        "orderInSection": 34,
+        "meaningBook": "血压",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "high blood pressure",
+        "zh": "高血压"
+      },
+      {
+        "en": "check one's blood pressure",
+        "zh": "量血压"
+      }
+    ],
+    "memory": {
+      "tip": "由 blood（血液）+ pressure（压力）直译组成，医学上“高血压”日常表达就是 high blood pressure。"
+    },
+    "wordForms": [],
+    "confusables": [],
+    "examples": [
+      {
+        "en": "Reducing sodium intake and exercising regularly are two effective ways to keep blood pressure within a healthy range.",
+        "zh": "减少钠盐摄入和规律锻炼是把血压保持在健康范围内的两种有效方法。",
+        "blankTarget": "blood pressure"
+      }
+    ]
+  },
+  {
+    "id": "u06-0735-for-the-long-term",
+    "term": "for the long term",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "长期",
+    "textbookFocus": "介词短语“长期、从长远来看”，作状语；对应反义表达为 for the short term（短期），同类表达还有 in the long run。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text B",
+        "bookPage": 240,
+        "orderInSection": 35,
+        "meaningBook": "长期",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "plan for the long term",
+        "zh": "做长远规划"
+      },
+      {
+        "en": "sustainable for the long term",
+        "zh": "可长期持续的"
+      }
+    ],
+    "memory": {
+      "tip": "term 表示“期限”，for the long term 即“为了长期/在长远阶段”，常用于谈健康管理或职业规划。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "in the long run",
+        "pos": "phr.",
+        "meaning": "从长远来看，归根结底",
+        "diff": "in the long run 偏重预测最终结果，for the long term 偏重计划或效果持续很长一段时间。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Choosing activities you genuinely enjoy is essential if you want to stay active for the long term.",
+        "zh": "如果你想长期保持运动习惯，选择自己真正喜欢的活动至关重要。",
+        "blankTarget": "for the long term"
+      }
+    ]
+  },
+  {
+    "id": "u06-0736-immune-system",
+    "term": "immune system",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "免疫系统",
+    "textbookFocus": "健康科普高频短语“免疫系统”，常与 boost / strengthen / weaken 等动词搭配。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text B",
+        "bookPage": 240,
+        "orderInSection": 36,
+        "meaningBook": "免疫系统",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "boost the immune system",
+        "zh": "增强免疫系统"
+      },
+      {
+        "en": "a weakened immune system",
+        "zh": "受损/虚弱的免疫系统"
+      }
+    ],
+    "memory": {
+      "tip": "由本单元单词 immune（免疫的）+ system（系统）构成，记住动词搭配 strengthen/boost the immune system。"
+    },
+    "wordForms": [],
+    "confusables": [],
+    "examples": [
+      {
+        "en": "Getting seven to eight hours of quality sleep every night helps your immune system fight off common infections.",
+        "zh": "每晚保证七到八小时的高质量睡眠有助于免疫系统抵御常见感染。",
+        "blankTarget": "immune system"
+      }
+    ]
+  },
+  {
+    "id": "u06-0737-in-motion",
+    "term": "in motion",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "处于运动状态",
+    "textbookFocus": "介词短语“处于运动状态、在运转中”，常作表语或后置定语，也常构成 set/put sth. in motion（使…启动运转）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text B",
+        "bookPage": 240,
+        "orderInSection": 37,
+        "meaningBook": "处于运动状态",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "keep the body in motion",
+        "zh": "让身体保持运动状态"
+      },
+      {
+        "en": "set sth. in motion",
+        "zh": "启动某事，使…运转起来"
+      }
+    ],
+    "memory": {
+      "tip": "motion 意为“运动、移动”，介词 in 表示“处于某种状态中”，故 in motion 即“在运动中”。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "in action",
+        "pos": "phr.",
+        "meaning": "在起作用；在行动中",
+        "diff": "in motion 强调物理移动或流程启动运转，in action 强调功能发挥作用或人员投入实战工作。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Even short walking breaks between lectures help keep your joints flexible and your circulation in motion.",
+        "zh": "即使在课间短暂散步休息，也有助于保持关节柔韧并促进血液循环流动。",
+        "blankTarget": "in motion"
+      }
+    ]
+  },
+  {
+    "id": "u06-0738-martial-arts",
+    "term": "martial arts",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "武术",
+    "textbookFocus": "固定复数短语“武术”（涵盖中国功夫、太极、跆拳道、空手道等格斗健身技艺），练武的人叫 martial artist。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text B",
+        "bookPage": 240,
+        "orderInSection": 38,
+        "meaningBook": "武术",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "practice martial arts",
+        "zh": "练习武术"
+      },
+      {
+        "en": "traditional martial arts",
+        "zh": "传统武术"
+      }
+    ],
+    "memory": {
+      "tip": "martial（尚武的）+ arts（技艺），直译为“尚武之艺”，即“武术”，通常用复数形式。"
+    },
+    "wordForms": [],
+    "confusables": [],
+    "examples": [
+      {
+        "en": "Joining the university martial arts club helped him build core strength, balance, and self-discipline.",
+        "zh": "加入大学武术社团帮助他锻炼了核心力量、平衡感与自律意识。",
+        "blankTarget": "martial arts"
+      }
+    ]
+  },
+  {
+    "id": "u06-0739-broad",
+    "term": "broad",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/brɔːd/",
+    "ipaUs": "/brɔːd/",
+    "meaning": "宽广的",
+    "textbookFocus": "形容词“宽广的、宽阔的”，在本单元体型描述中常修饰肩膀或胸膛（broad shoulders），也可修饰抽象范围（a broad range）。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text C",
+        "bookPage": 240,
+        "orderInSection": 39,
+        "meaningBook": "宽广的",
+        "posBook": "adj.",
+        "ipaBook": "/brɔːd/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "broad shoulders",
+        "zh": "宽阔的肩膀"
+      },
+      {
+        "en": "a broad range of",
+        "zh": "广泛的…"
+      }
+    ],
+    "memory": {
+      "tip": "外形与 board（木板）和 abroad（在国外）极易混淆：b-r-o-a-d 读 /brɔːd/，表示“宽广的”。"
+    },
+    "wordForms": [
+      {
+        "form": "broaden",
+        "pos": "v.",
+        "meaning": "拓宽，扩大"
+      },
+      {
+        "form": "broadly",
+        "pos": "adv.",
+        "meaning": "大致上；宽阔地"
+      },
+      {
+        "form": "breadth",
+        "pos": "n.",
+        "meaning": "宽度，广度"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "wide",
+        "pos": "adj.",
+        "meaning": "宽的，宽敞的",
+        "diff": "wide 侧重两侧之间的距离（a wide road），broad 侧重面积或胸怀、肩膀的宽阔厚实（broad shoulders / broad mind）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Swimmers often develop broad shoulders and strong upper-back muscles over years of training.",
+        "zh": "游泳运动员经过多年训练，往往会练就宽阔的肩膀和强壮的上背部肌肉。",
+        "blankTarget": "broad"
+      }
+    ]
+  },
+  {
+    "id": "u06-0740-characterize",
+    "term": "characterize",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ˈkærəktəraɪz/",
+    "ipaUs": "/ˈkærəktəraɪz/",
+    "meaning": "描述…的特性",
+    "textbookFocus": "学术高频动词“描述…的特性；成为…的特征”，被动结构 be characterized by（以…为特征）在说明文中极常用。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text C",
+        "bookPage": 240,
+        "orderInSection": 41,
+        "meaningBook": "描述…的特性",
+        "posBook": "v.",
+        "ipaBook": "/ˈkærɪktəraɪz/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "be characterized by",
+        "zh": "以…为特征"
+      },
+      {
+        "en": "characterize sth. as",
+        "zh": "把某事物定性/描述为…"
+      }
+    ],
+    "memory": {
+      "roots": "character (特征、性格) + -ize (动词后缀)",
+      "tip": "由熟词 character（特征）加动词后缀 -ize 构成，英式也常拼作 characterise。"
+    },
+    "wordForms": [
+      {
+        "form": "character",
+        "pos": "n.",
+        "meaning": "性格；特征；角色"
+      },
+      {
+        "form": "characteristic",
+        "pos": "n./adj.",
+        "meaning": "特征；典型的"
+      },
+      {
+        "form": "characterization",
+        "pos": "n.",
+        "meaning": "刻画，特性描述"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "define",
+        "pos": "v.",
+        "meaning": "下定义，界定",
+        "diff": "define 给出精确概念边界，characterize 侧重勾勒某人或某事物的典型特点。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "High-intensity interval training is characterized by short bursts of vigorous effort followed by brief recovery periods.",
+        "zh": "高强度间歇训练的特点是短时间剧烈运动与短暂恢复期交替进行。",
+        "blankTarget": "characterized"
+      }
+    ]
+  },
+  {
+    "id": "u06-0741-compact",
+    "term": "compact",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/kəmˈpækt/",
+    "ipaUs": "/kəmˈpækt/",
+    "meaning": "紧凑的",
+    "textbookFocus": "形容词“紧凑的、结实小巧的”，本单元用于形容身材敦实紧凑，也常形容小户型、小巧设备等。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text C",
+        "bookPage": 240,
+        "orderInSection": 42,
+        "meaningBook": "紧凑的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈkɒmpækt/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a compact build",
+        "zh": "紧凑结实的体格"
+      },
+      {
+        "en": "a compact design",
+        "zh": "紧凑的设计"
+      }
+    ],
+    "memory": {
+      "roots": "com- (共同、一起) + pact (压紧、固定，拉丁语 pangere)",
+      "tip": "把各部分紧紧压在一起（com- + pact），就是“紧凑的、小巧结实的”。"
+    },
+    "wordForms": [
+      {
+        "form": "compactness",
+        "pos": "n.",
+        "meaning": "紧凑，致密"
+      },
+      {
+        "form": "compactly",
+        "pos": "adv.",
+        "meaning": "紧凑地"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "dense",
+        "pos": "adj.",
+        "meaning": "密集的，浓密的",
+        "diff": "dense 强调单位空间内密度极大（如浓雾、人口稠密），compact 强调结构紧凑、不占多余空间。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Gymnasts typically have a compact, powerful build that gives them exceptional control during aerial flips.",
+        "zh": "体操运动员通常拥有紧凑而有力的体格，这使他们在空中翻腾时具有出色的控制力。",
+        "blankTarget": "compact"
+      }
+    ]
+  },
+  {
+    "id": "u06-0742-concentrate",
+    "term": "concentrate",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ˈkɒnsntreɪt/",
+    "ipaUs": "/ˈkɑːnsntreɪt/",
+    "meaning": "集中",
+    "textbookFocus": "动词“集中（注意力、精力等）”，核心搭配为 concentrate on sth./doing sth.；也可表“使浓缩、聚集”。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text C",
+        "bookPage": 240,
+        "orderInSection": 43,
+        "meaningBook": "集中",
+        "posBook": "v.",
+        "ipaBook": "/ˈkɒnsentreɪt/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "concentrate on",
+        "zh": "专注于，集中精力于"
+      },
+      {
+        "en": "concentrate one's efforts on",
+        "zh": "把精力集中在…"
+      }
+    ],
+    "memory": {
+      "roots": "con- (共同) + centr- (中心，拉丁语 centrum) + -ate (动词后缀)",
+      "tip": "把所有注意力和力量汇聚到同一个“中心”（center），即“集中”。"
+    },
+    "wordForms": [
+      {
+        "form": "concentration",
+        "pos": "n.",
+        "meaning": "专注；浓度"
+      },
+      {
+        "form": "concentrated",
+        "pos": "adj.",
+        "meaning": "集中的；浓缩的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "focus",
+        "pos": "v.",
+        "meaning": "聚焦，集中",
+        "diff": "两者常可互换（focus/concentrate on），但 concentrate 更强调持续全神贯注的精神投入。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Instead of obsessing over numbers on a scale, she chose to concentrate on feeling energetic and strong.",
+        "zh": "她没有沉迷于体重秤上的数字，而是选择专注于让自己感到精力充沛、强壮健康。",
+        "blankTarget": "concentrate"
+      }
+    ]
+  },
+  {
+    "id": "u06-0743-critical",
+    "term": "critical",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈkrɪtɪkl/",
+    "ipaUs": "/ˈkrɪtɪkl/",
+    "meaning": "至关重要的",
+    "textbookFocus": "本单元重点考查“至关重要的、关键的”（如 play a critical role），注意区分其另一常见义“批评的、批判性的”（critical thinking）。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text C",
+        "bookPage": 240,
+        "orderInSection": 44,
+        "meaningBook": "至关重要的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈkrɪtɪkəl/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "play a critical role in",
+        "zh": "在…中起至关重要的作用"
+      },
+      {
+        "en": "be critical to/for",
+        "zh": "对…至关重要"
+      }
+    ],
+    "memory": {
+      "roots": "crit- (判断、区分，希腊语 krinein) + -ical",
+      "tip": "同一词根在危机 crisis 中也有体现：处于决定成败的紧要关头，故引申为“至关重要的”。"
+    },
+    "wordForms": [
+      {
+        "form": "critically",
+        "pos": "adv.",
+        "meaning": "关键地；批判性地"
+      },
+      {
+        "form": "criticize",
+        "pos": "v.",
+        "meaning": "批评，评论"
+      },
+      {
+        "form": "critic",
+        "pos": "n.",
+        "meaning": "批评家，评论家"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "crucial",
+        "pos": "adj.",
+        "meaning": "极其关键的，决定性的",
+        "diff": "表“至关重要”时两词高度近义，但 crucial 无“批评的、批判性的”含义，语义更单一。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Adequate hydration is critical for regulating body temperature during outdoor summer workouts.",
+        "zh": "在夏季户外锻炼期间，充足的水分补给对调节体温至关重要。",
+        "blankTarget": "critical"
+      }
+    ]
+  },
+  {
+    "id": "u06-0744-frame",
+    "term": "frame",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/freɪm/",
+    "ipaUs": "/freɪm/",
+    "meaning": "体格",
+    "textbookFocus": "熟词生义重点：本单元不考“相框”，而是考查“体格、身架”（如 a small/large/slender frame），描述人的骨骼体型。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text C",
+        "bookPage": 240,
+        "orderInSection": 45,
+        "meaningBook": "体格",
+        "posBook": "n.",
+        "ipaBook": "/freɪm/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a large/small frame",
+        "zh": "高大/娇小的体格"
+      },
+      {
+        "en": "a slight/slender frame",
+        "zh": "瘦削/苗条的身架"
+      }
+    ],
+    "memory": {
+      "tip": "从“框架、骨架”自然引申为人的“身架、体格”，在谈论遗传体型和健康体重时十分常用。"
+    },
+    "wordForms": [
+      {
+        "form": "frame",
+        "pos": "v.",
+        "meaning": "给…装框；构思表述"
+      },
+      {
+        "form": "framework",
+        "pos": "n.",
+        "meaning": "框架，体系"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "build",
+        "pos": "n.",
+        "meaning": "体型，身材",
+        "diff": "frame 侧重骨骼支架的大小（large/small frame），build 侧重整体肌肉与体型的壮实或纤瘦（athletic build）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Healthy weight ranges vary widely depending on a person's height, muscle mass, and bone frame.",
+        "zh": "健康体重范围因人的身高、肌肉量和骨骼体格而存在很大差异。",
+        "blankTarget": "frame"
+      }
+    ]
+  },
+  {
+    "id": "u06-0745-genetics",
+    "term": "genetics",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/dʒəˈnetɪks/",
+    "ipaUs": "/dʒəˈnetɪks/",
+    "meaning": "遗传学",
+    "textbookFocus": "学科名词“遗传学”及“遗传特征”，形式以 -s 结尾但作学科讲时谓语用单数；作“某人的遗传因素”讲时可用复数。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text C",
+        "bookPage": 240,
+        "orderInSection": 46,
+        "meaningBook": "遗传学",
+        "posBook": "n.",
+        "ipaBook": "/dʒɪˈnetɪks/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "human genetics",
+        "zh": "人类遗传学"
+      },
+      {
+        "en": "determined by genetics",
+        "zh": "由遗传因素决定"
+      }
+    ],
+    "memory": {
+      "roots": "gen- (产生、起源，希腊语 genesis) + -etic + -s (学科后缀)",
+      "tip": "由 gene（基因）衍生而来，像 physics、economics 一样加 -ics 构成学科名“遗传学”。"
+    },
+    "wordForms": [
+      {
+        "form": "gene",
+        "pos": "n.",
+        "meaning": "基因"
+      },
+      {
+        "form": "genetic",
+        "pos": "adj.",
+        "meaning": "基因的，遗传的"
+      },
+      {
+        "form": "genetically",
+        "pos": "adv.",
+        "meaning": "在基因上，从遗传学角度"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "heredity",
+        "pos": "n.",
+        "meaning": "遗传（现象/特性）",
+        "diff": "genetics 既指“遗传学”这门学科也指基因构成，heredity 侧重亲代向子代传递性状的自然遗传过程。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "While genetics largely determines your natural body type, daily lifestyle choices still shape your overall health.",
+        "zh": "虽然遗传因素在很大程度上决定了你的天生体型，但日常的生活方式选择仍塑造着你的整体健康。",
+        "blankTarget": "genetics"
+      }
+    ]
+  },
+  {
+    "id": "u06-0746-husky",
+    "term": "husky",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈhʌski/",
+    "ipaUs": "/ˈhʌski/",
+    "meaning": "高大健壮的",
+    "textbookFocus": "本单元考查美式常用义“高大健壮的、魁梧的”（形容体型）；阅读中另常指嗓音“沙哑低沉的”（a husky voice）。",
+    "cefr": null,
+    "syllabusLevel": "extra",
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text C",
+        "bookPage": 240,
+        "orderInSection": 47,
+        "meaningBook": "高大健壮的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈhʌskɪ/",
+        "cefr": null,
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a husky build",
+        "zh": "魁梧健壮的体格"
+      },
+      {
+        "en": "a husky voice",
+        "zh": "低沉沙哑的声音"
+      }
+    ],
+    "memory": {
+      "tip": "联想雪橇犬“哈士奇”（Husky），原本正是因强壮有力得名，记作形容词即“高大健壮的”。"
+    },
+    "wordForms": [
+      {
+        "form": "huskily",
+        "pos": "adv.",
+        "meaning": "声音沙哑地"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "stocky",
+        "pos": "adj.",
+        "meaning": "矮壮的，敦实的",
+        "diff": "husky 通常指身材高大、结实粗壮，stocky 明确指个子偏矮但结实宽厚。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The rugby captain had a husky frame that made him almost impossible to tackle head-on.",
+        "zh": "这位橄榄球队长体格高大健壮，让人几乎无法从正面将他擒抱住。",
+        "blankTarget": "husky"
+      }
+    ]
+  },
+  {
+    "id": "u06-0747-image",
+    "term": "image",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈɪmɪdʒ/",
+    "ipaUs": "/ˈɪmɪdʒ/",
+    "meaning": "（自己头脑中的）形象，印象",
+    "textbookFocus": "本单元核心语境为“（自己头脑中的）形象，印象”，尤其是高频复合词 body image（身体意象、对自己外形的看法）。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text C",
+        "bookPage": 240,
+        "orderInSection": 48,
+        "meaningBook": "（自己头脑中的）形象，印象",
+        "posBook": "n.",
+        "ipaBook": "/ˈɪmɪdʒ/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "body image",
+        "zh": "身体形象，对自己体型的认知"
+      },
+      {
+        "en": "self-image",
+        "zh": "自我形象"
+      }
+    ],
+    "memory": {
+      "tip": "与 imagine（想象）同源，记清它在健康心理话题中常与 body / self 搭配表示“身体形象/自我印象”。"
+    },
+    "wordForms": [
+      {
+        "form": "imagery",
+        "pos": "n.",
+        "meaning": "意象；影像"
+      },
+      {
+        "form": "imagine",
+        "pos": "v.",
+        "meaning": "想象"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "impression",
+        "pos": "n.",
+        "meaning": "印象",
+        "diff": "impression 多指初次接触留下的直观感受，image 侧重脑海中形成的整体形象或公众形象。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Heavily edited photos on social media can distort how teenagers form their own body image.",
+        "zh": "社交媒体上经过过度修图的照片可能会扭曲青少年对自己身体形象的认知。",
+        "blankTarget": "image"
+      }
+    ]
+  },
+  {
+    "id": "u06-0748-impose",
+    "term": "impose",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ɪmˈpəʊz/",
+    "ipaUs": "/ɪmˈpoʊz/",
+    "meaning": "把（尤指信仰或生活方式）强加于",
+    "textbookFocus": "核心动词“把（信仰、标准、生活方式等）强加于”，必记搭配 impose sth. on/upon sb.。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text C",
+        "bookPage": 240,
+        "orderInSection": 49,
+        "meaningBook": "把（尤指信仰或生活方式）强加于",
+        "posBook": "v.",
+        "ipaBook": "/ɪmˈpəʊz/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "impose sth. on sb.",
+        "zh": "把某事强加于某人"
+      },
+      {
+        "en": "impose strict limits",
+        "zh": "施加严格限制"
+      }
+    ],
+    "memory": {
+      "roots": "im- (in-, 在…上) + pose (放置，拉丁语 ponere)",
+      "tip": "把自己的想法硬“放”到别人头上（im- + pose），即“强加于”。"
+    },
+    "wordForms": [
+      {
+        "form": "imposition",
+        "pos": "n.",
+        "meaning": "强加；负担"
+      },
+      {
+        "form": "imposing",
+        "pos": "adj.",
+        "meaning": "气势宏伟的，令人印象深刻的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "enforce",
+        "pos": "v.",
+        "meaning": "强制执行，实施",
+        "diff": "enforce 指执行已经制定的法律或规定，impose 强调把新规定、税负或观念强加给他人。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Advertising campaigns often impose unrealistic beauty standards on young audiences.",
+        "zh": "广告宣传常常把不切实际的审美标准强加给年轻受众。",
+        "blankTarget": "impose"
+      }
+    ]
+  },
+  {
+    "id": "u06-0749-inherit",
+    "term": "inherit",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ɪnˈherɪt/",
+    "ipaUs": "/ɪnˈherɪt/",
+    "meaning": "经遗传而获得",
+    "textbookFocus": "本单元考查生物学义“经遗传而获得（外貌、体质、疾病倾向等）”，常搭配 inherit sth. from sb.；也指继承财产或传统。",
+    "cefr": "C2",
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text C",
+        "bookPage": 240,
+        "orderInSection": 50,
+        "meaningBook": "经遗传而获得",
+        "posBook": "v.",
+        "ipaBook": "/ɪnˈherɪt/",
+        "cefr": "C2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "inherit traits from parents",
+        "zh": "从父母那里遗传性状"
+      },
+      {
+        "en": "inherit a tendency to",
+        "zh": "遗传了某种倾向"
+      }
+    ],
+    "memory": {
+      "roots": "in- (进入) + herit (继承人，源自拉丁语 heres)",
+      "tip": "与 heritage（遗产）同根，既有“继承家产”也有“经基因遗传获得”。"
+    },
+    "wordForms": [
+      {
+        "form": "inheritance",
+        "pos": "n.",
+        "meaning": "继承物；遗传特征"
+      },
+      {
+        "form": "inherited",
+        "pos": "adj.",
+        "meaning": "遗传的；继承的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "acquire",
+        "pos": "v.",
+        "meaning": "后天获得，习得",
+        "diff": "inherit 指先天遗传或承袭而来，acquire 指通过后天努力或经历获得，两者在生物和心理语境常构成对比。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Researchers found that people can inherit both their bone structure and a predisposition to certain metabolic conditions.",
+        "zh": "研究人员发现，人们既会遗传骨骼结构，也可能遗传患某些代谢性疾病的倾向。",
+        "blankTarget": "inherit"
+      }
+    ]
+  },
+  {
+    "id": "u06-0750-muscular",
+    "term": "muscular",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈmʌskjələ(r)/",
+    "ipaUs": "/ˈmʌskjələr/",
+    "meaning": "肌肉发达的",
+    "textbookFocus": "形容词“肌肉发达的；肌肉的”，注意读音中包含 /j/ 音且拼写为 -cular（不要漏掉 u）。",
+    "cefr": null,
+    "syllabusLevel": "higher",
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text C",
+        "bookPage": 240,
+        "orderInSection": 51,
+        "meaningBook": "肌肉发达的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈmʌskjulə/",
+        "cefr": null,
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a muscular physique",
+        "zh": "肌肉发达的体格"
+      },
+      {
+        "en": "muscular strength",
+        "zh": "肌肉力量"
+      }
+    ],
+    "memory": {
+      "roots": "muscul- (肌肉，拉丁语 musculus 原意“小老鼠”) + -ar (形容词后缀)",
+      "tip": "古罗马人觉得皮下隆起活动的肌肉像“小老鼠”在跑，由 muscle 变形容词时还原拉丁词干 muscul- 加 -ar。"
+    },
+    "wordForms": [
+      {
+        "form": "muscle",
+        "pos": "n.",
+        "meaning": "肌肉"
+      },
+      {
+        "form": "muscularity",
+        "pos": "n.",
+        "meaning": "肌肉发达（的状态）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "athletic",
+        "pos": "adj.",
+        "meaning": "健壮的；运动的",
+        "diff": "muscular 突出肌肉线条明显发达，athletic 侧重整体身材矫健匀称、富有运动感。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Consistent resistance training helps maintain muscular strength and bone density as people age.",
+        "zh": "随着年龄增长，坚持抗阻训练有助于维持肌肉力量和骨密度。",
+        "blankTarget": "muscular"
+      }
+    ]
+  },
+  {
+    "id": "u06-0751-obese",
+    "term": "obese",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/əʊˈbiːs/",
+    "ipaUs": "/oʊˈbiːs/",
+    "meaning": "过度肥胖的",
+    "textbookFocus": "医学与健康专业形容词“过度肥胖的”，程度远重于 overweight，常用于流行病学与公共卫生语境。",
+    "cefr": "C1",
+    "syllabusLevel": "higher",
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text C",
+        "bookPage": 240,
+        "orderInSection": 52,
+        "meaningBook": "过度肥胖的",
+        "posBook": "adj.",
+        "ipaBook": "/əʊˈbiːs/",
+        "cefr": "C1",
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "clinically obese",
+        "zh": "临床上过度肥胖的"
+      },
+      {
+        "en": "obese patients",
+        "zh": "肥胖症患者"
+      }
+    ],
+    "memory": {
+      "roots": "ob- (过度、完全) + es- (吃，拉丁语 edere)",
+      "tip": "字面意思是“吃得过多”，重音在第二音节 /biːs/，对应名词 obesity（肥胖症）写作考试极常用。"
+    },
+    "wordForms": [
+      {
+        "form": "obesity",
+        "pos": "n.",
+        "meaning": "肥胖症，过度肥胖"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "overweight",
+        "pos": "adj.",
+        "meaning": "超重的",
+        "diff": "overweight 指体重略高于标准范围，obese 是医学术语，指体脂过度堆积已显著危及健康。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Public health studies warn that sedentary habits and ultra-processed foods have caused the number of obese adults to rise sharply.",
+        "zh": "公共卫生研究警告称，久坐习惯和超加工食品导致过度肥胖的成年人数量急剧上升。",
+        "blankTarget": "obese"
+      }
+    ]
+  },
+  {
+    "id": "u06-0752-optimum",
+    "term": "optimum",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈɒptɪməm/",
+    "ipaUs": "/ˈɑːptɪməm/",
+    "meaning": "最优的，最佳的",
+    "textbookFocus": "正式形容词“最优的，最佳的”（只作前置定语，如 optimum weight / optimum performance），也可作名词表“最佳状态”。",
+    "cefr": null,
+    "syllabusLevel": "higher",
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text C",
+        "bookPage": 240,
+        "orderInSection": 53,
+        "meaningBook": "最优的，最佳的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈɒptɪməm/",
+        "cefr": null,
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "optimum health",
+        "zh": "最佳健康状态"
+      },
+      {
+        "en": "optimum performance",
+        "zh": "最佳表现"
+      }
+    ],
+    "memory": {
+      "roots": "源自拉丁语 optimus（bonus“好”的最高级，意为“最好的”）",
+      "tip": "与 optimistic（乐观的）同源，optim- 就表示“最好”，因此 optimum 指特定条件下的“最优值/最佳状态”。"
+    },
+    "wordForms": [
+      {
+        "form": "optimal",
+        "pos": "adj.",
+        "meaning": "最佳的，最理想的"
+      },
+      {
+        "form": "optimize",
+        "pos": "v.",
+        "meaning": "优化，使最有效"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "ideal",
+        "pos": "adj.",
+        "meaning": "理想的，完美的",
+        "diff": "ideal 侧重主观设想中的完美无瑕，optimum 侧重科学或客观条件下能达到的“最适宜、最有效”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Sports scientists emphasize that proper recovery is just as important as hard training for achieving optimum performance.",
+        "zh": "运动科学家强调，为了达到最佳运动表现，恰当的恢复与刻苦训练同样重要。",
+        "blankTarget": "optimum"
+      }
+    ]
+  },
+  {
+    "id": "u06-0753-predisposition",
+    "term": "predisposition",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˌpriːdɪspəˈzɪʃn/",
+    "ipaUs": "/ˌpriːdɪspəˈzɪʃn/",
+    "meaning": "倾向",
+    "textbookFocus": "学术名词“（先天或潜在的）倾向，易感性”，核心介词搭配为 predisposition to/toward sth. 或 predisposition to do sth.。",
+    "cefr": null,
+    "syllabusLevel": "extra",
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text C",
+        "bookPage": 240,
+        "orderInSection": 54,
+        "meaningBook": "倾向",
+        "posBook": "n.",
+        "ipaBook": "/priːˌdɪspəˈzɪʃən/",
+        "cefr": null,
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a genetic predisposition to",
+        "zh": "对…的遗传倾向/易感性"
+      },
+      {
+        "en": "a natural predisposition toward",
+        "zh": "天生的…倾向"
+      }
+    ],
+    "memory": {
+      "roots": "pre- (预先) + dis- (分开配置) + posit- (放置) + -ion",
+      "tip": "拆分看：pre（预先）+ disposition（性情、倾向）→ 预先就埋下的“倾向/易感体质”。"
+    },
+    "wordForms": [
+      {
+        "form": "predispose",
+        "pos": "v.",
+        "meaning": "使倾向于，使易患"
+      },
+      {
+        "form": "predisposed",
+        "pos": "adj.",
+        "meaning": "有…倾向的，易患…的"
+      },
+      {
+        "form": "disposition",
+        "pos": "n.",
+        "meaning": "性情；倾向"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "tendency",
+        "pos": "n.",
+        "meaning": "趋势，倾向",
+        "diff": "tendency 泛指行为或事态的发展趋势，predisposition 特指先天遗传或早已形成的潜在易感倾向。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Even individuals with a genetic predisposition to high blood pressure can reduce their risk through regular exercise.",
+        "zh": "即使是有高血压遗传倾向的人，也可以通过规律锻炼来降低患病风险。",
+        "blankTarget": "predisposition"
+      }
+    ]
+  },
+  {
+    "id": "u06-0754-rational",
+    "term": "rational",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈræʃnəl/",
+    "ipaUs": "/ˈræʃnəl/",
+    "meaning": "理智的",
+    "textbookFocus": "形容词“理智的、理性的”，常与 emotional（情绪化的）或 irrational（非理性的）对比，用于讨论健康认知与决策。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text C",
+        "bookPage": 240,
+        "orderInSection": 55,
+        "meaningBook": "理智的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈræʃənl/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a rational approach",
+        "zh": "理性的方法"
+      },
+      {
+        "en": "make a rational decision",
+        "zh": "做出理智的决定"
+      }
+    ],
+    "memory": {
+      "roots": "ration- (理性、推算，拉丁语 ratio) + -al (形容词后缀)",
+      "tip": "与 ratio（比率）同源，善于用逻辑和推算思考就是 rational（理性的），否定前缀用 ir-（irrational）。"
+    },
+    "wordForms": [
+      {
+        "form": "rationally",
+        "pos": "adv.",
+        "meaning": "理性地，理智地"
+      },
+      {
+        "form": "irrational",
+        "pos": "adj.",
+        "meaning": "不理智的，非理性的"
+      },
+      {
+        "form": "rationality",
+        "pos": "n.",
+        "meaning": "理性，合理性"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "reasonable",
+        "pos": "adj.",
+        "meaning": "合情合理的，适度的",
+        "diff": "rational 强调基于逻辑和事实思考（与情绪化相对），reasonable 强调通情达理或价格/要求公道。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Evaluating fitness advice from a rational perspective helps consumers avoid unproven miracle supplements.",
+        "zh": "以理性的视角评估健身建议，有助于消费者避开未经证实的神奇补剂。",
+        "blankTarget": "rational"
+      }
+    ]
+  },
+  {
+    "id": "u06-0755-reinforce",
+    "term": "reinforce",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ˌriːɪnˈfɔːs/",
+    "ipaUs": "/ˌriːɪnˈfɔːrs/",
+    "meaning": "强化，加深；进一步证实（观点、看法等）",
+    "textbookFocus": "高频动词“强化，加深；进一步证实（观点、观念等）”，本单元常指媒体或社会环境加深某种体型观念或习惯。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text C",
+        "bookPage": 240,
+        "orderInSection": 56,
+        "meaningBook": "强化，加深；进一步证实（观点、看法等）",
+        "posBook": "v.",
+        "ipaBook": "/ˌriːɪnˈfɔːs/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "reinforce a belief/stereotype",
+        "zh": "强化某种观念/刻板印象"
+      },
+      {
+        "en": "reinforce positive habits",
+        "zh": "巩固积极习惯"
+      }
+    ],
+    "memory": {
+      "roots": "re- (再次) + in- (使进入、加强) + force (力量)",
+      "tip": "再次注入力量（re + in + force），既可指物理上的“加固”，也常指心理和观念上的“强化、加深”。"
+    },
+    "wordForms": [
+      {
+        "form": "reinforcement",
+        "pos": "n.",
+        "meaning": "强化；加固物；增援"
+      },
+      {
+        "form": "reinforced",
+        "pos": "adj.",
+        "meaning": "加固的，增强的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "strengthen",
+        "pos": "v.",
+        "meaning": "加强，增强",
+        "diff": "strengthen 泛指让力量、体质或关系变强，reinforce 侧重通过新增证据、支持或重复来巩固原有观点或结构。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Constant exposure to narrow media ideals can reinforce feelings of dissatisfaction with one's own appearance.",
+        "zh": "持续接触单一狭隘的媒体审美标准，会加深人们对自己外貌的不满情绪。",
+        "blankTarget": "reinforce"
+      }
+    ]
+  },
+  {
+    "id": "u06-0756-respond",
+    "term": "respond",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/rɪˈspɒnd/",
+    "ipaUs": "/rɪˈspɑːnd/",
+    "meaning": "回应，作出反应",
+    "textbookFocus": "不及物动词“回应，作出反应”，接对象时必须加介词 to（respond to sth.），本单元常指身体对训练、饮食或治疗的反应。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text C",
+        "bookPage": 240,
+        "orderInSection": 57,
+        "meaningBook": "回应，作出反应",
+        "posBook": "v.",
+        "ipaBook": "/rɪsˈpɒnd/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "respond to treatment",
+        "zh": "对治疗作出反应"
+      },
+      {
+        "en": "respond positively",
+        "zh": "积极回应"
+      }
+    ],
+    "memory": {
+      "roots": "re- (回) + spond (承诺、应答，拉丁语 spondere)",
+      "tip": "与 responsible（负责的）、sponsor（赞助商）同根，respond 是“回话、回应”，注意是不及物动词，要配介词 to。"
+    },
+    "wordForms": [
+      {
+        "form": "response",
+        "pos": "n.",
+        "meaning": "回应，反应"
+      },
+      {
+        "form": "responsive",
+        "pos": "adj.",
+        "meaning": "反应灵敏的，积极回应的"
+      },
+      {
+        "form": "respondent",
+        "pos": "n.",
+        "meaning": "受访者，调查对象"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "react",
+        "pos": "v.",
+        "meaning": "（本能或受刺激后）作出反应",
+        "diff": "react 偏重受外界刺激后产生的化学反应或情绪化本能反应，respond 偏重有意识的回应或机体对干预的良性应答。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Every individual's metabolism may respond differently to the same carbohydrate-to-protein ratio.",
+        "zh": "每个人的新陈代谢对相同的碳水与蛋白质比例可能会作出不同反应。",
+        "blankTarget": "respond"
+      }
+    ]
+  },
+  {
+    "id": "u06-0757-stocky",
+    "term": "stocky",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈstɒki/",
+    "ipaUs": "/ˈstɑːki/",
+    "meaning": "（尤指男子）矮壮的，敦实的",
+    "textbookFocus": "体型描写词“（尤指男子）矮壮的，敦实的”，中性偏褒义，强调结实有力而非虚胖。",
+    "cefr": null,
+    "syllabusLevel": "extra",
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text C",
+        "bookPage": 240,
+        "orderInSection": 58,
+        "meaningBook": "（尤指男子）矮壮的，敦实的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈstɒkɪ/",
+        "cefr": null,
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a stocky build",
+        "zh": "矮壮敦实的体型"
+      },
+      {
+        "en": "a stocky wrestler",
+        "zh": "体格敦实的摔跤手"
+      }
+    ],
+    "memory": {
+      "tip": "词干 stock 本有“树桩、粗壮的躯干”之意，像树桩一样不高但十分粗壮结实，就是 stocky（矮壮的）。"
+    },
+    "wordForms": [
+      {
+        "form": "stockiness",
+        "pos": "n.",
+        "meaning": "矮壮，结实"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "chubby",
+        "pos": "adj.",
+        "meaning": "圆嘟嘟的，丰满的",
+        "diff": "chubby 侧重脂肪偏多显得圆润可爱（常形容小孩），stocky 侧重骨骼宽厚、肌肉结实的矮壮体型。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Weightlifters with a stocky build often benefit from a lower center of gravity during heavy lifts.",
+        "zh": "体型矮壮结实的举重运动员在大重量试举时往往受益于更低的重心。",
+        "blankTarget": "stocky"
+      }
+    ]
+  },
+  {
+    "id": "u06-0758-structure",
+    "term": "structure",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈstrʌktʃə(r)/",
+    "ipaUs": "/ˈstrʌktʃər/",
+    "meaning": "结构",
+    "textbookFocus": "名词“结构，构造”，本单元常指人体骨骼或身体构造（bone/body structure）；教材音标存在漏印，注意词尾包含弱读音节 /-ə(r)/。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text C",
+        "bookPage": 240,
+        "orderInSection": 59,
+        "meaningBook": "结构",
+        "posBook": "n.",
+        "ipaBook": "/ˈstrʌktʃ/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "bone structure",
+        "zh": "骨骼结构"
+      },
+      {
+        "en": "social structure",
+        "zh": "社会结构"
+      }
+    ],
+    "memory": {
+      "roots": "struct- (建造，拉丁语 struere) + -ure (名词后缀)",
+      "tip": "词根 struct 表示“建造”，同根词有 construct（建造）、instruct（指导）、destruction（破坏）。"
+    },
+    "wordForms": [
+      {
+        "form": "structural",
+        "pos": "adj.",
+        "meaning": "结构的，构造上的"
+      },
+      {
+        "form": "structured",
+        "pos": "adj.",
+        "meaning": "有条理的，结构化的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "frame",
+        "pos": "n.",
+        "meaning": "骨架，体格",
+        "diff": "frame 指整体轮廓骨架（a small frame），structure 更强调内部各组成部分之间的排列与构造关系（bone structure）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "No diet can change your underlying bone structure, which is largely inherited from your parents.",
+        "zh": "任何节食都无法改变你底层的骨骼结构，它主要遗传自父母。",
+        "blankTarget": "structure"
+      }
+    ]
+  },
+  {
+    "id": "u06-0759-target",
+    "term": "target",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈtɑːɡɪt/",
+    "ipaUs": "/ˈtɑːrɡɪt/",
+    "meaning": "（有意针对的）对象，目标",
+    "textbookFocus": "本单元考查名词“（有意针对的）对象，目标”（如 target weight / target heart rate）；作动词表“以…为目标、针对”。",
+    "cefr": "C2",
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text C",
+        "bookPage": 240,
+        "orderInSection": 60,
+        "meaningBook": "（有意针对的）对象，目标",
+        "posBook": "n.",
+        "ipaBook": "/ˈtɑːgɪt/",
+        "cefr": "C2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "set a realistic target",
+        "zh": "设定切合实际的目标"
+      },
+      {
+        "en": "target heart rate",
+        "zh": "目标心率"
+      }
+    ],
+    "memory": {
+      "tip": "原指射箭用的圆形小盾靶，引申为“靶子、针对的对象、量化目标”。"
+    },
+    "wordForms": [
+      {
+        "form": "target",
+        "pos": "v.",
+        "meaning": "把…作为目标；针对"
+      },
+      {
+        "form": "targeted",
+        "pos": "adj.",
+        "meaning": "有针对性的，定向的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "goal",
+        "pos": "n.",
+        "meaning": "目标，目的",
+        "diff": "goal 侧重长期愿景或人生志向，target 侧重具体、可量化或明确瞄准的对象（如销售指标、目标肌群）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Fitness trackers help runners stay within their target heart-rate zone during endurance sessions.",
+        "zh": "运动手环能帮助跑者在耐力训练期间将心率保持在目标区间内。",
+        "blankTarget": "target"
+      }
+    ]
+  },
+  {
+    "id": "u06-0760-vary",
+    "term": "vary",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ˈveəri/",
+    "ipaUs": "/ˈveri/",
+    "meaning": "（使）不同",
+    "textbookFocus": "高频动词“（使）不同，变化”，核心搭配为 vary from...to...（从…到…不等）与 vary with（随…而变化）。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text C",
+        "bookPage": 240,
+        "orderInSection": 61,
+        "meaningBook": "（使）不同",
+        "posBook": "v.",
+        "ipaBook": "/ˈveərɪ/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "vary from person to person",
+        "zh": "因人而异"
+      },
+      {
+        "en": "vary one's workout",
+        "zh": "变换锻炼方式"
+      }
+    ],
+    "memory": {
+      "roots": "源自拉丁语 variare（使不同、变化）",
+      "tip": "与 various（各种各样）、variety（多样性）、variation（变化）构成核心同族词群，注意不要与 very（非常）拼混。"
+    },
+    "wordForms": [
+      {
+        "form": "various",
+        "pos": "adj.",
+        "meaning": "各种各样的"
+      },
+      {
+        "form": "variety",
+        "pos": "n.",
+        "meaning": "多样性；种类"
+      },
+      {
+        "form": "varied",
+        "pos": "adj.",
+        "meaning": "多变的，形形色色的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "differ",
+        "pos": "v.",
+        "meaning": "不同，有异议",
+        "diff": "differ 只作不及物动词强调“两者存在差异”，vary 既可不及物（呈范围波动）也可及物（主动变换花样，如 vary your diet）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Daily calorie requirements vary widely depending on age, activity level, and muscle mass.",
+        "zh": "每日热量需求因年龄、活动量和肌肉量而存在很大差异。",
+        "blankTarget": "vary"
+      }
+    ]
+  },
+  {
+    "id": "u06-0761-be-free-of",
+    "term": "be free of",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "免于…",
+    "textbookFocus": "固定搭配“免于…、摆脱…、不含…”，后接负面事物（如疾病、压力、添加剂等），与 be free from 近义。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text C",
+        "bookPage": 240,
+        "orderInSection": 62,
+        "meaningBook": "免于…",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "be free of stress/pain",
+        "zh": "摆脱压力/免于疼痛"
+      },
+      {
+        "en": "be free of artificial additives",
+        "zh": "不含人工添加剂"
+      }
+    ],
+    "memory": {
+      "tip": "free 此处不是“免费”，而是“没有、免受”之意，如 sugar-free（无糖）就与 be free of sugar 对应。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "be free from",
+        "pos": "phr.",
+        "meaning": "免受…之苦，摆脱…",
+        "diff": "两者几乎可以互换，be free of 略偏重“内部不含有某种有害物”，be free from 略偏重“不受外界侵扰”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "No single food guarantees you will be free of chronic illness, so overall dietary balance matters most.",
+        "zh": "没有任何一种食物能保证你免于慢性疾病，因此整体饮食均衡最为重要。",
+        "blankTarget": "be free of"
+      }
+    ]
+  },
+  {
+    "id": "u06-0762-be-projected-onto",
+    "term": "be projected onto",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "使（思想感情）形象化，具体化",
+    "textbookFocus": "本单元心理学与社会学语境短语“被投射到…上；使（思想感情、焦虑等）形象化、具体化到…上”，常用于分析人们对体型的焦虑心理。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text C",
+        "bookPage": 240,
+        "orderInSection": 63,
+        "meaningBook": "使（思想感情）形象化，具体化",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "be projected onto one's body",
+        "zh": "被投射到个人身体上"
+      },
+      {
+        "en": "be projected onto a screen",
+        "zh": "被投映到屏幕上"
+      }
+    ],
+    "memory": {
+      "tip": "project 作动词意为“投射、放映”，从物理投影仪（projector）画面投到幕布上，引申为把抽象情绪“投射/具体化”到某对象上。"
+    },
+    "wordForms": [],
+    "confusables": [],
+    "examples": [
+      {
+        "en": "Psychologists note that deeper worries about self-worth can easily be projected onto a person's appearance.",
+        "zh": "心理学家指出，关于自我价值的深层焦虑很容易被投射到个人外貌上。",
+        "blankTarget": "be projected onto"
+      }
+    ]
+  },
+  {
+    "id": "u06-0763-care-about",
+    "term": "care about",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "关心",
+    "textbookFocus": "高频动词短语“关心，在乎，在意”，侧重心理上的重视程度；注意与 care for（照顾；喜欢）区分。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text C",
+        "bookPage": 240,
+        "orderInSection": 64,
+        "meaningBook": "关心",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "care about one's health",
+        "zh": "关心自身健康"
+      },
+      {
+        "en": "care deeply about",
+        "zh": "非常在乎…"
+      }
+    ],
+    "memory": {
+      "tip": "对比区分：care about = 在乎/关心（心理重视），care for = 照料（= look after）或“想要/喜欢”（多用于疑问否定句）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "care for",
+        "pos": "phr.",
+        "meaning": "照顾；喜欢",
+        "diff": "care about 强调思想上在意某人或某事的重要性，care for 强调行动上照顾他人或在礼貌问句中表“想要”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "University students today care about mental wellness just as much as physical fitness.",
+        "zh": "如今的大学生对心理健康的关心程度不亚于对身体素质的重视。",
+        "blankTarget": "care about"
+      }
+    ]
+  },
+  {
+    "id": "u06-0764-more-often",
+    "term": "more often",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "时常",
+    "textbookFocus": "副词短语“更经常地，时常”，在教材中亦常延展为 more often than not（往往、多半），作状语修饰动词。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text C",
+        "bookPage": 240,
+        "orderInSection": 66,
+        "meaningBook": "时常",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "exercise more often",
+        "zh": "更经常锻炼"
+      },
+      {
+        "en": "more often than not",
+        "zh": "往往，十有八九"
+      }
+    ],
+    "memory": {
+      "tip": "often 的比较级形式，表示频率增加；顺便记住写作高分短语 more often than not（多半，通常）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "most often",
+        "pos": "phr.",
+        "meaning": "最经常，通常",
+        "diff": "more often 强调比之前或比别的情况频率更高（时常、更频繁），most often 是最高级强调“最常见的情况”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Students who prepare simple meals at home tend to eat fresh vegetables more often than those who rely on takeout.",
+        "zh": "自己在家做简餐的学生，往往比依赖外卖的学生更常吃到新鲜蔬菜。",
+        "blankTarget": "more often"
+      }
+    ]
+  },
+  {
+    "id": "u06-0765-regardless-of",
+    "term": "regardless of",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "不管，不顾",
+    "textbookFocus": "写作与阅读核心介词短语“不管，不顾”，后接名词、代词或 what/how 引导的宾语从句，不可直接接完整陈述句。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text C",
+        "bookPage": 240,
+        "orderInSection": 67,
+        "meaningBook": "不管，不顾",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "regardless of age or gender",
+        "zh": "不论年龄或性别"
+      },
+      {
+        "en": "regardless of the weather",
+        "zh": "不管天气如何"
+      }
+    ],
+    "memory": {
+      "tip": "regard（顾及、考虑）+ -less（无）+ of → “不顾及…的”，是四六级议论文极常用的高级让步短语。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "despite",
+        "pos": "prep.",
+        "meaning": "尽管，虽然",
+        "diff": "despite 强调结果与已有不利条件相反，regardless of 强调在做决定或行动时完全不受某因素制约（“不论…”）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Everyone can benefit from daily walking regardless of their current fitness level.",
+        "zh": "不论目前体能水平如何，每个人都能从每天步行中受益。",
+        "blankTarget": "regardless of"
+      }
+    ]
+  },
+  {
+    "id": "u06-0766-respond-to",
+    "term": "respond to",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "对…做出反应",
+    "textbookFocus": "必会动词介词搭配“对…做出反应；回应…”，注意介词固定用 to，其后可接名词或动名词。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text C",
+        "bookPage": 240,
+        "orderInSection": 68,
+        "meaningBook": "对…做出反应",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "respond to stress",
+        "zh": "对压力作出反应"
+      },
+      {
+        "en": "respond to exercise",
+        "zh": "对锻炼产生反应"
+      }
+    ],
+    "memory": {
+      "tip": "牢记 respond 是不及物动词，后面只要接“回应的对象”，中间必须架上介词 to。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "reply to",
+        "pos": "phr.",
+        "meaning": "回复（邮件、问题等）",
+        "diff": "reply to 仅用于口头或书面的答复，respond to 适用范围广得多，可用于生理、心理和行为反应。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Muscles gradually grow stronger as they respond to the mechanical tension of resistance training.",
+        "zh": "当肌肉对抗阻训练产生的机械张力做出反应时，它们会逐渐变得更强壮。",
+        "blankTarget": "respond to"
+      }
+    ]
+  },
+  {
+    "id": "u06-0767-see-as",
+    "term": "see ... as ...",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "把…当作…",
+    "textbookFocus": "核心句型“把…当作…、将…视为…”，常用被动形式 be seen as；同义结构有 regard/view/treat ... as ...。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text C",
+        "bookPage": 240,
+        "orderInSection": 69,
+        "meaningBook": "把…当作…",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "see exercise as a pleasure",
+        "zh": "把锻炼当作一种乐趣"
+      },
+      {
+        "en": "be seen as a priority",
+        "zh": "被视为首要任务"
+      }
+    ],
+    "memory": {
+      "tip": "把 see ... as ... 与 view/regard/consider ... as ... 打包记忆，写作表达观点时可灵活替换。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "treat ... as ...",
+        "pos": "phr.",
+        "meaning": "把…当作…来对待",
+        "diff": "see ... as ... 侧重认知和看法层面，treat ... as ... 侧重实际行为上的对待方式。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Rather than viewing rest days as laziness, experienced athletes see them as an essential part of recovery.",
+        "zh": "经验丰富的运动员不会把休息日看作懒惰，而是将其视为恢复过程中不可或缺的一部分。",
+        "blankTarget": "see them as"
+      }
+    ]
+  },
+  {
+    "id": "u06-0768-under-one-s-control",
+    "term": "under one's control",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "在…控制中",
+    "textbookFocus": "高频介词短语“在…控制中，受…掌控”，常与动词 keep / bring / stay 搭配，反义表达为 out of control（失控）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 6,
+        "section": "Text C",
+        "bookPage": 240,
+        "orderInSection": 70,
+        "meaningBook": "在…控制中",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "keep sth. under one's control",
+        "zh": "使某事处于自己的掌控中"
+      },
+      {
+        "en": "bring weight under control",
+        "zh": "控制住体重"
+      }
+    ],
+    "memory": {
+      "tip": "记住介词用 under（在…管辖控制之下），常与 beyond/out of one's control（超出控制）对比使用。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "in control of",
+        "pos": "phr.",
+        "meaning": "掌管着，控制着",
+        "diff": "主被动方向相反：A is in control of B（A控制B）= B is under A's control（B受A控制）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Through mindful eating and daily walks, he finally brought his blood sugar levels under his control.",
+        "zh": "通过正念饮食和每日步行，他终于把自己的血糖水平控制住了。",
+        "blankTarget": "under his control"
+      }
+    ]
+  },
+  {
+    "id": "u06-0769-aerobics",
+    "term": "aerobics",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/eəˈrəʊbɪks/",
+    "ipaUs": "/eˈroʊbɪks/",
+    "meaning": "有氧运动；健美操",
+    "textbookFocus": "运动专有名词“有氧运动；有氧健美操”，虽以 -s 结尾但表示运动项目时通常作不可数单数名词使用（do aerobics）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 6,
+        "section": "Lesson 1",
+        "bookPage": 230,
+        "orderInSection": 1,
+        "meaningBook": "有氧运动；健美操",
+        "posBook": "n.",
+        "ipaBook": "/ˌeəˈrəʊbɪks/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "do aerobics",
+        "zh": "跳健美操，做有氧运动"
+      },
+      {
+        "en": "water aerobics",
+        "zh": "水中有氧操"
+      }
+    ],
+    "memory": {
+      "roots": "aero- (空气、氧气，希腊语 aēr) + bi- (生命，希腊语 bios) + -ics (活动/学科后缀)",
+      "tip": "字面即“需要大量氧气的生命活动”，对应形容词 aerobic（有氧的），反义词 anaerobic（无氧的）。"
+    },
+    "wordForms": [
+      {
+        "form": "aerobic",
+        "pos": "adj.",
+        "meaning": "有氧的，需氧的"
+      },
+      {
+        "form": "anaerobic",
+        "pos": "adj.",
+        "meaning": "无氧的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "cardio",
+        "pos": "n.",
+        "meaning": "心肺有氧训练（口语）",
+        "diff": "aerobics 多指配合音乐的健美操或传统有氧操课，cardio 是现代健身房对一切心肺有氧训练的统称。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Low-impact aerobics provides an enjoyable cardiovascular workout without overloading the knees.",
+        "zh": "低冲击有氧操既能带来愉快的心肺锻炼，又不会给膝盖造成过重负担。",
+        "blankTarget": "aerobics"
+      }
+    ]
+  },
+  {
+    "id": "u06-0770-athletic",
+    "term": "athletic",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/æθˈletɪk/",
+    "ipaUs": "/æθˈletɪk/",
+    "meaning": "运动的；运动员的",
+    "textbookFocus": "形容词“运动的；运动员的；健壮敏捷的”，既修饰设施服装（athletic field/shoes），也形容人有运动天赋或体格矫健。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 6,
+        "section": "Lesson 1",
+        "bookPage": 230,
+        "orderInSection": 2,
+        "meaningBook": "运动的；运动员的",
+        "posBook": "adj.",
+        "ipaBook": "/æθˈletɪk/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "athletic ability",
+        "zh": "运动能力"
+      },
+      {
+        "en": "an athletic build",
+        "zh": "健壮矫健的身材"
+      }
+    ],
+    "memory": {
+      "roots": "源自希腊语 athlētēs（竞赛者，词根 athlon 奖品、竞赛）+ -ic",
+      "tip": "由 athlete（运动员）去 e 加 -ic 构成，重音后移到第二音节 /ˈlet/。"
+    },
+    "wordForms": [
+      {
+        "form": "athlete",
+        "pos": "n.",
+        "meaning": "运动员"
+      },
+      {
+        "form": "athletics",
+        "pos": "n.",
+        "meaning": "田径运动；体育运动"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "sporty",
+        "pos": "adj.",
+        "meaning": "爱运动的；运动风格的",
+        "diff": "sporty 偏口语，指人热衷体育或服装偏休闲运动风；athletic 偏正式，强调具备体能素质或与竞技体育相关。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Strong core stability is the foundation of nearly every athletic movement, from sprinting to swimming.",
+        "zh": "强大的核心稳定性是从短跑到游泳等几乎所有运动动作的基础。",
+        "blankTarget": "athletic"
+      }
+    ]
+  },
+  {
+    "id": "u06-0771-belly",
+    "term": "belly",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈbeli/",
+    "ipaUs": "/ˈbeli/",
+    "meaning": "腹部；胃",
+    "textbookFocus": "日常名词“腹部，肚子”，口语色彩浓（如 belly fat 腹部脂肪、belly breathing 腹式呼吸），复数为 bellies。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 6,
+        "section": "Lesson 1",
+        "bookPage": 230,
+        "orderInSection": 4,
+        "meaningBook": "腹部；胃",
+        "posBook": "n.",
+        "ipaBook": "/ˈbelɪ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "belly fat",
+        "zh": "腹部脂肪"
+      },
+      {
+        "en": "belly breathing",
+        "zh": "腹式呼吸"
+      }
+    ],
+    "memory": {
+      "tip": "词形简单，联想常见词 belly dance（肚皮舞）和 belly breathing（腹式呼吸）就能记住。"
+    },
+    "wordForms": [
+      {
+        "form": "bellies",
+        "pos": "n.",
+        "meaning": "腹部（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "stomach",
+        "pos": "n.",
+        "meaning": "胃；腹部",
+        "diff": "stomach 既指消化器官“胃”也较委婉地指肚子，belly 侧重外在圆鼓的腹部（较口语）；医学正式用语为 abdomen。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Slow belly breathing activates the nervous system's relaxation response before a stressful presentation.",
+        "zh": "在令人紧张的演讲前，缓慢的腹式呼吸能够激活神经系统的放松反应。",
+        "blankTarget": "belly"
+      }
+    ]
+  },
+  {
+    "id": "u06-0772-bounce",
+    "term": "bounce",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/baʊns/",
+    "ipaUs": "/baʊns/",
+    "meaning": "弹起；弹跳",
+    "textbookFocus": "动词“弹起，弹跳；上下颠动”，本单元跑步技术语境中指跑步时身体不必要的上下弹跳，常用短语还有 bounce back（迅速恢复）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 6,
+        "section": "Lesson 1",
+        "bookPage": 230,
+        "orderInSection": 5,
+        "meaningBook": "弹起；弹跳",
+        "posBook": "v.",
+        "ipaBook": "/baʊns/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "bounce up and down",
+        "zh": "上下弹跳"
+      },
+      {
+        "en": "bounce back from",
+        "zh": "从（挫折、伤病中）迅速恢复"
+      }
+    ],
+    "memory": {
+      "tip": "读音 /baʊns/ 很有球落地弹起的听觉感；顺带掌握高分比喻短语 bounce back（触底反弹、迅速振作）。"
+    },
+    "wordForms": [
+      {
+        "form": "bounce",
+        "pos": "n.",
+        "meaning": "弹跳；弹性，活力"
+      },
+      {
+        "form": "bouncy",
+        "pos": "adj.",
+        "meaning": "有弹性的；精力充沛的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "leap",
+        "pos": "v.",
+        "meaning": "猛跃，大步跳过",
+        "diff": "leap 是主动蓄力向前或向上大幅跳跃，bounce 强调像皮球一样借助弹性反复弹起。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Efficient distance runners minimize vertical motion so their bodies glide forward rather than bounce up and down.",
+        "zh": "高效的长跑者会尽量减少垂直方向的晃动，让身体平稳向前滑行而不是上下弹跳。",
+        "blankTarget": "bounce"
+      }
+    ]
+  },
+  {
+    "id": "u06-0773-coach",
+    "term": "coach",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/kəʊtʃ/",
+    "ipaUs": "/koʊtʃ/",
+    "meaning": "教练",
+    "textbookFocus": "名词“教练”（本单元主考义）；另需了解英式名词义“长途客车”以及动词义“训练，指导”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 6,
+        "section": "Lesson 1",
+        "bookPage": 230,
+        "orderInSection": 6,
+        "meaningBook": "教练",
+        "posBook": "n.",
+        "ipaBook": "/kəʊtʃ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a fitness/running coach",
+        "zh": "健身/跑步教练"
+      },
+      {
+        "en": "coach a team",
+        "zh": "执教一支队伍"
+      }
+    ],
+    "memory": {
+      "tip": "与本单元第一个词 couch（沙发）长相极似：把 u 换成 a 就是 coach（教练），切记不要把教练拼成沙发！"
+    },
+    "wordForms": [
+      {
+        "form": "coach",
+        "pos": "v.",
+        "meaning": "训练，辅导"
+      },
+      {
+        "form": "coaching",
+        "pos": "n.",
+        "meaning": "教练工作，专业指导"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "couch",
+        "pos": "n.",
+        "meaning": "沙发",
+        "diff": "形近易混：coach (/kəʊtʃ/) 是教练，couch (/kaʊtʃ/) 是沙发。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The track coach filmed each runner's stride to help them refine their arm swing and foot strike.",
+        "zh": "田径教练拍下了每位跑者的步态，以帮助他们改进摆臂和落地方式。",
+        "blankTarget": "coach"
+      }
+    ]
+  },
+  {
+    "id": "u06-0774-efficient",
+    "term": "efficient",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ɪˈfɪʃnt/",
+    "ipaUs": "/ɪˈfɪʃnt/",
+    "meaning": "效率高的，有功效的",
+    "textbookFocus": "高频核心词“效率高的，有功效的”，强调以最少的时间或能量消耗达成最佳输出，注意与 effective 辨析。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6,
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 6,
+        "section": "Lesson 1",
+        "bookPage": 230,
+        "orderInSection": 8,
+        "meaningBook": "效率高的",
+        "posBook": "adj.",
+        "ipaBook": "/ɪˈfɪʃənt/",
+        "cefr": null,
+        "syllabusLevel": null
+      },
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 44,
+        "meaningBook": "效率高的，有功效的",
+        "posBook": "adj.",
+        "ipaBook": "/ɪˈfɪʃənt/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "energy-efficient",
+        "zh": "节能高效的"
+      },
+      {
+        "en": "an efficient running form",
+        "zh": "高效的跑步姿势"
+      }
+    ],
+    "memory": {
+      "roots": "ef- (ex-, 出) + fic- (做，拉丁语 facere) + -ient",
+      "tip": "词根 fic- 意为“做”，能够干净利落“做出成果且不浪费精力”就是 efficient（高效的）。"
+    },
+    "wordForms": [
+      {
+        "form": "efficiency",
+        "pos": "n.",
+        "meaning": "效率，效能"
+      },
+      {
+        "form": "efficiently",
+        "pos": "adv.",
+        "meaning": "高效地"
+      },
+      {
+        "form": "inefficient",
+        "pos": "adj.",
+        "meaning": "效率低下的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "effective",
+        "pos": "adj.",
+        "meaning": "有效的，起作用的",
+        "diff": "effective 关注“有没有效果、能否达成目标”，efficient 关注“省不省时间、精力或资源”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Relaxing the shoulders and keeping the torso aligned creates a far more efficient running stride.",
+        "zh": "放松双肩并保持躯干挺直能形成效率高得多的跑步步态。",
+        "blankTarget": "efficient"
+      }
+    ]
+  },
+  {
+    "id": "u06-0775-effortless",
+    "term": "effortless",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈefətləs/",
+    "ipaUs": "/ˈefərtləs/",
+    "meaning": "容易的，不费力气的",
+    "textbookFocus": "形容词“容易的，不费力气的，举重若轻的”，常用于赞美熟练运动员看似轻松流畅的动作。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 6,
+        "section": "Lesson 1",
+        "bookPage": 230,
+        "orderInSection": 9,
+        "meaningBook": "容易的，不费力气的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈefətlɪs/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "look effortless",
+        "zh": "看起来毫不费力"
+      },
+      {
+        "en": "an effortless stride",
+        "zh": "轻松自如的步伐"
+      }
+    ],
+    "memory": {
+      "roots": "effort (努力、费力) + -less (无…的)",
+      "tip": "字面直译就是“不费力气的”，注意褒义居多，常形容技艺纯熟后呈现出的举重若轻之感。"
+    },
+    "wordForms": [
+      {
+        "form": "effort",
+        "pos": "n.",
+        "meaning": "努力，精力"
+      },
+      {
+        "form": "effortlessly",
+        "pos": "adv.",
+        "meaning": "毫不费力地，轻松自如地"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "easy",
+        "pos": "adj.",
+        "meaning": "简单的，容易的",
+        "diff": "easy 指任务本身难度低，effortless 常指高难度动作因技巧纯熟而显得毫不费力、行云流水。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Years of disciplined practice made the marathon champion's fast pace look completely effortless.",
+        "zh": "多年的刻苦自律训练让这位马拉松冠军的高配速看起来毫不费力。",
+        "blankTarget": "effortless"
+      }
+    ]
+  },
+  {
+    "id": "u06-0776-elbow",
+    "term": "elbow",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈelbəʊ/",
+    "ipaUs": "/ˈelboʊ/",
+    "meaning": "肘，肘部",
+    "textbookFocus": "人体部位词“肘，肘部”，本单元跑步姿势文章中指摆臂时手肘弯曲角度；也可作动词表“用肘推挤”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 6,
+        "section": "Lesson 1",
+        "bookPage": 230,
+        "orderInSection": 10,
+        "meaningBook": "肘，肘部",
+        "posBook": "n.",
+        "ipaBook": "/ˈelbəʊ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "bend one's elbows",
+        "zh": "弯曲手肘"
+      },
+      {
+        "en": "tennis elbow",
+        "zh": "网球肘"
+      }
+    ],
+    "memory": {
+      "tip": "源自古英语 eln（前臂，古长度单位“肘尺”）+ bow（弯曲处），前臂弯曲的关节就是 elbow。"
+    },
+    "wordForms": [
+      {
+        "form": "elbow",
+        "pos": "v.",
+        "meaning": "用肘推，挤开"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "wrist",
+        "pos": "n.",
+        "meaning": "手腕",
+        "diff": "elbow 是连接上臂与前臂的手肘，wrist 是连接前臂与手掌的手腕。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "While jogging, keep your elbows bent at roughly a ninety-degree angle and swing them smoothly back and forth.",
+        "zh": "慢跑时，手肘保持大约九十度弯曲并平稳地前后摆动。",
+        "blankTarget": "elbows"
+      }
+    ]
+  },
+  {
+    "id": "u06-0777-fingerprint",
+    "term": "fingerprint",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈfɪŋɡəprɪnt/",
+    "ipaUs": "/ˈfɪŋɡərprɪnt/",
+    "meaning": "指纹",
+    "textbookFocus": "复合名词“指纹”，本单元阅读中常用作比喻，形容每个人的步态或体格特征像指纹一样独一无二。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 6,
+        "section": "Lesson 1",
+        "bookPage": 230,
+        "orderInSection": 12,
+        "meaningBook": "指纹",
+        "posBook": "n.",
+        "ipaBook": "/ˈfɪŋɡəprɪnt/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "unique as a fingerprint",
+        "zh": "像指纹一样独一无二"
+      },
+      {
+        "en": "leave fingerprints",
+        "zh": "留下指纹"
+      }
+    ],
+    "memory": {
+      "roots": "finger (手指) + print (印痕)",
+      "tip": "手指（finger）按下的印记（print）即“指纹”，结构直观。"
+    },
+    "wordForms": [
+      {
+        "form": "fingerprinting",
+        "pos": "n.",
+        "meaning": "指纹采集；特征识别技术"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "footprint",
+        "pos": "n.",
+        "meaning": "脚印；足迹（如碳足迹）",
+        "diff": "fingerprint 是指纹（常比喻独一无二的个人标识），footprint 是脚印（常引申为碳足迹 carbon footprint）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Every runner's natural gait is almost as distinctive as a fingerprint, shaped by limb length and joint mobility.",
+        "zh": "每位跑者自然的步态几乎和指纹一样独一无二，由四肢长度和关节活动度共同塑造。",
+        "blankTarget": "fingerprint"
+      }
+    ]
+  },
+  {
+    "id": "u06-0778-hip",
+    "term": "hip",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/hɪp/",
+    "ipaUs": "/hɪp/",
+    "meaning": "臀，臀部",
+    "textbookFocus": "人体部位词“臀部，髋部”，运动解剖中常指髋关节区域（hips / hip joint），常用复数 hips 指胯部两侧。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 6,
+        "section": "Lesson 1",
+        "bookPage": 230,
+        "orderInSection": 14,
+        "meaningBook": "臀，臀部",
+        "posBook": "n.",
+        "ipaBook": "/hɪp/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "hip joint",
+        "zh": "髋关节"
+      },
+      {
+        "en": "hands on one's hips",
+        "zh": "双手叉腰"
+      }
+    ],
+    "memory": {
+      "tip": "短小精悍的部位词：腰是 waist，胯/臀部是 hip，大腿是 thigh，可从上到下顺着身体部位一起记。"
+    },
+    "wordForms": [
+      {
+        "form": "hips",
+        "pos": "n.",
+        "meaning": "臀部，胯部（常用复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "waist",
+        "pos": "n.",
+        "meaning": "腰，腰部",
+        "diff": "waist 指肋骨以下、胯骨以上最细的腰部，hip 指腰下方两侧凸出的髋部与臀部。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Tight muscles around the hips from sitting all day can restrict stride length and trigger lower-back discomfort.",
+        "zh": "整天久坐导致的髋部周围肌肉紧绷会限制步幅，并引发下背部不适。",
+        "blankTarget": "hips"
+      }
+    ]
+  },
+  {
+    "id": "u06-0779-keen",
+    "term": "keen",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/kiːn/",
+    "ipaUs": "/kiːn/",
+    "meaning": "热心的；渴望的",
+    "textbookFocus": "本单元考查“热心的，渴望的”，核心搭配为 be keen on sth./doing sth.（热衷于）和 be keen to do sth.（渴望做）；另常表感官“敏锐的”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 6,
+        "section": "Lesson 1",
+        "bookPage": 230,
+        "orderInSection": 15,
+        "meaningBook": "热心的；渴望的",
+        "posBook": "adj.",
+        "ipaBook": "/kiːn/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "be keen on",
+        "zh": "热衷于，喜爱…"
+      },
+      {
+        "en": "be keen to do sth.",
+        "zh": "渴望做某事"
+      }
+    ],
+    "memory": {
+      "tip": "记住两个黄金搭配：be keen on + 名词/doing（英式尤常用），be keen to do（渴望做某事）。"
+    },
+    "wordForms": [
+      {
+        "form": "keenly",
+        "pos": "adv.",
+        "meaning": "热切地；敏锐地"
+      },
+      {
+        "form": "keenness",
+        "pos": "n.",
+        "meaning": "热心，渴望；敏锐"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "eager",
+        "pos": "adj.",
+        "meaning": "急切的，渴望的",
+        "diff": "两者都可接 to do，但表示“长期喜爱、热衷某项爱好”时常用 be keen on，而非 eager on。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Although he was hesitant at first, he is now keen to sign up for the campus half-marathon next spring.",
+        "zh": "虽然起初有些犹豫，但他现在非常渴望报名参加明年春天的校园半程马拉松。",
+        "blankTarget": "keen"
+      }
+    ]
+  },
+  {
+    "id": "u06-0780-relaxed",
+    "term": "relaxed",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/rɪˈlækst/",
+    "ipaUs": "/rɪˈlækst/",
+    "meaning": "放松的；松懈的",
+    "textbookFocus": "形容词“放松的；松弛的”，描述人的心理状态或肢体肌肉不紧绷（与 tense 相对）；注意区分修饰事物的 relaxing（令人放松的）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 6,
+        "section": "Lesson 1",
+        "bookPage": 230,
+        "orderInSection": 16,
+        "meaningBook": "放松的；松懈的",
+        "posBook": "adj.",
+        "ipaBook": "/rɪˈlækst/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "stay relaxed",
+        "zh": "保持放松"
+      },
+      {
+        "en": "a relaxed posture",
+        "zh": "放松自然的姿态"
+      }
+    ],
+    "memory": {
+      "roots": "re- (回) + lax (松弛，拉丁语 laxus) + -ed",
+      "tip": "-ed 形容人或身体部位“处于放松状态”（feel relaxed / relaxed shoulders），-ing 形容事物“让人放松”（relaxing music）。"
+    },
+    "wordForms": [
+      {
+        "form": "relax",
+        "pos": "v.",
+        "meaning": "放松，松懈"
+      },
+      {
+        "form": "relaxing",
+        "pos": "adj.",
+        "meaning": "令人放松的"
+      },
+      {
+        "form": "relaxation",
+        "pos": "n.",
+        "meaning": "放松，消遣"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "relaxing",
+        "pos": "adj.",
+        "meaning": "令人放松的",
+        "diff": "relaxed 描述人或肌肉本身放松（a relaxed runner），relaxing 描述活动或环境使人放松（a relaxing walk）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Keeping your jaw and hands relaxed while running prevents unnecessary tension from wasting energy.",
+        "zh": "跑步时保持下巴和双手放松，可以避免不必要的紧绷白白消耗体力。",
+        "blankTarget": "relaxed"
+      }
+    ]
+  },
+  {
+    "id": "u06-0781-smoothly",
+    "term": "smoothly",
+    "category": "word",
+    "pos": "adv.",
+    "ipaUk": "/ˈsmuːðli/",
+    "ipaUs": "/ˈsmuːðli/",
+    "meaning": "平稳地",
+    "textbookFocus": "副词“平稳地，流畅地；顺利地”，常形容运动动作连贯不卡顿或计划运转顺畅（go smoothly）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 6,
+        "section": "Lesson 1",
+        "bookPage": 230,
+        "orderInSection": 18,
+        "meaningBook": "平稳地",
+        "posBook": "adv.",
+        "ipaBook": "/ˈsmuːðlɪ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "run smoothly",
+        "zh": "平稳运行；流畅地跑"
+      },
+      {
+        "en": "go smoothly",
+        "zh": "进展顺利"
+      }
+    ],
+    "memory": {
+      "roots": "smooth (平滑的、顺畅的) + -ly (副词后缀)",
+      "tip": "注意词中 th 读浊辅音 /ð/，由形容词 smooth 直接加 -ly 构成。"
+    },
+    "wordForms": [
+      {
+        "form": "smooth",
+        "pos": "adj.",
+        "meaning": "平滑的；顺利的，流畅的"
+      },
+      {
+        "form": "smoothness",
+        "pos": "n.",
+        "meaning": "平滑，流畅"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "steadily",
+        "pos": "adv.",
+        "meaning": "稳步地，持续稳定地",
+        "diff": "steadily 强调速度或增长稳定不剧烈波动，smoothly 强调动作流畅连贯或过程没有阻碍颠簸。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "When your arms and legs work in rhythm, your weight shifts smoothly from one foot to the other.",
+        "zh": "当手臂和双腿合拍协调时，身体重心就能平稳地从一只脚过渡到另一只脚。",
+        "blankTarget": "smoothly"
+      }
+    ]
+  },
+  {
+    "id": "u06-0782-tilt",
+    "term": "tilt",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/tɪlt/",
+    "ipaUs": "/tɪlt/",
+    "meaning": "（使）倾斜",
+    "textbookFocus": "动词“（使）倾斜，倾侧”，既可及物（tilt your head/body forward）也可不及物，本单元常用于描述跑步或坐姿时身体的前倾角度。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 6,
+        "section": "Lesson 1",
+        "bookPage": 230,
+        "orderInSection": 19,
+        "meaningBook": "（使）倾斜",
+        "posBook": "v.",
+        "ipaBook": "/tɪlt/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "tilt slightly forward",
+        "zh": "微微向前倾斜"
+      },
+      {
+        "en": "tilt one's head",
+        "zh": "歪头，倾斜头部"
+      }
+    ],
+    "memory": {
+      "tip": "字形里的两个 t 和中间的 l 像几根略微斜倚的木棍，表示小角度“倾斜、倾侧”。"
+    },
+    "wordForms": [
+      {
+        "form": "tilt",
+        "pos": "n.",
+        "meaning": "倾斜，倾角"
+      },
+      {
+        "form": "tilted",
+        "pos": "adj.",
+        "meaning": "倾斜的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "lean",
+        "pos": "v.",
+        "meaning": "倚靠，俯身倾斜",
+        "diff": "lean 常指人主动弯身前倾或倚靠在某物上，tilt 多指头部、平面或重心以轴为中心发生角度倾侧。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Rather than bending at the waist, runners should tilt their entire body slightly forward from the ankles.",
+        "zh": "跑者不应弯腰，而应以脚踝为轴让整个身体微微前倾。",
+        "blankTarget": "tilt"
+      }
+    ]
+  },
+  {
+    "id": "u06-0783-treadmill",
+    "term": "treadmill",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈtredmɪl/",
+    "ipaUs": "/ˈtredmɪl/",
+    "meaning": "跑步机",
+    "textbookFocus": "健身房高频名词“跑步机”，注意搭配介词 on（run on a treadmill）；口语中也可比喻单调乏味、停不下来的日常奔忙。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 6,
+        "section": "Lesson 1",
+        "bookPage": 230,
+        "orderInSection": 20,
+        "meaningBook": "跑步机",
+        "posBook": "n.",
+        "ipaBook": "/ˈtredmɪl/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "run on a treadmill",
+        "zh": "在跑步机上跑步"
+      },
+      {
+        "en": "set the treadmill incline",
+        "zh": "调节跑步机坡度"
+      }
+    ],
+    "memory": {
+      "roots": "tread (踩踏，步行) + mill (磨坊、磨轮)",
+      "tip": "历史上原本是靠脚不停踩踏驱动的脚踏磨机，现代健身房里就演变成了“跑步机”。"
+    },
+    "wordForms": [
+      {
+        "form": "treadmills",
+        "pos": "n.",
+        "meaning": "跑步机（复数）"
+      }
+    ],
+    "confusables": [],
+    "examples": [
+      {
+        "en": "Running on a treadmill allows beginners to monitor their speed and incline accurately regardless of outdoor weather.",
+        "zh": "在跑步机上跑步让初学者无论户外天气如何，都能精准掌控配速和坡度。",
+        "blankTarget": "treadmill"
+      }
+    ]
+  },
+  {
+    "id": "u06-0784-answer-the-a-phone",
+    "term": "answer the/a phone",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "接电话",
+    "textbookFocus": "日常交际高频短语“接电话”，注意英语习惯用动词 answer（应答），不要按中文直译成 receive the phone。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 6,
+        "section": "Lesson 1",
+        "bookPage": 230,
+        "orderInSection": 22,
+        "meaningBook": "接电话",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "answer the phone promptly",
+        "zh": "及时接电话"
+      },
+      {
+        "en": "be too busy to answer the phone",
+        "zh": "忙得没空接电话"
+      }
+    ],
+    "memory": {
+      "tip": "英语里把响铃的电话看作有人呼叫你，所以“接电话”说 answer the phone，同理“去开门”说 answer the door。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "pick up the phone",
+        "pos": "phr.",
+        "meaning": "拿起电话，接电话",
+        "diff": "两者都可表“接电话”，answer the phone 最标准通用，pick up the phone 偏口语且可仅指拿起听筒动作。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "She paused her workout for a moment to answer the phone when her advisor called.",
+        "zh": "导师打来电话时，她暂停了片刻锻炼去接电话。",
+        "blankTarget": "answer the phone"
+      }
+    ]
+  },
+  {
+    "id": "u06-0785-athletic-field",
+    "term": "athletic field",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "田径场，运动场",
+    "textbookFocus": "校园与体育场景短语“田径场，运动场”（美式英语尤常用，英式常称 sports ground / playing field）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 6,
+        "section": "Lesson 1",
+        "bookPage": 230,
+        "orderInSection": 23,
+        "meaningBook": "田径场，运动场",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "campus athletic field",
+        "zh": "校园运动场"
+      },
+      {
+        "en": "train on the athletic field",
+        "zh": "在田径场上训练"
+      }
+    ],
+    "memory": {
+      "tip": "由本单元单词 athletic（运动的）+ field（场地）构成，对应校园里的田径运动场。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "gymnasium",
+        "pos": "n.",
+        "meaning": "体育馆，室内健身房",
+        "diff": "athletic field 是露天室外运动场/田径场，gymnasium (gym) 是室内体育馆或健身房。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Every evening after dinner, dozens of students gather at the university athletic field to jog and stretch.",
+        "zh": "每天晚饭后，几十名学生都会聚集在大学田径场上慢跑和拉伸。",
+        "blankTarget": "athletic field"
+      }
+    ]
+  },
+  {
+    "id": "u06-0786-be-crazy-about",
+    "term": "be crazy about",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "对…疯狂；对…着迷",
+    "textbookFocus": "口语高频短语“对…疯狂，对…着迷”，表示极度喜爱某项运动、爱好或人，后接名词或动名词。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 6,
+        "section": "Lesson 1",
+        "bookPage": 230,
+        "orderInSection": 24,
+        "meaningBook": "对…疯狂；对…着迷",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "be crazy about sports",
+        "zh": "酷爱体育运动"
+      },
+      {
+        "en": "be crazy about running",
+        "zh": "对跑步着迷"
+      }
+    ],
+    "memory": {
+      "tip": "字面意思是“为某事物而着魔发狂”，比 like / enjoy 语气强烈得多，注意介词用 about。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "be keen on",
+        "pos": "phr.",
+        "meaning": "热衷于，喜爱",
+        "diff": "be crazy about 口语色彩更浓、喜爱程度更热烈狂热，be keen on 语气相对温和自然。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Ever since he tried indoor rock climbing last semester, he has been crazy about the sport.",
+        "zh": "自从上学期尝试了室内攀岩后，他就对这项运动着了迷。",
+        "blankTarget": "crazy about"
+      }
+    ]
+  },
+  {
+    "id": "u06-0787-couch-potato",
+    "term": "couch potato",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "终日懒散在家的人",
+    "textbookFocus": "地道习语“终日懒散在家看电视、缺乏运动的人（沙发土豆）”，可数名词，复数为 couch potatoes。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 6,
+        "section": "Lesson 1",
+        "bookPage": 230,
+        "orderInSection": 25,
+        "meaningBook": "终日懒散在家的人",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "turn into a couch potato",
+        "zh": "变成整天窝在沙发上的懒人"
+      },
+      {
+        "en": "a couch potato lifestyle",
+        "zh": "终日久坐懒散的生活方式"
+      }
+    ],
+    "memory": {
+      "tip": "形象比喻：像一颗土豆一样一动不动陷在沙发（couch）里看电视、刷手机的人，正好串联本单元首词 couch。"
+    },
+    "wordForms": [],
+    "confusables": [],
+    "examples": [
+      {
+        "en": "Determined not to spend the entire winter break as a couch potato, she joined a local swimming club.",
+        "zh": "下定决心不在整个寒假里当一个终日窝在沙发上的懒人，她加入了当地的一家游泳俱乐部。",
+        "blankTarget": "couch potato"
+      }
+    ]
+  },
+  {
+    "id": "u06-0788-get-stay-in-shape",
+    "term": "get/stay in shape",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "保持良好的健康情况",
+    "textbookFocus": "健身核心习语“塑形/保持良好体态与健康状况”，get in shape 强调从缺乏锻炼变为健康有型（动作），stay/keep in shape 强调维持状态。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 6,
+        "section": "Lesson 1",
+        "bookPage": 230,
+        "orderInSection": 27,
+        "meaningBook": "保持良好的健康情况",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "get in shape for summer",
+        "zh": "为夏天练出好身材"
+      },
+      {
+        "en": "stay in shape year-round",
+        "zh": "常年保持良好体态"
+      }
+    ],
+    "memory": {
+      "tip": "shape 指体型与状态，对应反义表达是 out of shape（身材走样、体能变差）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "keep fit",
+        "pos": "phr.",
+        "meaning": "保持健康",
+        "diff": "keep fit 泛指保持身体健康精力充沛，stay in shape 兼顾良好体能与紧致体型，语义上高度重合。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Cycling to campus every morning is a practical way for busy undergraduates to stay in shape.",
+        "zh": "每天早上骑车去校园，是忙碌的本科生保持良好体态的实用方法。",
+        "blankTarget": "stay in shape"
+      }
+    ]
+  },
+  {
+    "id": "u06-0789-lift-weights",
+    "term": "lift weights",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "举重",
+    "textbookFocus": "健身日常短语“举重，做力量/负重训练”（指健身房举哑铃、杠铃练力量），注意 weights 用复数。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 6,
+        "section": "Lesson 1",
+        "bookPage": 230,
+        "orderInSection": 29,
+        "meaningBook": "举重",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "lift weights at the gym",
+        "zh": "在健身房做力量训练"
+      },
+      {
+        "en": "lift light/heavy weights",
+        "zh": "举轻/重重量"
+      }
+    ],
+    "memory": {
+      "tip": "weight 作复数 weights 时指健身房的“哑铃、杠铃片等配重器械”，因此 lift weights 即“撸铁/举重训练”。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "weightlifting",
+        "pos": "n.",
+        "meaning": "举重（常指竞技项目）",
+        "diff": "lift weights 多指普通人在健身房进行的抗阻力量训练，weightlifting 既可指力量训练也常专指奥运举重竞技项目。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Doctors increasingly encourage older adults to lift weights safely twice a week to prevent muscle loss.",
+        "zh": "医生们越来越鼓励老年人每周安全地进行两次负重训练，以防止肌肉流失。",
+        "blankTarget": "lift weights"
+      }
+    ]
+  },
+  {
+    "id": "u06-0790-gross",
+    "term": "gross",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ɡrəʊs/",
+    "ipaUs": "/ɡroʊs/",
+    "meaning": "（食物）粗糙而油腻的",
+    "textbookFocus": "熟词生义注意：本单元考查口语义“（食物）粗糙而油腻的，令人反胃恶心的”；在经济新闻中另常表“总的，毛的”（如 GDP 中的 Gross）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 6,
+        "section": "Lesson 2",
+        "bookPage": 230,
+        "orderInSection": 30,
+        "meaningBook": "（食物）粗糙而油腻的",
+        "posBook": "adj.",
+        "ipaBook": "/ɡrəʊs/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "gross fast food",
+        "zh": "油腻令人反胃的快餐"
+      },
+      {
+        "en": "taste gross",
+        "zh": "尝起来很恶心"
+      }
+    ],
+    "memory": {
+      "tip": "口语中遇到油腻难吃或恶心的食物常脱口而出“That's gross!”；注意结合语境区分口语“油腻恶心”与财经“总计/毛重”。"
+    },
+    "wordForms": [
+      {
+        "form": "grossly",
+        "pos": "adv.",
+        "meaning": "极其，严重地；粗俗地"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "greasy",
+        "pos": "adj.",
+        "meaning": "油腻的，多油的",
+        "diff": "greasy 单纯客观描述食物含油量高，gross 带有强烈的厌恶感，指粗糙油腻到令人倒胃口。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "After eating homemade salads all week, the cold, soggy cafeteria fries looked completely gross to him.",
+        "zh": "吃了一整周自制沙拉后，食堂里又冷又软塌的薯条在他看来油腻得令人倒胃口。",
+        "blankTarget": "gross"
+      }
+    ]
+  },
+  {
+    "id": "u06-0791-yup",
+    "term": "yup",
+    "category": "word",
+    "pos": "int.",
+    "ipaUk": "/jʌp/",
+    "ipaUs": "/jʌp/",
+    "meaning": "是，是的（肯定答复）",
+    "textbookFocus": "非正式口语感叹词“是，是的（肯定答复）”，即 yes 的轻松口语变体（也常拼作 yep），多见于日常对话听力，切勿用于正式书面写作。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 6,
+        "section": "Lesson 2",
+        "bookPage": 230,
+        "orderInSection": 31,
+        "meaningBook": "是，是的（肯定答复）",
+        "posBook": "int.",
+        "ipaBook": "/jʌp/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "Yup, that's right.",
+        "zh": "嗯，没错。"
+      },
+      {
+        "en": "Yup, I'm ready.",
+        "zh": "嗯，我准备好了。"
+      }
+    ],
+    "memory": {
+      "tip": "与 nope（不，no 的口语）成对记忆：yup = yes，nope = no，多出现在美剧与大学英语听力对话中。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "yes",
+        "pos": "adv.",
+        "meaning": "是，是的",
+        "diff": "yes 适用于一切正式与非正式场合，yup 仅限熟人之间轻松随意的口语应答。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "\"Did you remember to bring your running shoes to the gym?\" \"Yup, they are right here in my backpack.\"",
+        "zh": "“你记得带跑鞋来健身房了吗？”“嗯，就在我背包里呢。”",
+        "blankTarget": "Yup"
+      }
+    ]
+  },
+  {
+    "id": "u06-0792-pace",
+    "term": "pace",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/peɪs/",
+    "ipaUs": "/peɪs/",
+    "meaning": "速度；节奏",
+    "textbookFocus": "高频名词“速度，配速；生活或运动的节奏”，常考搭配为 at a steady pace（以稳定速度）、keep pace with（跟上…的步伐）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 6,
+        "section": "Lesson 2",
+        "bookPage": 230,
+        "orderInSection": 32,
+        "meaningBook": "速度；节奏",
+        "posBook": "n.",
+        "ipaBook": "/peɪs/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "at a steady pace",
+        "zh": "以稳定的速度/节奏"
+      },
+      {
+        "en": "keep pace with",
+        "zh": "跟上…的步伐"
+      }
+    ],
+    "memory": {
+      "tip": "本义为“一步、步速”，既指跑步中的“配速”，也常比喻现代社会的“生活节奏”（the fast pace of modern life）。"
+    },
+    "wordForms": [
+      {
+        "form": "pace",
+        "pos": "v.",
+        "meaning": "踱步；调整（速度或节奏）"
+      },
+      {
+        "form": "fast-paced",
+        "pos": "adj.",
+        "meaning": "快节奏的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "speed",
+        "pos": "n.",
+        "meaning": "速度，速率",
+        "diff": "speed 侧重物理位移快慢（如车速），pace 更强调人行走、跑步或生活推进时的步调与节奏感。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Beginners should start at a conversational pace so they can breathe comfortably throughout the jog.",
+        "zh": "初学者应从能够轻松交谈的配速开始，以便在整个慢跑过程中顺畅呼吸。",
+        "blankTarget": "pace"
+      }
+    ]
+  },
+  {
+    "id": "u06-0793-daytime",
+    "term": "daytime",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈdeɪtaɪm/",
+    "ipaUs": "/ˈdeɪtaɪm/",
+    "meaning": "白天，日间",
+    "textbookFocus": "名词“白天，日间”（常用搭配 during/in the daytime），也可直接作定语修饰名词（daytime nap 午睡/白天小憩）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 6,
+        "section": "Lesson 2",
+        "bookPage": 230,
+        "orderInSection": 33,
+        "meaningBook": "白天，日间",
+        "posBook": "n.",
+        "ipaBook": "/ˈdeɪtaɪm/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "during the daytime",
+        "zh": "在白天，日间"
+      },
+      {
+        "en": "daytime fatigue",
+        "zh": "白天的疲倦感"
+      }
+    ],
+    "memory": {
+      "roots": "day (白天) + time (时间)",
+      "tip": "与 nighttime（夜间）成对记忆，都是合写的一个单词，作状语时常说 during/in the daytime。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "daylight",
+        "pos": "n.",
+        "meaning": "日光，白昼光线",
+        "diff": "daytime 指从日出到日落的“时间段”，daylight 指白天的自然“光线”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Getting natural sunlight during the daytime helps synchronize your biological clock and improves sleep at night.",
+        "zh": "在白天接受自然光照有助于校准生物钟，从而改善夜间睡眠质量。",
+        "blankTarget": "daytime"
+      }
+    ]
+  },
+  {
+    "id": "u06-0794-avoid",
+    "term": "avoid",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/əˈvɔɪd/",
+    "ipaUs": "/əˈvɔɪd/",
+    "meaning": "避免",
+    "textbookFocus": "核心及物动词“避免，避开”，语法必考点：后面接动词时必须用动名词形式（avoid doing sth.），绝不可接不定式 to do。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 6,
+        "section": "Lesson 2",
+        "bookPage": 230,
+        "orderInSection": 35,
+        "meaningBook": "避免",
+        "posBook": "v.",
+        "ipaBook": "/əˈvɔɪd/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "avoid doing sth.",
+        "zh": "避免做某事"
+      },
+      {
+        "en": "avoid injury",
+        "zh": "避免受伤"
+      }
+    ],
+    "memory": {
+      "roots": "a- (ex-, 出) + void (空，古法语 vuide)",
+      "tip": "离开并把某事“腾空避开”，切记语法铁律：avoid + doing（不能说 avoid to do）。"
+    },
+    "wordForms": [
+      {
+        "form": "avoidable",
+        "pos": "adj.",
+        "meaning": "可避免的"
+      },
+      {
+        "form": "unavoidable",
+        "pos": "adj.",
+        "meaning": "不可避免的"
+      },
+      {
+        "form": "avoidance",
+        "pos": "n.",
+        "meaning": "避免，回避"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "prevent",
+        "pos": "v.",
+        "meaning": "阻止，预防",
+        "diff": "avoid 是自己绕开某事不让它发生在自己身上（avoid doing），prevent 是采取措施阻止某事发生（prevent sb. from doing）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "To sleep soundly, most doctors recommend that you avoid drinking caffeine late in the afternoon.",
+        "zh": "为了睡得安稳，大多数医生建议你在傍晚前避免饮用含咖啡因的饮料。",
+        "blankTarget": "avoid"
+      }
+    ]
+  },
+  {
+    "id": "u06-0795-pizza",
+    "term": "pizza",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈpiːtsə/",
+    "ipaUs": "/ˈpiːtsə/",
+    "meaning": "比萨饼",
+    "textbookFocus": "饮食生活词“比萨饼”，注意意大利语借词的读音：双写 zz 读作 /ts/（而非 /z/），整张可数（a pizza），按份吃可不可数（some pizza）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 6,
+        "section": "Lesson 2",
+        "bookPage": 230,
+        "orderInSection": 36,
+        "meaningBook": "比萨饼",
+        "posBook": "n.",
+        "ipaBook": "/ˈpiːtsə/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a slice of pizza",
+        "zh": "一片比萨饼"
+      },
+      {
+        "en": "order a pizza",
+        "zh": "点一份比萨饼"
+      }
+    ],
+    "memory": {
+      "tip": "牢记读音细节：字母 i 发长音 /iː/，zz 发 /ts/，拼写虽然有 zz，读起来是“披擦”而非“披扎”。"
+    },
+    "wordForms": [
+      {
+        "form": "pizzas",
+        "pos": "n.",
+        "meaning": "比萨饼（复数）"
+      }
+    ],
+    "confusables": [],
+    "examples": [
+      {
+        "en": "Sharing a vegetable-topped pizza with friends after a long exam week is a classic college treat.",
+        "zh": "漫长的考试周结束后和朋友分享一份蔬菜比萨，是大学里经典的犒劳方式。",
+        "blankTarget": "pizza"
+      }
+    ]
+  },
+  {
+    "id": "u06-0796-burger",
+    "term": "burger",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈbɜːɡə(r)/",
+    "ipaUs": "/ˈbɜːrɡər/",
+    "meaning": "汉堡包",
+    "textbookFocus": "饮食高频词“汉堡包”，即 hamburger 的常用简称，也常复合出 cheeseburger（芝士汉堡）、veggie burger（素食汉堡）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 6,
+        "section": "Lesson 2",
+        "bookPage": 230,
+        "orderInSection": 37,
+        "meaningBook": "汉堡包",
+        "posBook": "n.",
+        "ipaBook": "/ˈbɜːɡə/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a veggie burger",
+        "zh": "素食汉堡"
+      },
+      {
+        "en": "burgers and fries",
+        "zh": "汉堡和薯条"
+      }
+    ],
+    "memory": {
+      "tip": "由 hamburger（原指德国汉堡风味肉饼）截短而来，日常口语中 burger 比 hamburger 更常用。"
+    },
+    "wordForms": [
+      {
+        "form": "burgers",
+        "pos": "n.",
+        "meaning": "汉堡包（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "sandwich",
+        "pos": "n.",
+        "meaning": "三明治",
+        "diff": "burger 特指圆面包夹肉饼或素肉饼的汉堡，sandwich 泛指两片切片面包夹各种馅料的三明治。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Replacing a deep-fried beef burger with a grilled chicken or black-bean burger noticeably cuts saturated fat.",
+        "zh": "用烤鸡肉汉堡或黑豆素汉堡替代油炸牛肉汉堡，能显著减少饱和脂肪摄入。",
+        "blankTarget": "burger"
+      }
+    ]
+  },
+  {
+    "id": "u06-0797-occasionally",
+    "term": "occasionally",
+    "category": "word",
+    "pos": "adv.",
+    "ipaUk": "/əˈkeɪʒnəli/",
+    "ipaUs": "/əˈkeɪʒnəli/",
+    "meaning": "有时候；偶尔",
+    "textbookFocus": "频度副词“有时候，偶尔”，注意拼写双写 c、单写 s、双写 l（oc-ca-sion-al-ly），极易漏写第二个 c 或第二个 l。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 6,
+        "section": "Lesson 2",
+        "bookPage": 230,
+        "orderInSection": 38,
+        "meaningBook": "有时候；偶尔",
+        "posBook": "adv.",
+        "ipaBook": "/əˈkeɪʒənəlɪ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "eat out occasionally",
+        "zh": "偶尔外出就餐"
+      },
+      {
+        "en": "only occasionally",
+        "zh": "仅仅偶尔"
+      }
+    ],
+    "memory": {
+      "roots": "occasion (时机、场合) + -al + -ly",
+      "tip": "拼写口诀“两个 c，一个 s，两个 l”：occasion + al + ly，表示“仅在特定场合才发生”，即“偶尔”。"
+    },
+    "wordForms": [
+      {
+        "form": "occasion",
+        "pos": "n.",
+        "meaning": "场合，时机"
+      },
+      {
+        "form": "occasional",
+        "pos": "adj.",
+        "meaning": "偶尔的，临时的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "seldom",
+        "pos": "adv.",
+        "meaning": "很少，难得",
+        "diff": "seldom 带有否定意味（几乎不），occasionally 语气中性自然（隔三岔五偶尔一次）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Enjoying dessert occasionally will not derail a healthy diet as long as your everyday meals remain nutritious.",
+        "zh": "只要日常饮食保持营养均衡，偶尔享用一次甜点并不会破坏健康饮食计划。",
+        "blankTarget": "occasionally"
+      }
+    ]
+  },
+  {
+    "id": "u06-0798-salmon",
+    "term": "salmon",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈsæmən/",
+    "ipaUs": "/ˈsæmən/",
+    "meaning": "鲑鱼；大马哈鱼",
+    "textbookFocus": "高频易读错饮食词：字母 l 不发音！读作 /ˈsæmən/，意为“鲑鱼，三文鱼，大马哈鱼”；单复数同形（作鱼肉时不可数）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 6,
+        "section": "Lesson 2",
+        "bookPage": 230,
+        "orderInSection": 39,
+        "meaningBook": "鲑鱼；大马哈鱼",
+        "posBook": "n.",
+        "ipaBook": "/ˈsæmən/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "grilled/smoked salmon",
+        "zh": "烤/烟熏三文鱼"
+      },
+      {
+        "en": "wild salmon",
+        "zh": "野生鲑鱼"
+      }
+    ],
+    "memory": {
+      "tip": "发音核心陷阱：中间的 l 完全静音，读 /ˈsæmən/（类似“三文鱼”的音译来源），与 calm、palm 里的静音 l 同理。"
+    },
+    "wordForms": [],
+    "confusables": [],
+    "examples": [
+      {
+        "en": "Nutrition experts often recommend eating fatty fish like salmon twice a week for its heart-healthy omega-3 fats.",
+        "zh": "营养专家常建议每周吃两次三文鱼等富含脂肪的鱼类，以摄取有益心脏健康的欧米茄-3脂肪酸。",
+        "blankTarget": "salmon"
+      }
+    ]
+  },
+  {
+    "id": "u06-0799-pig-out",
+    "term": "pig out",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "狼吞虎咽地大吃",
+    "textbookFocus": "地道美式口语短语“狼吞虎咽地大吃，胡吃海塞”，常接介词 on 引出大吃的食物（pig out on sth.），带轻松自嘲意味。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 6,
+        "section": "Lesson 2",
+        "bookPage": 230,
+        "orderInSection": 41,
+        "meaningBook": "狼吞虎咽地大吃",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "pig out on junk food",
+        "zh": "狂吃垃圾食品"
+      },
+      {
+        "en": "pig out after finals",
+        "zh": "期末考完大吃一顿"
+      }
+    ],
+    "memory": {
+      "tip": "把 pig 活用作动词，形象地表示“像小猪一样埋头大吃特吃”，搭配介词 on 表示猛吃某种食物。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "overeat",
+        "pos": "v.",
+        "meaning": "吃得过多，暴饮暴食",
+        "diff": "overeat 是中性书面/医学用词，pig out 是生动俏皮的日常口语。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Strict weekdays of dieting sometimes backfire when people feel deprived and pig out on snacks over the weekend.",
+        "zh": "工作日过度严苛的节食有时会适得其反，让人产生匮乏感并在周末疯狂大吃零食。",
+        "blankTarget": "pig out"
+      }
+    ]
+  },
+  {
+    "id": "u06-0800-or-so",
+    "term": "or so",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "大约，左右",
+    "textbookFocus": "高频口语与写作数量短语“大约，左右”，必须放在数量词之后（如 thirty minutes or so），不可放在数量词之前。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 6,
+        "section": "Lesson 2",
+        "bookPage": 230,
+        "orderInSection": 42,
+        "meaningBook": "大约，左右",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "an hour or so",
+        "zh": "一小时左右"
+      },
+      {
+        "en": "five kilometers or so",
+        "zh": "大约五公里"
+      }
+    ],
+    "memory": {
+      "tip": "牢记词序区别：about/around 放在数字前（about 20 minutes），or so 必须放在数量短语后（20 minutes or so），且两者不可重复叠用。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "approximately",
+        "pos": "adv.",
+        "meaning": "大约，近似地",
+        "diff": "approximately 偏正式且位于数字前，or so 自然口语化且必须置于数量短语之后。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Walking briskly for twenty minutes or so after dinner can help smooth out post-meal blood sugar spikes.",
+        "zh": "晚饭后快走大约二十分钟，有助于平缓餐后血糖升高。",
+        "blankTarget": "or so"
+      }
+    ]
+  },
+  {
+    "id": "u06-0801-munch-on",
+    "term": "munch on",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "用力咀嚼",
+    "textbookFocus": "生动动词短语“用力咀嚼，津津有味地啃食”，常用于吃薯片、胡萝卜、苹果、坚果等酥脆食物，带听觉画面感。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 6,
+    "units": [
+      6
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 6,
+        "section": "Lesson 2",
+        "bookPage": 230,
+        "orderInSection": 43,
+        "meaningBook": "用力咀嚼",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "munch on raw carrots",
+        "zh": "嘎吱嘎吱地啃生胡萝卜"
+      },
+      {
+        "en": "munch on snacks",
+        "zh": "津津有味地吃零食"
+      }
+    ],
+    "memory": {
+      "tip": "munch 发音带有“咔嚓咔嚓大口嚼”的拟声感，接宾语时加介词 on 表示持续啃嚼某物。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "chew",
+        "pos": "v.",
+        "meaning": "咀嚼",
+        "diff": "chew 是中性动词，泛指把食物嚼碎以便吞咽；munch (on) 侧重响亮而享受地大口啃咬脆食。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Instead of reaching for potato chips while studying late, she keeps roasted almonds nearby to munch on.",
+        "zh": "熬夜学习时，她不会去拿薯片，而是在手边放些烤杏仁来嚼着吃。",
+        "blankTarget": "munch on"
+      }
+    ]
+  }
+]

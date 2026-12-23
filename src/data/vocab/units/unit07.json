@@ -1,0 +1,8113 @@
+[
+  {
+    "id": "u07-0802-arctic",
+    "term": "arctic",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈɑːktɪk/",
+    "ipaUs": "/ˈɑːrktɪk/",
+    "meaning": "北极的",
+    "textbookFocus": "本单元指“北极的；严寒的”，常修饰气候、天气或防寒衣物；大写 the Arctic 指北极地区。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text A",
+        "bookPage": 240,
+        "orderInSection": 1,
+        "meaningBook": "北极的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈɑːktɪk/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "arctic weather",
+        "zh": "严寒天气，北极气候"
+      },
+      {
+        "en": "the Arctic Circle",
+        "zh": "北极圈"
+      }
+    ],
+    "memory": {
+      "roots": "希腊语 arktikos（北方的，来自 arktos“熊”，指北方大熊星座）",
+      "tip": "注意拼写中有第一个 c（arc-tic），读音也需发出 /k/，常与 antarctic（南极的）对比记忆。"
+    },
+    "wordForms": [
+      {
+        "form": "Arctic",
+        "pos": "n.",
+        "meaning": "北极地区（常与 the 连用）"
+      },
+      {
+        "form": "Antarctic",
+        "pos": "adj./n.",
+        "meaning": "南极的；南极地区"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "polar",
+        "pos": "adj.",
+        "meaning": "极地的",
+        "diff": "arctic 特指北极的（或极度寒冷的）；polar 泛指南北两极的，也可引申为“完全相反的”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Travelers heading north in winter need insulated gear designed for arctic temperatures.",
+        "zh": "冬季北行的旅客需要专为北极严寒气温设计的保暖装备。",
+        "blankTarget": "arctic"
+      }
+    ]
+  },
+  {
+    "id": "u07-0803-boot",
+    "term": "boot",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/buːt/",
+    "ipaUs": "/buːt/",
+    "meaning": "靴子",
+    "textbookFocus": "本单元核心义为“靴子”（常用复数 boots）；英式英语中也可指汽车后备箱，计算机领域指“启动”。",
+    "cefr": "A1",
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text A",
+        "bookPage": 240,
+        "orderInSection": 2,
+        "meaningBook": "靴子",
+        "posBook": "n.",
+        "ipaBook": "/buːt/",
+        "cefr": "A1",
+        "syllabusLevel": null
+      },
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 1",
+        "bookPage": 231,
+        "orderInSection": 2,
+        "meaningBook": "靴",
+        "posBook": "n.",
+        "ipaBook": "/buːt/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a pair of leather boots",
+        "zh": "一双皮靴"
+      },
+      {
+        "en": "hiking boots",
+        "zh": "登山靴，徒步靴"
+      }
+    ],
+    "memory": {
+      "tip": "可按常见款型归类记忆：ankle boots（短靴）、knee-high boots（及膝靴）、rain boots（雨靴）。"
+    },
+    "wordForms": [
+      {
+        "form": "boots",
+        "pos": "n.",
+        "meaning": "靴子（复数）"
+      },
+      {
+        "form": "booted",
+        "pos": "adj.",
+        "meaning": "穿着靴子的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "shoe",
+        "pos": "n.",
+        "meaning": "鞋",
+        "diff": "shoe 通常指鞋帮在脚踝以下的普通鞋子；boot 指覆盖脚踝甚至小腿的靴子。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "She slipped on her waterproof boots before walking across the muddy campus lawn.",
+        "zh": "她穿上防水靴，随后穿过泥泞的校园草坪。",
+        "blankTarget": "boots"
+      }
+    ]
+  },
+  {
+    "id": "u07-0804-casual",
+    "term": "casual",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈkæʒuəl/",
+    "ipaUs": "/ˈkæʒuəl/",
+    "meaning": "（衣物）休闲的",
+    "textbookFocus": "本单元侧重“（衣物）休闲的、非正式的”，对应商务着装中的 smart casual（商务休闲装）等概念。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text A",
+        "bookPage": 240,
+        "orderInSection": 4,
+        "meaningBook": "（衣物）休闲的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈkæʒuəl/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "casual wear",
+        "zh": "休闲装"
+      },
+      {
+        "en": "smart casual",
+        "zh": "商务休闲装，时尚休闲风格"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 casualis（偶然的，来自 casus“落下，发生”）",
+      "tip": "从“偶然的、随意的”引申为穿着上的“休闲的、不拘礼节的”，反义词为 formal（正式的）。"
+    },
+    "wordForms": [
+      {
+        "form": "casually",
+        "pos": "adv.",
+        "meaning": "随意地；休闲地"
+      },
+      {
+        "form": "casualness",
+        "pos": "n.",
+        "meaning": "随意；漫不经心"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "causal",
+        "pos": "adj.",
+        "meaning": "因果关系的",
+        "diff": "拼写极易混淆：casual（s 在 u 前）表示“休闲的，随意的”；causal（u 在 s 前，源于 cause）表示“因果的”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Many technology firms encourage a casual dress code on Fridays to create a relaxed atmosphere.",
+        "zh": "许多科技公司鼓励员工在周五穿休闲装，以营造轻松的氛围。",
+        "blankTarget": "casual"
+      }
+    ]
+  },
+  {
+    "id": "u07-0805-fashionable",
+    "term": "fashionable",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈfæʃnəbl/",
+    "ipaUs": "/ˈfæʃnəbl/",
+    "meaning": "时髦的",
+    "textbookFocus": "形容人、衣着或场所“时髦的、流行的”，反义词为 unfashionable 或 old-fashioned。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text A",
+        "bookPage": 240,
+        "orderInSection": 5,
+        "meaningBook": "时髦的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈfæʃənəbl/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "fashionable clothes",
+        "zh": "时髦的衣服"
+      },
+      {
+        "en": "a fashionable district",
+        "zh": "时尚街区，高档社区"
+      }
+    ],
+    "memory": {
+      "roots": "fashion（时尚）+ -able（形容词后缀，表示“具有……性质的”）",
+      "tip": "由核心词 fashion 派生而来，掌握 fashion → fashionable → unfashionable 一组词。"
+    },
+    "wordForms": [
+      {
+        "form": "fashion",
+        "pos": "n.",
+        "meaning": "时尚；流行款式"
+      },
+      {
+        "form": "fashionably",
+        "pos": "adv.",
+        "meaning": "时髦地；赶潮流地"
+      },
+      {
+        "form": "unfashionable",
+        "pos": "adj.",
+        "meaning": "过时的，不时髦的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "stylish",
+        "pos": "adj.",
+        "meaning": "有格调的，时髦的",
+        "diff": "fashionable 强调紧跟当下潮流；stylish 更强调有品位、剪裁或搭配得体，未必盲从潮流。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Oversized trench coats have become increasingly fashionable among university students this autumn.",
+        "zh": "今年秋天，宽松款风衣在大学生中变得越来越时髦。",
+        "blankTarget": "fashionable"
+      }
+    ]
+  },
+  {
+    "id": "u07-0806-footwear",
+    "term": "footwear",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈfʊtweə(r)/",
+    "ipaUs": "/ˈfʊtwer/",
+    "meaning": "鞋类（鞋、靴等）",
+    "textbookFocus": "不可数集合名词，统称鞋、靴、凉鞋等各类“鞋类”，不能加 -s，也不能直接用 a 修饰。",
+    "cefr": null,
+    "syllabusLevel": "extra",
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text A",
+        "bookPage": 240,
+        "orderInSection": 6,
+        "meaningBook": "鞋类",
+        "posBook": "n.",
+        "ipaBook": "/ˈfʊtweə/",
+        "cefr": null,
+        "syllabusLevel": "extra"
+      },
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 1",
+        "bookPage": 231,
+        "orderInSection": 5,
+        "meaningBook": "鞋类（鞋、靴等）",
+        "posBook": "n.",
+        "ipaBook": "/ˈfʊtweə/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "protective footwear",
+        "zh": "防护鞋类"
+      },
+      {
+        "en": "comfortable footwear",
+        "zh": "舒适的鞋类"
+      }
+    ],
+    "memory": {
+      "roots": "foot（脚）+ wear（穿戴物）",
+      "tip": "与本单元的 underwear（内衣）、outerwear（外衣）同属“-wear 服装集合名词家族”，均为不可数名词。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "shoes",
+        "pos": "n.",
+        "meaning": "鞋子（可数复数）",
+        "diff": "footwear 是不可数总称，涵盖靴子、凉鞋、运动鞋等所有鞋类；shoes 可数，常指具体一双或多双鞋。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Visitors planning to tour the ancient ruins are advised to wear sturdy footwear.",
+        "zh": "计划参观古代遗址的游客被建议穿上结实的鞋子。",
+        "blankTarget": "footwear"
+      }
+    ]
+  },
+  {
+    "id": "u07-0807-grey",
+    "term": "grey",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ɡreɪ/",
+    "ipaUs": "/ɡreɪ/",
+    "meaning": "灰色的",
+    "textbookFocus": "英式拼写为 grey，美式常拼写为 gray；形容颜色“灰色的”，也常用于描述职场经典西装色或阴沉天气。",
+    "cefr": "A1",
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text A",
+        "bookPage": 240,
+        "orderInSection": 7,
+        "meaningBook": "灰色的",
+        "posBook": "adj.",
+        "ipaBook": "/greɪ/",
+        "cefr": "A1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a charcoal grey suit",
+        "zh": "一套炭灰色西装"
+      },
+      {
+        "en": "a grey area",
+        "zh": "灰色地带（界限模糊的领域）"
+      }
+    ],
+    "memory": {
+      "tip": "记住英美拼写区别：grEy（England，英式），grAy（America，美式）。"
+    },
+    "wordForms": [
+      {
+        "form": "gray",
+        "pos": "adj./n.",
+        "meaning": "灰色的；灰色（美式拼写）"
+      },
+      {
+        "form": "greyish",
+        "pos": "adj.",
+        "meaning": "微灰的，带灰色的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "pale",
+        "pos": "adj.",
+        "meaning": "浅色的；苍白的",
+        "diff": "grey 特指黑白之间的灰色；pale 指颜色浅淡或脸色苍白，可修饰任何色系。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "He chose a tailored grey jacket that paired effortlessly with both jeans and dress trousers.",
+        "zh": "他选了一件剪裁合体的灰色夹克，配牛仔裤和西裤都很轻松得体。",
+        "blankTarget": "grey"
+      }
+    ]
+  },
+  {
+    "id": "u07-0808-heel",
+    "term": "heel",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/hiːl/",
+    "ipaUs": "/hiːl/",
+    "meaning": "（袜或鞋的）后跟",
+    "textbookFocus": "本单元指“（鞋或袜的）后跟”，复数 heels 常特指“高跟鞋”（high heels）；原义也指人体脚后跟。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text A",
+        "bookPage": 240,
+        "orderInSection": 8,
+        "meaningBook": "（袜或鞋的）后跟",
+        "posBook": "n.",
+        "ipaBook": "/hiːl/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "high heels",
+        "zh": "高跟鞋"
+      },
+      {
+        "en": "flat heels",
+        "zh": "平跟"
+      }
+    ],
+    "memory": {
+      "tip": "注意同音异形词区分：heel（脚跟/鞋跟）与 heal（治愈，联想 health）。"
+    },
+    "wordForms": [
+      {
+        "form": "heeled",
+        "pos": "adj.",
+        "meaning": "有……鞋跟的（多用于复合词，如 high-heeled）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "heal",
+        "pos": "v.",
+        "meaning": "愈合，治愈",
+        "diff": "二者发音完全相同 /hiːl/，但 heel 是名词“鞋跟/脚跟”，heal 是动词“治愈”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Standing through a three-hour reception in narrow heels left her feet aching.",
+        "zh": "穿着细高跟鞋站完三小时的招待会，她的双脚酸痛不已。",
+        "blankTarget": "heels"
+      }
+    ]
+  },
+  {
+    "id": "u07-0809-knee-high",
+    "term": "knee-high",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˌniː ˈhaɪ/",
+    "ipaUs": "/ˌniː ˈhaɪ/",
+    "meaning": "齐膝高的",
+    "textbookFocus": "复合形容词“齐膝高的、及膝的”，常作前置定语修饰靴子或袜子，如 knee-high boots / socks。",
+    "cefr": null,
+    "syllabusLevel": "extra",
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text A",
+        "bookPage": 240,
+        "orderInSection": 9,
+        "meaningBook": "齐膝高的",
+        "posBook": "adj.",
+        "ipaBook": "/niːˈhaɪ/",
+        "cefr": null,
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "knee-high boots",
+        "zh": "及膝长靴"
+      },
+      {
+        "en": "knee-high socks",
+        "zh": "及膝长袜"
+      }
+    ],
+    "memory": {
+      "roots": "knee（膝盖）+ high（高的）",
+      "tip": "“名词 + high”构成高度复合形容词，同构词还有 ankle-high（齐脚踝的）、waist-high（齐腰高的）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "knee-length",
+        "pos": "adj.",
+        "meaning": "及膝长的",
+        "diff": "knee-high 从下往上量（如靴子、袜子、草丛齐膝高）；knee-length 从上往下量（如裙子、大衣长至膝盖）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "In cold European winters, knee-high leather boots are both practical and stylish.",
+        "zh": "在寒冷的欧洲冬季，及膝皮靴既实用又时尚。",
+        "blankTarget": "knee-high"
+      }
+    ]
+  },
+  {
+    "id": "u07-0810-waterproof",
+    "term": "waterproof",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈwɔːtəpruːf/",
+    "ipaUs": "/ˈwɔːtərpruːf/",
+    "meaning": "防水的",
+    "textbookFocus": "形容布料、外套、鞋靴或手表等“防水的”，也可作动词表示“使防水”。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text A",
+        "bookPage": 240,
+        "orderInSection": 10,
+        "meaningBook": "防水的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈwɔːtəpruːf/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a waterproof jacket",
+        "zh": "防水夹克"
+      },
+      {
+        "en": "waterproof material",
+        "zh": "防水材料"
+      }
+    ],
+    "memory": {
+      "roots": "water（水）+ -proof（防……的，耐……的）",
+      "tip": "记住构词后缀 -proof：windproof（防风的）、fireproof（防火的）、soundproof（隔音的）。"
+    },
+    "wordForms": [
+      {
+        "form": "waterproofing",
+        "pos": "n.",
+        "meaning": "防水处理；防水层"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "water-resistant",
+        "pos": "adj.",
+        "meaning": "防泼水的，抗水的",
+        "diff": "waterproof 指完全防水、可抵御大雨或浸泡；water-resistant 仅能抵御轻微水花或小雨。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Because coastal weather changes rapidly, every hiker carried a lightweight waterproof shell.",
+        "zh": "由于沿海天气变化迅速，每位徒步者都随身带了一件轻便防水冲锋衣。",
+        "blankTarget": "waterproof"
+      }
+    ]
+  },
+  {
+    "id": "u07-0811-go-out",
+    "term": "go out",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "出门",
+    "textbookFocus": "高频动词短语，本单元侧重“出门、外出（参加社交活动）”；另有“熄灭、过时（go out of fashion）”等义。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text A",
+        "bookPage": 240,
+        "orderInSection": 11,
+        "meaningBook": "出门",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "go out for dinner",
+        "zh": "出门吃晚饭"
+      },
+      {
+        "en": "go out of fashion",
+        "zh": "过时，不再流行"
+      }
+    ],
+    "memory": {
+      "tip": "结合生活场景记：准备“出门”前要挑合适的衣服（dress up to go out）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "hang out",
+        "pos": "phr. v.",
+        "meaning": "闲逛，聚在一起消磨时间",
+        "diff": "go out 泛指离开家门或外出社交/约会；hang out 更偏口语，强调与朋友轻松消磨时间。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Check the weather forecast before you go out so you can layer your clothes properly.",
+        "zh": "出门前先看看天气预报，这样就能合理叠穿衣物。",
+        "blankTarget": "go out"
+      }
+    ]
+  },
+  {
+    "id": "u07-0812-appropriate",
+    "term": "appropriate",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/əˈprəʊpriət/",
+    "ipaUs": "/əˈproʊpriət/",
+    "meaning": "合适的",
+    "textbookFocus": "本单元核心高频词，表示着装、言行“合适的、得体的”，常用搭配 appropriate for/to；作动词读 /əˈprəʊprieɪt/（拨款、挪用）。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text B",
+        "bookPage": 240,
+        "orderInSection": 12,
+        "meaningBook": "合适的",
+        "posBook": "adj.",
+        "ipaBook": "/əˈprəʊprɪɪt/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "appropriate attire",
+        "zh": "得体的着装"
+      },
+      {
+        "en": "be appropriate for the occasion",
+        "zh": "适合该场合"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 ad-（向）+ proprius（自己的，恰当的，与 proper 同源）",
+      "tip": "与 proper（恰当的）同源，加上否定前缀 in- 构成 inappropriate（不得体的）。"
+    },
+    "wordForms": [
+      {
+        "form": "appropriately",
+        "pos": "adv.",
+        "meaning": "恰当地，得体地"
+      },
+      {
+        "form": "inappropriate",
+        "pos": "adj.",
+        "meaning": "不合适的，不得体的"
+      },
+      {
+        "form": "appropriateness",
+        "pos": "n.",
+        "meaning": "合适性，得体"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "suitable",
+        "pos": "adj.",
+        "meaning": "适合的",
+        "diff": "suitable 侧重功能、条件上匹配；appropriate 除适合外，更常强调符合社会规范、礼仪或场合要求。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Selecting appropriate attire for an academic interview shows respect for the selection committee.",
+        "zh": "为学术面试挑选得体的着装能体现对评审委员会的尊重。",
+        "blankTarget": "appropriate"
+      }
+    ]
+  },
+  {
+    "id": "u07-0813-definitely",
+    "term": "definitely",
+    "category": "word",
+    "pos": "adv.",
+    "ipaUk": "/ˈdefɪnətli/",
+    "ipaUs": "/ˈdefɪnətli/",
+    "meaning": "肯定，当然",
+    "textbookFocus": "强调语气副词“肯定、绝对、无疑”，口语和书面语均极常用，注意拼写中是 -ite- 而非 -ate-。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text B",
+        "bookPage": 240,
+        "orderInSection": 13,
+        "meaningBook": "肯定，当然",
+        "posBook": "adv.",
+        "ipaBook": "/ˈdefɪnɪtlɪ/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "definitely worth trying",
+        "zh": "绝对值得一试"
+      },
+      {
+        "en": "most definitely",
+        "zh": "毫无疑问，千真万确"
+      }
+    ],
+    "memory": {
+      "roots": "definite（明确的，来自拉丁语 finis“界限”）+ -ly",
+      "tip": "防拼错口诀：中间藏着 finite（有限的），所以拼作 de-finite-ly，千万别写成 definately。"
+    },
+    "wordForms": [
+      {
+        "form": "definite",
+        "pos": "adj.",
+        "meaning": "明确的，肯定的"
+      },
+      {
+        "form": "indefinite",
+        "pos": "adj.",
+        "meaning": "不明确的，无限期的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "certainly",
+        "pos": "adv.",
+        "meaning": "当然，无疑",
+        "diff": "两者常可互换；definitely 更偏重事实或决定的绝对性，certainly 还常用于礼貌应答“当然可以”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "You should definitely pack a light shawl if you plan to visit religious sites.",
+        "zh": "如果你打算参观宗教场所，肯定应该带一条轻薄的披肩。",
+        "blankTarget": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "u07-0814-destination",
+    "term": "destination",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˌdestɪˈneɪʃn/",
+    "ipaUs": "/ˌdestɪˈneɪʃn/",
+    "meaning": "目的地",
+    "textbookFocus": "名词“目的地、终点”，在旅游与文化礼仪语境中高频出现，如 tourist destination（旅游目的地）。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text B",
+        "bookPage": 240,
+        "orderInSection": 14,
+        "meaningBook": "目的地",
+        "posBook": "n.",
+        "ipaBook": "/ˌdestɪˈneɪʃən/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a popular tourist destination",
+        "zh": "热门旅游目的地"
+      },
+      {
+        "en": "reach one's destination",
+        "zh": "抵达目的地"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 destinare（预定，确定）+ -tion（名词后缀）",
+      "tip": "与 destiny（命运，命中注定）同源：旅程早已“预定”要去的地方就是 destination（目的地）。"
+    },
+    "wordForms": [
+      {
+        "form": "destine",
+        "pos": "v.",
+        "meaning": "注定，预定（多用于 be destined to）"
+      },
+      {
+        "form": "destiny",
+        "pos": "n.",
+        "meaning": "命运"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "destiny",
+        "pos": "n.",
+        "meaning": "命运，天命",
+        "diff": "destination 指行程或货物的“目的地”；destiny 指人或事物的“命运”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Researching local dress customs before traveling helps visitors blend in at any cultural destination.",
+        "zh": "出行前了解当地着装习俗，有助于游客在任何文化旅游目的地融入当地。",
+        "blankTarget": "destination"
+      }
+    ]
+  },
+  {
+    "id": "u07-0815-disrespectful",
+    "term": "disrespectful",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˌdɪsrɪˈspektfl/",
+    "ipaUs": "/ˌdɪsrɪˈspektfl/",
+    "meaning": "失礼的",
+    "textbookFocus": "形容言行或着装“失礼的、不尊重的”，常与介词 to 或 towards 搭配（disrespectful to/towards sb.）。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text B",
+        "bookPage": 240,
+        "orderInSection": 15,
+        "meaningBook": "失礼的",
+        "posBook": "adj.",
+        "ipaBook": "/ˌdɪsrɪsˈpektful/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "be disrespectful to local traditions",
+        "zh": "对当地传统不敬"
+      },
+      {
+        "en": "disrespectful behavior",
+        "zh": "失礼的行为"
+      }
+    ],
+    "memory": {
+      "roots": "dis-（否定）+ re-（回）+ spect（看，拉丁语 specere）+ -ful（充满……的）",
+      "tip": "respect 原义是“回头再看（敬重）”，加否定前缀 dis- 即表示“不敬的、失礼的”。"
+    },
+    "wordForms": [
+      {
+        "form": "disrespect",
+        "pos": "n./v.",
+        "meaning": "不尊重，失礼"
+      },
+      {
+        "form": "disrespectfully",
+        "pos": "adv.",
+        "meaning": "无礼地，不敬地"
+      },
+      {
+        "form": "respectful",
+        "pos": "adj.",
+        "meaning": "恭敬的，尊重的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "rude",
+        "pos": "adj.",
+        "meaning": "粗鲁的，无礼的",
+        "diff": "rude 侧重举止言谈粗暴没教养；disrespectful 强调冒犯了他人的地位、习俗或宗教信仰。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Wearing beachwear inside a centuries-old temple is widely considered disrespectful to local worshippers.",
+        "zh": "穿着沙滩装进入百年古寺普遍被视为对当地信徒的失礼行为。",
+        "blankTarget": "disrespectful"
+      }
+    ]
+  },
+  {
+    "id": "u07-0816-historical",
+    "term": "historical",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/hɪˈstɒrɪkl/",
+    "ipaUs": "/hɪˈstɔːrɪkl/",
+    "meaning": "有关历史的",
+    "textbookFocus": "形容“有关历史的、历史上的”（如 historical sites, historical novel），注意与 historic 区分。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text B",
+        "bookPage": 240,
+        "orderInSection": 16,
+        "meaningBook": "有关历史的",
+        "posBook": "adj.",
+        "ipaBook": "/hɪsˈtɒrɪkəl/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "historical sites",
+        "zh": "历史遗迹"
+      },
+      {
+        "en": "historical background",
+        "zh": "历史背景"
+      }
+    ],
+    "memory": {
+      "roots": "history（历史）+ -ical（形容词后缀）",
+      "tip": "区分尾缀：historic = 具有重大历史意义的（如 historic victory）；historical = 与历史相关的（如 historical document）。"
+    },
+    "wordForms": [
+      {
+        "form": "history",
+        "pos": "n.",
+        "meaning": "历史"
+      },
+      {
+        "form": "historian",
+        "pos": "n.",
+        "meaning": "历史学家"
+      },
+      {
+        "form": "historically",
+        "pos": "adv.",
+        "meaning": "从历史角度看，在历史上"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "historic",
+        "pos": "adj.",
+        "meaning": "有重大历史意义的",
+        "diff": "historical 指“属于历史的、与历史有关的”；historic 指“在历史上著名或具里程碑意义的”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The museum curated an exhibition tracing how historical dress codes reflected social class.",
+        "zh": "该博物馆策划了一场展览，追溯历史着装规范如何反映社会阶层。",
+        "blankTarget": "historical"
+      }
+    ]
+  },
+  {
+    "id": "u07-0817-liberal",
+    "term": "liberal",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈlɪbərəl/",
+    "ipaUs": "/ˈlɪbərəl/",
+    "meaning": "开明的",
+    "textbookFocus": "本单元指思想、态度或社会风气“开明的、宽容的”（反义词 conservative“保守的”）；另有“慷慨的、自由派的”义。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text B",
+        "bookPage": 240,
+        "orderInSection": 17,
+        "meaningBook": "开明的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈlɪbərəl/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "liberal attitudes",
+        "zh": "开明的态度"
+      },
+      {
+        "en": "a liberal society",
+        "zh": "开明宽容的社会"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 liberalis（自由人的，慷慨的，来自 liber“自由的”）",
+      "tip": "与 liberty（自由）、liberate（解放）同源，核心含义围绕“自由、不受传统束缚、开明”。"
+    },
+    "wordForms": [
+      {
+        "form": "liberally",
+        "pos": "adv.",
+        "meaning": "开明地；慷慨大量地"
+      },
+      {
+        "form": "liberalism",
+        "pos": "n.",
+        "meaning": "自由主义"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "conservative",
+        "pos": "adj.",
+        "meaning": "保守的，传统的",
+        "diff": "反义对比：在着装与文化观念中，liberal 指开明、接受度高；conservative 指传统、拘谨保守。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Compared with rural towns, coastal cities tend to hold more liberal views on modern fashion.",
+        "zh": "与乡村小镇相比，沿海城市对现代时尚往往持更开明的看法。",
+        "blankTarget": "liberal"
+      }
+    ]
+  },
+  {
+    "id": "u07-0818-magnificent",
+    "term": "magnificent",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/mæɡˈnɪfɪsnt/",
+    "ipaUs": "/mæɡˈnɪfɪsnt/",
+    "meaning": "壮丽的，壮观的",
+    "textbookFocus": "程度很强的褒义形容词，形容建筑、景色或艺术品“壮丽的、宏伟的、极佳的”。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text B",
+        "bookPage": 240,
+        "orderInSection": 18,
+        "meaningBook": "壮丽的，壮观的",
+        "posBook": "adj.",
+        "ipaBook": "/mægˈnɪfɪsnt/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a magnificent mosque",
+        "zh": "一座宏伟的清真寺"
+      },
+      {
+        "en": "a magnificent view",
+        "zh": "壮丽的景色"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 magnus（大）+ facere（做）",
+      "tip": "词根 magn- 表“大”（如 magnify 放大、magnitude 规模），做得宏大壮观即 magnificent。"
+    },
+    "wordForms": [
+      {
+        "form": "magnificently",
+        "pos": "adv.",
+        "meaning": "壮丽地；出色地"
+      },
+      {
+        "form": "magnificence",
+        "pos": "n.",
+        "meaning": "壮丽，宏伟"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "splendid",
+        "pos": "adj.",
+        "meaning": "华丽的；极好的",
+        "diff": "magnificent 侧重规模宏大、气势非凡的壮丽感；splendid 侧重光彩夺目或令人赞叹的精妙。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Tourists paused in silence to admire the magnificent tiled dome of the historic mosque.",
+        "zh": "游客们静静驻足，欣赏这座历史悠久的清真寺壮丽的瓷砖穹顶。",
+        "blankTarget": "magnificent"
+      }
+    ]
+  },
+  {
+    "id": "u07-0819-modest",
+    "term": "modest",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈmɒdɪst/",
+    "ipaUs": "/ˈmɑːdɪst/",
+    "meaning": "（女子的衣着、举止等）端庄的",
+    "textbookFocus": "本单元特指衣着、举止“端庄的、得体不暴露的”（modest dress/clothing）；日常还常指性格“谦虚的”或规模“适度的”。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text B",
+        "bookPage": 240,
+        "orderInSection": 19,
+        "meaningBook": "（女子的衣着、举止等）端庄的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈmɒdɪst/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "modest clothing",
+        "zh": "端庄得体的衣物"
+      },
+      {
+        "en": "dress modestly",
+        "zh": "穿着端庄朴素"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 modestus（有节制的，来自 modus“尺度、适度”）",
+      "tip": "核心概念是“有分寸、不过分”：对性格是“谦虚的”，对数量是“适度的”，对衣着则是“端庄不暴露的”。"
+    },
+    "wordForms": [
+      {
+        "form": "modestly",
+        "pos": "adv.",
+        "meaning": "端庄地；谦虚地"
+      },
+      {
+        "form": "modesty",
+        "pos": "n.",
+        "meaning": "端庄；谦虚"
+      },
+      {
+        "form": "immodest",
+        "pos": "adj.",
+        "meaning": "不端庄的；不谦虚的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "humble",
+        "pos": "adj.",
+        "meaning": "谦卑的；简陋的",
+        "diff": "形容衣着“端庄保守”时只能用 modest，不能用 humble；形容人品时 humble 语气比 modest 更低姿态。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Visitors entering the sanctuary are kindly requested to wear modest clothing that covers the shoulders.",
+        "zh": "进入圣殿的游客被礼貌地要求穿着遮住肩膀的端庄衣物。",
+        "blankTarget": "modest"
+      }
+    ]
+  },
+  {
+    "id": "u07-0820-mosque",
+    "term": "mosque",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/mɒsk/",
+    "ipaUs": "/mɑːsk/",
+    "meaning": "清真寺",
+    "textbookFocus": "宗教文化词汇“清真寺”，本单元结合旅行着装礼仪出现（进入清真寺需脱鞋、衣着端庄等）。",
+    "cefr": "A2",
+    "syllabusLevel": "extra",
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text B",
+        "bookPage": 240,
+        "orderInSection": 20,
+        "meaningBook": "清真寺",
+        "posBook": "n.",
+        "ipaBook": "/mɒsk/",
+        "cefr": "A2",
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "visit a mosque",
+        "zh": "参观清真寺"
+      },
+      {
+        "en": "the grand mosque",
+        "zh": "大清真寺"
+      }
+    ],
+    "memory": {
+      "roots": "经法语 mosquée、阿拉伯语 masjid（礼拜场所）进入英语",
+      "tip": "注意结尾 -que 发 /k/ 音（类似 unique、technique），整个词为单音节 /mɒsk/。"
+    },
+    "wordForms": [
+      {
+        "form": "mosques",
+        "pos": "n.",
+        "meaning": "清真寺（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "temple",
+        "pos": "n.",
+        "meaning": "寺庙，神殿",
+        "diff": "mosque 专指伊斯兰教清真寺；temple 多指佛教、印度教、道教或古希腊罗马的神庙；church 指基督教堂。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Before stepping into the courtyard of the mosque, every guest removed their shoes at the entrance.",
+        "zh": "步入清真寺庭院之前，每位来宾都在入口处脱下了鞋子。",
+        "blankTarget": "mosque"
+      }
+    ]
+  },
+  {
+    "id": "u07-0821-be-out-of-the-question",
+    "term": "be out of the question",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "不可能",
+    "textbookFocus": "固定习语“不可能、绝对不行、免谈”，注意切勿与 out of question（毫无疑问，较少用）混淆，此处有定冠词 the。",
+    "cefr": "C2",
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text B",
+        "bookPage": 241,
+        "orderInSection": 21,
+        "meaningBook": "不可能",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": "C2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "be completely out of the question",
+        "zh": "完全不可能"
+      },
+      {
+        "en": "simply out of the question",
+        "zh": "根本不可能，绝对不行"
+      }
+    ],
+    "memory": {
+      "tip": "字面意思是“在讨论范围（the question）之外”，即根本不予考虑 → 不可能。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "beyond question",
+        "pos": "phr.",
+        "meaning": "毫无疑问",
+        "diff": "out of the question 表示“不可能、不行”；beyond question（或 without question）表示“毫无疑问、确定无疑”，意思完全不同。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Wearing shorts and flip-flops to a formal diplomatic dinner is completely out of the question.",
+        "zh": "穿短裤和人字拖参加正式外交晚宴是绝对不可能的。",
+        "blankTarget": "out of the question"
+      }
+    ]
+  },
+  {
+    "id": "u07-0822-be-sure-to",
+    "term": "be sure to",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "肯定，一定",
+    "textbookFocus": "后接动词原形：用于陈述句表“一定会、必然会”；用于祈使句（Be sure to...）表“务必、一定要”，是给建议的高频句型。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text B",
+        "bookPage": 241,
+        "orderInSection": 22,
+        "meaningBook": "肯定，一定",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "be sure to check",
+        "zh": "务必检查"
+      },
+      {
+        "en": "be sure to follow the rules",
+        "zh": "一定要遵守规定"
+      }
+    ],
+    "memory": {
+      "tip": "区别两种常用结构：be sure to do（务必做 / 必然会）；be sure of/that（确信……）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "make sure to",
+        "pos": "phr.",
+        "meaning": "确保做到",
+        "diff": "祈使句中二者均可表“务必”；但陈述句 He is sure to win 表说话人推断“他一定会赢”，不能换作 make sure to。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "When packing for a business trip, be sure to include at least one pair of polished dress shoes.",
+        "zh": "为商务出差收拾行李时，务必带上至少一双擦亮的皮鞋。",
+        "blankTarget": "be sure to"
+      }
+    ]
+  },
+  {
+    "id": "u07-0823-depend-on",
+    "term": "depend on",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "依赖，依靠",
+    "textbookFocus": "动词短语，既可表“依赖、依靠”，在本单元语境中更常表“取决于……”（如 What you wear depends on the occasion）。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text B",
+        "bookPage": 241,
+        "orderInSection": 23,
+        "meaningBook": "依赖，依靠",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "depend on the occasion",
+        "zh": "取决于场合"
+      },
+      {
+        "en": "depend on the weather",
+        "zh": "视天气而定"
+      }
+    ],
+    "memory": {
+      "tip": "核心词 depend 来自拉丁语 de-（向下）+ pendere（悬挂），像挂在某物上一样“依靠、取决于”。"
+    },
+    "wordForms": [
+      {
+        "form": "dependent",
+        "pos": "adj.",
+        "meaning": "依赖的；取决于……的"
+      },
+      {
+        "form": "dependence",
+        "pos": "n.",
+        "meaning": "依赖，依靠"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "rely on",
+        "pos": "phr. v.",
+        "meaning": "依靠，信赖",
+        "diff": "rely on 侧重信任并依靠某人/某物；depend on 除“依靠”外，还常用于“视……而定，取决于”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Whether a tie is required largely depends on the corporate culture of the host company.",
+        "zh": "是否需要打领带在很大程度上取决于接待公司的企业文化。",
+        "blankTarget": "depends on"
+      }
+    ]
+  },
+  {
+    "id": "u07-0824-do-s-and-don-ts",
+    "term": "do's and don'ts",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "规定，规则",
+    "textbookFocus": "固定名词短语，意为“行为准则、注意事项、该做与不该做的事”，也常写作 dos and don'ts。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text B",
+        "bookPage": 241,
+        "orderInSection": 24,
+        "meaningBook": "规定，规则",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "dress code do's and don'ts",
+        "zh": "着装规范的注意事项"
+      },
+      {
+        "en": "cultural do's and don'ts",
+        "zh": "文化礼仪禁忌与准则"
+      }
+    ],
+    "memory": {
+      "tip": "由祈使句 Do...（要做）和 Don't...（不要做）名词化并加复数 -s 构成，形象好记。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "rules and regulations",
+        "pos": "phr.",
+        "meaning": "规章制度",
+        "diff": "rules and regulations 偏向正式官方条文；do's and don'ts 语气更亲切实用，多指生活、旅行或职场小贴士。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The orientation handbook includes a practical list of do's and don'ts for international students.",
+        "zh": "新生指南中附有一份面向国际学生的实用注意事项清单。",
+        "blankTarget": "do's and don'ts"
+      }
+    ]
+  },
+  {
+    "id": "u07-0825-when-it-comes-to",
+    "term": "when it comes to ...",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "当涉及（做）某事物的情况、事情或问题时",
+    "textbookFocus": "极高频过渡表达“当谈到、当涉及……时”，注意其中的 to 是介词，后面必须接名词、代词或动名词（doing），切忌接动词原形。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text B",
+        "bookPage": 241,
+        "orderInSection": 25,
+        "meaningBook": "当涉及（做）某事物的情况、事情或问题时",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "when it comes to fashion",
+        "zh": "说到时尚"
+      },
+      {
+        "en": "when it comes to choosing clothes",
+        "zh": "在挑选衣服方面"
+      }
+    ],
+    "memory": {
+      "tip": "语法铁律：to 为介词 → when it comes to + n. / doing，写作与口语引入话题的利器。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "as for",
+        "pos": "phr.",
+        "meaning": "至于，关于",
+        "diff": "as for 多用于转换话题；when it comes to 强调在某一特定领域或环节上的表现或规则。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "When it comes to dressing for a job interview, clean tailoring matters more than expensive labels.",
+        "zh": "谈到求职面试着装，利落的剪裁比昂贵的品牌标签更重要。",
+        "blankTarget": "When it comes to"
+      }
+    ]
+  },
+  {
+    "id": "u07-0826-accountancy",
+    "term": "accountancy",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/əˈkaʊntənsi/",
+    "ipaUs": "/əˈkaʊntənsi/",
+    "meaning": "会计师之职",
+    "textbookFocus": "不可数名词，指“会计行业、会计学、会计师职业”，英式英语尤为常用（美式也常用 accounting）。",
+    "cefr": null,
+    "syllabusLevel": "higher",
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 26,
+        "meaningBook": "会计师之职",
+        "posBook": "n.",
+        "ipaBook": "/əˈkaʊntənsɪ/",
+        "cefr": null,
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "an accountancy firm",
+        "zh": "会计师事务所"
+      },
+      {
+        "en": "a career in accountancy",
+        "zh": "会计行业职业生涯"
+      }
+    ],
+    "memory": {
+      "roots": "account（账目）+ -ancy（名词后缀，表行业或职业）",
+      "tip": "成组对比：account（账户）→ accountant（会计师）→ accountancy（会计职业/行业）。"
+    },
+    "wordForms": [
+      {
+        "form": "accountant",
+        "pos": "n.",
+        "meaning": "会计师"
+      },
+      {
+        "form": "accounting",
+        "pos": "n.",
+        "meaning": "会计学；记账工作"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "accounting",
+        "pos": "n.",
+        "meaning": "会计学，记账",
+        "diff": "accountancy 偏重作为职业或专业领域（尤用于英式）；accounting 更侧重具体的做账工作或大学学科。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Traditional professions such as law and accountancy still favor conservative business attire.",
+        "zh": "法律和会计等传统行业仍然偏爱保守的商务着装。",
+        "blankTarget": "accountancy"
+      }
+    ]
+  },
+  {
+    "id": "u07-0827-accountant",
+    "term": "accountant",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/əˈkaʊntənt/",
+    "ipaUs": "/əˈkaʊntənt/",
+    "meaning": "会计（员）",
+    "textbookFocus": "可数名词“会计师、会计员”，本单元用以对比金融会计等传统职场与创意行业的着装差异。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 27,
+        "meaningBook": "会计（员）",
+        "posBook": "n.",
+        "ipaBook": "/əˈkaʊntənt/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a chartered accountant",
+        "zh": "特许会计师（英）"
+      },
+      {
+        "en": "a certified public accountant",
+        "zh": "注册会计师（CPA）"
+      }
+    ],
+    "memory": {
+      "roots": "account（账目，核算）+ -ant（表“从事……的人”）",
+      "tip": "后缀 -ant 常表示职业人物，如 consultant（顾问）、assistant（助手）、accountant（会计）。"
+    },
+    "wordForms": [
+      {
+        "form": "accountancy",
+        "pos": "n.",
+        "meaning": "会计职业，会计学"
+      },
+      {
+        "form": "account",
+        "pos": "n./v.",
+        "meaning": "账户；解释，占比"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "auditor",
+        "pos": "n.",
+        "meaning": "审计师",
+        "diff": "accountant 负责日常记账、报税与财务管理；auditor 负责独立审查核实财务账目的真实性与合规性。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "As a senior accountant, he meets corporate clients regularly and keeps a crisp blazer in his office.",
+        "zh": "作为一名资深会计师，他经常会见企业客户，并在办公室里常备一件挺括的西装外套。",
+        "blankTarget": "accountant"
+      }
+    ]
+  },
+  {
+    "id": "u07-0828-adapt",
+    "term": "adapt",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/əˈdæpt/",
+    "ipaUs": "/əˈdæpt/",
+    "meaning": "适应（新环境等）",
+    "textbookFocus": "动词“适应（新环境）；调整以适应、改编”，常接介词 to（adapt to sth.），注意与 adopt 区分。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 28,
+        "meaningBook": "适应（新环境等）",
+        "posBook": "v.",
+        "ipaBook": "/əˈdæpt/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "adapt to a new environment",
+        "zh": "适应新环境"
+      },
+      {
+        "en": "adapt one's wardrobe",
+        "zh": "调整个人衣橱搭配"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 ad-（向）+ aptare（使适合，来自 aptus“适合的”）",
+      "tip": "区分 adapt 与 adopt：adapt 中间是 a（apt“适合的”→ 适应）；adopt 中间是 o（option“选择”→ 采纳、收养）。"
+    },
+    "wordForms": [
+      {
+        "form": "adaptation",
+        "pos": "n.",
+        "meaning": "适应；改编本"
+      },
+      {
+        "form": "adaptable",
+        "pos": "adj.",
+        "meaning": "适应性强的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "adopt",
+        "pos": "v.",
+        "meaning": "采纳；收养",
+        "diff": "adapt 指改变自身或事物以“适应”；adopt 指接受、采用某种方法或收养孩子。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Professionals working across different regions must quickly adapt their style to local norms.",
+        "zh": "在不同地区工作的职场人士必须迅速调整自己的风格以适应当地规范。",
+        "blankTarget": "adapt"
+      }
+    ]
+  },
+  {
+    "id": "u07-0829-adhere",
+    "term": "adhere",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ədˈhɪə(r)/",
+    "ipaUs": "/ədˈhɪr/",
+    "meaning": "粘附",
+    "textbookFocus": "不及物动词，既指物理上的“粘附”，更常与介词 to 搭配构成 adhere to，意为“坚持、严格遵守（规则、原则）”。",
+    "cefr": null,
+    "syllabusLevel": "higher",
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 29,
+        "meaningBook": "粘附",
+        "posBook": "v.",
+        "ipaBook": "/ədˈhɪə/",
+        "cefr": null,
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "adhere to the dress code",
+        "zh": "严格遵守着装规定"
+      },
+      {
+        "en": "adhere firmly to a surface",
+        "zh": "牢固地粘附在表面上"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 ad-（向）+ haerere（粘着，依附）",
+      "tip": "同根词族：adhere（粘附/坚持）、cohere（连贯/凝聚）、inherent（固有的），核心词根 her- 意为“粘连”。"
+    },
+    "wordForms": [
+      {
+        "form": "adherence",
+        "pos": "n.",
+        "meaning": "遵守，坚持；粘附"
+      },
+      {
+        "form": "adhesive",
+        "pos": "n./adj.",
+        "meaning": "粘合剂；有粘性的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "stick to",
+        "pos": "phr. v.",
+        "meaning": "坚持，遵守；粘住",
+        "diff": "意思高度相近，但 adhere to 属于正式书面语；stick to 更偏口语化。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "All employees are expected to adhere strictly to the safety standards set by the laboratory.",
+        "zh": "所有员工都应严格遵守实验室制定的安全标准。",
+        "blankTarget": "adhere"
+      }
+    ]
+  },
+  {
+    "id": "u07-0830-artistic",
+    "term": "artistic",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ɑːˈtɪstɪk/",
+    "ipaUs": "/ɑːrˈtɪstɪk/",
+    "meaning": "有艺术品味的",
+    "textbookFocus": "形容人或事物“有艺术品味的、艺术的、富有美感的”，本单元常用来形容创意人士的穿搭气质。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 31,
+        "meaningBook": "有艺术品味的",
+        "posBook": "adj.",
+        "ipaBook": "/ɑːˈtɪstɪk/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "artistic flair",
+        "zh": "艺术才华，艺术品味"
+      },
+      {
+        "en": "artistic expression",
+        "zh": "艺术表达"
+      }
+    ],
+    "memory": {
+      "roots": "artist（艺术家）+ -ic（形容词后缀）",
+      "tip": "按构词串记：art（艺术）→ artist（艺术家）→ artistic（有艺术品味的）→ artistically（艺术地）。"
+    },
+    "wordForms": [
+      {
+        "form": "artist",
+        "pos": "n.",
+        "meaning": "艺术家"
+      },
+      {
+        "form": "artistically",
+        "pos": "adv.",
+        "meaning": "有艺术感地，在艺术上"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "creative",
+        "pos": "adj.",
+        "meaning": "有创造力的",
+        "diff": "artistic 强调审美与艺术修养；creative 侧重产生新想法、解决新问题的创造能力，不限于艺术领域。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Her geometric scarf and handmade jewelry gave her office outfit a subtle artistic touch.",
+        "zh": "她的几何图案围巾和手工饰品为职场穿搭增添了一丝含蓄的艺术气息。",
+        "blankTarget": "artistic"
+      }
+    ]
+  },
+  {
+    "id": "u07-0831-bare",
+    "term": "bare",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/beə(r)/",
+    "ipaUs": "/ber/",
+    "meaning": "赤裸的",
+    "textbookFocus": "本单元指身体部位“赤裸的、未遮盖的”（如 bare shoulders/legs）；也可指房间“空荡的”或数量“仅仅的（bare minimum）”。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 32,
+        "meaningBook": "赤裸的",
+        "posBook": "adj.",
+        "ipaBook": "/beə/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "bare legs",
+        "zh": "光腿（未穿丝袜）"
+      },
+      {
+        "en": "bare shoulders",
+        "zh": "裸露的肩膀"
+      }
+    ],
+    "memory": {
+      "tip": "注意同音词区分：bare（赤裸的）vs. bear（熊；忍受），可以记“赤脚 barefoot”。"
+    },
+    "wordForms": [
+      {
+        "form": "barely",
+        "pos": "adv.",
+        "meaning": "几乎不；仅仅"
+      },
+      {
+        "form": "barefoot",
+        "pos": "adj./adv.",
+        "meaning": "赤脚的（地）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "naked",
+        "pos": "adj.",
+        "meaning": "全身赤裸的",
+        "diff": "bare 多指局部没穿戴遮盖物（如 bare hands/head/legs）；naked 通常指全身未穿衣服。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "In conservative corporate offices, bare legs without hosiery are sometimes frowned upon during formal meetings.",
+        "zh": "在保守的企业办公室里，正式会议期间不穿袜子光腿有时会令人皱眉。",
+        "blankTarget": "bare"
+      }
+    ]
+  },
+  {
+    "id": "u07-0832-boardroom",
+    "term": "boardroom",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈbɔːdruːm/",
+    "ipaUs": "/ˈbɔːrdruːm/",
+    "meaning": "会议室",
+    "textbookFocus": "特指公司董事会的“高级会议室、董事会会议室”，在职场英语中常象征高层决策场合（from the classroom to the boardroom）。",
+    "cefr": null,
+    "syllabusLevel": "extra",
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 33,
+        "meaningBook": "会议室",
+        "posBook": "n.",
+        "ipaBook": "/ˈbɔːdruːm/",
+        "cefr": null,
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a boardroom meeting",
+        "zh": "董事会会议"
+      },
+      {
+        "en": "boardroom attire",
+        "zh": "高层会议着装"
+      }
+    ],
+    "memory": {
+      "roots": "board（董事会，原指长桌）+ room（房间）",
+      "tip": "board 除了“木板”，还指“董事会（board of directors）”，董事会开会的房间即 boardroom。"
+    },
+    "wordForms": [
+      {
+        "form": "boardrooms",
+        "pos": "n.",
+        "meaning": "董事会会议室（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "meeting room",
+        "pos": "n.",
+        "meaning": "普通会议室",
+        "diff": "meeting room 泛指任意办公会议室；boardroom 专指供高管或董事会使用的正式大型会议室。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Even in modern companies, stepping into the boardroom usually calls for sharper tailoring than everyday desk work.",
+        "zh": "即便在现代企业中，步入董事会会议室通常也比日常伏案办公需要更干练的剪裁着装。",
+        "blankTarget": "boardroom"
+      }
+    ]
+  },
+  {
+    "id": "u07-0833-cardigan",
+    "term": "cardigan",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈkɑːdɪɡən/",
+    "ipaUs": "/ˈkɑːrdɪɡən/",
+    "meaning": "开襟羊毛衫",
+    "textbookFocus": "服装专有名词“开襟毛衣、针织开衫”（前排通常有纽扣或拉链），区别于套头毛衣 pullover。",
+    "cefr": "B2",
+    "syllabusLevel": "extra",
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 35,
+        "meaningBook": "开襟羊毛衫",
+        "posBook": "n.",
+        "ipaBook": "/ˈkɑːdɪgən/",
+        "cefr": "B2",
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a wool cardigan",
+        "zh": "一件羊毛开衫"
+      },
+      {
+        "en": "button up a cardigan",
+        "zh": "扣上开襟毛衣的扣子"
+      }
+    ],
+    "memory": {
+      "roots": "源自 19 世纪英国第七代卡迪根伯爵（Earl of Cardigan）的姓氏，他在克里米亚战争期间普及了这种开襟毛衣",
+      "tip": "服装词中有不少人名来源词（如 cardigan、mackintosh），记住“卡迪根伯爵穿的开襟毛衣”。"
+    },
+    "wordForms": [
+      {
+        "form": "cardigans",
+        "pos": "n.",
+        "meaning": "开襟毛衣（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "pullover",
+        "pos": "n.",
+        "meaning": "套头毛衣",
+        "diff": "cardigan 是前开襟、可敞开穿的针织衫；pullover 是无开襟、需从头上套穿的毛衣。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "She draped a fine-knit navy cardigan over her shoulders to stay warm in the air-conditioned lecture hall.",
+        "zh": "她在肩上披了一件细针织藏青色开衫，以在开着空调的阶梯教室里保暖。",
+        "blankTarget": "cardigan"
+      }
+    ]
+  },
+  {
+    "id": "u07-0834-career",
+    "term": "career",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/kəˈrɪə(r)/",
+    "ipaUs": "/kəˈrɪr/",
+    "meaning": "职业生涯",
+    "textbookFocus": "指人长期从事的“职业生涯、事业”（如 career development, career suicide），比 job 更强调长远发展。",
+    "cefr": "B1",
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 36,
+        "meaningBook": "职业生涯",
+        "posBook": "n.",
+        "ipaBook": "/kəˈrɪə/",
+        "cefr": "B1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "career advancement",
+        "zh": "职业晋升"
+      },
+      {
+        "en": "pursue a career in",
+        "zh": "投身于……事业"
+      }
+    ],
+    "memory": {
+      "roots": "经法语 carrière，源于拉丁语 carrus（车，原指马车跑道，后引申为人生/职业轨道）",
+      "tip": "与 car（车）同源，可联想“人生的职业赛道”。"
+    },
+    "wordForms": [
+      {
+        "form": "careers",
+        "pos": "n.",
+        "meaning": "职业生涯（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "occupation",
+        "pos": "n.",
+        "meaning": "职业（填表用语）",
+        "diff": "job 指具体一份工作；occupation 多用于正式表格中填写的职业类别；career 强调一生的职业道路与专业发展。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Understanding unspoken workplace expectations can significantly influence a graduate's early career.",
+        "zh": "理解职场中不成文的规范，会显著影响毕业生的早期职业生涯。",
+        "blankTarget": "career"
+      }
+    ]
+  },
+  {
+    "id": "u07-0835-caution",
+    "term": "caution",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈkɔːʃn/",
+    "ipaUs": "/ˈkɔːʃn/",
+    "meaning": "谨慎，慎重",
+    "textbookFocus": "不可数名词“谨慎、慎重”（常见搭配 with caution, exercise caution）；作可数名词也可指“警告、告诫”。",
+    "cefr": "C1",
+    "syllabusLevel": "higher",
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 37,
+        "meaningBook": "谨慎，慎重",
+        "posBook": "n.",
+        "ipaBook": "/ˈkɔːʃən/",
+        "cefr": "C1",
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "exercise caution",
+        "zh": "保持谨慎，慎重行事"
+      },
+      {
+        "en": "proceed with caution",
+        "zh": "谨慎前行，慎重处理"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 cautio（小心、防范，来自 cavere“当心”）",
+      "tip": "在警示牌上常见 Caution!（小心！注意安全！），形容词是 cautious（谨慎的）。"
+    },
+    "wordForms": [
+      {
+        "form": "cautious",
+        "pos": "adj.",
+        "meaning": "谨慎的，小心的"
+      },
+      {
+        "form": "cautiously",
+        "pos": "adv.",
+        "meaning": "谨慎地"
+      },
+      {
+        "form": "precaution",
+        "pos": "n.",
+        "meaning": "预防措施"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "warning",
+        "pos": "n.",
+        "meaning": "警告",
+        "diff": "caution 侧重提醒人们小心谨慎或指本身“谨慎”的态度；warning 语气更强，常指面临明确危险或惩罚的警告。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Bold prints should be worn with caution in traditional corporate settings.",
+        "zh": "在传统的企业办公环境中，穿着醒目的印花服装应当慎重。",
+        "blankTarget": "caution"
+      }
+    ]
+  },
+  {
+    "id": "u07-0836-circuit",
+    "term": "circuit",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈsɜːkɪt/",
+    "ipaUs": "/ˈsɜːrkɪt/",
+    "meaning": "巡回",
+    "textbookFocus": "本单元指“巡回（活动、演讲、赛事等）”（如 the seminar/lecture circuit）；此外在理工领域指“电路”，体育领域指“环形赛道”。",
+    "cefr": "C2",
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 38,
+        "meaningBook": "巡回",
+        "posBook": "n.",
+        "ipaBook": "/ˈsɜːkɪt/",
+        "cefr": "C2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "the lecture circuit",
+        "zh": "巡回演讲圈/行程"
+      },
+      {
+        "en": "an electrical circuit",
+        "zh": "电路"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 circum-（周围，环绕）+ ire（走）",
+      "tip": "词根 circ- 与 circle（圆）同源，走一圈回到起点就是“巡回、回路、电路”。"
+    },
+    "wordForms": [
+      {
+        "form": "circuitous",
+        "pos": "adj.",
+        "meaning": "迂回的，绕弯的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "tour",
+        "pos": "n.",
+        "meaning": "巡演；游览",
+        "diff": "tour 侧重一次具体的旅行或巡回演出；circuit 强调固定反复进行的巡回站点或行业圈子（如演讲圈、巡回赛）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "After publishing her bestselling book, the psychologist spent six months on the international seminar circuit.",
+        "zh": "出版畅销书后，这位心理学家花了六个月时间参加国际巡回研讨会。",
+        "blankTarget": "circuit"
+      }
+    ]
+  },
+  {
+    "id": "u07-0837-combination",
+    "term": "combination",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˌkɒmbɪˈneɪʃn/",
+    "ipaUs": "/ˌkɑːmbɪˈneɪʃn/",
+    "meaning": "组合",
+    "textbookFocus": "名词“组合、搭配”，本单元常指色彩或单品的穿搭组合（a combination of A and B）。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 39,
+        "meaningBook": "组合",
+        "posBook": "n.",
+        "ipaBook": "/ˌkɒmbɪˈneɪʃən/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a winning combination",
+        "zh": "绝妙的组合"
+      },
+      {
+        "en": "a color combination",
+        "zh": "色彩搭配"
+      }
+    ],
+    "memory": {
+      "roots": "com-（共同）+ bini（两个一组）+ -ation（名词后缀）",
+      "tip": "动词 combine 去 e 加 -ation 变名词，注意重音在 -na- 音节上。"
+    },
+    "wordForms": [
+      {
+        "form": "combine",
+        "pos": "v.",
+        "meaning": "结合，组合"
+      },
+      {
+        "form": "combined",
+        "pos": "adj.",
+        "meaning": "联合的，共同的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "mixture",
+        "pos": "n.",
+        "meaning": "混合物",
+        "diff": "combination 强调不同元素有条理地“组合、搭配”形成整体效果；mixture 侧重物理或抽象成分的“混合”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The combination of a structured blazer and dark jeans strikes a balance between formal and relaxed.",
+        "zh": "挺括西装外套与深色牛仔裤的组合在正式与休闲之间取得了平衡。",
+        "blankTarget": "combination"
+      }
+    ]
+  },
+  {
+    "id": "u07-0838-consultant",
+    "term": "consultant",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/kənˈsʌltənt/",
+    "ipaUs": "/kənˈsʌltənt/",
+    "meaning": "顾问",
+    "textbookFocus": "名词“顾问”，本单元常见于形象顾问（image consultant）、管理顾问（management consultant）等职场称谓。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 40,
+        "meaningBook": "顾问",
+        "posBook": "n.",
+        "ipaBook": "/kənˈsʌltənt/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "an image consultant",
+        "zh": "形象顾问"
+      },
+      {
+        "en": "a management consultant",
+        "zh": "管理顾问"
+      }
+    ],
+    "memory": {
+      "roots": "consult（咨询）+ -ant（表示“人”）",
+      "tip": "注意逻辑方向：client（客户）向 consultant（顾问）做 consultation（咨询）。"
+    },
+    "wordForms": [
+      {
+        "form": "consult",
+        "pos": "v.",
+        "meaning": "咨询，请教；查阅"
+      },
+      {
+        "form": "consultation",
+        "pos": "n.",
+        "meaning": "咨询，磋商"
+      },
+      {
+        "form": "consultancy",
+        "pos": "n.",
+        "meaning": "顾问公司，咨询业务"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "adviser",
+        "pos": "n.",
+        "meaning": "顾问，指导老师",
+        "diff": "consultant 多指受聘于企业或个人提供专业商业服务的外部专家；adviser（也作 advisor）范围更广，也常指大学导师或政策顾问。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The company hired a styling consultant to help new executives refine their public appearance.",
+        "zh": "公司聘请了一位造型顾问，帮助新任高管提升公众形象。",
+        "blankTarget": "consultant"
+      }
+    ]
+  },
+  {
+    "id": "u07-0839-crack",
+    "term": "crack",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/kræk/",
+    "ipaUs": "/kræk/",
+    "meaning": "解决（问题等）",
+    "textbookFocus": "本单元考查熟词生义：作及物动词表“解决（难题）、破解（密码或窍门）”，如 crack the dress code / crack a problem；基础义为“破裂、开裂”。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 41,
+        "meaningBook": "解决（问题等）",
+        "posBook": "v.",
+        "ipaBook": "/kræk/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "crack a difficult problem",
+        "zh": "攻克难题"
+      },
+      {
+        "en": "crack the code",
+        "zh": "破解密码；摸透门道"
+      }
+    ],
+    "memory": {
+      "tip": "画面联想：像敲开坚果壳（crack a nut）一样“攻克、破解”复杂难题或着装规则。"
+    },
+    "wordForms": [
+      {
+        "form": "cracked",
+        "pos": "adj.",
+        "meaning": "有裂缝的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "solve",
+        "pos": "v.",
+        "meaning": "解决",
+        "diff": "solve 是中性通用词；crack 语气更生动有力，强调经过一番钻研终于攻克棘手难题或摸透规律。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "It took several seasons for the design team to crack the challenge of making breathable waterproof fabric.",
+        "zh": "设计团队花了几个季度才攻克制作透气防水面料的难题。",
+        "blankTarget": "crack"
+      }
+    ]
+  },
+  {
+    "id": "u07-0840-delicate",
+    "term": "delicate",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈdelɪkət/",
+    "ipaUs": "/ˈdelɪkət/",
+    "meaning": "精致的",
+    "textbookFocus": "本单元指饰品、面料或工艺“精致的、精巧的”；此外还常指“易碎的、娇嫩的”或局势“微妙棘手的”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 42,
+        "meaningBook": "精致的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈdelɪkɪt/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "delicate fabrics",
+        "zh": "娇贵精致的面料"
+      },
+      {
+        "en": "delicate jewelry",
+        "zh": "精致的珠宝饰品"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 delicatus（精致的、娇嫩的，与 delicious 同源）",
+      "tip": "洗衣机上常见的 Delicate 档位就是专为丝绸、蕾丝等“精致娇嫩衣物”设置的轻柔洗。"
+    },
+    "wordForms": [
+      {
+        "form": "delicately",
+        "pos": "adv.",
+        "meaning": "精致地；小心地"
+      },
+      {
+        "form": "delicacy",
+        "pos": "n.",
+        "meaning": "精致；娇嫩；佳肴"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "fragile",
+        "pos": "adj.",
+        "meaning": "易碎的，脆弱的",
+        "diff": "fragile 单纯强调容易破损（如玻璃箱标签）；delicate 除了娇嫩易损，更带有“做工精巧、审美细腻”的褒义。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Silk blouses and other delicate garments should be hand-washed in cool water to preserve their shape.",
+        "zh": "真丝女衬衫等精致娇贵的衣物应当用冷水手洗，以保持版型。",
+        "blankTarget": "delicate"
+      }
+    ]
+  },
+  {
+    "id": "u07-0841-earring",
+    "term": "earring",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈɪərɪŋ/",
+    "ipaUs": "/ˈɪrɪŋ/",
+    "meaning": "耳环，耳饰",
+    "textbookFocus": "可数名词“耳环、耳饰”，因成对佩戴，实际表达中常使用复数形式 earrings。",
+    "cefr": "A2",
+    "syllabusLevel": "highest",
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 43,
+        "meaningBook": "耳环，耳饰",
+        "posBook": "n.",
+        "ipaBook": "/ˈɪərɪŋ/",
+        "cefr": "A2",
+        "syllabusLevel": "highest"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a pair of pearl earrings",
+        "zh": "一对珍珠耳环"
+      },
+      {
+        "en": "stud earrings",
+        "zh": "耳钉"
+      }
+    ],
+    "memory": {
+      "roots": "ear（耳朵）+ ring（环）",
+      "tip": "注意中间有两个 r（ear + ring = earring），不要漏写一个 r。"
+    },
+    "wordForms": [
+      {
+        "form": "earrings",
+        "pos": "n.",
+        "meaning": "耳环（复数）"
+      }
+    ],
+    "confusables": [],
+    "examples": [
+      {
+        "en": "Simple silver earrings are usually preferred over oversized hoops in formal business meetings.",
+        "zh": "在正式商务会议中，简约的银色耳饰通常比夸张的大圈耳环更受欢迎。",
+        "blankTarget": "earrings"
+      }
+    ]
+  },
+  {
+    "id": "u07-0842-elegant",
+    "term": "elegant",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈelɪɡənt/",
+    "ipaUs": "/ˈelɪɡənt/",
+    "meaning": "高雅的",
+    "textbookFocus": "褒义高频词，形容着装、举止或设计“高雅的、优雅的、简洁优美的”。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 45,
+        "meaningBook": "高雅的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈelɪgənt/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "an elegant dress",
+        "zh": "一条高雅的连衣裙"
+      },
+      {
+        "en": "an elegant solution",
+        "zh": "简洁精妙的解决方案"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 elegans（精挑细选的、高雅的，与 elect“挑选”同源）",
+      "tip": "词源义是“懂得精心挑选的”，所以不堆砌浮夸、简约得体才叫 elegant。"
+    },
+    "wordForms": [
+      {
+        "form": "elegantly",
+        "pos": "adv.",
+        "meaning": "优雅地，高雅地"
+      },
+      {
+        "form": "elegance",
+        "pos": "n.",
+        "meaning": "优雅，高雅"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "graceful",
+        "pos": "adj.",
+        "meaning": "优美的，优雅的",
+        "diff": "graceful 偏重动作、姿态或线条的柔和流畅；elegant 侧重品位高雅、端庄考究，常修饰衣着、室内或方案。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Her minimalist black shift dress looked effortlessly elegant at the evening gala.",
+        "zh": "她那条极简风格的黑色直筒连衣裙在晚宴上显得自然高雅。",
+        "blankTarget": "elegant"
+      }
+    ]
+  },
+  {
+    "id": "u07-0843-exaggerate",
+    "term": "exaggerate",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ɪɡˈzædʒəreɪt/",
+    "ipaUs": "/ɪɡˈzædʒəreɪt/",
+    "meaning": "夸大",
+    "textbookFocus": "动词“夸大、夸张”，既可形容言辞夸大事实，也可在本单元服装语境中指“突出、夸张某种轮廓或比例”。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 46,
+        "meaningBook": "夸大",
+        "posBook": "v.",
+        "ipaBook": "/ɪgˈzædʒəreɪt/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "exaggerate the importance of",
+        "zh": "夸大……的重要性"
+      },
+      {
+        "en": "exaggerated shoulders",
+        "zh": "夸张的肩部设计"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 ex-（出，完全）+ agger（土堆）+ -ate（动词后缀）",
+      "tip": "字面意思是“把土堆得更高”，引申为“添油加醋、夸大其词”；注意有两个 g。"
+    },
+    "wordForms": [
+      {
+        "form": "exaggeration",
+        "pos": "n.",
+        "meaning": "夸张，夸大"
+      },
+      {
+        "form": "exaggerated",
+        "pos": "adj.",
+        "meaning": "夸张的，过分的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "overstate",
+        "pos": "v.",
+        "meaning": "夸大地陈述",
+        "diff": "overstate 多用于书面评论或数据陈述中“言过其实”；exaggerate 使用面更广，涵盖表情、造型和日常言谈的夸张。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Horizontal stripes can visually exaggerate width, whereas vertical seams create a longer silhouette.",
+        "zh": "横条纹会在视觉上放大宽度，而纵向缝线则能拉长身形轮廓。",
+        "blankTarget": "exaggerate"
+      }
+    ]
+  },
+  {
+    "id": "u07-0844-fussy",
+    "term": "fussy",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈfʌsi/",
+    "ipaUs": "/ˈfʌsi/",
+    "meaning": "过分装饰的",
+    "textbookFocus": "本单元考查服装与设计义“过分装饰的、繁琐花哨的”（如 fussy details）；日常常见义为“挑剔的、爱小题大做的”。",
+    "cefr": null,
+    "syllabusLevel": "extra",
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 47,
+        "meaningBook": "过分装饰的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈfʌsɪ/",
+        "cefr": null,
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "fussy details",
+        "zh": "繁琐多余的装饰细节"
+      },
+      {
+        "en": "a fussy eater",
+        "zh": "挑食的人"
+      }
+    ],
+    "memory": {
+      "roots": "fuss（大惊小怪，忙乱）+ -y（形容词后缀）",
+      "tip": "人太 fuss 就是“挑剔难伺候”，衣服设计太 fuss 就是“细节堆砌、过分繁琐”。"
+    },
+    "wordForms": [
+      {
+        "form": "fuss",
+        "pos": "n./v.",
+        "meaning": "大惊小怪；瞎忙"
+      },
+      {
+        "form": "fussily",
+        "pos": "adv.",
+        "meaning": "挑剔地；繁琐地"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "picky",
+        "pos": "adj.",
+        "meaning": "挑剔的",
+        "diff": "picky 仅用于形容人挑剔；fussy 既可形容人挑剔，也可形容衣着、装修“过于繁复花哨”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Clean lines usually look more authoritative in the workplace than fussy ruffles and bows.",
+        "zh": "在职场上，利落的线条通常比繁琐的荷叶边和蝴蝶结看起来更有权威感。",
+        "blankTarget": "fussy"
+      }
+    ]
+  },
+  {
+    "id": "u07-0845-geometric",
+    "term": "geometric",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˌdʒiːəˈmetrɪk/",
+    "ipaUs": "/ˌdʒiːəˈmetrɪk/",
+    "meaning": "几何图形的",
+    "textbookFocus": "形容图案、线条或设计“几何图形的”（如 geometric patterns/prints），在服装印花和建筑设计中非常常见。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 48,
+        "meaningBook": "几何图形的",
+        "posBook": "adj.",
+        "ipaBook": "/dʒɪəˈmetrɪk/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "geometric patterns",
+        "zh": "几何图案"
+      },
+      {
+        "en": "geometric prints",
+        "zh": "几何印花"
+      }
+    ],
+    "memory": {
+      "roots": "希腊语 geo-（土地）+ metron（测量）+ -ic",
+      "tip": "由 geometry（几何学）派生而来：geo-（地理 geography、地质 geology）+ metr-（测量 meter）。"
+    },
+    "wordForms": [
+      {
+        "form": "geometry",
+        "pos": "n.",
+        "meaning": "几何学"
+      },
+      {
+        "form": "geometrical",
+        "pos": "adj.",
+        "meaning": "几何学的（同义变体）"
+      }
+    ],
+    "confusables": [],
+    "examples": [
+      {
+        "en": "The designer featured bold geometric prints inspired by mid-century modern architecture.",
+        "zh": "设计师推出了灵感源自中世纪现代建筑的大胆几何印花。",
+        "blankTarget": "geometric"
+      }
+    ]
+  },
+  {
+    "id": "u07-0846-imply",
+    "term": "imply",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ɪmˈplaɪ/",
+    "ipaUs": "/ɪmˈplaɪ/",
+    "meaning": "暗示，暗指",
+    "textbookFocus": "及物动词“暗示、暗指、意味着”，常接名词或 that 从句，阅读理解中极高频（注意区分 imply 与 infer）。",
+    "cefr": "C2",
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 49,
+        "meaningBook": "暗示，暗指",
+        "posBook": "v.",
+        "ipaBook": "/ɪmˈplaɪ/",
+        "cefr": "C2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "imply a lack of respect",
+        "zh": "暗含缺乏尊重之意"
+      },
+      {
+        "en": "what the statement implies",
+        "zh": "该表述所暗示的含义"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 im-（进入）+ plicare（折叠，与 complicate、explicit 同源）",
+      "tip": "原义“折叠在里面（不直说）”→ 暗示；区分：说话者/文本 imply（暗示），听者/读者 infer（推断）。"
+    },
+    "wordForms": [
+      {
+        "form": "implication",
+        "pos": "n.",
+        "meaning": "含义，暗示；可能的影响"
+      },
+      {
+        "form": "implied",
+        "pos": "adj.",
+        "meaning": "暗含的，隐含的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "infer",
+        "pos": "v.",
+        "meaning": "推断，推论",
+        "diff": "方向相反：imply 是表达方“把意思藏在话里暗示出来”；infer 是接收方“从线索中推断出来”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Arriving at a client presentation in wrinkled clothes can unintentionally imply a lack of preparation.",
+        "zh": "穿着起皱的衣服出席客户汇报，可能会无意中流露出准备不足的信号。",
+        "blankTarget": "imply"
+      }
+    ]
+  },
+  {
+    "id": "u07-0847-impractical",
+    "term": "impractical",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ɪmˈpræktɪkl/",
+    "ipaUs": "/ɪmˈpræktɪkl/",
+    "meaning": "不实用的",
+    "textbookFocus": "形容衣着、鞋履或方案“不实用的、不切实际的”，常用于评价华而不实的时尚单品。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 50,
+        "meaningBook": "不实用的",
+        "posBook": "adj.",
+        "ipaBook": "/ɪmˈpræktɪkəl/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "impractical footwear",
+        "zh": "不实用的鞋类"
+      },
+      {
+        "en": "financially impractical",
+        "zh": "在财务上不切实际"
+      }
+    ],
+    "memory": {
+      "roots": "im-（否定前缀，用在 p/b/m 前）+ practical（实用的）",
+      "tip": "成对记忆：practical（实用的）↔ impractical（不实用的），注意否定前缀用 im- 而非 un-。"
+    },
+    "wordForms": [
+      {
+        "form": "practical",
+        "pos": "adj.",
+        "meaning": "实用的，实际的"
+      },
+      {
+        "form": "impractically",
+        "pos": "adv.",
+        "meaning": "不切实际地"
+      },
+      {
+        "form": "impracticality",
+        "pos": "n.",
+        "meaning": "不实用，不切实际"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "unrealistic",
+        "pos": "adj.",
+        "meaning": "不现实的",
+        "diff": "unrealistic 多形容目标或期望脱离现实；impractical 强调在日常使用或执行上不便、不合算。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Although silk heels looked stunning on the runway, they proved completely impractical for daily commuting.",
+        "zh": "尽管丝绸高跟鞋在T台上光彩夺目，但在日常通勤中却完全不实用。",
+        "blankTarget": "impractical"
+      }
+    ]
+  },
+  {
+    "id": "u07-0848-interpret",
+    "term": "interpret",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ɪnˈtɜːprət/",
+    "ipaUs": "/ɪnˈtɜːrprət/",
+    "meaning": "解释，理解",
+    "textbookFocus": "本单元核心义为“解释、理解、把……解读为”（常与 as 搭配：interpret A as B）；此外也指“做口译”。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 51,
+        "meaningBook": "解释，理解",
+        "posBook": "v.",
+        "ipaBook": "/ɪnˈtɜːprɪt/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "interpret sth. as a sign of",
+        "zh": "把某事理解为……的标志"
+      },
+      {
+        "en": "interpret data",
+        "zh": "解读数据"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 interpretari（解释，翻译，源自 interpres“中间人、译者”）",
+      "tip": "把隐含信号或另一种语言“转译、解读”出来即 interpret；名词为 interpretation（解读）和 interpreter（口译员）。"
+    },
+    "wordForms": [
+      {
+        "form": "interpretation",
+        "pos": "n.",
+        "meaning": "解释，理解；演绎"
+      },
+      {
+        "form": "interpreter",
+        "pos": "n.",
+        "meaning": "口译员"
+      },
+      {
+        "form": "misinterpret",
+        "pos": "v.",
+        "meaning": "误解，曲解"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "translate",
+        "pos": "v.",
+        "meaning": "翻译（多指笔译）",
+        "diff": "在语言转换中，translate 多指书面笔译，interpret 多指现场口译；此外 interpret 广泛用于“解读含义、阐释行为”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Colleagues from different cultural backgrounds may interpret the same dress code quite differently.",
+        "zh": "来自不同文化背景的同事可能会对同一份着装规范做出截然不同的理解。",
+        "blankTarget": "interpret"
+      }
+    ]
+  },
+  {
+    "id": "u07-0849-mackintosh",
+    "term": "mackintosh",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈmækɪntɒʃ/",
+    "ipaUs": "/ˈmækɪntɑːʃ/",
+    "meaning": "雨衣",
+    "textbookFocus": "英式英语常用词，指“（橡胶或防水布制的）雨衣”，口语常简称为 mac，也拼作 macintosh。",
+    "cefr": null,
+    "syllabusLevel": "extra",
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 52,
+        "meaningBook": "雨衣",
+        "posBook": "n.",
+        "ipaBook": "/ˈmækɪntɒʃ/",
+        "cefr": null,
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "wear a mackintosh",
+        "zh": "穿雨衣"
+      },
+      {
+        "en": "a classic beige mackintosh",
+        "zh": "一件经典米色防水雨衣"
+      }
+    ],
+    "memory": {
+      "roots": "源自苏格兰化学家 Charles Macintosh 的姓氏，他在 1823 年发明了防水橡胶涂层布料",
+      "tip": "与 cardigan 同属“发明者/推广者姓氏演变而成的服装词”，口语缩写为 mac。"
+    },
+    "wordForms": [
+      {
+        "form": "mackintoshes",
+        "pos": "n.",
+        "meaning": "雨衣（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "raincoat",
+        "pos": "n.",
+        "meaning": "雨衣",
+        "diff": "raincoat 是英美通用的普通“雨衣”；mackintosh 是偏英式经典款防水涂层雨衣（简称 mac）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Caught in a sudden London downpour, he pulled up the collar of his traditional mackintosh.",
+        "zh": "遇上伦敦突如其来的倾盆大雨，他竖起了经典防水雨衣的衣领。",
+        "blankTarget": "mackintosh"
+      }
+    ]
+  },
+  {
+    "id": "u07-0850-nautical",
+    "term": "nautical",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈnɔːtɪkl/",
+    "ipaUs": "/ˈnɔːtɪkl/",
+    "meaning": "航海的",
+    "textbookFocus": "形容“航海的、船员风格的”；在服装时尚语境中，nautical style/stripes 特指“海军风、海魂条纹”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 54,
+        "meaningBook": "航海的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈnɔːtɪkəl/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "nautical stripes",
+        "zh": "海军风条纹"
+      },
+      {
+        "en": "a nautical mile",
+        "zh": "海里"
+      }
+    ],
+    "memory": {
+      "roots": "希腊语 nautikos（航海的，来自 naus“船”）",
+      "tip": "同根联想：astronaut（宇航员，星际航行者）中的 -naut- 就是“航行者”。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "marine",
+        "pos": "adj.",
+        "meaning": "海洋的，海事的",
+        "diff": "marine 泛指与海洋生物、海洋环境或海军陆战队相关；nautical 专指航海技术、航行或水手服饰风格。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Navy-and-white nautical stripes paired with brass buttons remain a timeless summer fashion theme.",
+        "zh": "藏青白相间的海军风条纹搭配黄铜纽扣，一直是经久不衰的夏季时尚主题。",
+        "blankTarget": "nautical"
+      }
+    ]
+  },
+  {
+    "id": "u07-0851-neckline",
+    "term": "neckline",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈneklaɪn/",
+    "ipaUs": "/ˈneklaɪn/",
+    "meaning": "（女装的）领口，开领",
+    "textbookFocus": "服装专业词“（女装等的）领口形状、开领线”，常搭配 low（低领）、high（高领）、V-shaped（V领）等词。",
+    "cefr": null,
+    "syllabusLevel": "extra",
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 55,
+        "meaningBook": "（女装的）领口，开领",
+        "posBook": "n.",
+        "ipaBook": "/ˈneklaɪn/",
+        "cefr": null,
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a plunging neckline",
+        "zh": "深V低领口"
+      },
+      {
+        "en": "a modest neckline",
+        "zh": "端庄适度的领口"
+      }
+    ],
+    "memory": {
+      "roots": "neck（脖子）+ line（线条）",
+      "tip": "同理可记服装线词族：hemline（裙摆底边线）、waistline（腰线）、neckline（领口线）。"
+    },
+    "wordForms": [
+      {
+        "form": "necklines",
+        "pos": "n.",
+        "meaning": "领口（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "collar",
+        "pos": "n.",
+        "meaning": "衣领",
+        "diff": "collar 指缝在衣服领口上的立领、翻领等部件；neckline 指衣服绕颈部裁出的开口轮廓线（无论有无衣领）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "A subtle V-shaped neckline can elongate the neck while remaining suitable for office wear.",
+        "zh": "适度的V形领口既能拉长颈部线条，又依然适合职场穿着。",
+        "blankTarget": "neckline"
+      }
+    ]
+  },
+  {
+    "id": "u07-0852-opt",
+    "term": "opt",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ɒpt/",
+    "ipaUs": "/ɑːpt/",
+    "meaning": "选择",
+    "textbookFocus": "正式简洁动词“选择、挑选”，不及物动词，必须搭配介词 for（opt for sth.）或不定式（opt to do sth.）。",
+    "cefr": "C1",
+    "syllabusLevel": "highest",
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 56,
+        "meaningBook": "选择",
+        "posBook": "v.",
+        "ipaBook": "/ɒpt/",
+        "cefr": "C1",
+        "syllabusLevel": "highest"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "opt for a classic style",
+        "zh": "选择经典款式"
+      },
+      {
+        "en": "opt out of",
+        "zh": "选择退出，不参加"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 optare（希望，选择）",
+      "tip": "与 option（选项）、optional（可选的）同源；记住固定搭配 opt for = choose。"
+    },
+    "wordForms": [
+      {
+        "form": "option",
+        "pos": "n.",
+        "meaning": "选择，选项"
+      },
+      {
+        "form": "optional",
+        "pos": "adj.",
+        "meaning": "可选择的，非强制的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "choose",
+        "pos": "v.",
+        "meaning": "选择",
+        "diff": "choose 可直接接宾语（choose A）；opt 是不及物动词，表达“选择某物”必须说 opt for A，且更偏书面精炼。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "When unsure about an event's dress code, it is safer to opt for understated neutral tones.",
+        "zh": "不确定活动着装要求时，选择低调的中性色调会更稳妥。",
+        "blankTarget": "opt"
+      }
+    ]
+  },
+  {
+    "id": "u07-0853-outfit",
+    "term": "outfit",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈaʊtfɪt/",
+    "ipaUs": "/ˈaʊtfɪt/",
+    "meaning": "（为特定场合或活动而穿的）全套衣服",
+    "textbookFocus": "高频服饰词，指“（为特定场合搭配好的）一整套服装”，包含上下装甚至配饰，可数名词。",
+    "cefr": null,
+    "syllabusLevel": "higher",
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 57,
+        "meaningBook": "（为特定场合或活动而穿的）全套衣服",
+        "posBook": "n.",
+        "ipaBook": "/ˈaʊtfɪt/",
+        "cefr": null,
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "an interview outfit",
+        "zh": "面试全套着装"
+      },
+      {
+        "en": "put together an outfit",
+        "zh": "搭配出一套衣服"
+      }
+    ],
+    "memory": {
+      "roots": "out（向外）+ fit（配备，使合身）",
+      "tip": "原指“整套装备”，现在最常用来指一整套穿搭（如 OOTD = Outfit Of The Day 今日穿搭）。"
+    },
+    "wordForms": [
+      {
+        "form": "outfits",
+        "pos": "n.",
+        "meaning": "成套服装（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "suit",
+        "pos": "n.",
+        "meaning": "西服套装",
+        "diff": "suit 特指同面料成套剪裁的西装/套装；outfit 泛指任意搭配在一起的一整套衣服（如卫衣配牛仔裤也叫 outfit）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "She planned her conference outfit the night before so she would not feel rushed in the morning.",
+        "zh": "她前一晚就规划好了参会的全套着装，以免早上匆忙。",
+        "blankTarget": "outfit"
+      }
+    ]
+  },
+  {
+    "id": "u07-0854-peep",
+    "term": "peep",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/piːp/",
+    "ipaUs": "/piːp/",
+    "meaning": "隐现，微微露出",
+    "textbookFocus": "本单元作名词指“隐现、微微露出”（如 a peep of ankle/skin，也常见于 peep-toe shoes 鱼嘴露趾鞋）；也可作动词表示“偷看、窥视”。",
+    "cefr": null,
+    "syllabusLevel": "highest",
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 58,
+        "meaningBook": "隐现，微微露出",
+        "posBook": "n.",
+        "ipaBook": "/piːp/",
+        "cefr": null,
+        "syllabusLevel": "highest"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a peep of skin",
+        "zh": "微微露出一小块肌肤"
+      },
+      {
+        "en": "peep-toe shoes",
+        "zh": "鱼嘴鞋，露趾鞋"
+      }
+    ],
+    "memory": {
+      "tip": "抓住“只露一点点缝隙”的画面感：动词是“从缝隙偷看”，名词是“微微露出一角”。"
+    },
+    "wordForms": [
+      {
+        "form": "peeping",
+        "pos": "n./adj.",
+        "meaning": "偷看；隐约露出的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "glimpse",
+        "pos": "n.",
+        "meaning": "一瞥，短暂看见",
+        "diff": "glimpse 强调观察者“匆匆瞥见”；peep 既可指好奇窥视，也可指衣物边缘下“微微探出/隐现”的一小部分。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "A slight peep of a patterned silk lining added quiet character to the otherwise plain trench coat.",
+        "zh": "隐约露出的印花真丝内衬为这件原本朴素的风衣增添了几分含蓄的个性。",
+        "blankTarget": "peep"
+      }
+    ]
+  },
+  {
+    "id": "u07-0855-perceive",
+    "term": "perceive",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/pəˈsiːv/",
+    "ipaUs": "/pərˈsiːv/",
+    "meaning": "看待",
+    "textbookFocus": "学术与职场高频动词“看待、察觉、认为”，极常用于被动结构 be perceived as...（被视作……）。",
+    "cefr": "C1",
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 59,
+        "meaningBook": "看待",
+        "posBook": "v.",
+        "ipaBook": "/pəˈsiːv/",
+        "cefr": "C1",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "be perceived as professional",
+        "zh": "被视为专业得体"
+      },
+      {
+        "en": "perceive a difference",
+        "zh": "察觉到差异"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 per-（彻底）+ capere（抓取，掌握，变体 -ceive）",
+      "tip": "与 receive（接收）、conceive（构想）、deceive（欺骗）同属 -ceive 词族，注意遵循 i before e except after c 规则。"
+    },
+    "wordForms": [
+      {
+        "form": "perception",
+        "pos": "n.",
+        "meaning": "看法，感知，认知"
+      },
+      {
+        "form": "perceptive",
+        "pos": "adj.",
+        "meaning": "敏锐的，有洞察力的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "notice",
+        "pos": "v.",
+        "meaning": "注意到",
+        "diff": "notice 指感官上留意到具体现象；perceive 更偏正式，常指形成对他人的整体印象、认知或深层察觉。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Psychologists have found that neatly dressed speakers are often perceived as more credible by audiences.",
+        "zh": "心理学家发现，着装整洁的演讲者往往会被听众视为更具可信度。",
+        "blankTarget": "perceived"
+      }
+    ]
+  },
+  {
+    "id": "u07-0856-psychologist",
+    "term": "psychologist",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/saɪˈkɒlədʒɪst/",
+    "ipaUs": "/saɪˈkɑːlədʒɪst/",
+    "meaning": "心理学家",
+    "textbookFocus": "名词“心理学家”，注意词首字母 p 不发音，读作 /saɪ-/。",
+    "cefr": "B2",
+    "syllabusLevel": "extra",
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 61,
+        "meaningBook": "心理学家",
+        "posBook": "n.",
+        "ipaBook": "/saɪˈkɒlədʒɪst/",
+        "cefr": "B2",
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a social psychologist",
+        "zh": "社会心理学家"
+      },
+      {
+        "en": "consult a psychologist",
+        "zh": "向心理学家/心理医生咨询"
+      }
+    ],
+    "memory": {
+      "roots": "希腊语 psykhe（心灵，灵魂）+ -logia（学科）+ -ist（从事……的专家）",
+      "tip": "成串掌握：psychology（心理学）→ psychologist（心理学家）→ psychological（心理的）。"
+    },
+    "wordForms": [
+      {
+        "form": "psychology",
+        "pos": "n.",
+        "meaning": "心理学"
+      },
+      {
+        "form": "psychological",
+        "pos": "adj.",
+        "meaning": "心理的，心理学的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "psychiatrist",
+        "pos": "n.",
+        "meaning": "精神科医生",
+        "diff": "psychologist 从事心理学研究或心理咨询，通常不开处方药；psychiatrist 是拥有处方权的医学精神科医生。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "An organizational psychologist explained how clothing subtly affects both self-confidence and workplace authority.",
+        "zh": "一位组织心理学家解释了服装如何微妙地影响自信心和职场权威感。",
+        "blankTarget": "psychologist"
+      }
+    ]
+  },
+  {
+    "id": "u07-0857-reveal",
+    "term": "reveal",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/rɪˈviːl/",
+    "ipaUs": "/rɪˈviːl/",
+    "meaning": "使显露",
+    "textbookFocus": "及物动词“使显露、露出（肌肤、信息等）；揭示”，形容词 revealing 在服饰语境中特指“暴露的”。",
+    "cefr": "C2",
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 62,
+        "meaningBook": "使显露",
+        "posBook": "v.",
+        "ipaBook": "/rɪˈviːl/",
+        "cefr": "C2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "reveal too much skin",
+        "zh": "露肤过多"
+      },
+      {
+        "en": "reveal personal taste",
+        "zh": "流露个人品味"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 re-（反向，揭开）+ velare（蒙上面纱，与 veil“面纱”同源）",
+      "tip": "字面意思是“揭开面纱（veil）”→ 使显露、揭示真相。"
+    },
+    "wordForms": [
+      {
+        "form": "revealing",
+        "pos": "adj.",
+        "meaning": "（衣物）暴露的；发人深省的"
+      },
+      {
+        "form": "revelation",
+        "pos": "n.",
+        "meaning": "揭示，令人惊讶的发现"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "expose",
+        "pos": "v.",
+        "meaning": "暴露，揭露",
+        "diff": "reveal 多指自然显露或公开未知信息，中性偏褒；expose 常指置于无保护状态（暴露于风雨）或揭露丑闻。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Subtle details such as polished shoes and well-kept cuffs often reveal how attentively someone works.",
+        "zh": "擦亮的皮鞋和整洁的袖口等细微之处，往往能显露出一个人工作的细致程度。",
+        "blankTarget": "reveal"
+      }
+    ]
+  },
+  {
+    "id": "u07-0858-seminar",
+    "term": "seminar",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈsemɪnɑː(r)/",
+    "ipaUs": "/ˈsemɪnɑːr/",
+    "meaning": "（专题）研讨会",
+    "textbookFocus": "学术与职场高频词“（专题）研讨会、大学讨论课”，强调小规模互动交流与专业探讨。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 63,
+        "meaningBook": "（专题）研讨会",
+        "posBook": "n.",
+        "ipaBook": "/ˈsemɪnɑː/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "attend a seminar",
+        "zh": "参加研讨会"
+      },
+      {
+        "en": "a training seminar",
+        "zh": "培训研讨会"
+      }
+    ],
+    "memory": {
+      "roots": "经德语 Seminar，源自拉丁语 seminarium（苗圃，来自 semen“种子”）",
+      "tip": "原义“培育思想种子的苗圃”，引申为大学或行业里的“专题研讨班/研讨会”。"
+    },
+    "wordForms": [
+      {
+        "form": "seminars",
+        "pos": "n.",
+        "meaning": "研讨会（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "lecture",
+        "pos": "n.",
+        "meaning": "讲座，大课",
+        "diff": "lecture 以主讲人单向讲授为主，人数较多；seminar 规模较小，侧重师生或业内人士共同讨论。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Graduating seniors attended a career seminar on workplace etiquette and interview preparation.",
+        "zh": "应届毕业生参加了一场关于职场礼仪和面试准备的职业研讨会。",
+        "blankTarget": "seminar"
+      }
+    ]
+  },
+  {
+    "id": "u07-0859-sexy",
+    "term": "sexy",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈseksi/",
+    "ipaUs": "/ˈseksi/",
+    "meaning": "性感的",
+    "textbookFocus": "形容人、服饰或风格“性感的”，本单元在职场穿搭指南中用于对比专业干练（professional）与过于性感（too sexy）的界限。",
+    "cefr": "B2",
+    "syllabusLevel": "higher",
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 64,
+        "meaningBook": "性感的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈseksɪ/",
+        "cefr": "B2",
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a sexy evening dress",
+        "zh": "性感的晚礼服"
+      },
+      {
+        "en": "look sleek and sexy",
+        "zh": "显得利落又性感"
+      }
+    ],
+    "memory": {
+      "roots": "sex + -y（形容词后缀）",
+      "tip": "比较级和最高级需变 y 为 i 加 -er/-est：sexier, sexiest。"
+    },
+    "wordForms": [
+      {
+        "form": "sexiness",
+        "pos": "n.",
+        "meaning": "性感"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "attractive",
+        "pos": "adj.",
+        "meaning": "有吸引力的",
+        "diff": "attractive 是礼貌通用的“迷人、有吸引力”，适用于各类正式场合；sexy 直接强调性感魅力，职场语境需慎用。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Style consultants advise saving overtly sexy evening pieces for social occasions rather than client meetings.",
+        "zh": "造型顾问建议将明显性感的晚装留到社交场合，而不是在客户会议上穿着。",
+        "blankTarget": "sexy"
+      }
+    ]
+  },
+  {
+    "id": "u07-0860-shift",
+    "term": "shift",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ʃɪft/",
+    "ipaUs": "/ʃɪft/",
+    "meaning": "直筒连衣裙",
+    "textbookFocus": "本单元考查服装专业熟词生义：作名词指“直筒连衣裙”（又称 shift dress，无收腰、线条简洁）；常用义为“转变；轮班”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 65,
+        "meaningBook": "直筒连衣裙",
+        "posBook": "n.",
+        "ipaBook": "/ʃɪft/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a shift dress",
+        "zh": "直筒连衣裙"
+      },
+      {
+        "en": "a sleeveless shift",
+        "zh": "无袖直筒连衣裙"
+      }
+    ],
+    "memory": {
+      "tip": "熟词生义重点记：除了“移动、轮班”，在女装领域 shift = 直筒连衣裙（常搭配 shift dress）。"
+    },
+    "wordForms": [
+      {
+        "form": "shifts",
+        "pos": "n.",
+        "meaning": "直筒连衣裙；轮班（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "gown",
+        "pos": "n.",
+        "meaning": "长礼服，长袍",
+        "diff": "shift 是剪裁笔直、及膝左右的简约日间或职场连衣裙；gown 多指正式曳地晚礼服或学位服。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "A well-cut navy shift pairs easily with a tailored jacket for a polished workday look.",
+        "zh": "一条剪裁考究的藏青色直筒连衣裙很容易与西装外套搭配出干练的职场造型。",
+        "blankTarget": "shift"
+      }
+    ]
+  },
+  {
+    "id": "u07-0861-slingback",
+    "term": "slingback",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈslɪŋbæk/",
+    "ipaUs": "/ˈslɪŋbæk/",
+    "meaning": "（鞋后帮呈带状的）露跟女鞋",
+    "textbookFocus": "鞋履专有名词“露跟女鞋、后绊带鞋”（鞋后跟无全包帮，仅以一条细带绕过脚踝后方固定），常用复数 slingbacks。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 66,
+        "meaningBook": "（鞋后帮呈带状的）露跟女鞋",
+        "posBook": "n.",
+        "ipaBook": "/ˈslɪŋbæk/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "low-heeled slingbacks",
+        "zh": "低跟露跟女鞋"
+      },
+      {
+        "en": "pointed-toe slingbacks",
+        "zh": "尖头后绊带女鞋"
+      }
+    ],
+    "memory": {
+      "roots": "sling（吊带，挂带）+ back（后部，鞋后跟）",
+      "tip": "顾名思义：鞋后部（back）用一条带子（sling）勾住脚后跟的女鞋，就是露跟女鞋。"
+    },
+    "wordForms": [
+      {
+        "form": "slingbacks",
+        "pos": "n.",
+        "meaning": "露跟女鞋（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "sandal",
+        "pos": "n.",
+        "meaning": "凉鞋",
+        "diff": "sandal 通常是露趾且更休闲的凉鞋；slingback 鞋头多为包头设计、仅后跟用绊带固定，常适合春夏通勤。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "During hot summer months, closed-toe slingbacks offer a cooler yet professional alternative to full pumps.",
+        "zh": "在炎热的夏季，包头露跟女鞋为全包浅口皮鞋提供了更清凉又不失专业感的替代选择。",
+        "blankTarget": "slingbacks"
+      }
+    ]
+  },
+  {
+    "id": "u07-0862-subtropical",
+    "term": "subtropical",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˌsʌbˈtrɒpɪkl/",
+    "ipaUs": "/ˌsʌbˈtrɑːpɪkl/",
+    "meaning": "亚热带的",
+    "textbookFocus": "形容气候、地区或植物“亚热带的”，本单元常与衣着面料选择（如透气轻薄衣物）搭配出现。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 67,
+        "meaningBook": "亚热带的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈsʌbˈtrɒpɪkəl/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a subtropical climate",
+        "zh": "亚热带气候"
+      },
+      {
+        "en": "subtropical regions",
+        "zh": "亚热带地区"
+      }
+    ],
+    "memory": {
+      "roots": "sub-（次于，接近）+ tropical（热带的）",
+      "tip": "前缀 sub- 表示“在……之下/次一级”，紧邻热带的气候带就是 subtropical（亚热带的）。"
+    },
+    "wordForms": [
+      {
+        "form": "subtropics",
+        "pos": "n.",
+        "meaning": "亚热带地区（常与 the 连用）"
+      },
+      {
+        "form": "tropical",
+        "pos": "adj.",
+        "meaning": "热带的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "tropical",
+        "pos": "adj.",
+        "meaning": "热带的",
+        "diff": "tropical 指赤道附近常年炎热的“热带”；subtropical 指纬度稍高、夏季湿热而冬季相对温和的“亚热带”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Breathable linen suits are especially practical for professionals working in humid subtropical cities.",
+        "zh": "透气的亚麻西装对在潮湿的亚热带城市工作的职场人士尤为实用。",
+        "blankTarget": "subtropical"
+      }
+    ]
+  },
+  {
+    "id": "u07-0863-suicide",
+    "term": "suicide",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈsuːɪsaɪd/",
+    "ipaUs": "/ˈsuːɪsaɪd/",
+    "meaning": "自杀",
+    "textbookFocus": "原义为“自杀”，本单元职场语境中常考比喻搭配 career suicide / professional suicide（自毁前程、断送职业生涯的做法）。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 68,
+        "meaningBook": "自杀",
+        "posBook": "n.",
+        "ipaBook": "/ˈsjuɪsaɪd/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "career suicide",
+        "zh": "自毁职业前程"
+      },
+      {
+        "en": "political suicide",
+        "zh": "政治自杀（断送政治前途）"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 sui（自己）+ -cide（杀害，来自 caedere）",
+      "tip": "词根 -cide 表“杀、毁灭”（如 pesticide 杀虫剂）；在职场阅读中重点掌握比喻表达 career suicide。"
+    },
+    "wordForms": [
+      {
+        "form": "suicidal",
+        "pos": "adj.",
+        "meaning": "自杀的；自毁性的"
+      }
+    ],
+    "confusables": [],
+    "examples": [
+      {
+        "en": "Ignoring a traditional law firm's formal dress standards can be considered career suicide by senior partners.",
+        "zh": "忽视传统律师事务所的正式着装标准，可能会被资深合伙人视为自毁前程的做法。",
+        "blankTarget": "suicide"
+      }
+    ]
+  },
+  {
+    "id": "u07-0864-tropical",
+    "term": "tropical",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈtrɒpɪkl/",
+    "ipaUs": "/ˈtrɑːpɪkl/",
+    "meaning": "热带的",
+    "textbookFocus": "形容气候、风情或印花“热带的”，服装领域也指带有棕榈叶、花卉等元素的热带风情印花（tropical print）。",
+    "cefr": "B2",
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 69,
+        "meaningBook": "热带的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈtrɒpɪkl/",
+        "cefr": "B2",
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "tropical weather",
+        "zh": "热带天气"
+      },
+      {
+        "en": "a tropical print",
+        "zh": "热带风情印花"
+      }
+    ],
+    "memory": {
+      "roots": "tropic（回归线，热带，源自希腊语 tropikos“转向的”）+ -al",
+      "tip": "与 subtropical（亚热带的）成对记忆；the tropics 指“热带地区”。"
+    },
+    "wordForms": [
+      {
+        "form": "tropics",
+        "pos": "n.",
+        "meaning": "热带地区（常与 the 连用）"
+      },
+      {
+        "form": "subtropical",
+        "pos": "adj.",
+        "meaning": "亚热带的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "humid",
+        "pos": "adj.",
+        "meaning": "潮湿闷热的",
+        "diff": "tropical 强调地理气候带或风格；humid 强调空气湿度高带来的闷热感。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Lightweight cotton shirts keep travelers comfortable in tropical destinations year-round.",
+        "zh": "轻薄棉质衬衫能让旅客在热带目的地全年保持舒适。",
+        "blankTarget": "tropical"
+      }
+    ]
+  },
+  {
+    "id": "u07-0865-tulip-shaped",
+    "term": "tulip-shaped",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈtjuːlɪp ʃeɪpt/",
+    "ipaUs": "/ˈtuːlɪp ʃeɪpt/",
+    "meaning": "郁金香形状的",
+    "textbookFocus": "复合形容词“郁金香形状的”，在服装剪裁中指腰臀部微蓬、裙摆略微收拢的“郁金香廓形”（如 tulip-shaped skirt）。",
+    "cefr": null,
+    "syllabusLevel": "highest",
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 70,
+        "meaningBook": "郁金香形状的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈtjuːlɪpˈʃeɪpt/",
+        "cefr": null,
+        "syllabusLevel": "highest"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a tulip-shaped skirt",
+        "zh": "郁金香形半身裙（花苞裙）"
+      },
+      {
+        "en": "a tulip-shaped glass",
+        "zh": "郁金香形酒杯"
+      }
+    ],
+    "memory": {
+      "roots": "tulip（郁金香）+ shaped（呈……形状的）",
+      "tip": "“名词 + -shaped”是高产构词法，如 heart-shaped（心形的）、pear-shaped（梨形的）、tulip-shaped（郁金香形的）。"
+    },
+    "wordForms": [
+      {
+        "form": "tulip",
+        "pos": "n.",
+        "meaning": "郁金香"
+      }
+    ],
+    "confusables": [],
+    "examples": [
+      {
+        "en": "The designer softened the structured blazer by pairing it with a tailored tulip-shaped skirt.",
+        "zh": "设计师将挺括的西装外套与剪裁合体的郁金香形半身裙搭配，柔和了整体线条。",
+        "blankTarget": "tulip-shaped"
+      }
+    ]
+  },
+  {
+    "id": "u07-0866-untidy",
+    "term": "untidy",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ʌnˈtaɪdi/",
+    "ipaUs": "/ʌnˈtaɪdi/",
+    "meaning": "邋遢的，凌乱的",
+    "textbookFocus": "形容衣着、仪表或环境“邋遢的、不整洁的、凌乱的”，职场着装中常与 neat / tidy 形成反义对照。",
+    "cefr": "B1",
+    "syllabusLevel": "extra",
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 71,
+        "meaningBook": "邋遢的，凌乱的",
+        "posBook": "adj.",
+        "ipaBook": "/ʌnˈtaɪdɪ/",
+        "cefr": "B1",
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "an untidy appearance",
+        "zh": "邋遢不整洁的外表"
+      },
+      {
+        "en": "look untidy",
+        "zh": "看起来凌乱邋遢"
+      }
+    ],
+    "memory": {
+      "roots": "un-（否定前缀）+ tidy（整洁的）",
+      "tip": "成对记忆：tidy（整洁的）↔ untidy（凌乱的、邋遢的）。"
+    },
+    "wordForms": [
+      {
+        "form": "tidy",
+        "pos": "adj./v.",
+        "meaning": "整洁的；整理"
+      },
+      {
+        "form": "untidily",
+        "pos": "adv.",
+        "meaning": "凌乱地，邋遢地"
+      },
+      {
+        "form": "untidiness",
+        "pos": "n.",
+        "meaning": "凌乱，不整洁"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "messy",
+        "pos": "adj.",
+        "meaning": "杂乱的，脏乱的",
+        "diff": "messy 语气更强，常含脏乱、一团糟之意；untidy 侧重未收拾妥当、衣冠不够齐整。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Unironed shirts and scuffed shoes can give an untidy impression even when the clothes are expensive.",
+        "zh": "即使衣服价格昂贵，没熨烫的衬衫和磨花的鞋子也会给人留下邋遢的印象。",
+        "blankTarget": "untidy"
+      }
+    ]
+  },
+  {
+    "id": "u07-0867-update",
+    "term": "update",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ˌʌpˈdeɪt/",
+    "ipaUs": "/ˌʌpˈdeɪt/",
+    "meaning": "更新",
+    "textbookFocus": "本单元作动词表“更新、使跟上时代”（如 update one's wardrobe 更新衣橱）；作名词读 /ˈʌpdeɪt/，意为“最新进展、更新版本”。",
+    "cefr": "B2",
+    "syllabusLevel": "higher",
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 72,
+        "meaningBook": "更新",
+        "posBook": "v.",
+        "ipaBook": "/ʌpˈdeɪt/",
+        "cefr": "B2",
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "update one's wardrobe",
+        "zh": "更新衣橱穿搭"
+      },
+      {
+        "en": "update a classic look",
+        "zh": "为经典造型注入现代感"
+      }
+    ],
+    "memory": {
+      "roots": "up（向上，直至最新）+ date（日期）",
+      "tip": "把事物带到“最新日期（up to date）”即 update；注意“名动异音”：动词重音在后，名词重音在前。"
+    },
+    "wordForms": [
+      {
+        "form": "updated",
+        "pos": "adj.",
+        "meaning": "更新后的，最新版的"
+      },
+      {
+        "form": "up-to-date",
+        "pos": "adj.",
+        "meaning": "现代的，最新的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "upgrade",
+        "pos": "v.",
+        "meaning": "升级，提升档次",
+        "diff": "update 强调换新、紧跟最新标准或潮流；upgrade 强调提升等级、品质或性能。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Swapping bulky accessories for minimalist pieces is an affordable way to update a classic work wardrobe.",
+        "zh": "将厚重配饰换成极简款式，是更新经典职场衣橱的实惠方法。",
+        "blankTarget": "update"
+      }
+    ]
+  },
+  {
+    "id": "u07-0868-wedge",
+    "term": "wedge",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/wedʒ/",
+    "ipaUs": "/wedʒ/",
+    "meaning": "楔形鞋",
+    "textbookFocus": "本单元指鞋履中的“坡跟鞋、楔形鞋”（常用复数 wedges，鞋底与鞋跟连成三角形坡面）；原义为“楔子、楔形块”。",
+    "cefr": null,
+    "syllabusLevel": "higher",
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 73,
+        "meaningBook": "楔形鞋",
+        "posBook": "n.",
+        "ipaBook": "/wedʒ/",
+        "cefr": null,
+        "syllabusLevel": "higher"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a pair of cork wedges",
+        "zh": "一双软木坡跟鞋"
+      },
+      {
+        "en": "wedge sandals",
+        "zh": "坡跟凉鞋"
+      }
+    ],
+    "memory": {
+      "tip": "从几何外形记：坡跟鞋的鞋跟侧面就像一块三角形“楔子（wedge）”，比细高跟更稳当舒适。"
+    },
+    "wordForms": [
+      {
+        "form": "wedges",
+        "pos": "n.",
+        "meaning": "坡跟鞋；楔形块（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "stiletto",
+        "pos": "n.",
+        "meaning": "细高跟鞋",
+        "diff": "stiletto 指鞋跟极细尖的高跟鞋；wedge 指足弓到后跟连成一整块斜坡支撑的坡跟鞋。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "For an outdoor garden reception, low wedges are far more practical than narrow heels that sink into grass.",
+        "zh": "参加户外花园招待会时，低坡跟鞋比容易陷进草地的细高跟实用得多。",
+        "blankTarget": "wedges"
+      }
+    ]
+  },
+  {
+    "id": "u07-0869-adapt-to",
+    "term": "adapt to",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "使适应",
+    "textbookFocus": "高频动词短语“适应、使适应”，后接名词或动名词（to 为介词）；常用句型 adapt (oneself/sth.) to sth.。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 74,
+        "meaningBook": "使适应",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "adapt to local customs",
+        "zh": "适应当地习俗"
+      },
+      {
+        "en": "adapt to a formal setting",
+        "zh": "适应正式场合"
+      }
+    ],
+    "memory": {
+      "tip": "牢记介词搭配 adapt to，其中 to 后接名词或 doing（如 adapt to working abroad）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "adjust to",
+        "pos": "phr. v.",
+        "meaning": "调整以适应",
+        "diff": "二者常可互换；adjust to 偏重细微调节以习惯新变化，adapt to 更强调较深层次的改造与适应。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Newcomers to international consulting quickly learn to adapt to the dress norms of each client's industry.",
+        "zh": "初入国际咨询行业的新人很快就会学会适应不同客户所在行业的着装规范。",
+        "blankTarget": "adapt to"
+      }
+    ]
+  },
+  {
+    "id": "u07-0870-arrange-for",
+    "term": "arrange for",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "安排",
+    "textbookFocus": "固定动词短语“安排、筹备”，常见结构 arrange for sb./sth. to do sth.（安排某人/某事去做……），不可说 arrange sb. to do sth.。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 75,
+        "meaningBook": "安排",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "arrange for a meeting",
+        "zh": "安排一场会议"
+      },
+      {
+        "en": "arrange for someone to attend",
+        "zh": "安排某人出席"
+      }
+    ],
+    "memory": {
+      "tip": "语法易错点：动词 arrange 后带人做不定式逻辑主语时，必须加介词 for → arrange for sb. to do sth.。"
+    },
+    "wordForms": [
+      {
+        "form": "arrangement",
+        "pos": "n.",
+        "meaning": "安排，筹备"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "organize",
+        "pos": "v.",
+        "meaning": "组织，筹办",
+        "diff": "organize 强调统筹大型活动的结构与人员；arrange for 侧重提前联系、预约并妥善安排具体事项。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The human resources department will arrange for an image specialist to host a workshop for interns.",
+        "zh": "人力资源部将安排一位形象专家为实习生举办一场工作坊。",
+        "blankTarget": "arrange for"
+      }
+    ]
+  },
+  {
+    "id": "u07-0871-capri-trousers",
+    "term": "capri trousers",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "七分裤，长及小腿的女裤",
+    "textbookFocus": "服饰专用短语“七分裤、卡普里裤”（裤长及小腿中部、贴身利落的休闲女裤），美式常称 capri pants 或简称 capris。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 76,
+        "meaningBook": "七分裤，长及小腿的女裤",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a pair of capri trousers",
+        "zh": "一条七分裤"
+      },
+      {
+        "en": "cropped capri trousers",
+        "zh": "露踝/七分女裤"
+      }
+    ],
+    "memory": {
+      "roots": "得名于意大利著名度假胜地卡普里岛（Capri），20 世纪 50 年代在此风靡起来",
+      "tip": "联想“意大利卡普里岛度假风”→ 露出一截小腿的清爽七分裤，常作复数使用。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "shorts",
+        "pos": "n.",
+        "meaning": "短裤",
+        "diff": "shorts 长度通常在膝盖以上；capri trousers 长度过膝、及小腿肚，介于短裤与长裤之间。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "While capri trousers are comfortable for weekend errands, they are rarely accepted in conservative boardrooms.",
+        "zh": "虽然七分裤适合周末外出办事穿着，但在保守的董事会会议室里却很少被接受。",
+        "blankTarget": "capri trousers"
+      }
+    ]
+  },
+  {
+    "id": "u07-0872-go-for",
+    "term": "go for",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "想要获得，选择",
+    "textbookFocus": "地道口语动词短语，本单元侧重“选择、倾向于要（某款式或风格）”（如 go for something classic）；也可表“努力争取”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 77,
+        "meaningBook": "想要获得，选择",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "go for a tailored look",
+        "zh": "选择剪裁利落的造型"
+      },
+      {
+        "en": "go for neutral colors",
+        "zh": "选择中性色调"
+      }
+    ],
+    "memory": {
+      "tip": "逛街买衣服时最地道的“选这个”：I'll go for the blue one.（我就选那件蓝色的了。）"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "opt for",
+        "pos": "phr. v.",
+        "meaning": "选择",
+        "diff": "意思相近：opt for 偏正式书面语；go for 自然口语化，在时尚建议与购物对话中极常见。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "If you want a versatile coat for several seasons, go for a classic wool trench in camel or navy.",
+        "zh": "如果你想要一件能穿好几季的百搭大衣，就选一件驼色或藏青色的经典羊毛风衣吧。",
+        "blankTarget": "go for"
+      }
+    ]
+  },
+  {
+    "id": "u07-0873-interpret-as",
+    "term": "interpret ... as ...",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "把…理解为…",
+    "textbookFocus": "固定搭配“把……理解为……、将……解读为……”，被动语态 be interpreted as 在职场与跨文化阅读中尤为常见。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 78,
+        "meaningBook": "把…理解为…",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "interpret silence as agreement",
+        "zh": "把沉默理解为同意"
+      },
+      {
+        "en": "be interpreted as unprofessional",
+        "zh": "被解读为不专业"
+      }
+    ],
+    "memory": {
+      "tip": "与 perceive ... as ...（将……看作……）、regard ... as ... 同结构记忆，都是“把 A 当作 B”。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "mistake ... for ...",
+        "pos": "phr. v.",
+        "meaning": "把……误认作……",
+        "diff": "mistake A for B 明确表示认错了人或物；interpret A as B 表示对某种言行或信号作出主观解读（未必错误）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Dressing overly casually for a first meeting can cause clients to interpret it as a lack of seriousness.",
+        "zh": "初次见面穿着过于随意，可能会让客户将其理解为不够重视。",
+        "blankTarget": "interpret it as"
+      }
+    ]
+  },
+  {
+    "id": "u07-0874-on-the-surface",
+    "term": "on the surface",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "表面上",
+    "textbookFocus": "高频介词短语“表面上、乍一看”，常用来引出与深层实质形成转折对比的观点（On the surface, ..., but in reality...）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 79,
+        "meaningBook": "表面上",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "on the surface of it",
+        "zh": "从表面上看"
+      },
+      {
+        "en": "appear calm on the surface",
+        "zh": "表面上显得镇定"
+      }
+    ],
+    "memory": {
+      "tip": "议论文转折好帮手：On the surface（表面上）常与 beneath the surface / in reality（实际上）呼应使用。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "at first glance",
+        "pos": "phr.",
+        "meaning": "乍一看",
+        "diff": "at first glance 强调视觉上“第一眼的直观印象”；on the surface 更侧重“表象与实质的对立”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "On the surface, dress codes seem trivial, yet they often reflect a company's underlying values.",
+        "zh": "表面上看，着装规范似乎微不足道，但它们往往反映着一家公司的核心价值观。",
+        "blankTarget": "On the surface"
+      }
+    ]
+  },
+  {
+    "id": "u07-0875-with-caution",
+    "term": "with caution",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "慎重，谨慎",
+    "textbookFocus": "介词短语作状语“慎重地、谨慎地”，功能相当于副词 cautiously，常修饰 treat、use、approach、wear 等动词。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "reading",
+        "unit": 7,
+        "section": "Text C",
+        "bookPage": 241,
+        "orderInSection": 80,
+        "meaningBook": "慎重，谨慎",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "approach with caution",
+        "zh": "谨慎对待，小心接近"
+      },
+      {
+        "en": "treat sth. with caution",
+        "zh": "慎重处理某事"
+      }
+    ],
+    "memory": {
+      "tip": "英语中“with + 抽象名词”常可替代副词，如 with caution = cautiously，with care = carefully。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "in moderation",
+        "pos": "phr.",
+        "meaning": "适度地，有节制地",
+        "diff": "with caution 强调小心谨慎、提防出错；in moderation 强调控制分量或程度、不要过量。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Trendy streetwear elements should be introduced into office attire with caution.",
+        "zh": "将潮流街头元素融入职场着装时应当谨慎把握。",
+        "blankTarget": "with caution"
+      }
+    ]
+  },
+  {
+    "id": "u07-0876-blouse",
+    "term": "blouse",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/blaʊz/",
+    "ipaUs": "/blaʊs/",
+    "meaning": "女式衬衫",
+    "textbookFocus": "服装核心词“女式衬衫”，通常指质地较柔软、剪裁有女性化细节（如真丝、雪纺）的女装上衣。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 1",
+        "bookPage": 231,
+        "orderInSection": 1,
+        "meaningBook": "女式衬衫",
+        "posBook": "n.",
+        "ipaBook": "/blaʊz/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a silk blouse",
+        "zh": "一件真丝女衬衫"
+      },
+      {
+        "en": "tuck in a blouse",
+        "zh": "把女衬衫下摆塞进裤/裙腰里"
+      }
+    ],
+    "memory": {
+      "roots": "借自法语 blouse（宽松罩衫）",
+      "tip": "注意男女衬衫用词习惯：男士衬衫一般用 shirt，女式（尤其是柔和面料）衬衫常用 blouse。"
+    },
+    "wordForms": [
+      {
+        "form": "blouses",
+        "pos": "n.",
+        "meaning": "女式衬衫（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "shirt",
+        "pos": "n.",
+        "meaning": "衬衫",
+        "diff": "shirt 多指有领有扣的男式或中性挺括衬衫；blouse 专指女式衬衫，版型和面料通常更飘逸柔和。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "She paired a crisp ivory blouse with high-waisted trousers for the afternoon symposium.",
+        "zh": "她用一件挺括的象牙白女衬衫搭配高腰长裤，出席下午的专题讨论会。",
+        "blankTarget": "blouse"
+      }
+    ]
+  },
+  {
+    "id": "u07-0877-boxers",
+    "term": "boxers",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈbɒksəz/",
+    "ipaUs": "/ˈbɑːksərz/",
+    "meaning": "一种男士短裤",
+    "textbookFocus": "本单元作服饰复数名词，指“男士宽松平角内裤”（全称 boxer shorts），作主语时谓语用复数，量词用 a pair of。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 1",
+        "bookPage": 231,
+        "orderInSection": 3,
+        "meaningBook": "一种男士短裤",
+        "posBook": "n.",
+        "ipaBook": "/ˈbɒksəz/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a pair of cotton boxers",
+        "zh": "一条棉质男士平角短裤"
+      },
+      {
+        "en": "boxer shorts",
+        "zh": "宽松平角内裤"
+      }
+    ],
+    "memory": {
+      "roots": "因款式类似拳击手（boxer）比赛时穿的宽松短裤而得名",
+      "tip": "联想“拳击手穿的宽松短裤”→ boxers（男士平角内裤），需始终用复数形式。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "briefs",
+        "pos": "n.",
+        "meaning": "紧身三角内裤",
+        "diff": "boxers 是宽松平角男士内裤；briefs 是贴身无裤腿的三角内裤。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The men's underwear section carries breathable cotton boxers in sizes ranging from small to extra-large.",
+        "zh": "男士内衣区有从S码到XL码的透气棉质平角内裤。",
+        "blankTarget": "boxers"
+      }
+    ]
+  },
+  {
+    "id": "u07-0878-flattering",
+    "term": "flattering",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈflætərɪŋ/",
+    "ipaUs": "/ˈflætərɪŋ/",
+    "meaning": "讨人喜欢的",
+    "textbookFocus": "服装购物极高频褒义形容词，意为“（衣服、颜色、发型等）显气质的、衬托身材的、讨人喜欢的”；另也可指言辞“奉承的”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 1",
+        "bookPage": 231,
+        "orderInSection": 4,
+        "meaningBook": "讨人喜欢的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈflætərɪŋ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a flattering cut",
+        "zh": "显身材的剪裁"
+      },
+      {
+        "en": "a flattering shade of blue",
+        "zh": "衬肤色的蓝色"
+      }
+    ],
+    "memory": {
+      "roots": "flatter（奉承；使显得更美）+ -ing",
+      "tip": "夸赞别人穿某件衣服“很衬你、很显气质”时，最地道的英文就是 That color is really flattering on you!"
+    },
+    "wordForms": [
+      {
+        "form": "flatter",
+        "pos": "v.",
+        "meaning": "使显得更迷人；奉承"
+      },
+      {
+        "form": "unflattering",
+        "pos": "adj.",
+        "meaning": "不衬人的，显缺点的"
+      },
+      {
+        "form": "flattery",
+        "pos": "n.",
+        "meaning": "奉承，恭维"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "attractive",
+        "pos": "adj.",
+        "meaning": "好看的，迷人的",
+        "diff": "attractive 泛指事物本身好看；flattering 特指衣物、灯光或角度“扬长避短、把人衬托得更好看”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The sales assistant suggested a wrap dress whose tailored waist created a remarkably flattering silhouette.",
+        "zh": "店员推荐了一条裹身裙，其收腰剪裁勾勒出非常显身材的轮廓。",
+        "blankTarget": "flattering"
+      }
+    ]
+  },
+  {
+    "id": "u07-0879-medium",
+    "term": "medium",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈmiːdiəm/",
+    "ipaUs": "/ˈmiːdiəm/",
+    "meaning": "中等的，适中的",
+    "textbookFocus": "本单元指服装尺码“中号的（M）”（small, medium, large）或尺寸、程度“中等的、适中的”；作名词指“媒介、介质”（复数 media/mediums）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 1",
+        "bookPage": 231,
+        "orderInSection": 6,
+        "meaningBook": "中等的，适中的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈmiːdjəm/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a medium size",
+        "zh": "中号尺码"
+      },
+      {
+        "en": "of medium height",
+        "zh": "中等身高"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 medius（中间的）",
+      "tip": "买衣服看吊牌 S / M / L，其中的 M 就是 medium；在牛排熟度里 medium 指五分熟。"
+    },
+    "wordForms": [
+      {
+        "form": "media",
+        "pos": "n.",
+        "meaning": "媒体，媒介（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "average",
+        "pos": "adj.",
+        "meaning": "平均的，普通的",
+        "diff": "medium 强调处于大与小、高与低之间的“中档/中号”；average 强调算术平均或大众普通水平。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Could you check whether this wool sweater is still available in a medium?",
+        "zh": "您能帮忙查一下这件羊毛衫还有没有中号吗？",
+        "blankTarget": "medium"
+      }
+    ]
+  },
+  {
+    "id": "u07-0880-pajamas",
+    "term": "pajamas",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/pəˈdʒɑːməz/",
+    "ipaUs": "/pəˈdʒæməz/",
+    "meaning": "（一套）睡衣裤",
+    "textbookFocus": "复数名词“（成套的）睡衣裤”（美式拼作 pajamas，英式拼作 pyjamas），量词用 a pair of。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 1",
+        "bookPage": 231,
+        "orderInSection": 7,
+        "meaningBook": "（一套）睡衣裤",
+        "posBook": "n.",
+        "ipaBook": "/pəˈdʒɑːməz/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a pair of silk pajamas",
+        "zh": "一套真丝睡衣裤"
+      },
+      {
+        "en": "change into pajamas",
+        "zh": "换上睡衣"
+      }
+    ],
+    "memory": {
+      "roots": "经印地语和波斯语 pāy-jāma（腿部衣物，原指宽松长裤）进入英语",
+      "tip": "注意英美拼写与元音差异：美式 pajamas（/æ/），英式 pyjamas（/ɑː/），口语常昵称 PJs。"
+    },
+    "wordForms": [
+      {
+        "form": "pyjamas",
+        "pos": "n.",
+        "meaning": "睡衣裤（英式拼写）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "nightgown",
+        "pos": "n.",
+        "meaning": "女睡袍，连衣睡裙",
+        "diff": "pajamas 指分体式上衣加长裤的男女通用睡衣套装；nightgown 指一件式宽松女式睡裙。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "During the winter sale, flannel pajamas were among the fastest-selling items in the sleepwear department.",
+        "zh": "冬季促销期间，法兰绒睡衣裤是睡衣部最畅销的商品之一。",
+        "blankTarget": "pajamas"
+      }
+    ]
+  },
+  {
+    "id": "u07-0881-pants",
+    "term": "pants",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/pænts/",
+    "ipaUs": "/pænts/",
+    "meaning": "裤子",
+    "textbookFocus": "关键英美差异词！美式英语中 pants 指“长裤”（= 英式 trousers）；而在英式英语中 pants 通常指“内裤”，使用需注意语境。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 1",
+        "bookPage": 231,
+        "orderInSection": 8,
+        "meaningBook": "裤子",
+        "posBook": "n.",
+        "ipaBook": "/pænts/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "dress pants",
+        "zh": "正装西裤（美）"
+      },
+      {
+        "en": "a pair of khaki pants",
+        "zh": "一条卡其色长裤（美）"
+      }
+    ],
+    "memory": {
+      "roots": "由 pantaloons（宽长裤）缩略而来",
+      "tip": "牢记英美避坑点：美国说 pants = 裤子，英国说 trousers = 裤子、pants = 内裤。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "trousers",
+        "pos": "n.",
+        "meaning": "长裤（英式常用）",
+        "diff": "指“外穿长裤”时，英式用 trousers，美式用 pants；在英国场合慎用 pants 指外裤以免误会。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "He tried on two pairs of navy dress pants before choosing the one with a cleaner fit.",
+        "zh": "他试穿了两条藏青色西裤，最后选了更合身利落的那一条。",
+        "blankTarget": "pants"
+      }
+    ]
+  },
+  {
+    "id": "u07-0882-pantyhose",
+    "term": "pantyhose",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈpæntihəʊz/",
+    "ipaUs": "/ˈpæntihoʊz/",
+    "meaning": "女用（连）裤袜",
+    "textbookFocus": "美式英语常用词“女用连裤袜、丝袜”（英式常称 tights），不可数或按双计（a pair of pantyhose）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 1",
+        "bookPage": 231,
+        "orderInSection": 9,
+        "meaningBook": "女用（连）裤袜",
+        "posBook": "n.",
+        "ipaBook": "/ˈpæntɪˌhəʊz/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "sheer pantyhose",
+        "zh": "薄款透明连裤袜"
+      },
+      {
+        "en": "a pair of opaque pantyhose",
+        "zh": "一条不透明连裤袜"
+      }
+    ],
+    "memory": {
+      "roots": "panty（内裤）+ hose（长袜，古义指紧身裤袜，与 hosiery 同源）",
+      "tip": "将内裤（panty）与长袜（hose）连为一体，就是“连裤袜”；英式对应词为 tights。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "stockings",
+        "pos": "n.",
+        "meaning": "长筒袜",
+        "diff": "pantyhose 是连腰一体的连裤袜；stockings 是左右分开、只穿到大腿处的两只长筒袜。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Neutral sheer pantyhose used to be mandatory in many banking dress codes, though rules have gradually relaxed.",
+        "zh": "肉色薄款连裤袜过去在许多银行着装规定中是强制要求的，不过如今规定已逐渐放宽。",
+        "blankTarget": "pantyhose"
+      }
+    ]
+  },
+  {
+    "id": "u07-0883-particularly",
+    "term": "particularly",
+    "category": "word",
+    "pos": "adv.",
+    "ipaUk": "/pəˈtɪkjələli/",
+    "ipaUs": "/pərˈtɪkjələrli/",
+    "meaning": "特别地，尤其地",
+    "textbookFocus": "高频程度副词“特别地、尤其地”，常用于强调某一点（not particularly 表示委婉否定“并不怎么……”）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 1",
+        "bookPage": 231,
+        "orderInSection": 10,
+        "meaningBook": "特别地，尤其地",
+        "posBook": "adv.",
+        "ipaBook": "/pəˈtɪkjuləlɪ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "particularly suitable for",
+        "zh": "特别适合于"
+      },
+      {
+        "en": "not particularly expensive",
+        "zh": "并不是特别贵"
+      }
+    ],
+    "memory": {
+      "roots": "particular（特定的，挑剔的）+ -ly",
+      "tip": "注意发音清晰连贯，词尾是 -lar-ly；可替换为 especially，用于写作提亮。"
+    },
+    "wordForms": [
+      {
+        "form": "particular",
+        "pos": "adj./n.",
+        "meaning": "特定的，挑剔的；细节"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "especially",
+        "pos": "adv.",
+        "meaning": "尤其，特别",
+        "diff": "两者大多可互换；not particularly 极其地道地用于委婉否定（“不太……”），比 not especially 更常用。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Natural fabrics such as linen and cotton are particularly comfortable during humid summer months.",
+        "zh": "亚麻和纯棉等天然面料在潮湿的夏季穿着格外舒适。",
+        "blankTarget": "particularly"
+      }
+    ]
+  },
+  {
+    "id": "u07-0884-sandal",
+    "term": "sandal",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈsændl/",
+    "ipaUs": "/ˈsændl/",
+    "meaning": "凉鞋",
+    "textbookFocus": "可数名词“凉鞋”，日常生活中几乎总以复数形式 sandals 出现（a pair of sandals）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 1",
+        "bookPage": 231,
+        "orderInSection": 11,
+        "meaningBook": "凉鞋",
+        "posBook": "n.",
+        "ipaBook": "/ˈsændl/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "leather sandals",
+        "zh": "皮质凉鞋"
+      },
+      {
+        "en": "flat sandals",
+        "zh": "平底凉鞋"
+      }
+    ],
+    "memory": {
+      "roots": "经拉丁语 sandalium、希腊语 sandalon（系带木底凉鞋）进入英语",
+      "tip": "注意拼写不要与 scandal（丑闻）混淆：少一个 c 就是凉鞋 sandal！"
+    },
+    "wordForms": [
+      {
+        "form": "sandals",
+        "pos": "n.",
+        "meaning": "凉鞋（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "slipper",
+        "pos": "n.",
+        "meaning": "拖鞋",
+        "diff": "sandal 是有绊带固定、供外出穿着的凉鞋；slipper 多指无后跟、在室内穿的软底拖鞋。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Although open-toed sandals keep your feet cool, many laboratories prohibit them for safety reasons.",
+        "zh": "尽管露趾凉鞋穿起来很凉爽，但出于安全考虑，许多实验室禁止穿着。",
+        "blankTarget": "sandals"
+      }
+    ]
+  },
+  {
+    "id": "u07-0885-shopper",
+    "term": "shopper",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈʃɒpə(r)/",
+    "ipaUs": "/ˈʃɑːpər/",
+    "meaning": "顾客，买东西的人；购物者",
+    "textbookFocus": "可数名词“购物者、逛商店买东西的顾客”，在百货商场与零售业语境中高频使用（如 online shopper, window shopper）。",
+    "cefr": null,
+    "syllabusLevel": "extra",
+    "primaryUnit": 7,
+    "units": [
+      7,
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 1",
+        "bookPage": 231,
+        "orderInSection": 12,
+        "meaningBook": "顾客，买东西的人",
+        "posBook": "n.",
+        "ipaBook": "/ˈʃɒpə/",
+        "cefr": null,
+        "syllabusLevel": null
+      },
+      {
+        "glossary": "reading",
+        "unit": 10,
+        "section": "Text C",
+        "bookPage": 244,
+        "orderInSection": 43,
+        "meaningBook": "购物者",
+        "posBook": "n.",
+        "ipaBook": "/ˈʃɒpə/",
+        "cefr": null,
+        "syllabusLevel": "extra"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "holiday shoppers",
+        "zh": "节假日购物者"
+      },
+      {
+        "en": "a personal shopper",
+        "zh": "私人购物顾问"
+      }
+    ],
+    "memory": {
+      "roots": "shop（购物）+ 双写 p + -er（人）",
+      "tip": "注意双写辅音字母 p（shop → shopper），表示“正在逛店采购的人”。"
+    },
+    "wordForms": [
+      {
+        "form": "shop",
+        "pos": "n./v.",
+        "meaning": "商店；购物"
+      },
+      {
+        "form": "shopping",
+        "pos": "n.",
+        "meaning": "购物，采购"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "customer",
+        "pos": "n.",
+        "meaning": "顾客，客户",
+        "diff": "customer 泛指购买任何商品或服务（如银行、餐厅）的顾客；shopper 专指在商店或电商平台挑选购物的消费者。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Department stores often place cosmetics and accessories near the main entrance to attract passing shoppers.",
+        "zh": "百货商场通常把化妆品和配饰摆放在主入口附近，以吸引路过的购物者。",
+        "blankTarget": "shoppers"
+      }
+    ]
+  },
+  {
+    "id": "u07-0886-sock",
+    "term": "sock",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/sɒk/",
+    "ipaUs": "/sɑːk/",
+    "meaning": "短袜",
+    "textbookFocus": "基础服饰词“短袜”，通常成对使用复数 socks（a pair of socks）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 1",
+        "bookPage": 231,
+        "orderInSection": 13,
+        "meaningBook": "短袜",
+        "posBook": "n.",
+        "ipaBook": "/sɒk/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "ankle socks",
+        "zh": "船袜，齐踝短袜"
+      },
+      {
+        "en": "wool socks",
+        "zh": "羊毛短袜"
+      }
+    ],
+    "memory": {
+      "tip": "成组对比袜类词汇：socks（短袜）、stockings（长筒袜）、pantyhose/tights（连裤袜）、hosiery（袜类总称）。"
+    },
+    "wordForms": [
+      {
+        "form": "socks",
+        "pos": "n.",
+        "meaning": "短袜（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "stocking",
+        "pos": "n.",
+        "meaning": "长筒袜",
+        "diff": "sock 一般指男女皆穿、长度在脚踝至小腿的棉/毛短袜；stocking 多指及膝或至大腿的女用长筒丝袜（或圣诞长袜）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "In classic menswear etiquette, dress socks should match the color of the trousers rather than the shoes.",
+        "zh": "在经典男装礼仪中，正装短袜的颜色应当与西裤而不是皮鞋相呼应。",
+        "blankTarget": "socks"
+      }
+    ]
+  },
+  {
+    "id": "u07-0887-stocking",
+    "term": "stocking",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈstɒkɪŋ/",
+    "ipaUs": "/ˈstɑːkɪŋ/",
+    "meaning": "长袜",
+    "textbookFocus": "可数名词“长筒袜”（通常用复数 stockings），既指女用长筒丝袜，也指圣诞夜挂在壁炉边的长袜（Christmas stocking）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 1",
+        "bookPage": 231,
+        "orderInSection": 14,
+        "meaningBook": "长袜",
+        "posBook": "n.",
+        "ipaBook": "/ˈstɒkɪŋ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "silk stockings",
+        "zh": "真丝长筒袜"
+      },
+      {
+        "en": "nylon stockings",
+        "zh": "尼龙长筒袜"
+      }
+    ],
+    "memory": {
+      "tip": "与 sock（短袜）对比记忆：stocking 拼写更长，袜筒也更长（长筒袜）。"
+    },
+    "wordForms": [
+      {
+        "form": "stockings",
+        "pos": "n.",
+        "meaning": "长筒袜（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "tights",
+        "pos": "n.",
+        "meaning": "连裤袜（英）",
+        "diff": "tights（美式 pantyhose）是一体式连裤袜；stockings 是两只独立、不连腰的长筒袜。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Before pantyhose became widely popular in the 1960s, women mainly wore nylon stockings.",
+        "zh": "在 20 世纪 60 年代连裤袜广泛流行之前，女性主要穿着尼龙长筒袜。",
+        "blankTarget": "stockings"
+      }
+    ]
+  },
+  {
+    "id": "u07-0888-sweater",
+    "term": "sweater",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈswetə(r)/",
+    "ipaUs": "/ˈswetər/",
+    "meaning": "针织衫，羊毛衫",
+    "textbookFocus": "服饰核心词“毛衣、针织衫”，美式英语最常用（英式常称 jumper），通常指长袖针织套头衫或毛衣。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 1",
+        "bookPage": 231,
+        "orderInSection": 15,
+        "meaningBook": "针织衫，羊毛衫",
+        "posBook": "n.",
+        "ipaBook": "/ˈswetə/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a cashmere sweater",
+        "zh": "一件羊绒衫"
+      },
+      {
+        "en": "a V-neck sweater",
+        "zh": "一件V领毛衣"
+      }
+    ],
+    "memory": {
+      "roots": "sweat（出汗）+ -er（物），原指运动员训练时为发汗穿的厚毛衣",
+      "tip": "注意读音：字母组合 ea 发短元音 /e/（同 sweat），切勿读成 /iː/（sweet）。"
+    },
+    "wordForms": [
+      {
+        "form": "sweaters",
+        "pos": "n.",
+        "meaning": "毛衣，针织衫（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "sweatshirt",
+        "pos": "n.",
+        "meaning": "运动卫衣",
+        "diff": "sweater 是毛线或针织材质的毛衣；sweatshirt 是厚棉布做的休闲卫衣。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Layering a fine-gauge sweater over a collared shirt creates a neat smart-casual look for autumn.",
+        "zh": "在有领衬衫外叠穿一件细针织毛衣，能打造出利落的秋季商务休闲造型。",
+        "blankTarget": "sweater"
+      }
+    ]
+  },
+  {
+    "id": "u07-0889-underwear",
+    "term": "underwear",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈʌndəweə(r)/",
+    "ipaUs": "/ˈʌndərwer/",
+    "meaning": "衬衣，内衣",
+    "textbookFocus": "不可数集合名词“内衣（总称）”，涵盖男女内裤、内衣背心等，不能直接加 -s。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 1",
+        "bookPage": 231,
+        "orderInSection": 16,
+        "meaningBook": "衬衣，内衣",
+        "posBook": "n.",
+        "ipaBook": "/ˈʌndəweə/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "thermal underwear",
+        "zh": "保暖内衣"
+      },
+      {
+        "en": "cotton underwear",
+        "zh": "纯棉内衣"
+      }
+    ],
+    "memory": {
+      "roots": "under（在里面，贴身）+ wear（穿戴物）",
+      "tip": "穿在最里面的是 underwear，穿在最外面的是 outerwear，穿在脚上的是 footwear，三者全为不可数名词。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "lingerie",
+        "pos": "n.",
+        "meaning": "女式精致内衣",
+        "diff": "underwear 是男女通用的中性日常内衣总称；lingerie 专指款式精致、常含蕾丝或丝绸的女士内衣与睡衣。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Travelers visiting cold climates should pack moisture-wicking thermal underwear as a base layer.",
+        "zh": "前往寒冷地区旅行的人应当打包吸湿排汗的保暖内衣作为打底。",
+        "blankTarget": "underwear"
+      }
+    ]
+  },
+  {
+    "id": "u07-0890-v-neck",
+    "term": "V-neck",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈviː nek/",
+    "ipaUs": "/ˈviː nek/",
+    "meaning": "鸡心型衣领",
+    "textbookFocus": "服饰词“V字领、鸡心领；V领毛衣/T恤”，既可作名词，也常直接作定语修饰上衣（V-neck sweater/T-shirt），注意首字母 V 通常大写。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 1",
+        "bookPage": 231,
+        "orderInSection": 17,
+        "meaningBook": "鸡心型衣领",
+        "posBook": "n.",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a V-neck sweater",
+        "zh": "一件V领毛衣"
+      },
+      {
+        "en": "wear a classic V-neck",
+        "zh": "穿一件经典V领上衣"
+      }
+    ],
+    "memory": {
+      "roots": "字母 V（形状）+ neck（衣领）",
+      "tip": "以形记忆：领口呈英文字母 V 状，对应圆领是 crew-neck（或 round-neck），高领是 turtleneck。"
+    },
+    "wordForms": [
+      {
+        "form": "V-necked",
+        "pos": "adj.",
+        "meaning": "V领的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "crew neck",
+        "pos": "n.",
+        "meaning": "圆领（上衣）",
+        "diff": "V-neck 是前胸呈尖角 V 字形的领口；crew neck 是紧贴颈根的圆形领口。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "A dark wool V-neck works well over a crisp white shirt and tie in business-casual offices.",
+        "zh": "在商务休闲风格的办公室里，深色羊毛V领衫内搭挺括白衬衫和领带非常得体。",
+        "blankTarget": "V-neck"
+      }
+    ]
+  },
+  {
+    "id": "u07-0891-running-shoes",
+    "term": "running shoes",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "跑鞋",
+    "textbookFocus": "常用复数短语“跑鞋、跑步运动鞋”，强调带有缓震与支撑功能的专业运动鞋，区别于休闲板鞋 sneakers。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 1",
+        "bookPage": 231,
+        "orderInSection": 19,
+        "meaningBook": "跑鞋",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a pair of cushioned running shoes",
+        "zh": "一双缓震跑鞋"
+      },
+      {
+        "en": "lightweight running shoes",
+        "zh": "轻量化跑鞋"
+      }
+    ],
+    "memory": {
+      "tip": "动名词作定语表用途：running shoes = shoes for running（专供跑步的鞋）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "sneakers",
+        "pos": "n.",
+        "meaning": "运动鞋，休闲球鞋（美；英式称 trainers）",
+        "diff": "sneakers 泛指各类橡胶底运动休闲鞋；running shoes 专指为跑步设计的缓震跑鞋。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Many commuters wear comfortable running shoes on the subway and change into leather loafers at the office.",
+        "zh": "许多通勤族坐地铁时穿舒适的跑鞋，到了办公室再换上皮质乐福鞋。",
+        "blankTarget": "running shoes"
+      }
+    ]
+  },
+  {
+    "id": "u07-0892-try-on",
+    "term": "try on",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "试穿",
+    "textbookFocus": "购物必会动词短语“试穿（衣物、鞋帽）”；注意人称代词作宾语时必须放在中间（try it on / try them on），不能说 try on it。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7,
+      10
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 1",
+        "bookPage": 231,
+        "orderInSection": 20,
+        "meaningBook": "试穿",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      },
+      {
+        "glossary": "listening",
+        "unit": 10,
+        "section": "Lesson 2",
+        "bookPage": 233,
+        "orderInSection": 47,
+        "meaningBook": "试穿",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "try on a jacket",
+        "zh": "试穿一件夹克"
+      },
+      {
+        "en": "try them on for size",
+        "zh": "试穿一下看尺码是否合适"
+      }
+    ],
+    "memory": {
+      "tip": "区分两个短语：try on（把衣服穿在身上试穿）；try out（试用设备、尝试新方法或参加选拔）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "try out",
+        "pos": "phr. v.",
+        "meaning": "试用，测试；参加选拔",
+        "diff": "试穿衣物、鞋子、眼镜用 try on；试用产品、实验新点子用 try out。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Because sizing varies across brands, shoppers usually prefer to try on blazers before purchasing them.",
+        "zh": "由于不同品牌的尺码有所差异，顾客通常更倾向于在购买西装外套前先试穿。",
+        "blankTarget": "try on"
+      }
+    ]
+  },
+  {
+    "id": "u07-0893-accessory",
+    "term": "accessory",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/əkˈsesəri/",
+    "ipaUs": "/əkˈsesəri/",
+    "meaning": "（妇女手提包之类的）装饰品，搭配物",
+    "textbookFocus": "时尚与百货高频词“配饰、搭配物”（如包、围巾、皮带、首饰等，常用复数 accessories）；此外也指设备“配件”或法律上的“从犯”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 21,
+        "meaningBook": "（妇女手提包之类的）装饰品，搭配物",
+        "posBook": "n.",
+        "ipaBook": "/əkˈsesərɪ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "fashion accessories",
+        "zh": "时尚配饰"
+      },
+      {
+        "en": "the accessories department",
+        "zh": "配饰专柜/部门"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 accedere（附加、靠近，由 ad- + cedere“走”构成）",
+      "tip": "附加在主服装之外点缀造型的物品就是 accessory；注意拼写为双 c 双 s（ac-ces-so-ry）。"
+    },
+    "wordForms": [
+      {
+        "form": "accessories",
+        "pos": "n.",
+        "meaning": "配饰，配件（复数）"
+      },
+      {
+        "form": "accessorize",
+        "pos": "v.",
+        "meaning": "给（服装）搭配饰品"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "jewelry",
+        "pos": "n.",
+        "meaning": "珠宝首饰",
+        "diff": "jewelry 专指项链、戒指、耳环等首饰（不可数）；accessory 范围更广（可数），还包括手袋、帽子、腰带、围巾和墨镜。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "A well-chosen leather belt or silk scarf can elevate a simple outfit as a refined accessory.",
+        "zh": "一条精心挑选的皮带或真丝围巾可以作为精致配饰，提升简约穿搭的质感。",
+        "blankTarget": "accessory"
+      }
+    ]
+  },
+  {
+    "id": "u07-0894-basement",
+    "term": "basement",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈbeɪsmənt/",
+    "ipaUs": "/ˈbeɪsmənt/",
+    "meaning": "地下室",
+    "textbookFocus": "名词“地下室；百货商场的地下层（B1）”，常设超市、家居或折扣区（bargain basement）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 22,
+        "meaningBook": "地下室",
+        "posBook": "n.",
+        "ipaBook": "/ˈbeɪsmənt/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "in the basement",
+        "zh": "在地下室 / 地下一层"
+      },
+      {
+        "en": "a bargain basement",
+        "zh": "地下特卖场，廉价部"
+      }
+    ],
+    "memory": {
+      "roots": "base（底部，地基）+ -ment（名词后缀）",
+      "tip": "建筑最底部（base）的楼层即 basement，在商场导览图里常标作 B（Basement）。"
+    },
+    "wordForms": [
+      {
+        "form": "basements",
+        "pos": "n.",
+        "meaning": "地下室（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "cellar",
+        "pos": "n.",
+        "meaning": "地窖，酒窖",
+        "diff": "basement 指住宅或商场的地下楼层，通常可居住或营业；cellar 侧重用于储藏酒类、杂物或食物的地窖。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The department store located its gourmet food hall and kitchenware section in the basement.",
+        "zh": "这家百货商场把精品美食厅和厨具区设在了地下一层。",
+        "blankTarget": "basement"
+      }
+    ]
+  },
+  {
+    "id": "u07-0895-blazer",
+    "term": "blazer",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈbleɪzə(r)/",
+    "ipaUs": "/ˈbleɪzər/",
+    "meaning": "宽松运动外衣",
+    "textbookFocus": "服饰关键词“休闲西装外套、单西”（不配成套同料西裤的休闲/商务单件西服上衣，常带金属扣或校徽）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 23,
+        "meaningBook": "宽松运动外衣",
+        "posBook": "n.",
+        "ipaBook": "/ˈbleɪzə/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a navy blazer",
+        "zh": "一件藏青色单西外套"
+      },
+      {
+        "en": "a tailored blazer",
+        "zh": "一件剪裁合体的西装外套"
+      }
+    ],
+    "memory": {
+      "roots": "源自 19 世纪剑桥大学划船队穿着的鲜艳条纹外套（因颜色耀眼如火焰 blaze 而得名）",
+      "tip": "区别 suit jacket（成套西服上衣）与 blazer（可自由混搭牛仔裤或卡其裤的单件西装外套）。"
+    },
+    "wordForms": [
+      {
+        "form": "blazers",
+        "pos": "n.",
+        "meaning": "单件西装外套（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "suit",
+        "pos": "n.",
+        "meaning": "成套西装",
+        "diff": "suit 指同面料成套穿的西装外套加裤子/裙子；blazer 则是单独穿着、常与异色下装混搭的休闲西装上衣。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Throwing a structured navy blazer over a plain T-shirt immediately makes an outfit look sharper.",
+        "zh": "在纯色T恤外搭一件挺括的藏青色西装外套，立刻能让整体穿搭显得更加干练。",
+        "blankTarget": "blazer"
+      }
+    ]
+  },
+  {
+    "id": "u07-0896-buffet",
+    "term": "buffet",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈbʊfeɪ/",
+    "ipaUs": "/bəˈfeɪ/",
+    "meaning": "自助餐厅",
+    "textbookFocus": "名词“自助餐；自助餐厅”，注意源自法语，词尾字母 t 不发音，读作 /-feɪ/。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 24,
+        "meaningBook": "自助餐厅",
+        "posBook": "n.",
+        "ipaBook": "/buˈfeɪ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a breakfast buffet",
+        "zh": "自助早餐"
+      },
+      {
+        "en": "a buffet restaurant",
+        "zh": "自助餐厅"
+      }
+    ],
+    "memory": {
+      "roots": "借自法语 buffet（餐具柜，冷餐台）",
+      "tip": "牢记法语借词发音规则：词尾 -et 读 /eɪ/（类似 ballet 芭蕾、gourmet 美食），t 不发音。"
+    },
+    "wordForms": [
+      {
+        "form": "buffets",
+        "pos": "n.",
+        "meaning": "自助餐（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "cafeteria",
+        "pos": "n.",
+        "meaning": "自助食堂",
+        "diff": "cafeteria 指学校、医院或公司的日常自助食堂（按菜计价）；buffet 多指酒店、宴会或自助餐厅中付固定费用任选菜品的自助餐。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "After hours of shopping, they stopped for lunch at the self-service buffet on the top floor.",
+        "zh": "逛了几个小时街后，他们在顶楼的自助餐厅停下来吃午饭。",
+        "blankTarget": "buffet"
+      }
+    ]
+  },
+  {
+    "id": "u07-0897-bureau",
+    "term": "bureau",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈbjʊərəʊ/",
+    "ipaUs": "/ˈbjʊroʊ/",
+    "meaning": "（政府或组织机构的）局，所，司，处",
+    "textbookFocus": "名词“（政府或机构的）局、司、处、办事处”（如 information bureau, weather bureau）；在美式英语中也可指带抽屉的“五斗柜”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 25,
+        "meaningBook": "（政府或组织机构的）局，所，司，处",
+        "posBook": "n.",
+        "ipaBook": "/ˈbjʊərəʊ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "an information bureau",
+        "zh": "问讯处，信息咨询处"
+      },
+      {
+        "en": "a travel bureau",
+        "zh": "旅行社，旅游局"
+      }
+    ],
+    "memory": {
+      "roots": "借自法语 bureau（原本指铺在写字台上的粗呢布，后引申为办公桌及办公机构）",
+      "tip": "复数形式保留法语拼法 bureaux，也可用英语化复数 bureaus；相关词 bureaucracy（官僚体制）。"
+    },
+    "wordForms": [
+      {
+        "form": "bureaus",
+        "pos": "n.",
+        "meaning": "局，办事处（复数，亦作 bureaux）"
+      },
+      {
+        "form": "bureaucracy",
+        "pos": "n.",
+        "meaning": "官僚机构，官僚作风"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "agency",
+        "pos": "n.",
+        "meaning": "代理机构，专门机构",
+        "diff": "bureau 常指政府下属职能“局/处”或机构内部的咨询办事处；agency 多指提供中介、广告或专门公共服务的机构。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Shoppers seeking tax-refund forms were directed to the customer service bureau near the east exit.",
+        "zh": "需要办理退税单的顾客被引往东出口附近的客户服务处。",
+        "blankTarget": "bureau"
+      }
+    ]
+  },
+  {
+    "id": "u07-0898-elevator",
+    "term": "elevator",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈelɪveɪtə(r)/",
+    "ipaUs": "/ˈelɪveɪtər/",
+    "meaning": "电梯，升降机",
+    "textbookFocus": "美式英语常用词“（厢式）电梯、升降机”，对应的英式常用词为 lift。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 26,
+        "meaningBook": "电梯，升降机",
+        "posBook": "n.",
+        "ipaBook": "/ˈelɪveɪtə/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "take the elevator",
+        "zh": "乘电梯"
+      },
+      {
+        "en": "an elevator shaft",
+        "zh": "电梯井"
+      }
+    ],
+    "memory": {
+      "roots": "elevate（举起，提升，来自拉丁语 levis“轻的”）+ -or（表示器械）",
+      "tip": "把人“提升（elevate）”到高楼层的机器就是 elevator；对比 escalator（自动扶梯）。"
+    },
+    "wordForms": [
+      {
+        "form": "elevate",
+        "pos": "v.",
+        "meaning": "提升，抬高"
+      },
+      {
+        "form": "elevation",
+        "pos": "n.",
+        "meaning": "海拔；提升"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "escalator",
+        "pos": "n.",
+        "meaning": "自动扶梯",
+        "diff": "elevator 是垂直封闭运行的厢式电梯（英式称 lift）；escalator 是倾斜循环运行的阶梯式自动扶梯。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Take the elevator to the fourth floor if you are looking for men's formal wear and luggage.",
+        "zh": "如果您要找男士正装和箱包，请乘电梯到四楼。",
+        "blankTarget": "elevator"
+      }
+    ]
+  },
+  {
+    "id": "u07-0899-escalator",
+    "term": "escalator",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈeskəleɪtə(r)/",
+    "ipaUs": "/ˈeskəleɪtər/",
+    "meaning": "电动扶梯，自动扶梯",
+    "textbookFocus": "商场与地铁常见词“自动扶梯、电动扶梯”，英美通用。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 27,
+        "meaningBook": "电动扶梯，自动扶梯",
+        "posBook": "n.",
+        "ipaBook": "/ˈeskəleɪtə/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "ride the escalator",
+        "zh": "搭乘自动扶梯"
+      },
+      {
+        "en": "by the escalator",
+        "zh": "在自动扶梯旁"
+      }
+    ],
+    "memory": {
+      "roots": "源自拉丁语 scala（梯子，阶梯），原为 1900 年注册的商标名，后演变为通用词",
+      "tip": "与 scale（刻度/攀登）、escalate（逐步升级）同源，看到 scal- 联想到“一级级台阶”。"
+    },
+    "wordForms": [
+      {
+        "form": "escalate",
+        "pos": "v.",
+        "meaning": "逐步升级，加剧"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "elevator",
+        "pos": "n.",
+        "meaning": "厢式电梯",
+        "diff": "escalator 是斜坡台阶式电动扶梯；elevator 是垂直升降的封闭式电梯。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The shoe department is directly ahead as soon as you step off the escalator on the second floor.",
+        "zh": "上了二楼自动扶梯，正前方就是鞋履部。",
+        "blankTarget": "escalator"
+      }
+    ]
+  },
+  {
+    "id": "u07-0900-hosiery",
+    "term": "hosiery",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈhəʊziəri/",
+    "ipaUs": "/ˈhoʊʒəri/",
+    "meaning": "针织品；袜类",
+    "textbookFocus": "不可数集合名词，百货商场楼层导览高频词，意为“袜类（短袜、长袜、连裤袜等总称）；针织袜品”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 29,
+        "meaningBook": "针织品；袜类",
+        "posBook": "n.",
+        "ipaBook": "/ˈhəʊzɪərɪ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "the hosiery department",
+        "zh": "袜类专柜/部门"
+      },
+      {
+        "en": "fine hosiery",
+        "zh": "高档丝袜/袜品"
+      }
+    ],
+    "memory": {
+      "roots": "hose（袜类，古义长筒袜）+ -ery（集合名词后缀，表品类或商店）",
+      "tip": "与 pantyhose（连裤袜）里的 hose 同源，在大型百货商场标牌上经常见到 Hosiery。"
+    },
+    "wordForms": [
+      {
+        "form": "hose",
+        "pos": "n.",
+        "meaning": "袜类（总称）；软管"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "socks",
+        "pos": "n.",
+        "meaning": "短袜",
+        "diff": "socks 仅指普通短袜（可数复数）；hosiery 是商业零售领域的不可数总称，涵盖丝袜、连裤袜、长短袜。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "You will find opaque tights, wool socks, and sheer stockings grouped together in the hosiery section.",
+        "zh": "您可以在袜品区一并找到不透明连裤袜、羊毛短袜和薄款长筒袜。",
+        "blankTarget": "hosiery"
+      }
+    ]
+  },
+  {
+    "id": "u07-0901-humid",
+    "term": "humid",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈhjuːmɪd/",
+    "ipaUs": "/ˈhjuːmɪd/",
+    "meaning": "潮湿的，湿润的",
+    "textbookFocus": "形容气候或空气“潮湿的、湿热的”，本单元常用来说明为何热带/亚热带地区需要穿轻薄透气面料。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 30,
+        "meaningBook": "潮湿的，湿润的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈhjuːmɪd/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "hot and humid weather",
+        "zh": "炎热潮湿的天气"
+      },
+      {
+        "en": "a humid summer afternoon",
+        "zh": "闷热潮湿的夏日下午"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 humidus（潮湿的，来自 humere“湿润”）",
+      "tip": "派生词 humidity（湿度）、humidifier（加湿器）在天气预报和家电中都很常见。"
+    },
+    "wordForms": [
+      {
+        "form": "humidity",
+        "pos": "n.",
+        "meaning": "湿度，潮湿"
+      },
+      {
+        "form": "humidifier",
+        "pos": "n.",
+        "meaning": "加湿器"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "damp",
+        "pos": "adj.",
+        "meaning": "潮湿的，微湿的",
+        "diff": "humid 多形容天气和空气湿热闷人；damp 多形容墙壁、地面、衣物或阴冷天气带来的湿漉漉感觉。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Heavy synthetic fabrics cling uncomfortably to the skin in hot, humid climates.",
+        "zh": "在炎热潮湿的气候里，厚重的化纤面料会不舒服地贴在皮肤上。",
+        "blankTarget": "humid"
+      }
+    ]
+  },
+  {
+    "id": "u07-0902-jeans",
+    "term": "jeans",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/dʒiːnz/",
+    "ipaUs": "/dʒiːnz/",
+    "meaning": "牛仔裤",
+    "textbookFocus": "复数名词“牛仔裤”，搭配量词 a pair of，作主语时谓语用复数（These jeans fit well）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 32,
+        "meaningBook": "牛仔裤",
+        "posBook": "n.",
+        "ipaBook": "/dʒiːnz/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a pair of dark jeans",
+        "zh": "一条深色牛仔裤"
+      },
+      {
+        "en": "slim-fit jeans",
+        "zh": "修身牛仔裤"
+      }
+    ],
+    "memory": {
+      "roots": "源自意大利港口城市热那亚（Genoa，法语 Gênes），历史上以出产结实斜纹棉布闻名",
+      "tip": "注意复数形态 jeans 与动词单复数一致，且不可说 a jeans，须说 a pair of jeans。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "denim",
+        "pos": "n.",
+        "meaning": "牛仔布，丹宁面料",
+        "diff": "denim 是不可数名词，指制作牛仔服的粗斜纹布料；jeans 是复数名词，特指牛仔裤这一服装单品。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Even on casual Fridays, clean dark jeans without rips are preferred over faded, distressed pairs.",
+        "zh": "即便在休闲周五，干净无破洞的深色牛仔裤也比褪色做旧款更受欢迎。",
+        "blankTarget": "jeans"
+      }
+    ]
+  },
+  {
+    "id": "u07-0903-lightweight",
+    "term": "lightweight",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˈlaɪtweɪt/",
+    "ipaUs": "/ˈlaɪtweɪt/",
+    "meaning": "（服装等）轻量的，轻质的，薄型的",
+    "textbookFocus": "本单元形容衣物、面料或行李“轻量的、薄型的、轻便的”（如 lightweight jacket/fabric）；也可贬义指人或作品“肤浅的、无足轻重的”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 33,
+        "meaningBook": "（服装等）轻量的，轻质的，薄型的",
+        "posBook": "adj.",
+        "ipaBook": "/ˈlaɪtweɪt/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a lightweight windbreaker",
+        "zh": "一件轻便防风外套"
+      },
+      {
+        "en": "lightweight wool",
+        "zh": "轻薄羊毛面料"
+      }
+    ],
+    "memory": {
+      "roots": "light（轻的）+ weight（重量）",
+      "tip": "反义词为 heavyweight（厚重的；重量级的），买春夏外套或冲锋衣时商品标签上极常见 lightweight。"
+    },
+    "wordForms": [
+      {
+        "form": "heavyweight",
+        "pos": "adj./n.",
+        "meaning": "厚重的；重量级人物"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "thin",
+        "pos": "adj.",
+        "meaning": "薄的，瘦的",
+        "diff": "thin 仅强调厚度小（有时暗示不保暖或单薄）；lightweight 强调克重轻、穿着轻便无负担，常带褒义。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Frequent flyers prefer a lightweight blazer that packs neatly into a carry-on bag without creasing.",
+        "zh": "常旅客偏爱轻薄型西装外套，既能整齐装进登机箱又不易起皱。",
+        "blankTarget": "lightweight"
+      }
+    ]
+  },
+  {
+    "id": "u07-0904-lingerie",
+    "term": "lingerie",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈlænʒəri/",
+    "ipaUs": "/ˌlɑːnʒəˈreɪ/",
+    "meaning": "女用内衣",
+    "textbookFocus": "不可数名词，百货商场楼层常见标牌词，专指“女用精致内衣、女式睡衣”。注意源自法语的特殊发音。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 34,
+        "meaningBook": "女用内衣",
+        "posBook": "n.",
+        "ipaBook": "/ˌlænʒəˈriː/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "the lingerie department",
+        "zh": "女士内衣部"
+      },
+      {
+        "en": "lace lingerie",
+        "zh": "蕾丝女士内衣"
+      }
+    ],
+    "memory": {
+      "roots": "借自法语 lingerie（原指亚麻制品，来自 linge“亚麻布”）",
+      "tip": "注意读音不要按英文拼写直读：英音 /ˈlænʒəri/，美音 /ˌlɑːnʒəˈreɪ/，不可数名词。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "underwear",
+        "pos": "n.",
+        "meaning": "内衣（男女通用）",
+        "diff": "underwear 涵盖男女所有贴身内衣，偏日常功能性；lingerie 专指女用装饰性较强的内衣和睡衣。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The boutique redesigned its lingerie floor with softer lighting and private fitting rooms.",
+        "zh": "这家精品百货用更柔和的灯光和私密试衣间重新设计了女士内衣楼层。",
+        "blankTarget": "lingerie"
+      }
+    ]
+  },
+  {
+    "id": "u07-0905-loafer",
+    "term": "loafer",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈləʊfə(r)/",
+    "ipaUs": "/ˈloʊfər/",
+    "meaning": "平跟船鞋，懒汉鞋",
+    "textbookFocus": "鞋履专有名词“乐福鞋、平跟船鞋、一脚蹬便鞋”（无鞋带、穿脱方便，常用复数 loafers）；原义也可指“游手好闲者”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 35,
+        "meaningBook": "平跟船鞋，懒汉鞋",
+        "posBook": "n.",
+        "ipaBook": "/ˈləʊfə/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "leather loafers",
+        "zh": "皮质乐福鞋"
+      },
+      {
+        "en": "penny loafers",
+        "zh": "便士乐福鞋（经典款）"
+      }
+    ],
+    "memory": {
+      "roots": "源自 loaf（闲逛，消磨时光）+ -er，因这种无带便鞋轻松随意、适合休闲穿着而得名",
+      "tip": "中文时尚界直接音译为“乐福鞋”，特点是无鞋带、一脚蹬，兼顾舒适与商务休闲感。"
+    },
+    "wordForms": [
+      {
+        "form": "loafers",
+        "pos": "n.",
+        "meaning": "乐福鞋，平跟便鞋（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "oxford",
+        "pos": "n.",
+        "meaning": "牛津系带皮鞋",
+        "diff": "oxford 是封闭系带式正式皮鞋；loafer 是无鞋带一脚蹬式便鞋，正式度略低于牛津鞋。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Polished brown leather loafers transition smoothly from morning campus seminars to evening dinners.",
+        "zh": "擦亮的棕色皮质乐福鞋能够自如衔接上午的校园研讨会和晚上的聚餐。",
+        "blankTarget": "loafers"
+      }
+    ]
+  },
+  {
+    "id": "u07-0906-manufacture",
+    "term": "manufacture",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˌmænjuˈfæktʃə(r)/",
+    "ipaUs": "/ˌmænjuˈfæktʃər/",
+    "meaning": "生产",
+    "textbookFocus": "本单元标作名词指“（工业规模的）生产、制造”（不可数）；同样极常作及物动词“批量制造、生产”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 36,
+        "meaningBook": "生产",
+        "posBook": "n.",
+        "ipaBook": "/ˌmænjuˈfæktʃə/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "the manufacture of textiles",
+        "zh": "纺织品的生产制造"
+      },
+      {
+        "en": "clothing manufacture",
+        "zh": "服装制造业"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 manus（手，如 manual 手工的）+ facere（制作，如 factory 工厂）",
+      "tip": "原义“手工制作”，工业革命后演变为“工厂大规模制造”；派生词 manufacturer 指“制造商”。"
+    },
+    "wordForms": [
+      {
+        "form": "manufacturer",
+        "pos": "n.",
+        "meaning": "制造商，生产商"
+      },
+      {
+        "form": "manufacturing",
+        "pos": "n./adj.",
+        "meaning": "制造业；制造的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "production",
+        "pos": "n.",
+        "meaning": "生产，产量；作品制作",
+        "diff": "manufacture 专指利用机器将原材料加工成工业制成品；production 范围更广，也包括农产品产出、影视戏剧制作和产量。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Strict environmental standards now govern the manufacture of synthetic dyes used in garment factories.",
+        "zh": "如今严格的环境标准规范着服装厂所用合成染料的生产过程。",
+        "blankTarget": "manufacture"
+      }
+    ]
+  },
+  {
+    "id": "u07-0907-nightgown",
+    "term": "nightgown",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈnaɪtɡaʊn/",
+    "ipaUs": "/ˈnaɪtɡaʊn/",
+    "meaning": "女睡袍",
+    "textbookFocus": "可数名词“女式长睡袍、连衣睡裙”，美式常用 nightgown，英式也常说 nightdress 或口语 nightie。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 37,
+        "meaningBook": "女睡袍",
+        "posBook": "n.",
+        "ipaBook": "/ˈnaɪtˌɡaʊn/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a cotton nightgown",
+        "zh": "一件纯棉女睡裙"
+      },
+      {
+        "en": "a sleeveless nightgown",
+        "zh": "一件无袖女睡袍"
+      }
+    ],
+    "memory": {
+      "roots": "night（夜晚）+ gown（长裙，长袍）",
+      "tip": "“夜晚穿的长裙（gown）”即女睡袍/睡裙，与分体式的 pajamas（睡衣裤）对比记忆。"
+    },
+    "wordForms": [
+      {
+        "form": "nightgowns",
+        "pos": "n.",
+        "meaning": "女睡袍（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "bathrobe",
+        "pos": "n.",
+        "meaning": "浴袍",
+        "diff": "nightgown 是睡觉时直接穿的轻柔连衣睡裙；bathrobe 是沐浴后或居家套在睡衣外的厚实系带袍子。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "She picked out a soft cotton nightgown from the sleepwear rack on the third floor.",
+        "zh": "她在三楼的睡衣货架上挑选了一件柔软的纯棉女睡裙。",
+        "blankTarget": "nightgown"
+      }
+    ]
+  },
+  {
+    "id": "u07-0908-outerwear",
+    "term": "outerwear",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈaʊtəweə(r)/",
+    "ipaUs": "/ˈaʊtərwer/",
+    "meaning": "（总称）外衣，外套",
+    "textbookFocus": "不可数集合名词“外衣、外套总称”（涵盖大衣、夹克、风衣、羽绒服等），百货商场分区常用词。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 38,
+        "meaningBook": "（总称）外衣，外套",
+        "posBook": "n.",
+        "ipaBook": "/ˈaʊtəweə/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "winter outerwear",
+        "zh": "冬季外套类服饰"
+      },
+      {
+        "en": "waterproof outerwear",
+        "zh": "防水外套"
+      }
+    ],
+    "memory": {
+      "roots": "outer（外部的）+ wear（穿戴物）",
+      "tip": "与本单元 footwear（鞋类）、underwear（内衣）组成“-wear 不可数服装总称三剑客”。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "coat",
+        "pos": "n.",
+        "meaning": "大衣，外套",
+        "diff": "coat 是可数名词，指具体某件长外套；outerwear 是不可数集合名词，统称大衣、夹克、防风衣等所有外穿衣物。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "As temperatures drop in late October, retailers shift their window displays to feature seasonal outerwear.",
+        "zh": "随着十月下旬气温下降，零售商将橱窗陈列换成了当季外套。",
+        "blankTarget": "outerwear"
+      }
+    ]
+  },
+  {
+    "id": "u07-0909-regulation",
+    "term": "regulation",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˌreɡjuˈleɪʃn/",
+    "ipaUs": "/ˌreɡjuˈleɪʃn/",
+    "meaning": "规章，规定",
+    "textbookFocus": "名词“规章、条例、规定”（常用复数 regulations）；也作不可数名词指“监管、调控”（如 government regulation）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 39,
+        "meaningBook": "规章，规定",
+        "posBook": "n.",
+        "ipaBook": "/reɡjuˈleɪʃən/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "safety regulations",
+        "zh": "安全规章"
+      },
+      {
+        "en": "comply with regulations",
+        "zh": "遵守规定"
+      }
+    ],
+    "memory": {
+      "roots": "regulate（管理，规范，源自拉丁语 regula“尺子、规则”）+ -tion",
+      "tip": "与 regular（规则的、定期的）同源，由官方或机构正式颁布的“尺规”即 regulation。"
+    },
+    "wordForms": [
+      {
+        "form": "regulate",
+        "pos": "v.",
+        "meaning": "管制，规范；调节"
+      },
+      {
+        "form": "regulatory",
+        "pos": "adj.",
+        "meaning": "监管的，管理的"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "rule",
+        "pos": "n.",
+        "meaning": "规则",
+        "diff": "rule 使用范围最广，可指游戏、家庭或日常规则；regulation 更正式，通常指政府、行业或企业明文制定的规章条例。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Every textile supplier must meet strict fire-safety regulations before its garments can be sold locally.",
+        "zh": "每家纺织供应商都必须达到严格的防火安全规定，其服装才能在当地销售。",
+        "blankTarget": "regulations"
+      }
+    ]
+  },
+  {
+    "id": "u07-0910-restroom",
+    "term": "restroom",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈrestruːm/",
+    "ipaUs": "/ˈrestruːm/",
+    "meaning": "（旅馆、餐馆中的）洗手间",
+    "textbookFocus": "美式礼貌常用词，指商场、餐馆、旅馆等公共场所的“洗手间、卫生间”，家庭中一般不用 restroom 而用 bathroom。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 40,
+        "meaningBook": "（旅馆、餐馆中的）洗手间",
+        "posBook": "n.",
+        "ipaBook": "/ˈrestˌrum/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "public restrooms",
+        "zh": "公共洗手间"
+      },
+      {
+        "en": "Where is the restroom?",
+        "zh": "请问洗手间在哪里？"
+      }
+    ],
+    "memory": {
+      "roots": "rest（休息）+ room（房间）",
+      "tip": "委婉语对比：美式公共场所问 restroom，英式问 toilet 或 loo，加拿大常问 washroom。"
+    },
+    "wordForms": [
+      {
+        "form": "restrooms",
+        "pos": "n.",
+        "meaning": "洗手间（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "bathroom",
+        "pos": "n.",
+        "meaning": "浴室，家庭卫生间",
+        "diff": "restroom 专指公共建筑内的洗手间；bathroom 原指带浴缸/淋浴的家庭卫生间（美式口语中也可指公共卫生间）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The store directory indicates that the nearest restroom is located next to the customer service desk.",
+        "zh": "商场导览牌显示，最近的洗手间就在顾客服务台旁边。",
+        "blankTarget": "restroom"
+      }
+    ]
+  },
+  {
+    "id": "u07-0911-self-service",
+    "term": "self-service",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/ˌself ˈsɜːvɪs/",
+    "ipaUs": "/ˌself ˈsɜːrvɪs/",
+    "meaning": "自助的",
+    "textbookFocus": "复合形容词“自助的”（由顾客自取商品或自行结账的，如 self-service restaurant/checkout），多作前置定语。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 41,
+        "meaningBook": "自助的",
+        "posBook": "adj.",
+        "ipaBook": "/ˌselfˈsɜːvɪs/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a self-service restaurant",
+        "zh": "自助餐厅"
+      },
+      {
+        "en": "self-service checkout",
+        "zh": "自助结账台"
+      }
+    ],
+    "memory": {
+      "roots": "self（自己）+ service（服务）",
+      "tip": "顾客“自己服务自己”就是 self-service，在餐厅、加油站和超市结账区非常常见。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "full-service",
+        "pos": "adj.",
+        "meaning": "全套服务的，人工服务的",
+        "diff": "反义对比：self-service 由顾客自行取用或操作；full-service 由服务员提供全程人工服务。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Many modern retail stores have installed self-service kiosks to shorten waiting lines during peak hours.",
+        "zh": "许多现代零售商店安装了自助结账机，以缩短高峰期的排队时间。",
+        "blankTarget": "self-service"
+      }
+    ]
+  },
+  {
+    "id": "u07-0912-setting",
+    "term": "setting",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈsetɪŋ/",
+    "ipaUs": "/ˈsetɪŋ/",
+    "meaning": "环境",
+    "textbookFocus": "本单元核心义为“环境、场合、背景”（如 a professional/formal setting）；也可指文学作品的“时代背景”或手机的“设置（settings）”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 42,
+        "meaningBook": "环境",
+        "posBook": "n.",
+        "ipaBook": "/ˈsetɪŋ/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a formal business setting",
+        "zh": "正式商务场合"
+      },
+      {
+        "en": "in a social setting",
+        "zh": "在社交环境中"
+      }
+    ],
+    "memory": {
+      "roots": "set（放置，布置）+ 双写 t + -ing",
+      "tip": "舞台“布景（set）”引申出“场合、环境、背景”；职场写作中 in a professional setting 是高级地道表达。"
+    },
+    "wordForms": [
+      {
+        "form": "settings",
+        "pos": "n.",
+        "meaning": "环境；设置（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "environment",
+        "pos": "n.",
+        "meaning": "环境（自然或整体社会环境）",
+        "diff": "environment 涵盖自然生态或宏大成长环境；setting 侧重具体某次活动、社交或职场交流所处的“场景、场合”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "What looks effortless in a creative studio may feel out of place in a traditional banking setting.",
+        "zh": "在创意工作室里显得随性自然的穿搭，在传统银行职场环境中可能会格格不入。",
+        "blankTarget": "setting"
+      }
+    ]
+  },
+  {
+    "id": "u07-0913-stipulate",
+    "term": "stipulate",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ˈstɪpjuleɪt/",
+    "ipaUs": "/ˈstɪpjuleɪt/",
+    "meaning": "（尤指在协议或建议中）规定，约定",
+    "textbookFocus": "正式及物动词“（在合同、法规、着装条文中）明确规定、约定”，常接名词或 that 从句（从句常用虚拟语气 should + 动词原形）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 43,
+        "meaningBook": "（尤指在协议或建议中）规定，约定",
+        "posBook": "v.",
+        "ipaBook": "/ˈstɪpjuleɪt/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "stipulate a dress code",
+        "zh": "明确规定着装规范"
+      },
+      {
+        "en": "stipulate that...",
+        "zh": "规定/约定……"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 stipulari（在协议中提出正式要求、订立契约）",
+      "tip": "法律、合同与公司制度高频词，牢记搭配：The contract stipulates that...（合同明确规定……）。"
+    },
+    "wordForms": [
+      {
+        "form": "stipulation",
+        "pos": "n.",
+        "meaning": "规定，约定条款"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "specify",
+        "pos": "v.",
+        "meaning": "具体说明，指定",
+        "diff": "specify 侧重清晰具体地列出细节（如尺寸、型号）；stipulate 强调在协议、规则中具有约束力的“硬性规定”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The employment handbook clearly stipulates that laboratory staff must wear closed-toe shoes at all times.",
+        "zh": "员工手册明确规定，实验室人员在任何时候都必须穿包头鞋。",
+        "blankTarget": "stipulates"
+      }
+    ]
+  },
+  {
+    "id": "u07-0914-supervise",
+    "term": "supervise",
+    "category": "word",
+    "pos": "v.",
+    "ipaUk": "/ˈsuːpəvaɪz/",
+    "ipaUs": "/ˈsuːpərvaɪz/",
+    "meaning": "监督",
+    "textbookFocus": "动词“监督、管理、指导（人员、流程或学生论文）”，在企业管理与大学学术场景中均十分常用。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 44,
+        "meaningBook": "监督",
+        "posBook": "v.",
+        "ipaBook": "/ˈsjuːpəvaɪz/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "supervise daily operations",
+        "zh": "监督日常运营"
+      },
+      {
+        "en": "supervise a team",
+        "zh": "管理一个团队"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 super-（在上面）+ videre（看，变体 vis-）",
+      "tip": "字面意思是“从上方俯视查看”→ 监督管理；对应人物名词 supervisor（主管、导师）。"
+    },
+    "wordForms": [
+      {
+        "form": "supervisor",
+        "pos": "n.",
+        "meaning": "主管，监督人；导师"
+      },
+      {
+        "form": "supervision",
+        "pos": "n.",
+        "meaning": "监督，管理，指导"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "monitor",
+        "pos": "v.",
+        "meaning": "监测，监控",
+        "diff": "monitor 侧重持续观察记录数据或动态；supervise 强调作为上级或导师对人或工作负有指导与管理职责。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Floor managers supervise store associates to ensure that customers receive prompt and courteous assistance.",
+        "zh": "楼层经理监督店员工作，确保顾客获得及时、礼貌的协助。",
+        "blankTarget": "supervise"
+      }
+    ]
+  },
+  {
+    "id": "u07-0915-transparent",
+    "term": "transparent",
+    "category": "word",
+    "pos": "adj.",
+    "ipaUk": "/trænsˈpærənt/",
+    "ipaUs": "/trænsˈperənt/",
+    "meaning": "透明的",
+    "textbookFocus": "本单元侧重面料或材质“透明的、透视的”（如 transparent fabrics）；在商业与公共管理语境中也常引申为“公开透明的”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 45,
+        "meaningBook": "透明的",
+        "posBook": "adj.",
+        "ipaBook": "/trænsˈpeərənt/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "transparent fabric",
+        "zh": "透明面料"
+      },
+      {
+        "en": "a transparent policy",
+        "zh": "公开透明的政策"
+      }
+    ],
+    "memory": {
+      "roots": "拉丁语 trans-（穿透）+ parere（显现，与 appear 同源）",
+      "tip": "光线能“穿透显现（trans + parent）”→ 透明的；反义词为 opaque（不透明的）。"
+    },
+    "wordForms": [
+      {
+        "form": "transparency",
+        "pos": "n.",
+        "meaning": "透明度；公开透明"
+      },
+      {
+        "form": "transparently",
+        "pos": "adv.",
+        "meaning": "透明地；显而易见地"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "sheer",
+        "pos": "adj.",
+        "meaning": "（织物）极薄透明的",
+        "diff": "transparent 泛指玻璃、塑料、布料或制度“透明”；sheer 专用于服饰领域形容真丝、薄纱、丝袜“轻薄透视”。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Slightly transparent chiffon blouses are usually styled with a matching camisole underneath for office wear.",
+        "zh": "略带透视感的雪纺女衬衫在职场穿着时，里面通常会搭配同色系吊带背心。",
+        "blankTarget": "transparent"
+      }
+    ]
+  },
+  {
+    "id": "u07-0916-undershirt",
+    "term": "undershirt",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈʌndəʃɜːt/",
+    "ipaUs": "/ˈʌndərʃɜːrt/",
+    "meaning": "内衣背心，汗衫",
+    "textbookFocus": "美式常用服饰词“内衣背心、贴身汗衫”（穿在衬衫里面的打底上衣），英式常称 vest。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 46,
+        "meaningBook": "内衣背心，汗衫",
+        "posBook": "n.",
+        "ipaBook": "/ˈʌndəʃɜːt/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a cotton undershirt",
+        "zh": "一件纯棉汗衫/打底衫"
+      },
+      {
+        "en": "wear an undershirt under a dress shirt",
+        "zh": "在正装衬衫里面穿汗衫"
+      }
+    ],
+    "memory": {
+      "roots": "under（在里面）+ shirt（衬衫）",
+      "tip": "穿在正装 shirt 里面的贴身打底衫就是 undershirt；注意英式英语中 vest 指汗衫，而美式 vest 指西装马甲。"
+    },
+    "wordForms": [
+      {
+        "form": "undershirts",
+        "pos": "n.",
+        "meaning": "汗衫，内衣背心（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "vest",
+        "pos": "n.",
+        "meaning": "背心（英：贴身汗衫；美：外穿马甲）",
+        "diff": "美式用 undershirt 指贴身汗衫、vest 指西装马甲；英式用 vest 指汗衫、waistcoat 指马甲。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Wearing a breathable cotton undershirt beneath a white dress shirt keeps the outer fabric neat in warm weather.",
+        "zh": "天气暖和时在白色正装衬衫里穿一件透气纯棉汗衫，能让外层衬衫保持整洁。",
+        "blankTarget": "undershirt"
+      }
+    ]
+  },
+  {
+    "id": "u07-0917-windbreaker",
+    "term": "windbreaker",
+    "category": "word",
+    "pos": "n.",
+    "ipaUk": "/ˈwɪndbreɪkə(r)/",
+    "ipaUs": "/ˈwɪndbreɪkər/",
+    "meaning": "防风上衣",
+    "textbookFocus": "美式服饰词“防风上衣、防风夹克”（轻薄、拉链式、防风防小雨），英式常称 windcheater 或 anorak。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 47,
+        "meaningBook": "防风上衣",
+        "posBook": "n.",
+        "ipaBook": "/ˈwɪndˌbreɪkə/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a lightweight windbreaker",
+        "zh": "一件轻便防风衣"
+      },
+      {
+        "en": "zip up a windbreaker",
+        "zh": "拉上防风衣拉链"
+      }
+    ],
+    "memory": {
+      "roots": "wind（风）+ break（阻挡，打破）+ -er",
+      "tip": "字面意思是“挡风器”，即能够挡住寒风的轻薄运动夹克。"
+    },
+    "wordForms": [
+      {
+        "form": "windbreakers",
+        "pos": "n.",
+        "meaning": "防风上衣（复数）"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "trench coat",
+        "pos": "n.",
+        "meaning": "长款风衣",
+        "diff": "中文常都译作“风衣”，但 windbreaker 是短款休闲运动防风夹克；trench coat 是双排扣带腰带的经典长款风衣。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Because the coastal breeze turned chilly at dusk, she zipped up her packable nylon windbreaker.",
+        "zh": "由于黄昏时海风变凉，她拉上了可折叠尼龙防风外套的拉链。",
+        "blankTarget": "windbreaker"
+      }
+    ]
+  },
+  {
+    "id": "u07-0918-yep",
+    "term": "yep",
+    "category": "word",
+    "pos": "adv.",
+    "ipaUk": "/jep/",
+    "ipaUs": "/jep/",
+    "meaning": "（俚）是",
+    "textbookFocus": "非正式口语词“是的、嗯”（= yes），常用于轻松对话中，写作或正式汇报中切勿使用。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 48,
+        "meaningBook": "（俚）是",
+        "posBook": "adv.",
+        "ipaBook": "/jep/",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "Yep, that fits perfectly.",
+        "zh": "嗯，那件非常合身。"
+      },
+      {
+        "en": "Yep, right over there.",
+        "zh": "是的，就在那边。"
+      }
+    ],
+    "memory": {
+      "tip": "口语配对记忆：yep（= yes，是的）↔ nope（= no，不是），均为非正式日常对话用词。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "nope",
+        "pos": "adv.",
+        "meaning": "（口）不，没有",
+        "diff": "反义口语搭档：yep 是 yes 的随性口语变体；nope 是 no 的随性口语变体。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "\"Are these the running shoes you saw on sale earlier?\" \"Yep, that's the exact pair.\"",
+        "zh": "“这就是你刚才看到打折的那双跑鞋吗？”“对，正是这双。”",
+        "blankTarget": "Yep"
+      }
+    ]
+  },
+  {
+    "id": "u07-0919-become-be-popular-with",
+    "term": "become/be popular with",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "受…的欢迎或喜欢",
+    "textbookFocus": "高频搭配“受……欢迎、深受……喜爱”，注意介词固定用 with（不可受中文影响误用 by），主语是受欢迎的人或事物，with 后接群体。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 49,
+        "meaningBook": "受…的欢迎或喜欢",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "be popular with young shoppers",
+        "zh": "深受年轻消费者欢迎"
+      },
+      {
+        "en": "become popular with professionals",
+        "zh": "在职场人士中流行起来"
+      }
+    ],
+    "memory": {
+      "tip": "介词考点：A be/become popular with B（A 受到 B 群体的欢迎），千万别写成 popular by。"
+    },
+    "wordForms": [
+      {
+        "form": "popularity",
+        "pos": "n.",
+        "meaning": "流行，受欢迎程度"
+      }
+    ],
+    "confusables": [
+      {
+        "word": "be familiar with",
+        "pos": "phr.",
+        "meaning": "熟悉……",
+        "diff": "注意主宾方向：人 be familiar with 物（某人熟悉某物）；物 be popular with 人（某物受某群体欢迎）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Minimalist capsule wardrobes have become popular with university graduates entering the workforce.",
+        "zh": "极简胶囊衣橱在初入职场的大学毕业生中流行起来。",
+        "blankTarget": "become popular with"
+      }
+    ]
+  },
+  {
+    "id": "u07-0920-due-to",
+    "term": "due to",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "因为；由于",
+    "textbookFocus": "书面高频介词短语“因为、由于”，后接名词、代词或动名词，不能直接接完整句子（接句子需用 due to the fact that 或 because）。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 50,
+        "meaningBook": "因为；由于",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "due to humid weather",
+        "zh": "由于潮湿的天气"
+      },
+      {
+        "en": "due to high demand",
+        "zh": "由于需求旺盛"
+      }
+    ],
+    "memory": {
+      "tip": "写作升级词：用 due to + 名词短语 替代口语化的 because of，使学术与商务表达更精炼。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "because of",
+        "pos": "prep.",
+        "meaning": "因为，由于",
+        "diff": "语法功能接近，均接名词性成分；due to 更偏正式，且常用于系动词 be 之后作表语（The delay was due to rain）。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Sales of lightweight linen shirts rose sharply due to the unusually warm spring temperatures.",
+        "zh": "由于春季气温异常偏暖，轻薄亚麻衬衫的销量大幅上升。",
+        "blankTarget": "due to"
+      }
+    ]
+  },
+  {
+    "id": "u07-0921-next-to",
+    "term": "next to",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "与…邻接；仅次于",
+    "textbookFocus": "多义高频介词短语：本单元商场问路场景表方位“紧挨着、在……旁边”；另可表程度或顺序“仅次于、几乎（next to impossible）”。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 51,
+        "meaningBook": "与…邻接；仅次于",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "next to the elevator",
+        "zh": "紧挨着电梯"
+      },
+      {
+        "en": "next to impossible",
+        "zh": "几乎不可能"
+      }
+    ],
+    "memory": {
+      "tip": "双重义项一网打尽：空间上“紧挨着（beside）”，排名或程度上“仅次于 / 几乎”。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "near",
+        "pos": "prep.",
+        "meaning": "在……附近",
+        "diff": "near 只表示距离不远；next to 强调“紧邻、紧挨着”，中间没有其他相隔物。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The fitting rooms are conveniently situated right next to the women's outerwear displays.",
+        "zh": "试衣间位置便利，紧挨着女装外套陈列区。",
+        "blankTarget": "next to"
+      }
+    ]
+  },
+  {
+    "id": "u07-0922-service-desk",
+    "term": "service desk",
+    "category": "phrase",
+    "pos": "",
+    "ipaUk": "",
+    "ipaUs": "",
+    "meaning": "服务台",
+    "textbookFocus": "商场、酒店及图书馆高频场所词“服务台、总台”（常称 customer service desk），负责咨询、退换货、包装及失物招领等。",
+    "cefr": null,
+    "syllabusLevel": null,
+    "primaryUnit": 7,
+    "units": [
+      7
+    ],
+    "sources": [
+      {
+        "glossary": "listening",
+        "unit": 7,
+        "section": "Lesson 2",
+        "bookPage": 231,
+        "orderInSection": 52,
+        "meaningBook": "服务台",
+        "posBook": "",
+        "ipaBook": "",
+        "cefr": null,
+        "syllabusLevel": null
+      }
+    ],
+    "collocations": [
+      {
+        "en": "the customer service desk",
+        "zh": "顾客服务台"
+      },
+      {
+        "en": "inquire at the service desk",
+        "zh": "到服务台咨询"
+      }
+    ],
+    "memory": {
+      "tip": "商场实用指路词汇组合记忆：service desk（服务台）、fitting room（试衣间）、escalator（自动扶梯）、restroom（洗手间）。"
+    },
+    "wordForms": [],
+    "confusables": [
+      {
+        "word": "checkout counter",
+        "pos": "n.",
+        "meaning": "收银台，结账柜台",
+        "diff": "checkout counter 专门用于付款结账；service desk 负责解答咨询、办理会员、退换货及开具发票等综合服务。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "If you need a gift receipt or wish to exchange a sweater for another size, please visit the service desk.",
+        "zh": "如果您需要礼品小票或想把毛衣换个尺码，请前往服务台办理。",
+        "blankTarget": "service desk"
+      }
+    ]
+  }
+]
