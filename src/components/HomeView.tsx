@@ -5,9 +5,11 @@ import {
   ClipboardCheck,
   Clock,
   Flame,
+  Moon,
   Play,
   RefreshCw,
   Settings,
+  Sun,
   Target,
 } from 'lucide-react';
 import { useAppState } from '../context/AppStateContext';
@@ -30,7 +32,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
   onStartMockExam,
   onOpenSettings,
 }) => {
-  const { state, daysUntilExam } = useAppState();
+  const { state, resolvedTheme, daysUntilExam, updateSettings } = useAppState();
 
   const filteredVocab = useMemo(() => {
     if (state.settings.glossaryFilter === 'all') return VOCAB_LIST;
@@ -66,10 +68,11 @@ export const HomeView: React.FC<HomeViewProps> = ({
   }, [filteredVocab, state.progress]);
 
   const lastMock = state.mockExams[0];
+  const masteredPct = summary.total > 0 ? Math.round((summary.mastered / summary.total) * 100) : 0;
 
   return (
     <div className="stack-lg">
-      {/* Top Bar */}
+      {/* Top Bar with quick theme toggle & settings */}
       <div className="page-header" style={{ marginBottom: 0 }}>
         <div>
           <h1 className="page-title">期末词汇冲刺</h1>
@@ -80,59 +83,51 @@ export const HomeView: React.FC<HomeViewProps> = ({
               : ''}
           </p>
         </div>
-        <button className="btn-icon" onClick={onOpenSettings} aria-label="打开设置">
-          <Settings size={19} />
-        </button>
+        <div style={{ display: 'flex', gap: 8 }}>
+          <button
+            className="btn-icon"
+            onClick={() => updateSettings({ theme: resolvedTheme === 'dark' ? 'light' : 'dark' })}
+            aria-label="切换深浅色模式"
+            title={resolvedTheme === 'dark' ? '切换浅色模式' : '切换深色模式'}
+          >
+            {resolvedTheme === 'dark' ? <Sun size={18} /> : <Moon size={18} />}
+          </button>
+          <button className="btn-icon" onClick={onOpenSettings} aria-label="打开设置">
+            <Settings size={18} />
+          </button>
+        </div>
       </div>
 
       {/* Exam Countdown Hero */}
       <div className="hero-card">
-        <div className="row-between" style={{ alignItems: 'flex-start', marginBottom: 14 }}>
-          <div>
-            <div style={{ fontSize: 12, opacity: 0.85, fontWeight: 600, letterSpacing: '0.02em' }}>
+        <div className="row-between hero-inner-clear" style={{ alignItems: 'flex-start', marginBottom: 16 }}>
+          <div className="hero-inner-clear">
+            <div style={{ fontSize: 12, opacity: 0.84, fontWeight: 600, letterSpacing: '0.02em' }}>
               东北大学 · 大学英语期末词汇冲刺
             </div>
-            <div style={{ display: 'flex', alignItems: 'baseline', gap: 8, marginTop: 4 }}>
-              <span style={{ fontSize: 14, opacity: 0.9 }}>距 {state.settings.examDate} 考试</span>
-              <span className="tabular" style={{ fontSize: 38, fontWeight: 800, lineHeight: 1 }}>
+            <div style={{ display: 'flex', alignItems: 'baseline', gap: 7, marginTop: 6 }}>
+              <span style={{ fontSize: 13.5, opacity: 0.9 }}>距 {state.settings.examDate}</span>
+              <span className="tabular" style={{ fontSize: 40, fontWeight: 800, lineHeight: 1 }}>
                 {daysUntilExam}
               </span>
               <span style={{ fontSize: 15, fontWeight: 700 }}>天</span>
             </div>
           </div>
-          <div
-            style={{
-              background: 'rgba(255,255,255,0.16)',
-              border: '1px solid rgba(255,255,255,0.22)',
-              borderRadius: 12,
-              padding: '7px 11px',
-              textAlign: 'right',
-              fontSize: 12,
-            }}
-          >
+          <div className="hero-goal-badge">
             <div style={{ fontWeight: 700 }}>目标 20 / 20 分</div>
-            <div style={{ opacity: 0.88 }}>20 题 · 限时 10 分钟</div>
+            <div style={{ opacity: 0.86 }}>20 题 · 10 分钟</div>
           </div>
         </div>
 
         {/* Overall Mastery Bar */}
-        <div style={{ marginBottom: 14 }}>
-          <div className="row-between" style={{ fontSize: 12, opacity: 0.92, marginBottom: 6 }}>
+        <div className="hero-inner-clear" style={{ marginBottom: 16 }}>
+          <div className="row-between hero-inner-clear" style={{ fontSize: 12, opacity: 0.92, marginBottom: 7 }}>
             <span>全书熟练掌握度</span>
             <span className="tabular" style={{ fontWeight: 700 }}>
-              {summary.mastered} / {summary.total}（
-              {summary.total > 0 ? Math.round((summary.mastered / summary.total) * 100) : 0}%）
+              {summary.mastered} / {summary.total}（{masteredPct}%）
             </span>
           </div>
-          <div
-            style={{
-              height: 8,
-              borderRadius: 999,
-              background: 'rgba(255,255,255,0.2)',
-              overflow: 'hidden',
-              display: 'flex',
-            }}
-          >
+          <div className="hero-progress-track">
             <div
               style={{
                 width: `${summary.total ? (summary.mastered / summary.total) * 100 : 0}%`,
@@ -155,32 +150,16 @@ export const HomeView: React.FC<HomeViewProps> = ({
         </div>
 
         {/* Hero Primary CTAs */}
-        <div className="grid-2">
+        <div className="grid-2 hero-inner-clear">
           <button
-            className="btn"
-            style={{
-              background: '#ffffff',
-              color: '#1e3a8a',
-              fontWeight: 700,
-              whiteSpace: 'nowrap',
-              padding: '0 12px',
-              fontSize: 13.5,
-            }}
+            className="btn hero-btn-primary"
             onClick={() => onContinueStudy(state.lastStudyUnit)}
           >
             <Play size={15} fill="currentColor" style={{ flexShrink: 0 }} />
             继续学习 U{state.lastStudyUnit}
           </button>
           <button
-            className="btn"
-            style={{
-              background: 'rgba(255,255,255,0.16)',
-              color: '#ffffff',
-              border: '1px solid rgba(255,255,255,0.28)',
-              whiteSpace: 'nowrap',
-              padding: '0 12px',
-              fontSize: 13.5,
-            }}
+            className="btn hero-btn-ghost"
             onClick={onStartSmartReview}
           >
             <RefreshCw size={15} style={{ flexShrink: 0 }} />
@@ -189,81 +168,99 @@ export const HomeView: React.FC<HomeViewProps> = ({
         </div>
       </div>
 
-      {/* Real KPI Grid */}
+      {/* Refined 2x2 KPI Grid */}
       <div className="grid-4">
-        <div className="card" style={{ padding: 14 }}>
-          <div style={{ fontSize: 12, color: 'var(--text-muted)', fontWeight: 600 }}>教材词汇总量</div>
-          <div className="tabular" style={{ fontSize: 24, fontWeight: 800, marginTop: 4 }}>
-            {summary.total}
+        <div className="kpi-card">
+          <div className="kpi-label">
+            <span className="kpi-dot" style={{ backgroundColor: 'var(--accent)' }} />
+            教材词汇总量
           </div>
-          <div style={{ fontSize: 11.5, color: 'var(--text-muted)', marginTop: 2 }}>
+          <div className="kpi-value tabular">{summary.total}</div>
+          <div className="kpi-sub">
             已学习 <span className="tabular">{summary.studied}</span> 词
           </div>
         </div>
-        <div className="card" style={{ padding: 14 }}>
-          <div style={{ fontSize: 12, color: 'var(--emerald)', fontWeight: 700 }}>熟练掌握</div>
-          <div className="tabular" style={{ fontSize: 24, fontWeight: 800, marginTop: 4, color: 'var(--emerald)' }}>
+
+        <div className="kpi-card">
+          <div className="kpi-label" style={{ color: 'var(--emerald)' }}>
+            <span className="kpi-dot" style={{ backgroundColor: 'var(--emerald)' }} />
+            熟练掌握
+          </div>
+          <div className="kpi-value tabular" style={{ color: 'var(--emerald)' }}>
             {summary.mastered}
           </div>
-          <div style={{ fontSize: 11.5, color: 'var(--text-muted)', marginTop: 2 }}>
+          <div className="kpi-sub">
             基本掌握 <span className="tabular">{summary.familiar}</span> 词
           </div>
         </div>
-        <div className="card" style={{ padding: 14 }}>
-          <div style={{ fontSize: 12, color: 'var(--rose)', fontWeight: 700 }}>薄弱词汇</div>
-          <div className="tabular" style={{ fontSize: 24, fontWeight: 800, marginTop: 4, color: 'var(--rose)' }}>
+
+        <div className="kpi-card">
+          <div className="kpi-label" style={{ color: 'var(--rose)' }}>
+            <span className="kpi-dot" style={{ backgroundColor: 'var(--rose)' }} />
+            薄弱词汇
+          </div>
+          <div className="kpi-value tabular" style={{ color: 'var(--rose)' }}>
             {summary.weak}
           </div>
-          <div style={{ fontSize: 11.5, color: 'var(--text-muted)', marginTop: 2 }}>
+          <div className="kpi-sub">
             待攻克错词 <span className="tabular">{summary.mistakesActive}</span>
           </div>
         </div>
-        <div className="card" style={{ padding: 14 }}>
-          <div style={{ fontSize: 12, color: 'var(--amber)', fontWeight: 700 }}>今日待复习</div>
-          <div className="tabular" style={{ fontSize: 24, fontWeight: 800, marginTop: 4, color: 'var(--amber)' }}>
+
+        <div className="kpi-card">
+          <div className="kpi-label" style={{ color: 'var(--amber)' }}>
+            <span className="kpi-dot" style={{ backgroundColor: 'var(--amber)' }} />
+            今日待复习
+          </div>
+          <div className="kpi-value tabular" style={{ color: 'var(--amber)' }}>
             {summary.dueToday}
           </div>
-          <div style={{ fontSize: 11.5, color: 'var(--text-muted)', marginTop: 2 }}>
+          <div className="kpi-sub">
             学习中 <span className="tabular">{summary.learning}</span> 词
           </div>
         </div>
       </div>
 
-      {/* Quick Action Shortcuts */}
+      {/* Polished Quick Action Tiles */}
       <div className="grid-2">
         <button
-          className="card"
-          style={{ textAlign: 'left', display: 'flex', flexDirection: 'column', gap: 8 }}
+          className="action-tile"
           onClick={() => onOpenQuizSetup({ scope: summary.weak > 0 ? 'weak' : 'all' })}
         >
           <div className="row-between" style={{ width: '100%' }}>
-            <span className="pill pill-accent">
-              <ClipboardCheck size={13} /> 客观检测
+            <span
+              className="action-tile-icon"
+              style={{ backgroundColor: 'var(--accent-soft)', color: 'var(--accent)' }}
+            >
+              <ClipboardCheck size={18} />
             </span>
             <ArrowRight size={16} color="var(--text-muted)" />
           </div>
-          <div style={{ fontWeight: 700, fontSize: 15 }}>专项 / 综合测试</div>
-          <div style={{ fontSize: 12.5, color: 'var(--text-muted)' }}>
-            8 种题型自由组合，杜绝“伪掌握”
+          <div>
+            <div style={{ fontWeight: 700, fontSize: 15 }}>专项 / 综合测试</div>
+            <div style={{ fontSize: 12, color: 'var(--text-muted)', marginTop: 3, lineHeight: 1.45 }}>
+              8 种客观题型，杜绝伪掌握
+            </div>
           </div>
         </button>
 
-        <button
-          className="card"
-          style={{ textAlign: 'left', display: 'flex', flexDirection: 'column', gap: 8 }}
-          onClick={onStartMockExam}
-        >
+        <button className="action-tile" onClick={onStartMockExam}>
           <div className="row-between" style={{ width: '100%' }}>
-            <span className="pill pill-amber">
-              <Clock size={13} /> 10 分钟限时
+            <span
+              className="action-tile-icon"
+              style={{ backgroundColor: 'var(--amber-soft)', color: 'var(--amber)' }}
+            >
+              <Clock size={18} />
             </span>
             <ArrowRight size={16} color="var(--text-muted)" />
           </div>
-          <div style={{ fontWeight: 700, fontSize: 15 }}>期末模拟考试</div>
-          <div style={{ fontSize: 12.5, color: 'var(--text-muted)' }}>
-            {lastMock
-              ? `上次模考 ${lastMock.score}/${lastMock.totalQuestions} 分（${lastMock.accuracy}%）`
-              : '20 题 / 满分 20 分 · 全真计时演练'}
+          <div>
+            <div style={{ fontWeight: 700, fontSize: 15 }}>期末模拟考试</div>
+            <div style={{ fontSize: 12, color: 'var(--text-muted)', marginTop: 3, lineHeight: 1.45 }}>
+              {lastMock
+                ? `上次 ${lastMock.score}/${lastMock.totalQuestions} 分（${lastMock.accuracy}%）`
+                : '20 题 / 10 分钟全真计时'}
+            </div>
           </div>
         </button>
       </div>
@@ -274,15 +271,15 @@ export const HomeView: React.FC<HomeViewProps> = ({
           <h2 className="section-title">各 Unit 掌握进度</h2>
           <div className="row-wrap" style={{ fontSize: 11, color: 'var(--text-muted)', gap: 10 }}>
             <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}>
-              <i style={{ width: 8, height: 8, borderRadius: 99, background: 'var(--emerald)' }} />
+              <i style={{ width: 7, height: 7, borderRadius: 99, backgroundColor: 'var(--emerald)' }} />
               熟练
             </span>
             <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}>
-              <i style={{ width: 8, height: 8, borderRadius: 99, background: 'var(--amber)' }} />
+              <i style={{ width: 7, height: 7, borderRadius: 99, backgroundColor: 'var(--amber)' }} />
               基本
             </span>
             <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}>
-              <i style={{ width: 8, height: 8, borderRadius: 99, background: 'var(--rose)' }} />
+              <i style={{ width: 7, height: 7, borderRadius: 99, backgroundColor: 'var(--rose)' }} />
               薄弱
             </span>
           </div>
@@ -293,7 +290,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
             <div key={u.unit} className="card" style={{ padding: '13px 15px' }}>
               <div className="row-between" style={{ marginBottom: 8 }}>
                 <div style={{ minWidth: 0 }}>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: 7, flexWrap: 'wrap' }}>
                     <span className="pill pill-accent">Unit {u.unit}</span>
                     <span style={{ fontWeight: 700, fontSize: 14.5 }}>{u.title}</span>
                     <span style={{ fontSize: 12, color: 'var(--text-muted)' }}>{u.zhTitle}</span>
@@ -307,19 +304,19 @@ export const HomeView: React.FC<HomeViewProps> = ({
               <div className="progress-track" style={{ marginBottom: 10 }}>
                 <div
                   className="progress-seg"
-                  style={{ width: `${u.total ? (u.mastered / u.total) * 100 : 0}%`, background: 'var(--emerald)' }}
+                  style={{ width: `${u.total ? (u.mastered / u.total) * 100 : 0}%`, backgroundColor: 'var(--emerald)' }}
                 />
                 <div
                   className="progress-seg"
-                  style={{ width: `${u.total ? (u.familiar / u.total) * 100 : 0}%`, background: 'var(--amber)' }}
+                  style={{ width: `${u.total ? (u.familiar / u.total) * 100 : 0}%`, backgroundColor: 'var(--amber)' }}
                 />
                 <div
                   className="progress-seg"
-                  style={{ width: `${u.total ? (u.learning / u.total) * 100 : 0}%`, background: 'var(--accent)' }}
+                  style={{ width: `${u.total ? (u.learning / u.total) * 100 : 0}%`, backgroundColor: 'var(--accent)' }}
                 />
                 <div
                   className="progress-seg"
-                  style={{ width: `${u.total ? (u.weak / u.total) * 100 : 0}%`, background: 'var(--rose)' }}
+                  style={{ width: `${u.total ? (u.weak / u.total) * 100 : 0}%`, backgroundColor: 'var(--rose)' }}
                 />
               </div>
 

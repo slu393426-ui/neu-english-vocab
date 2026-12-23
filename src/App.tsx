@@ -204,7 +204,9 @@ const AppShell: React.FC = () => {
               className={`nav-item ${tab === id ? 'active' : ''}`}
               onClick={() => setTab(id)}
             >
-              <Icon size={20} strokeWidth={tab === id ? 2.4 : 1.9} />
+              <span className="nav-item-icon">
+                <Icon size={20} strokeWidth={tab === id ? 2.3 : 1.9} />
+              </span>
               <span>{label}</span>
               {badge ? <span className="nav-badge tabular">{badge > 99 ? '99+' : badge}</span> : null}
             </button>
